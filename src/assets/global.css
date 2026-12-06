@@ -1,0 +1,139 @@
+@import url("themes.css");
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  scrollbar-gutter: stable;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: none;
+  font-family: "Exo 2", "Open Sans", sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  font-variant-numeric: tabular-nums;
+  color: var(--base);
+  scrollbar-color: var(--base-dimmed) var(--background);
+  scrollbar-width: thin;
+  background-color: var(--background);
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  *.disable-scroll {
+    overflow-y: hidden;
+  }
+}
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding-block: 1rem 3rem;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+p,
+li {
+  text-wrap: pretty;
+}
+p {
+  margin-block: 0.25rem;
+}
+input,
+button,
+textarea,
+select {
+  margin: 0;
+  font: inherit;
+}
+legend,
+summary {
+  user-select: none;
+}
+summary {
+  cursor: pointer;
+}
+ul,
+ol {
+  padding: 0;
+  margin: 0;
+}
+ul {
+  list-style: none;
+}
+details > summary {
+  list-style: none;
+}
+svg {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+a {
+  color: inherit;
+  outline: none;
+  &:has(> svg) {
+    display: inline-flex;
+    gap: 0.125rem;
+    align-items: center;
+    min-width: 0;
+  }
+  &:hover {
+    color: var(--accent);
+  }
+  &:focus-visible {
+    color: var(--accent);
+    box-shadow: 0 0.25rem 0 -0.125rem var(--accent);
+  }
+}
+.container {
+  margin-inline: 3rem;
+  @media (width <= 600px) {
+    margin-inline: 1rem;
+  }
+}
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  @supports (text-fit: shrink) {
+    overflow: revert;
+    text-fit: shrink;
+  }
+}
+label:has(> input[type="checkbox"]) {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  > input[type="checkbox"] {
+    position: relative;
+    flex-shrink: 0;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.5rem;
+    appearance: none;
+    cursor: pointer;
+    border: 1px solid var(--base-dimmed);
+    &:hover,
+    &:focus-visible {
+      border-color: var(--base);
+    }
+    &:checked::before {
+      position: absolute;
+      top: 0.125rem;
+      left: 0.125rem;
+      width: 0.875rem;
+      height: 0.875rem;
+      content: "";
+      background-color: var(--accent);
+    }
+  }
+}

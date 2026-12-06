@@ -1,0 +1,11 @@
+:root {
+  --radius: 0.375rem;
+  --base: #130918;
+  --background: #f5f4ed;
+  --base-dimmed: #35352f;
+  --info: #ab7df8;
+  --success: #65da55;
+  --attention: #f85149;
+  --danger: #e00000;
+  --accent: #2c5785;
+}
