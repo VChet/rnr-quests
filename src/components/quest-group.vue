@@ -3,17 +3,21 @@
     <accordion>
       <template #summary>
         <header>
-          <h2>
-            {{ groupData?.title }}
-            ({{ getCompletedQuestsInGroup(groupId) }} / {{ quests.length }})
-          </h2>
+          <div>
+            <h2>
+              {{ groupData?.title }}
+              <span class="no-wrap">
+                ({{ getCompletedQuestsInGroup(groupId) }} / {{ quests.length }})
+              </span>
+            </h2>
+            <p v-if="groupData?.description">
+              {{ groupData.description }}
+            </p>
+          </div>
           <button type="button" @click="toggleGroupState(quests)">
             {{ getCompletedQuestsInGroup(groupId) > 0 ? 'Сбросить' : 'Выполнить' }} все
           </button>
         </header>
-        <p v-if="groupData?.description">
-          {{ groupData.description }}
-        </p>
       </template>
 
       <ul>
@@ -44,7 +48,9 @@ const groupData = getGroupData(props.groupId);
   border: 1px solid var(--base-dimmed);
   border-radius: var(--radius);
   header {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 6rem;
+    gap: 0.5rem;
     align-items: center;
     justify-content: space-between;
   }

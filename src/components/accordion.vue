@@ -20,9 +20,6 @@ defineSlots<Slots>();
 .accordion {
   summary {
     padding: 0.75rem;
-    h2 {
-      margin: 0;
-    }
   }
   &[open]::details-content {
     border-top: 1px solid var(--base-dimmed);

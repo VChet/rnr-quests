@@ -3,11 +3,11 @@
     <div class="filters">
       <label>
         <input v-model="settings.showBgPlus" type="checkbox">
-        Отображать задания <b style="color: var(--info)">BGPlus</b>
+        Отображать задания <b style="color: var(--info);">BGPlus</b>
       </label>
       <label>
         <input v-model="settings.showCompleted" type="checkbox">
-        Отображать <b style="color: var(--success)">выполненные</b> задания
+        Отображать <b style="color: var(--success);">выполненные</b> задания
       </label>
       <label>
         <input v-model="settings.showBlocked" type="checkbox">
@@ -69,6 +69,7 @@ const progress = computed<string>(() => {
   }
   .filters {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
     margin-block: 1rem;
   }

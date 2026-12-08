@@ -30,14 +30,6 @@ html {
   min-height: 100dvh;
   padding-block: 1rem 3rem;
 }
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  text-wrap: balance;
-}
 p,
 li {
   text-wrap: pretty;
@@ -106,6 +98,9 @@ a {
     overflow: revert;
     text-fit: shrink;
   }
+}
+.no-wrap {
+  white-space: nowrap;
 }
 label:has(> input[type="checkbox"]) {
   display: flex;
