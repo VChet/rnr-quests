@@ -3,15 +3,15 @@
     <div class="filters">
       <label>
         <input v-model="settings.showBgPlus" type="checkbox">
-        Отображать задания из модификации BgPlus
+        Отображать задания <b style="color: var(--info)">BGPlus</b>
       </label>
       <label>
         <input v-model="settings.showCompleted" type="checkbox">
-        Отображать выполненные задания
+        Отображать <b style="color: var(--success)">выполненные</b> задания
       </label>
       <label>
         <input v-model="settings.showBlocked" type="checkbox">
-        Отображать заблокированные задания
+        Отображать <b>заблокированные</b> задания
       </label>
     </div>
     <p class="progress">
