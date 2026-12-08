@@ -14,6 +14,10 @@
         Отображать заблокированные задания
       </label>
     </div>
+    <p class="progress">
+      Выполнено {{ completedQuests.size }} из {{ filteredQuests.length }}
+      ({{ progress }})
+    </p>
     <ul class="quest-chain-list">
       <quest-group v-for="(quests, groupId) of questChains" :key="groupId" :quests :group-id />
     </ul>
@@ -26,7 +30,7 @@ import { usePlayerStore } from "@/stores/player";
 import type { Quest } from "@/types";
 import QuestGroup from "@/components/quest-group.vue";
 
-const { settings, isQuestCompleted, isQuestBlocked } = usePlayerStore();
+const { completedQuests, settings, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
 definePage({ name: "Задания" });
 
@@ -47,6 +51,12 @@ const questChains = computed(() => {
     return acc;
   }, {});
 });
+
+const PercentFormatter = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 0 });
+const progress = computed<string>(() => {
+  const value = completedQuests.value.size / filteredQuests.value.length * 100;
+  return `${PercentFormatter.format(value)}%`;
+});
 </script>
 <style>
 .main-container {
@@ -54,18 +64,18 @@ const questChains = computed(() => {
   flex: 1;
   gap: 1.5rem;
   align-content: start;
-}
-.filters {
-  display: flex;
-  gap: 1rem;
-  margin-block: 1rem;
-}
-.quest-chain-list {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  h2 {
-    margin-block: 1.5rem;
+  .progress {
+    font-size: 1.5rem;
+  }
+  .filters {
+    display: flex;
+    gap: 1rem;
+    margin-block: 1rem;
+  }
+  .quest-chain-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
   }
 }
 </style>
