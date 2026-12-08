@@ -385,7 +385,7 @@ const quests: Quest[] = [
         { description: "Чуть севернее Орленда" },
         { description: "При подъезде к Реддингу со стороны Уивервилла" }
       ],
-      start: [{ description: "Юрика, в центре города" }],
+      start: [{ description: "Юрика, центр города" }],
       finish: [{ description: "Близ Реддинга, немного в сторону Берни" }]
     },
     blockers: ["pivo-klientam"],
@@ -501,7 +501,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "При подъезде к Мохаве" }],
-      start: [{ description: "Мохаве, в центре города" }],
+      start: [{ description: "Мохаве, центр города" }],
       finish: [{ description: "Тракстоп между Лебеком и ЛА, у СТО" }]
     }
   },
@@ -638,7 +638,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Между Бриджпортом и Бишопом" }],
       start: [],
-      finish: [{ description: "Бишоп, в центре города, напротив кафе" }]
+      finish: [{ description: "Бишоп, центр города, напротив кафе" }]
     },
     walkthrough: "http://www.youtube.com/watch?v=004b3EKB6dQ"
   },
@@ -718,7 +718,9 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Тракстоп близ Викторвилла, у мотеля" }],
       start: [{ description: "Стоянка на тракстопе Викторвилла" }],
-      finish: [{ description: "Сан-Диего, центр, выезд на набережную (не доезжая казино)" }]
+      finish: [
+        { description: "Сан-Диего, центр, выезд на набережную (не доезжая казино)" }
+      ]
     },
     blockers: ["avtovozvrat"]
   },
@@ -760,7 +762,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Бар на тракстопе между Бишопом и Лон-Пайн" }],
       start: [],
-      finish: [{ description: "Бишоп, в центре города, напротив кафе" }]
+      finish: [{ description: "Бишоп, центр города, напротив кафе" }]
     },
     blockers: ["muly"],
     walkthrough: "http://www.youtube.com/watch?v=TjqztGir350"
@@ -1555,7 +1557,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Бар на тракстопе между Сан-Клементе и Сан-Диего" }],
       start: [{ description: "У южного выезда из Сан-Клементе, небольшая площадка у закрытого поворота" }],
-      finish: [{ description: `Сан-Диего, центр, около "Convention Center"` }]
+      finish: [{ description: `Сан-Диего, центр города, около "Convention Center"` }]
     },
     flags: {
       requiresBgPlus: true
@@ -1761,7 +1763,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Рядом с озером между Уивервиллом и Реддингом" }],
       start: [],
-      finish: [{ description: "Юрика, центр, после поворота" }]
+      finish: [{ description: "Юрика, центр города, после поворота" }]
     },
     flags: {
       requiresBgPlus: true
@@ -2073,9 +2075,9 @@ const quests: Quest[] = [
     giver: "Антонио Маркез",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "Юрика, в центре города" }],
+      acquisition: [{ description: "Юрика, центр города" }],
       start: [{ description: "Между Бишопом и Бриджпортом" }],
-      finish: [{ description: "Юрика, центр, после поворота" }]
+      finish: [{ description: "Юрика, центр города, после поворота" }]
     },
     groupId: "bolshie-gonki",
     blockers: ["pivo-klientam"],
@@ -2125,7 +2127,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Район Атаскадеро и ближайшие города" }],
       start: [{ description: "Атаскадеро, под мостом" }],
-      finish: [{ description: "Пасифика, в центре города у жилых домов" }]
+      finish: [{ description: "Пасифика, центр города у жилых домов" }]
     },
     groupId: "bolshie-gonki",
     notes: "Продолжение линейки квестов про Майка.",
@@ -2193,7 +2195,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "У тракстопа севернее Легетта" }],
-      start: [{ description: "Юрика, в центре города" }],
+      start: [{ description: "Юрика, центр города" }],
       finish: [{ description: "Не доезжая до Легетта, площадка с медведем перед кемпингом" }]
     },
     groupId: "trans-tijuana"
@@ -2498,7 +2500,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Тракстоп южнее Гринфилда" }],
-      start: [{ description: "Гринфилд, напротив базы (в центре города)" }],
+      start: [{ description: "Гринфилд, центр города, напротив базы" }],
       finish: [{ description: "Атаскадеро, площадка справа при подъезде к тракстопу" }]
     },
     groupId: "rainbow-ltd"
@@ -2772,7 +2774,7 @@ const quests: Quest[] = [
         { description: "Напротив смотровой площадки Берни" },
         { description: "Между Уивервиллом и Реддингом" }
       ],
-      start: [{ description: "Реддинг, в центре города" }],
+      start: [{ description: "Реддинг, центр города" }],
       finish: [{ description: "Рино, за базой" }]
     },
     groupId: "dzhozef-fernandez",
@@ -2847,7 +2849,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "При подъезде к базе ЛА" }],
       start: [{ description: "ЛА, у заправки на выезде с базы" }],
-      finish: [{ description: "Сан-Диего, центр, у поворота на набережную (у казино)" }]
+      finish: [{ description: "Сан-Диего, центр города, у поворота на набережную (у казино)" }]
     },
     groupId: "laura-rouz"
   },
@@ -3170,7 +3172,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Сакраменто и Колфаксом" }],
-      start: [{ description: "Минден, в центре города" }],
+      start: [{ description: "Минден, центр города" }],
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд" }]
     },
     groupId: "debora-dzhenkins",
@@ -3395,7 +3397,7 @@ const quests: Quest[] = [
         { description: "Южнее Орленда" }
       ],
       start: [],
-      finish: [{ description: "Реддинг, в центре города" }]
+      finish: [{ description: "Реддинг, центр города" }]
     },
     groupId: "marta-vashington",
     blockers: ["bryovna-dlya-stroiteley"],
@@ -3408,7 +3410,7 @@ const quests: Quest[] = [
     giver: `Марта Вашингтон, "CA daylight"`,
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Реддинг, в центре города" }],
+      acquisition: [{ description: "Реддинг, центр города" }],
       start: [],
       finish: [{ description: "Бишоп, у заправки на повороте в центре города, напротив стадиона" }]
     },
@@ -3427,7 +3429,7 @@ const quests: Quest[] = [
         { description: "Близ Паттерсона" }
       ],
       start: [{ description: "Около въезда на базу Мерседа" }],
-      finish: [{ description: "Реддинг, в центре города" }]
+      finish: [{ description: "Реддинг, центр города" }]
     },
     groupId: "marta-vashington",
     notes: "При сдаче задания сразу же выдаётся новое.",
@@ -3440,7 +3442,7 @@ const quests: Quest[] = [
     giver: `Марта Вашингтон, "CA daylight"`,
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Реддинг, в центре города" }],
+      acquisition: [{ description: "Реддинг, центр города" }],
       start: [],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge" }]
     },
@@ -3474,7 +3476,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Недалеко от Сан-Хосе" }],
       start: [{ description: "Сан-Хосе, за базой в сторону Окленда" }],
-      finish: [{ description: "Реддинг, в центре города" }]
+      finish: [{ description: "Реддинг, центр города" }]
     },
     groupId: "marta-vashington",
     notes: "При сдаче задания сразу же выдаётся новое."
@@ -3486,7 +3488,7 @@ const quests: Quest[] = [
     giver: `Марта Вашингтон, "CA daylight"`,
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Реддинг, в центре города" }],
+      acquisition: [{ description: "Реддинг, центр города" }],
       start: [],
       finish: [{ description: "Фресно, у съезда от базы в сторону Мерседа" }]
     },
@@ -3519,8 +3521,8 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "В р-не Юкайи" }],
-      start: [{ description: "Юрика, в центре города" }],
-      finish: [{ description: "Реддинг, в центре города" }]
+      start: [{ description: "Юрика, центр города" }],
+      finish: [{ description: "Реддинг, центр города" }]
     },
     groupId: "marta-vashington",
     walkthrough: "http://www.youtube.com/watch?v=EziHcFZlvKY"
@@ -3538,7 +3540,7 @@ const quests: Quest[] = [
         { description: "При заезде на тракстоп Окснарда" }
       ],
       start: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)" }],
-      finish: [{ description: "Реддинг, в центре города" }]
+      finish: [{ description: "Реддинг, центр города" }]
     },
     groupId: "marta-vashington",
     blockers: ["sluchayniy-passazhir"],
@@ -3552,7 +3554,7 @@ const quests: Quest[] = [
     giver: `Марта Вашингтон, "CA daylight"`,
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Реддинг, в центре города" }],
+      acquisition: [{ description: "Реддинг, центр города" }],
       start: [],
       finish: [{ description: "Берни, у западного выезда из города" }]
     },
@@ -4131,7 +4133,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "По дороге из Рино в сторону Миндена" }],
       start: [{ description: "Рино, за базой, в глубине" }],
-      finish: [{ description: "Реддинг, в центре города" }]
+      finish: [{ description: "Реддинг, центр города" }]
     },
     groupId: "reddings-builders"
   },
@@ -4146,8 +4148,8 @@ const quests: Quest[] = [
         { description: "Сразу при выезде с базы Уивервилла" },
         { description: "На пути к Уивервиллу от Юрики" }
       ],
-      start: [{ description: "В центре Уивервилла" }],
-      finish: [{ description: "Реддинг, в центре города" }]
+      start: [{ description: "Уивервилла, центр города" }],
+      finish: [{ description: "Реддинг, центр города" }]
     },
     groupId: "reddings-builders",
     notes: "Исключение! При выезде с базы Уивервилла звонок приходит даже если вы с грузом."
@@ -4164,7 +4166,7 @@ const quests: Quest[] = [
         { description: "Бар близ Реддинга" }
       ],
       start: [{ description: "Сакраменто, напротив базы, у съезда в сторону Колфакса" }],
-      finish: [{ description: "Реддинг, в центре города" }]
+      finish: [{ description: "Реддинг, центр города" }]
     },
     groupId: "reddings-builders",
     notes: "Бульдозер появляется около Сакраменто самостоятельно, когда созреют все условия.",
