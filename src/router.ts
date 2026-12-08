@@ -8,7 +8,7 @@ const router = createRouter({
 
 router.afterEach((to) => {
   const name = to.name?.toString();
-  document.title = `${name} | Rig'n'Roll Map`;
+  document.title = `${name} | RnR`;
 });
 
 export default router;

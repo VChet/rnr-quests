@@ -28,6 +28,8 @@ import QuestGroup from "@/components/quest-group.vue";
 
 const { settings, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
+definePage({ name: "Задания" });
+
 const filteredQuests = computed(() => {
   return questsData.filter((quest) => {
     if (!settings.value.showBgPlus && quest.flags?.requiresBgPlus) return false;
