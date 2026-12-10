@@ -8,10 +8,10 @@
 
       <div class="state">
         <badge v-if="isBlocked" type="danger">
-          Заблокирован
+          Заблокировано
         </badge>
         <badge v-else-if="isCompleted" type="success">
-          Выполнен
+          Выполнено
         </badge>
 
         <label>
@@ -60,7 +60,7 @@
 
       <section v-if="quest.blockers || hasQuestChildren(quest.id)" class="blockers">
         <div v-if="quest.blockers?.length" class="card">
-          Доступен после
+          Доступно после
           <div class="dependencies">
             <quest-link v-for="parentId in quest.blockers" :key="parentId" :quest-id="parentId" />
           </div>

@@ -719,7 +719,7 @@ const quests: Quest[] = [
       acquisition: [{ description: "Тракстоп близ Викторвилла, у мотеля" }],
       start: [{ description: "Стоянка на тракстопе Викторвилла" }],
       finish: [
-        { description: "Сан-Диего, центр, выезд на набережную (не доезжая казино)" }
+        { description: "Сан-Диего, центр города, выезд на набережную (не доезжая казино)" }
       ]
     },
     blockers: ["avtovozvrat"]
@@ -849,7 +849,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу" }]
     },
-    notes: "Это задание активирует цепочку квестов от Ловкого Чарли.",
+    notes: "Это задание активирует цепочку заданий от Ловкого Чарли.",
     walkthrough: "http://www.youtube.com/watch?v=HNoS7fx_hb4"
   },
   {
@@ -1365,7 +1365,7 @@ const quests: Quest[] = [
     flags: {
       persistentObject: true
     },
-    notes: "С точкой за базой Рино связано очень много заданий. Этот квест может некоторое время блокировать все остальные.",
+    notes: "С точкой за базой Рино связано очень много заданий. Это задание может некоторое время блокировать все остальные.",
     walkthrough: "http://www.youtube.com/watch?v=4UmQaQf6AOA"
   },
   {
@@ -2116,7 +2116,7 @@ const quests: Quest[] = [
     flags: {
       requiresBigRace: true
     },
-    notes: "Стартовый квест в линейке про Майка (бывший Чернобыль)."
+    notes: "Стартовое задание в линейке про Майка (бывший Чернобыль)."
   },
   {
     id: "podgotovka-kontserta",
@@ -2130,7 +2130,7 @@ const quests: Quest[] = [
       finish: [{ description: "Пасифика, центр города у жилых домов" }]
     },
     groupId: "bolshie-gonki",
-    notes: "Продолжение линейки квестов про Майка.",
+    notes: "Продолжение линейки заданий про Майка.",
     flags: {
       requiresBigRace: true
     },
@@ -2148,7 +2148,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар в Сан-Симионе" }]
     },
     groupId: "bolshie-gonki",
-    notes: "Окончание линейки квестов про Майка.",
+    notes: "Окончание линейки заданий про Майка.",
     flags: {
       requiresBigRace: true
     },
@@ -3049,7 +3049,7 @@ const quests: Quest[] = [
     flags: {
       requiresBgPlus: true
     },
-    notes: "ВНИМАНИЕ!! Необходим баланс 71000+. При выполнении квеста деньги отбираются. Дешевле отказаться от выполнения квеста. Последнее задание от Трикси."
+    notes: "ВНИМАНИЕ!! Необходим баланс 71000+. При выполнении задания деньги отбираются. Дешевле отказаться от выполнения задания. Последнее задание от Трикси."
   },
   {
     id: "gumanitarnaya-pomosch",
@@ -4892,7 +4892,7 @@ const quests: Quest[] = [
     flags: {
       requiresStoryCompletion: true
     },
-    notes: `Может быть заблокирован квестом "Бесы в атаке".`
+    notes: `Может быть заблокировано заданием "Бесы в атаке".`
   },
   {
     id: "vecherinka-po-trakerski",
