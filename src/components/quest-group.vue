@@ -1,6 +1,6 @@
 <template>
   <li class="quest-group">
-    <accordion>
+    <accordion :id="groupId">
       <template #summary>
         <header>
           <div>
