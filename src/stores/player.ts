@@ -28,7 +28,7 @@ export const usePlayerStore = createGlobalState(() => {
 
   const completedQuests = computed({
     get: () => new Set(player.value.completedQuests),
-    set: (value) => { [...player.value.completedQuests] = value; }
+    set: (value) => { player.value.completedQuests = [...value]; }
   });
   const settings = computed({
     get: () => player.value.settings,
