@@ -22,7 +22,7 @@ defineSlots<Slots>();
     padding: 0.75rem;
   }
   &[open]::details-content {
-    border-top: 1px solid var(--base-dimmed);
+    border-top: 0.125rem solid var(--border);
   }
 }
 </style>

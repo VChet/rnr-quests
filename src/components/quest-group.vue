@@ -15,7 +15,7 @@
             </p>
           </div>
           <button type="button" @click="toggleGroupState(quests)">
-            {{ getCompletedQuestsInGroup(groupId) > 0 ? 'Сбросить' : 'Выполнить' }} все
+            {{ getCompletedQuestsInGroup(groupId) > 0 ? 'Сбросить' : 'Выполнить' }}
           </button>
         </header>
       </template>
@@ -45,14 +45,18 @@ const groupData = getGroupData(props.groupId);
 </script>
 <style>
 .quest-group {
-  border: 1px solid var(--base-dimmed);
+  background-color: var(--surface);
+  border: 0.125rem solid var(--border);
   border-radius: var(--radius);
-  header {
+  summary > header {
     display: grid;
-    grid-template-columns: 1fr 6rem;
-    gap: 0.5rem;
+    grid-template-columns: 1fr min-content;
+    gap: 0.75rem;
     align-items: center;
     justify-content: space-between;
+    h2 {
+      font-size: 1.25rem;
+    }
   }
 }
 </style>

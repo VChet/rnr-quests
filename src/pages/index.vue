@@ -3,15 +3,15 @@
     <div class="filters">
       <label>
         <input v-model="settings.showBgPlus" type="checkbox">
-        Отображать задания <b style="color: var(--info);">BGPlus</b>
+        Отображать задания <b style="color: var(--amber);">BGPlus</b>
       </label>
       <label>
         <input v-model="settings.showCompleted" type="checkbox">
-        Отображать <b style="color: var(--success);">выполненные</b> задания
+        Отображать <b style="color: var(--green);">выполненные</b> задания
       </label>
       <label>
         <input v-model="settings.showBlocked" type="checkbox">
-        Отображать <b>заблокированные</b> задания
+        Отображать <b style="color: var(--red);">заблокированные</b> задания
       </label>
     </div>
     <p class="progress">
@@ -64,14 +64,14 @@ const progress = computed<string>(() => {
   flex: 1;
   gap: 1.5rem;
   align-content: start;
+  padding-block: 1.5rem;
   .progress {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
   }
   .filters {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
-    margin-block: 1rem;
   }
   .quest-chain-list {
     display: flex;

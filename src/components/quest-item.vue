@@ -1,54 +1,96 @@
 <template>
-  <li :id="quest.id" class="quest-item" :class="classList">
-    <section>
+  <li :id="quest.id" class="quest-item">
+    <header class="quest-header" :style="titleStyle">
+      <component :is="typeData.icon" :title="typeData.text" />
       <h3>
-        <span class="icons">
-          <icon-puzzle v-if="quest.flags?.requiresBgPlus" class="info" title="Требуется BGPlus" />
-          <icon-tir v-if="quest.flags?.requiresBigRace" class="info" title="Требуется дополнение Большие гонки" />
-          <icon-golf v-if="quest.flags?.requiresStoryCompletion" title="Требуется завершение сюжетной линии" />
-          <icon-clock-search v-if="quest.flags?.shortAcquisitionTimer" class="danger" title="Мало времени на получение задания" />
-          <icon-clock v-if="quest.flags?.shortDeliveryTimer" class="danger" title="Мало времени на доставку" />
-          <component :is="typeData.icon" class="type" :title="typeData.text" />
-        </span>
         {{ quest.title }}
-        <span class="giver">{{ quest.giver }}</span>
       </h3>
 
-      <a v-if="quest.walkthrough" :href="quest.walkthrough" target="_blank" class="youtube">
-        <icon-brand-youtube />
-        YouTube
-      </a>
+      <div class="state">
+        <badge v-if="isBlocked" type="danger">
+          Заблокирован
+        </badge>
+        <badge v-else-if="isCompleted" type="success">
+          Выполнен
+        </badge>
 
-      <div v-if="quest.blockers?.length" class="blockers">
-        <icon-barrier-block />
-        Доступен после
-        <div class="dependencies">
-          <quest-link v-for="parentId in quest.blockers" :key="parentId" :quest-id="parentId" />
-        </div>
+        <label>
+          <input
+            v-model="completedQuests"
+            type="checkbox"
+            :value="quest.id"
+            :aria-label="`Отметить ${quest.title} как выполненный`"
+          >
+        </label>
       </div>
-      <div v-if="hasQuestChildren(quest.id)" class="blockers">
-        <icon-barrier-block-off />
-        Открывает
-        <div class="dependencies">
-          <quest-link v-for="child in getQuestChildren(quest.id)" :key="child.id" :quest-id="child.id" />
-        </div>
-      </div>
+    </header>
 
-      <div class="locations">
-        <p>
+    <section class="quest-body">
+      <div class="giver">
+        <badge type="info">
           <component :is="acquisitionData.icon" />
           {{ acquisitionData.text }}
-        </p>
+        </badge>
+        <b>{{ quest.giver }}</b>
+      </div>
 
-        <h4>Получение</h4>
-        <ul>
-          <li v-for="(acquisition, index) in quest.locations.acquisition" :key="`${quest.id}-acquisition-${index}`">
-            {{ acquisition.description }}
-          </li>
-        </ul>
+      <div v-if="quest.flags" class="badges">
+        <badge v-if="quest.flags.requiresBgPlus" type="warning">
+          <icon-puzzle title="Требуется BGPlus" /> BGPlus
+        </badge>
+        <badge v-if="quest.flags.requiresBigRace" type="warning">
+          <icon-tir title="Требуется дополнение Большие гонки" /> Большие гонки
+        </badge>
+        <badge v-if="quest.flags.requiresStoryCompletion" type="warning">
+          <icon-golf title="Требуется завершение сюжетной линии" /> После завершения сюжета
+        </badge>
+        <badge v-if="quest.flags.shortAcquisitionTimer" type="danger">
+          <icon-clock-search title="Мало времени на получение задания" /> Мало времени на получение
+        </badge>
+        <badge v-if="quest.flags.shortDeliveryTimer" type="danger">
+          <icon-clock title="Мало времени на доставку" /> Мало времени на выполнение
+        </badge>
+        <a v-if="quest.walkthrough" :href="quest.walkthrough" target="_blank">
+          <badge type="info">
+            <icon-brand-youtube />
+            YouTube
+          </badge>
+        </a>
+      </div>
 
-        <div v-if="quest.locations.start.length">
-          <h4>Начало</h4>
+      <section v-if="quest.blockers || hasQuestChildren(quest.id)" class="blockers">
+        <div v-if="quest.blockers?.length" class="card">
+          Доступен после
+          <div class="dependencies">
+            <quest-link v-for="parentId in quest.blockers" :key="parentId" :quest-id="parentId" />
+          </div>
+        </div>
+        <div v-if="hasQuestChildren(quest.id)" class="card">
+          Открывает
+          <div class="dependencies">
+            <quest-link v-for="child in getQuestChildren(quest.id)" :key="child.id" :quest-id="child.id" />
+          </div>
+        </div>
+      </section>
+
+      <section v-show="!isCompleted" class="locations">
+        <div v-if="quest.locations.acquisition.length" class="card acquisition">
+          <h4>
+            <icon-zoom />
+            Получение
+          </h4>
+          <ul>
+            <li v-for="(acquisition, index) in quest.locations.acquisition" :key="`${quest.id}-acquisition-${index}`">
+              {{ acquisition.description }}
+            </li>
+          </ul>
+        </div>
+
+        <div v-if="quest.locations.start.length" class="card start">
+          <h4>
+            <icon-map-pin />
+            Начало
+          </h4>
           <ul>
             <li v-for="(start, index) in quest.locations.start" :key="`${quest.id}-start-${index}`">
               {{ start.description }}
@@ -56,41 +98,38 @@
           </ul>
         </div>
 
-        <h4>Завершение</h4>
-        <ul>
-          <li v-for="(finish, index) in quest.locations.finish" :key="`${quest.id}-finish-${index}`">
-            {{ finish.description }}
-          </li>
-        </ul>
+        <div v-if="quest.locations.finish.length" class="card finish">
+          <h4>
+            <icon-flag />
+            Завершение
+          </h4>
+          <ul>
+            <li v-for="(finish, index) in quest.locations.finish" :key="`${quest.id}-finish-${index}`">
+              {{ finish.description }}
+            </li>
+          </ul>
+        </div>
+      </section>
 
-        <p v-if="quest.notes">
-          <icon-notes />
-          {{ quest.notes }}
-        </p>
+      <div v-if="quest.notes" v-show="!isCompleted" class="card notes">
+        <icon-notes />
+        {{ quest.notes }}
       </div>
     </section>
-    <label>
-      <input
-        v-model="completedQuests"
-        type="checkbox"
-        :value="quest.id"
-        :aria-label="`Отметить ${quest.title} как выполненный`"
-      >
-    </label>
   </li>
 </template>
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, type CSSProperties } from "vue";
 import {
-  IconBarrierBlock,
-  IconBarrierBlockOff,
   IconBeer,
   IconBox,
   IconBrandYoutube,
   IconBubbleText,
   IconClock,
   IconClockSearch,
+  IconFlag,
   IconGolf,
+  IconMapPin,
   IconNotes,
   IconPhoneIncoming,
   IconPuzzle,
@@ -98,11 +137,13 @@ import {
   IconSemiTrailer,
   IconThumbUp,
   IconTir,
-  IconUser
+  IconUser,
+  IconZoom
 } from "@tabler/icons-vue";
 import { getQuestChildren, hasQuestChildren } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
 import type { Quest } from "@/types";
+import Badge from "./badge.vue";
 import QuestLink from "./quest-link.vue";
 
 interface Props {
@@ -111,6 +152,13 @@ interface Props {
 const props = defineProps<Props>();
 
 const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
+
+const isCompleted = computed<boolean>(() => isQuestCompleted(props.quest.id));
+const isBlocked = computed<boolean>(() => isQuestBlocked(props.quest));
+
+const titleStyle = computed<CSSProperties>(() => ({
+  color: isCompleted.value ? "var(--green)" : isBlocked.value ? "var(--red)" : undefined
+}));
 
 const typeData = (() => {
   switch (props.quest.type) {
@@ -130,65 +178,108 @@ const acquisitionData = (() => {
     case "other": default: return { text: "Прочее", icon: IconBubbleText };
   }
 })();
-
-const classList = computed<Record<string, boolean>>(() => ({
-  blocked: isQuestBlocked(props.quest),
-  completed: isQuestCompleted(props.quest.id)
-}));
 </script>
 <style>
 .quest-item {
-  display: grid;
-  grid-template-columns: 1fr min-content;
-  gap: 0.75rem;
-  align-items: center;
-  padding: 0.5rem;
-  &.blocked {
-    background: linear-gradient(to right, transparent 50%, #aaa);
+  padding: 0.75rem 0.5rem;
+  + .quest-item {
+    border-top: 1px solid var(--border);
   }
-  &.completed {
-    background: linear-gradient(to right, transparent 50%, var(--success));
-  }
-  h3 {
-    display: inline-flex;
+  .quest-header {
+    display: flex;
     gap: 0.5rem;
-    align-items: baseline;
+    align-items: center;
+    justify-content: space-between;
+    height: 1.5rem;
+    h3 {
+      margin-right: auto;
+      font-size: 1.125rem;
+    }
+    .state {
+      display: inline-flex;
+      gap: 1rem;
+      align-items: center;
+      .badge {
+        font-size: 0.75rem;
+      }
+    }
+  }
+  .quest-body {
+    font-size: 0.875rem;
     .giver {
+      display: flex;
+      gap: 0.25rem;
+      align-items: center;
+      margin-block: 0.5rem;
       font-size: 0.75rem;
     }
-  }
-  a {
-    font-style: italic;
-    font-weight: bold;
-    text-decoration: none;
-  }
-  .danger,
-  .danger > svg {
-    stroke: var(--danger);
-  }
-  .info,
-  .info > svg {
-    stroke: var(--info);
-  }
-  .blockers {
-    margin-block: 0.5rem;
-    .dependencies {
-      display: inline-flex;
+    .badges {
+      display: flex;
       gap: 0.5rem;
+      align-items: baseline;
+      margin-block: 0.5rem;
     }
-  }
-  .youtube {
-    display: block;
-    color: #f03;
-    svg {
-      width: 1rem;
-      height: 1rem;
+    .card {
+      padding: 0.25rem 0.5rem;
+      background: var(--surface-raised);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      &.acquisition {
+        --icon-color: var(--blue);
+      }
+      &.start {
+        --icon-color: var(--cyan);
+      }
+      &.finish {
+        --icon-color: var(--green);
+      }
+      svg {
+        color: var(--icon-color);
+      }
+      h4 {
+        display: flex;
+        gap: 0.25rem;
+        align-items: center;
+        margin-bottom: 0.25rem;
+        font-size: 0.9rem;
+      }
+      .dependencies {
+        display: inline-flex;
+        gap: 0.5rem;
+      }
     }
-  }
-  .locations {
-    ul:not(:has(:only-child)) {
-      padding-left: 1rem;
-      list-style: disc;
+    .blockers,
+    .locations {
+      display: grid;
+      gap: 0.25rem;
+      margin-block: 0.5rem;
+    }
+    .blockers {
+      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      .card {
+        display: flex;
+        gap: 0.25rem;
+        align-items: center;
+      }
+      a {
+        font-style: italic;
+        font-weight: bold;
+        text-decoration: none;
+      }
+    }
+    .locations {
+      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      ul li {
+        padding-block: 0.375rem;
+        + li {
+          border-top: 1px solid var(--border);
+        }
+      }
+    }
+    .notes {
+      display: flex;
+      gap: 0.25rem;
+      align-items: center;
     }
   }
 }
