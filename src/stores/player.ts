@@ -18,7 +18,7 @@ const DEFAULT_STORE: PlayerStore = {
   completedQuests: [],
   settings: {
     showBgPlus: false,
-    showBlocked: false,
+    showBlocked: true,
     showCompleted: true
   }
 };
