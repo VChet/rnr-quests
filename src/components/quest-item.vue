@@ -6,7 +6,7 @@
           <icon-puzzle v-if="quest.flags?.requiresBgPlus" class="info" title="Требуется BGPlus" />
           <icon-tir v-if="quest.flags?.requiresBigRace" class="info" title="Требуется дополнение Большие гонки" />
           <icon-golf v-if="quest.flags?.requiresStoryCompletion" title="Требуется завершение сюжетной линии" />
-          <icon-clock v-if="quest.flags?.shortAcquisitionTimer" class="danger" title="Мало времени на получение задания" />
+          <icon-clock-search v-if="quest.flags?.shortAcquisitionTimer" class="danger" title="Мало времени на получение задания" />
           <icon-clock v-if="quest.flags?.shortDeliveryTimer" class="danger" title="Мало времени на доставку" />
           <component :is="typeData.icon" class="type" :title="typeData.text" />
         </span>
@@ -89,6 +89,7 @@ import {
   IconBrandYoutube,
   IconBubbleText,
   IconClock,
+  IconClockSearch,
   IconGolf,
   IconNotes,
   IconPhoneIncoming,
