@@ -27,6 +27,28 @@ describe("quest data", () => {
     }
   });
 
+  it("checks whether every walkthrough video is available on YouTube", async () => {
+    const videos = new Map<string, string>();
+
+    for (const { id, walkthrough } of quests) {
+      if (!walkthrough) continue;
+      const videoId = new URL(walkthrough).searchParams.get("v");
+      if (!videoId) throw new Error(`Quest "${id}" has an invalid walkthrough URL`);
+      videos.set(videoId, id);
+    }
+
+    await Promise.all(
+      [...videos].map(async ([videoId, questId]) => {
+        const url = new URL("https://www.youtube.com/oembed");
+        url.searchParams.set("url", `https://www.youtube.com/watch?v=${videoId}`);
+        url.searchParams.set("format", "json");
+
+        const response = await fetch(url, { method: "HEAD" });
+        expect(response.status, `Quest "${questId}" walkthrough returned HTTP ${response.status}`).toBe(200);
+      })
+    );
+  }, 30_000);
+
   it("checks whether quest dependencies contain cycles", () => {
     const visited = new Set<string>();
     const visiting = new Set<string>();
