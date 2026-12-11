@@ -17,7 +17,7 @@ const quests: Quest[] = [
   },
   {
     id: "poezd-zaderzhivaetsya-2",
-    title: "Поезд задерживается 2",
+    title: "Поезд задерживается, часть 2",
     type: "passenger",
     giver: "Грегори Ривера",
     acquisition: "roadside",
@@ -241,7 +241,7 @@ const quests: Quest[] = [
   },
   {
     id: "lesozagotovki-2",
-    title: "Лесозаготовки 2",
+    title: "Лесозаготовки, часть 2",
     type: "trailer",
     giver: "Антонио Мартинез",
     acquisition: "bar",
@@ -711,7 +711,7 @@ const quests: Quest[] = [
   },
   {
     id: "avtovozvrat-2",
-    title: "Автовозврат 2",
+    title: "Автовозврат, часть 2",
     type: "trailer",
     giver: `"Capital Motors"`,
     acquisition: "radio",
@@ -983,7 +983,7 @@ const quests: Quest[] = [
     walkthrough: "http://www.youtube.com/watch?v=Lz_7PVXALaY"
   },
   {
-    id: "kitoboy-chast-2",
+    id: "kitoboy-2",
     title: "Китобой, часть 2",
     type: "trailer",
     giver: "Джанет Гриффин",
@@ -2386,7 +2386,7 @@ const quests: Quest[] = [
   },
   {
     id: "tsvety-dlya-stariny-billa-2",
-    title: "Цветы для старины Билла 2",
+    title: "Цветы для старины Билла, часть 2",
     type: "parcel",
     giver: `Виктор Колмен, "Rainbow LTD"`,
     acquisition: "bar",
@@ -2443,7 +2443,7 @@ const quests: Quest[] = [
   },
   {
     id: "posylka-dlya-kaboyashi-ch-2",
-    title: "Посылка для Кабояши ч. 2",
+    title: "Посылка для Кабояши, часть 2",
     type: "parcel",
     giver: "Билл Уолкер",
     acquisition: "bar",
@@ -2507,7 +2507,7 @@ const quests: Quest[] = [
   },
   {
     id: "katapulten-snova-v-stroyu-2",
-    title: "Катапультен снова в строю? 2",
+    title: "Катапультен снова в строю? часть 2",
     type: "trailer",
     giver: `Виктор Колмен, "Rainbow LTD"`,
     acquisition: "radio",
@@ -2994,7 +2994,7 @@ const quests: Quest[] = [
   },
   {
     id: "prosto-posylka-2",
-    title: `"Просто посылка-2"`,
+    title: `"Просто посылка", часть 2`,
     type: "parcel",
     giver: "Трикси",
     acquisition: "bar",
@@ -3035,7 +3035,7 @@ const quests: Quest[] = [
   },
   {
     id: "ot-triksi-s-lyubovyu-2",
-    title: "От Трикси с любовью-2",
+    title: "От Трикси с любовью, часть 2",
     type: "parcel",
     giver: "Трикси",
     acquisition: "bar",
@@ -3838,7 +3838,7 @@ const quests: Quest[] = [
   },
   {
     id: "yablochniy-kevin-2",
-    title: "Яблочный Кевин",
+    title: "Яблочный Кевин, часть 2",
     type: "trailer",
     giver: `Кевин Митчел, "Mitchell's Apple"`,
     acquisition: "roadside",
@@ -3893,7 +3893,7 @@ const quests: Quest[] = [
   },
   {
     id: "plodovoe-vino-2",
-    title: "Плодовое вино",
+    title: "Плодовое вино, часть 2",
     type: "other",
     giver: `Кевин Митчел, "Mitchell's Apple"`,
     acquisition: "radio",
@@ -4079,7 +4079,7 @@ const quests: Quest[] = [
   },
   {
     id: "srochnaya-utilizatsiya-2",
-    title: "Срочная утилизация 2",
+    title: "Срочная утилизация, часть 2",
     type: "trailer",
     giver: "Алан Макинтайр, Порт Окленда",
     acquisition: "radio",
