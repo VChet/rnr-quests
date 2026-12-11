@@ -45,10 +45,10 @@
           <icon-golf title="Требуется завершение сюжетной линии" /> После завершения сюжета
         </badge>
         <badge v-if="quest.flags.shortAcquisitionTimer" type="danger">
-          <icon-clock-search title="Мало времени на получение задания" /> Мало времени на получение
+          <icon-clock title="Мало времени на получение задания" /> Мало времени на получение
         </badge>
         <badge v-if="quest.flags.shortDeliveryTimer" type="danger">
-          <icon-clock title="Мало времени на доставку" /> Мало времени на выполнение
+          <icon-bolt title="Мало времени на доставку" /> Мало времени на выполнение
         </badge>
         <a v-if="quest.walkthrough" :href="quest.walkthrough" target="_blank">
           <badge type="info">
@@ -122,11 +122,11 @@
 import { computed, type CSSProperties } from "vue";
 import {
   IconBeer,
+  IconBolt,
   IconBox,
   IconBrandYoutube,
   IconBubbleText,
   IconClock,
-  IconClockSearch,
   IconFlag,
   IconGolf,
   IconMapPin,
