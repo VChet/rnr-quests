@@ -7,15 +7,15 @@
             <h2>
               {{ groupData?.title }}
               <span class="no-wrap">
-                ({{ getCompletedQuestsInGroup(groupId) }} / {{ quests.length }})
+                ({{ completedCount }} / {{ trackableQuests.length }})
               </span>
             </h2>
             <p v-if="groupData?.description">
               {{ groupData.description }}
             </p>
           </div>
-          <button type="button" @click="toggleGroupState(quests)">
-            {{ getCompletedQuestsInGroup(groupId) > 0 ? 'Сбросить' : 'Выполнить' }}
+          <button type="button" @click="toggleGroupState(trackableQuests)">
+            {{ completedCount > 0 ? 'Сбросить' : 'Выполнить' }}
           </button>
         </header>
       </template>
@@ -27,7 +27,8 @@
   </li>
 </template>
 <script setup lang="ts">
-import { getGroupData } from "@/helpers/quests";
+import { computed } from "vue";
+import { getGroupData, getGroupQuests } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
 import type { Quest, QuestGroup } from "@/types";
 import Accordion from "./accordion.vue";
@@ -39,9 +40,15 @@ interface Props {
 }
 const props = defineProps<Props>();
 
-const { getCompletedQuestsInGroup, toggleGroupState } = usePlayerStore();
+const { completedQuests, settings, toggleGroupState } = usePlayerStore();
 
 const groupData = getGroupData(props.groupId);
+const trackableQuests = computed(() => {
+  return getGroupQuests(props.groupId).filter((quest) => settings.value.showBgPlus || !quest.flags?.requiresBgPlus);
+});
+const completedCount = computed(() => {
+  return trackableQuests.value.filter(({ id }) => completedQuests.value.has(id)).length;
+});
 </script>
 <style>
 .quest-group {

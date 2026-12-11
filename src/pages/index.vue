@@ -15,8 +15,8 @@
       </label>
     </div>
     <p class="progress">
-      Выполнено {{ completedQuests.size }} из {{ filteredQuests.length }}
-      ({{ progress }})
+      Выполнено {{ completedCount }} из {{ trackableQuests.length }}
+      ({{ progressPercentage }})
     </p>
     <ul class="quest-chain-list">
       <quest-group v-for="(quests, groupId) of questChains" :key="groupId" :quests :group-id />
@@ -34,9 +34,12 @@ const { completedQuests, settings, isQuestCompleted, isQuestBlocked } = usePlaye
 
 definePage({ name: "Задания" });
 
-const filteredQuests = computed(() => {
-  return questsData.filter((quest) => {
-    if (!settings.value.showBgPlus && quest.flags?.requiresBgPlus) return false;
+const trackableQuests = computed(() => {
+  return questsData.filter((quest) => settings.value.showBgPlus || !quest.flags?.requiresBgPlus);
+});
+
+const displayedQuests = computed(() => {
+  return trackableQuests.value.filter((quest) => {
     if (!settings.value.showCompleted && isQuestCompleted(quest.id)) return false;
     if (!settings.value.showBlocked && isQuestBlocked(quest)) return false;
     return true;
@@ -44,7 +47,7 @@ const filteredQuests = computed(() => {
 });
 
 const questChains = computed(() => {
-  return filteredQuests.value.reduce<Record<string, Quest[]>>((acc, quest) => {
+  return displayedQuests.value.reduce<Record<string, Quest[]>>((acc, quest) => {
     const key = quest.groupId ?? "non-serial";
     if (!acc[key]) acc[key] = [];
     acc[key].push(quest);
@@ -52,9 +55,13 @@ const questChains = computed(() => {
   }, {});
 });
 
+// Progress
+const completedCount = computed(() => {
+  return trackableQuests.value.filter(({ id }) => completedQuests.value.has(id)).length;
+});
 const PercentFormatter = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 0 });
-const progress = computed<string>(() => {
-  const value = completedQuests.value.size / filteredQuests.value.length * 100;
+const progressPercentage = computed<string>(() => {
+  const value = completedCount.value / trackableQuests.value.length * 100;
   return `${PercentFormatter.format(value)}%`;
 });
 </script>

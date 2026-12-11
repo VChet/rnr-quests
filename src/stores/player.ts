@@ -1,7 +1,6 @@
 import { computed } from "vue";
 import { createGlobalState, useLocalStorage } from "@vueuse/core";
-import { getGroupQuests } from "@/helpers/quests";
-import type { Quest, QuestGroup } from "@/types";
+import type { Quest } from "@/types";
 
 export interface PlayerStore {
   version: number
@@ -47,13 +46,6 @@ export const usePlayerStore = createGlobalState(() => {
   function isQuestBlocked(quest: Quest): boolean {
     return quest.blockers?.some((id) => !isQuestCompleted(id)) ?? false;
   }
-  function getCompletedQuestsInGroup(groupId: QuestGroup["id"]): number {
-    return getGroupQuests(groupId).reduce<number>((acc, { id }) => {
-      if (isQuestCompleted(id)) acc += 1;
-      return acc;
-    }, 0);
-  }
-
   function toggleGroupState(quests: Quest[]): void {
     const questIds = quests.map(({ id }) => id);
     const hasCompleted = questIds.some(isQuestCompleted);
@@ -81,7 +73,6 @@ export const usePlayerStore = createGlobalState(() => {
     completedQuests,
     isQuestCompleted,
     isQuestBlocked,
-    getCompletedQuestsInGroup,
     toggleGroupState,
     isGroupOpen,
     setGroupState,
