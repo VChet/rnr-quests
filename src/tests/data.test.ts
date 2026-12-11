@@ -4,8 +4,8 @@ import { getGroupData, getQuestData } from "@/helpers/quests";
 
 describe("quest data", () => {
   it("uses unique quest IDs", () => {
-    const ids = quests.map(({ id }) => id);
-    expect(new Set(ids).size).toBe(ids.length);
+    const duplicates = quests.filter(({ id }) => quests.filter((quest) => quest.id === id).length > 1);
+    expect(duplicates.map(({ id, title }) => ({ id, title })), "Duplicate IDs found").toEqual([]);
   });
 
   it("checks whether every quest group exists", () => {
