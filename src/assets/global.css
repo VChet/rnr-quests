@@ -28,7 +28,13 @@ body:has(dialog[open]) {
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
-  padding-block: 1rem 3rem;
+}
+.main-container {
+  display: grid;
+  flex: 1;
+  gap: 1.5rem;
+  align-content: start;
+  padding-block: 1.5rem;
 }
 p,
 li {

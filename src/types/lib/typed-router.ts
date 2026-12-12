@@ -38,6 +38,20 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    'Политика конфиденциальности': RouteRecordInfo<
+      'Политика конфиденциальности',
+      '/privacy',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    'Условия использования': RouteRecordInfo<
+      'Условия использования',
+      '/terms',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
   }
 
   /**
@@ -54,6 +68,22 @@ declare module 'vue-router/auto-routes' {
     'src/pages/index.vue': {
       routes:
         | 'Задания'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/privacy.vue': {
+      routes:
+        | 'Политика конфиденциальности'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/terms.vue': {
+      routes:
+        | 'Условия использования'
       views:
         | never
       pathParamNames:

@@ -93,11 +93,6 @@ const progressPercentage = computed<string>(() => {
 </script>
 <style>
 .main-container {
-  display: grid;
-  flex: 1;
-  gap: 1.5rem;
-  align-content: start;
-  padding-block: 1.5rem;
   .progress {
     font-size: 1.25rem;
   }

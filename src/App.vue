@@ -1,6 +1,8 @@
 <template>
   <header class="container main-header">
-    <div />
+    <div>
+      <router-link to="/">На главную</router-link>
+    </div>
     <div>
       <button type="button" class="icon" title="Смена цветовой темы" @click="isDark = !isDark">
         <component :is="isDark ? IconSun : IconMoon" />
@@ -17,6 +19,10 @@
   </router-view>
   <footer class="container main-footer">
     <span>На основе <a href="https://www.rnr-wiki.ru/index.php?title=Побочные_задания_(Дальнобойщики_3)">rnr-wiki.ru</a></span>
+    <nav aria-label="Правовая информация">
+      <router-link to="/privacy">Конфиденциальность</router-link>
+      <router-link to="/terms">Условия использования</router-link>
+    </nav>
   </footer>
 </template>
 <script setup lang="ts">
@@ -51,6 +57,20 @@ const isDark = useDark({
   }
 }
 .main-footer {
+  gap: 0.5rem 1rem;
   border-top: 1px solid var(--border);
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    justify-content: end;
+  }
+  @media (width <= 600px) {
+    flex-direction: column;
+    align-items: start;
+    nav {
+      justify-content: start;
+    }
+  }
 }
 </style>
