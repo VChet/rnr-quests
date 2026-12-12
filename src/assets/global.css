@@ -131,7 +131,7 @@ button {
     border-color: var(--border-highlight);
   }
   &.icon {
-    padding: 0.25rem;
+    padding: 0;
     background: transparent;
     border: none;
   }

@@ -1,13 +1,9 @@
 <template>
   <div class="inline">
     <button v-if="syncStatus === 'guest'" type="button" @click="signInWithDiscord">
-      <icon-brand-discord />
-      Синхронизировать прогресс
+      <icon-brand-discord /> Вкл. синхронизацию
     </button>
     <template v-else>
-      <button type="button" @click="signOut">
-        <icon-brand-discord /> Выход
-      </button>
       <badge v-if="syncStatus === 'loading'" type="info" title="Загрузка...">
         <icon-cloud-download />
       </badge>
@@ -20,6 +16,9 @@
       <badge v-else-if="syncStatus === 'error'" type="danger" title="Ошибка синхронизации">
         <icon-cloud-cancel /> Ошибка
       </badge>
+      <button type="button" @click="signOut">
+        <icon-brand-discord /> Выход
+      </button>
     </template>
   </div>
 </template>

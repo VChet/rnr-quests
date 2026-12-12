@@ -2,18 +2,19 @@
   <header class="container main-header">
     <div>
       <router-link to="/">
-        <icon-home />
+        <icon-home title="Вернуться на главную" />
       </router-link>
-    </div>
-    <div>
-      <sync-button />
       <button type="button" class="icon" title="Смена цветовой темы" @click="isDark = !isDark">
         <component :is="isDark ? IconSun : IconMoon" />
       </button>
+      <a href="https://t.me/rnr_quests" target="_blank" title="Группа проекта в Telegram">
+        <icon-brand-telegram />
+      </a>
       <a href="https://github.com/VChet/rnr-quests" target="_blank" title="Репозиторий с исходным кодом">
         <icon-brand-github />
       </a>
     </div>
+    <sync-button />
   </header>
   <router-view v-slot="{ Component }">
     <keep-alive>
@@ -30,7 +31,7 @@
 </template>
 <script setup lang="ts">
 import { useDark } from "@vueuse/core";
-import { IconBrandGithub, IconHome, IconMoon, IconSun } from "@tabler/icons-vue";
+import { IconBrandGithub, IconBrandTelegram, IconHome, IconMoon, IconSun } from "@tabler/icons-vue";
 import SyncButton from "./components/sync-button.vue";
 
 const isDark = useDark({
@@ -52,7 +53,7 @@ const isDark = useDark({
   border-bottom: 1px solid var(--border);
   div {
     display: inline-flex;
-    gap: 0.5rem;
+    gap: 0.75rem;
     align-items: center;
   }
   svg {
