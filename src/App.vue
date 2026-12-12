@@ -1,9 +1,12 @@
 <template>
   <header class="container main-header">
     <div>
-      <router-link to="/">На главную</router-link>
+      <router-link to="/">
+        <icon-home />
+      </router-link>
     </div>
     <div>
+      <sync-button />
       <button type="button" class="icon" title="Смена цветовой темы" @click="isDark = !isDark">
         <component :is="isDark ? IconSun : IconMoon" />
       </button>
@@ -27,7 +30,8 @@
 </template>
 <script setup lang="ts">
 import { useDark } from "@vueuse/core";
-import { IconBrandGithub, IconMoon, IconSun } from "@tabler/icons-vue";
+import { IconBrandGithub, IconHome, IconMoon, IconSun } from "@tabler/icons-vue";
+import SyncButton from "./components/sync-button.vue";
 
 const isDark = useDark({
   selector: "html",

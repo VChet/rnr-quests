@@ -19,6 +19,7 @@
     "lint:all": "pnpm lint:ts && pnpm lint:js && pnpm lint:css"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "@tabler/icons-vue": "^3.57.0",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vueuse/core": "^15.1.0",
