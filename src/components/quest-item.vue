@@ -26,7 +26,7 @@
     </header>
 
     <section class="quest-body">
-      <div class="giver">
+      <div class="inline giver">
         <badge type="info">
           <component :is="acquisitionData.icon" />
           {{ acquisitionData.text }}
@@ -75,7 +75,7 @@
 
       <section v-show="!isCompleted" class="locations">
         <div v-if="quest.locations.acquisition.length" class="card acquisition">
-          <h4>
+          <h4 class="inline">
             <icon-zoom />
             Получение
           </h4>
@@ -111,7 +111,7 @@
         </div>
       </section>
 
-      <div v-if="quest.notes" v-show="!isCompleted" class="card notes">
+      <div v-if="quest.notes" v-show="!isCompleted" class="inline card">
         <icon-notes />
         {{ quest.notes }}
       </div>
@@ -121,7 +121,6 @@
 <script setup lang="ts">
 import { computed, type CSSProperties } from "vue";
 import {
-  IconBeer,
   IconBolt,
   IconBox,
   IconBrandYoutube,
@@ -137,6 +136,7 @@ import {
   IconSemiTrailer,
   IconThumbUp,
   IconTir,
+  IconToolsKitchen2,
   IconUser,
   IconZoom
 } from "@tabler/icons-vue";
@@ -174,7 +174,7 @@ const acquisitionData = (() => {
     case "radio": return { text: "СВ-радио", icon: IconPhoneIncoming };
     case "news": return { text: "Срочные новости", icon: IconRadio };
     case "roadside": return { text: "Попутчик", icon: IconThumbUp };
-    case "bar": return { text: "Бар", icon: IconBeer };
+    case "bar": return { text: "Бар", icon: IconToolsKitchen2 };
     case "other": default: return { text: "Прочее", icon: IconBubbleText };
   }
 })();
@@ -190,7 +190,7 @@ const acquisitionData = (() => {
     gap: 0.5rem;
     align-items: center;
     justify-content: space-between;
-    height: 1.5rem;
+    min-height: 1.5rem;
     h3 {
       margin-right: auto;
       font-size: 1.125rem;
@@ -207,16 +207,13 @@ const acquisitionData = (() => {
   .quest-body {
     font-size: 0.875rem;
     .giver {
-      display: flex;
-      gap: 0.25rem;
-      align-items: center;
       margin-block: 0.5rem;
       font-size: 0.75rem;
     }
     .badges {
       display: flex;
       gap: 0.5rem;
-      align-items: baseline;
+      align-items: center;
       margin-block: 0.5rem;
     }
     .card {
@@ -238,8 +235,6 @@ const acquisitionData = (() => {
       }
       h4 {
         display: flex;
-        gap: 0.25rem;
-        align-items: center;
         margin-bottom: 0.25rem;
         font-size: 0.9rem;
       }
@@ -252,10 +247,11 @@ const acquisitionData = (() => {
     .locations {
       display: grid;
       gap: 0.25rem;
+      align-items: stretch;
       margin-block: 0.5rem;
     }
     .blockers {
-      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
       .card {
         display: flex;
         gap: 0.25rem;
@@ -275,11 +271,6 @@ const acquisitionData = (() => {
           border-top: 1px solid var(--border);
         }
       }
-    }
-    .notes {
-      display: flex;
-      gap: 0.25rem;
-      align-items: center;
     }
   }
 }

@@ -1,5 +1,5 @@
 <template>
-  <span class="badge" :class="type">
+  <span class="inline badge" :class="type">
     <slot />
   </span>
 </template>
@@ -11,9 +11,6 @@ defineProps<Props>();
 </script>
 <style>
 .badge {
-  display: inline-flex;
-  gap: 0.25rem;
-  align-items: center;
   padding: 0.25rem 0.5rem;
   font-weight: bold;
   background: color-mix(in srgb, currentcolor 20%, transparent);

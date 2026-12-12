@@ -85,6 +85,9 @@ a {
   }
 }
 button {
+  display: inline-flex;
+  gap: 0.25rem;
+  align-items: center;
   padding: 0.25rem 0.5rem;
   cursor: pointer;
   background: var(--surface-raised);
@@ -116,6 +119,11 @@ button {
 }
 .no-wrap {
   white-space: nowrap;
+}
+.inline {
+  display: inline-flex;
+  gap: 0.25rem;
+  align-items: center;
 }
 label:has(> input[type="checkbox"]) {
   display: flex;
