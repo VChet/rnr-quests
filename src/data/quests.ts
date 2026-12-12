@@ -60,7 +60,7 @@ const quests: Quest[] = [
     giver: "Рональд Финли",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Окснард, северное ответвление, около АЗС" }],
+      acquisition: [{ description: "Окснард, южное ответвление, около АЗС" }],
       start: [],
       finish: [{ description: "Лебек, небольшой домик между тракстопом и базой" }]
     },
@@ -2281,7 +2281,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Бар на тракстопе около Лебека" }],
       start: [{ description: "На стоянке около бара" }],
-      finish: [{ description: "Окснард, северное ответвление, около АЗС" }]
+      finish: [{ description: "Окснард, южное ответвление, около АЗС" }]
     },
     groupId: "trans-tijuana",
     walkthrough: "https://www.youtube.com/watch?v=9NS5oc16BUA"
@@ -2366,7 +2366,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Вблизи Лебека" }],
       start: [{ description: "Южнее Сан-Хосе, не доезжая тракстопа" }],
-      finish: [{ description: "Окснард, северное ответвление, недалеко от ж/д путей" }]
+      finish: [{ description: "Окснард, южное ответвление, недалеко от ж/д путей" }]
     },
     groupId: "rainbow-ltd"
   },
@@ -2513,7 +2513,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Палмдейла" }],
-      start: [{ description: "Окснард, северное ответвление, недалеко от ж/д путей" }],
+      start: [{ description: "Окснард, южное ответвление, недалеко от ж/д путей" }],
       finish: [{ description: "Между Сан-Хосе и Гринфилдом, чуть севернее тракстопа" }]
     },
     groupId: "rainbow-ltd",
@@ -3605,7 +3605,7 @@ const quests: Quest[] = [
         { description: "В Окснарде" },
         { description: "Близ Лебека" }
       ],
-      start: [{ description: "Окснард, северное ответвление (около ж/д путей)" }],
+      start: [{ description: "Окснард, южное ответвление, около ж/д путей" }],
       finish: [{ description: "Напротив набережной Сан-Диего" }]
     },
     groupId: "syuzan-bruks",
@@ -4230,7 +4230,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "У разъезда Окснард-ЛА-Лебек" }],
-      start: [{ description: "Окснард, около конторы Топо (чуть севернее офиса Ника)" }],
+      start: [{ description: "Окснард, около конторы Топокинаки (чуть севернее офиса Ника)" }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу" }]
     },
     groupId: "lovkiy-charli",
@@ -4500,7 +4500,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Палмдейлом и Лебеком" }],
-      start: [{ description: "Окснард, северное ответвление (около ж/д путей)" }],
+      start: [{ description: "Окснард, южное ответвление, около ж/д путей" }],
       finish: [{ description: "Чуть восточнее выезда с базы Кетлмен-Сити" }]
     },
     groupId: "polkovnik-alan-bennet"
