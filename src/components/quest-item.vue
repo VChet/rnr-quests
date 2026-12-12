@@ -87,7 +87,7 @@
         </div>
 
         <div v-if="quest.locations.start.length" class="card start">
-          <h4>
+          <h4 class="inline">
             <icon-map-pin />
             Начало
           </h4>
@@ -99,7 +99,7 @@
         </div>
 
         <div v-if="quest.locations.finish.length" class="card finish">
-          <h4>
+          <h4 class="inline">
             <icon-flag />
             Завершение
           </h4>
