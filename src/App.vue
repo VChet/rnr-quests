@@ -16,7 +16,7 @@
     </keep-alive>
   </router-view>
   <footer class="container main-footer">
-    <span>Данные из <a href="https://www.rnr-wiki.ru/index.php?title=Побочные_задания_(Дальнобойщики_3)">rnr-wiki.ru</a></span>
+    <span>На основе <a href="https://www.rnr-wiki.ru/index.php?title=Побочные_задания_(Дальнобойщики_3)">rnr-wiki.ru</a></span>
   </footer>
 </template>
 <script setup lang="ts">
