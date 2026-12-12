@@ -3,7 +3,7 @@
     <div class="filters">
       <label>
         <input v-model="settings.showBgPlus" type="checkbox">
-        Отображать задания <b style="color: var(--amber);">BGPlus</b>
+        Отображать задания <b style="color: var(--purple);">BGPlus</b>
       </label>
       <label>
         <input v-model="settings.showCompleted" type="checkbox">

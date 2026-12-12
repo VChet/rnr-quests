@@ -25,7 +25,7 @@ defineSlots<Slots>();
     color: var(--red);
   }
   &.warning {
-    color: var(--amber);
+    color: var(--purple);
   }
   &.success {
     color: var(--green);

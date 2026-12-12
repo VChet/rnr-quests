@@ -1,6 +1,6 @@
 <template>
   <a :href="`#${questId}`" class="quest-link" :style>
-    <icon-puzzle v-if="data?.flags?.requiresBgPlus" style="color: var(--amber);" title="Требуется BGPlus" />
+    <icon-puzzle v-if="data?.flags?.requiresBgPlus" style="color: var(--purple);" title="Требуется BGPlus" />
     {{ data?.title }}
   </a>
 </template>
