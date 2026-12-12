@@ -14,7 +14,7 @@
               {{ groupData.description }}
             </p>
           </div>
-          <button type="button" @click="toggleGroupState(trackableQuests)">
+          <button type="button" @click="resetGroup">
             {{ completedCount > 0 ? 'Сбросить' : 'Выполнить' }}
           </button>
         </header>
@@ -27,7 +27,8 @@
   </li>
 </template>
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, inject } from "vue";
+import { confirmKey } from "@/helpers/confirm";
 import { getGroupData, getGroupQuests } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
 import type { Quest, QuestGroup } from "@/types";
@@ -49,6 +50,17 @@ const trackableQuests = computed(() => {
 const completedCount = computed(() => {
   return trackableQuests.value.filter(({ id }) => completedQuests.value.has(id)).length;
 });
+
+const confirmDialog = inject(confirmKey);
+function resetGroup() {
+  if (!confirmDialog) return;
+  const isReset = completedCount.value > 0;
+  const title = isReset ? "Сбросить прогресс группы?" : "Выполнить все задания?";
+  const message = `Все задания группы "${groupData?.title}" будут отмечены как ${isReset ? "невыполненные" : "выполненные"}.`;
+  const confirmText = isReset ? "Сбросить" : "Выполнить";
+
+  confirmDialog.ask({ title, message, confirmText, action: () => { toggleGroupState(trackableQuests.value); } });
+}
 </script>
 <style>
 .quest-group {

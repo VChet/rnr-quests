@@ -4,10 +4,16 @@
   </span>
 </template>
 <script setup lang="ts">
+import type { VNodeChild } from "vue";
+
 interface Props {
   type?: "danger" | "warning" | "success" | "info"
 }
+interface Slots {
+  default?: () => VNodeChild
+}
 defineProps<Props>();
+defineSlots<Slots>();
 </script>
 <style>
 .badge {

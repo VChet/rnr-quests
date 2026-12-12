@@ -20,9 +20,9 @@ html {
   -webkit-tap-highlight-color: transparent;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  *.disable-scroll {
-    overflow-y: hidden;
-  }
+}
+body:has(dialog[open]) {
+  overflow: hidden;
 }
 #app {
   display: flex;
@@ -61,6 +61,34 @@ ul {
 }
 details > summary {
   list-style: none;
+}
+dialog {
+  position: relative;
+  width: 100%;
+  max-width: 30rem;
+  max-height: 90dvh;
+  padding: 1rem 1.5rem;
+  margin: auto;
+  color: var(--text);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  &::backdrop {
+    background-color: rgb(0 0 0 / 50%);
+  }
+  h2 {
+    margin-bottom: 1rem;
+  }
+  footer {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: end;
+    margin-top: 1rem;
+  }
+  @media (width <= 600px) {
+    max-width: 100dvw;
+  }
 }
 svg {
   flex-shrink: 0;
