@@ -1,9 +1,14 @@
 <template>
   <header class="container main-header">
     <div />
-    <button type="button" class="icon" @click="isDark = !isDark">
-      <component :is="isDark ? IconSun : IconMoon" />
-    </button>
+    <div>
+      <button type="button" class="icon" title="Смена цветовой темы" @click="isDark = !isDark">
+        <component :is="isDark ? IconSun : IconMoon" />
+      </button>
+      <a href="https://github.com/VChet/rnr-quests" target="_blank" title="Репозиторий с исходным кодом">
+        <icon-brand-github />
+      </a>
+    </div>
   </header>
   <router-view v-slot="{ Component }">
     <keep-alive>
@@ -16,7 +21,7 @@
 </template>
 <script setup lang="ts">
 import { useDark } from "@vueuse/core";
-import { IconMoon, IconSun } from "@tabler/icons-vue";
+import { IconBrandGithub, IconMoon, IconSun } from "@tabler/icons-vue";
 
 const isDark = useDark({
   selector: "html",
@@ -35,6 +40,15 @@ const isDark = useDark({
 }
 .main-header {
   border-bottom: 1px solid var(--border);
+  div {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
 }
 .main-footer {
   border-top: 1px solid var(--border);
