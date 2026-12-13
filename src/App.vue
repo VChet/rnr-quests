@@ -1,6 +1,6 @@
 <template>
   <header class="container main-header">
-    <div>
+    <nav>
       <router-link to="/">
         <icon-home title="Вернуться на главную" />
       </router-link>
@@ -13,7 +13,7 @@
       <a href="https://github.com/VChet/rnr-quests" target="_blank" title="Репозиторий с исходным кодом">
         <icon-brand-github />
       </a>
-    </div>
+    </nav>
     <sync-button />
   </header>
   <router-view v-slot="{ Component }">
@@ -45,13 +45,15 @@ const isDark = useDark({
 .main-header,
 .main-footer {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
   align-items: center;
   justify-content: space-between;
   padding-block: 0.5rem;
 }
 .main-header {
   border-bottom: 1px solid var(--border);
-  div {
+  nav {
     display: inline-flex;
     gap: 0.75rem;
     align-items: center;

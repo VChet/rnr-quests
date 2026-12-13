@@ -73,7 +73,7 @@ dialog {
   width: 100%;
   max-width: 30rem;
   max-height: 90dvh;
-  padding: 1rem 1.5rem;
+  padding: 1rem;
   margin: auto;
   color: var(--text);
   background-color: var(--surface);
