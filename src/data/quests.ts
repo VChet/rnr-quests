@@ -3,6 +3,190 @@ import type { Quest } from "@/types";
 
 const quests: Quest[] = [
   {
+    id: "spasti-doroti",
+    title: "Спасти Дороти",
+    type: "passenger",
+    giver: "Мэтью Тирсон",
+    acquisition: "radio",
+    locations: {
+      acquisition: [{ description: "Окснард, южный въезд в город" }],
+      start: [{ description: "Окснард, бар" }],
+      finish: [{ description: "Трасса на окраине Окснарда" }]
+    },
+    groupId: "storyline",
+    flags: {
+      shortAcquisitionTimer: true
+    },
+    notes: "Необязательное сюжетное задание. При согласии возможна отмена текущего заказа. Можно отказаться без последствий для основной сюжетной линии. Если принять и не успеть забрать Дороти или проиграть погоню, Ник погибает."
+  },
+  {
+    id: "priekhat-v-politsiyu",
+    title: "Приехать в полицию",
+    type: "other",
+    giver: "Марк Метцгер",
+    acquisition: "radio",
+    locations: {
+      acquisition: [{ description: "Около Окснарда" }],
+      start: [],
+      finish: [{ description: "Окснард, южное ответвление, полицейский участок" }]
+    },
+    groupId: "storyline",
+    notes: "Первое посещение полицейского участка в сюжетной линии. Отказ от сотрудничества останавливает развитие сюжета."
+  },
+  {
+    id: "vstretitsya-s-neznakomtsem",
+    title: "Встретиться с незнакомцем",
+    type: "other",
+    giver: "Джон До",
+    acquisition: "radio",
+    locations: {
+      acquisition: [{ description: "Около Окснарда" }],
+      start: [],
+      finish: [{ description: "Окснард, северный въезд в город, бар" }]
+    },
+    groupId: "storyline",
+    blockers: ["priekhat-v-politsiyu"],
+    notes: "Джон До появляется в баре вечером; приезжать слишком рано не стоит."
+  },
+  {
+    id: "vstretitsya-s-penom",
+    title: "Встретиться с Пеном",
+    type: "other",
+    giver: "Джон До",
+    acquisition: "bar",
+    locations: {
+      acquisition: [{ description: "Окснард, северный въезд в город, бар" }],
+      start: [{ description: "Санта-Барбара, бар" }],
+      finish: [{ description: "Атаскадеро, конечная точка гонки" }]
+    },
+    groupId: "storyline",
+    blockers: ["vstretitsya-s-neznakomtsem"],
+    notes: "При первом посещении Питера Пена может не оказаться на месте. Бандиты посоветуют приехать на следующий вечер."
+  },
+  {
+    id: "vstretitsya-s-topo",
+    title: "Встретиться с Топо",
+    type: "other",
+    giver: "Питер Пен",
+    acquisition: "other",
+    locations: {
+      acquisition: [{ description: "Атаскадеро, конечная точка гонки" }],
+      start: [],
+      finish: [{ description: "Окснард, офис компании Flat Sole" }
+      ]
+    },
+    groupId: "storyline",
+    blockers: ["vstretitsya-s-penom"]
+  },
+  {
+    id: "dostavka-spetsgruza",
+    title: "Доставка спецгруза",
+    type: "trailer",
+    giver: "Спирос Топокинаки",
+    acquisition: "other",
+    locations: {
+      acquisition: [{ description: "Окснард, офис компании Flat Sole" }],
+      start: [{ description: "Окснард, полуприцеп перед офисом Flat Sole" }],
+      finish: [{ description: "Палмдейл, шоссе 14, возле припаркованного чёрного грузовика" }]
+    },
+    groupId: "storyline",
+    blockers: ["vstretitsya-s-topo"],
+    flags: {
+      shortDeliveryTimer: true
+    },
+    notes: "Во время задания маршрут несколько раз меняется по указанию заказчика через СВ-радио. Сохранение недоступно."
+  },
+  {
+    id: "priekhat-v-politsiyu-2",
+    title: "Приехать в полицию",
+    type: "other",
+    giver: "Памела Расселл",
+    acquisition: "other",
+    locations: {
+      acquisition: [{ description: "Около Окснарда" }],
+      start: [],
+      finish: [{ description: "Окснард, полицейский участок" }]
+    },
+    groupId: "storyline",
+    blockers: ["dostavka-spetsgruza"]
+  },
+  {
+    id: "vstretitsya-s-kanningom",
+    title: "Встретиться с Каннингом",
+    type: "other",
+    giver: "Памела Расселл",
+    acquisition: "radio",
+    locations: {
+      acquisition: [{ description: "Около Окснарда" }],
+      start: [],
+      finish: [{ description: "Окснард, офис Nick Trucking" }]
+    },
+    groupId: "storyline",
+    blockers: ["priekhat-v-politsiyu-2"]
+  },
+  {
+    id: "vstretitsya-s-dakotoy",
+    title: "Встретиться с Дакотой",
+    type: "other",
+    giver: "Фрэнк Дакота",
+    acquisition: "radio",
+    locations: {
+      acquisition: [{ description: "Около Окснарда" }],
+      start: [],
+      finish: [{ description: "Окснард, офис Nick Trucking" }]
+    },
+    groupId: "storyline",
+    blockers: ["vstretitsya-s-kanningom"]
+  },
+  {
+    id: "vstretitsya-s-metyu",
+    title: "Встретиться с Мэтью",
+    type: "other",
+    giver: "Мэтью Тирсон",
+    acquisition: "radio",
+    locations: {
+      acquisition: [],
+      start: [],
+      finish: [{ description: "Red Rock Canyon, шоссе 14 между Мохаве и Лон-Пайн" }]
+    },
+    groupId: "storyline",
+    blockers: ["vstretitsya-s-dakotoy"],
+    notes: "Встреча необязательная. При согласии возможна отмена текущего заказа."
+  },
+  {
+    id: "vstrecha-na-trakstope",
+    title: "Встреча на тракстопе",
+    type: "other",
+    giver: "Фрэнк Дакота",
+    acquisition: "radio",
+    locations: {
+      acquisition: [],
+      start: [],
+      finish: [{ description: "Тракстоп севернее Бриджпорта, возле пересечения шоссе 395 и дороги 108 в сторону Миндена" }]
+    },
+    groupId: "storyline",
+    blockers: ["vstretitsya-s-metyu"],
+    notes: "На встречу отводится около 5 минут. Лучше заранее подъехать поближе, но не заезжать на территорию стоянки до получения задания."
+  },
+  {
+    id: "vstrecha-v-uschele",
+    title: "Встреча в ущелье",
+    type: "other",
+    giver: "Джон О'Лири",
+    acquisition: "other",
+    locations: {
+      acquisition: [{ description: "Тракстоп севернее Бриджпорта" }],
+      start: [{ description: "База в горах возле Ми-Вук-Виллидж" }],
+      finish: [{ description: "Ми-Вук-Виллидж, бар" }]
+    },
+    groupId: "storyline",
+    blockers: ["vstrecha-na-trakstope"],
+    flags: {
+      shortDeliveryTimer: true
+    },
+    notes: "Финальное сюжетное задание. Сохранение недоступно."
+  },
+  {
     id: "poezd-zaderzhivaetsya",
     title: "Поезд задерживается",
     type: "other",

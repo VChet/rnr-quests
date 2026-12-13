@@ -1,6 +1,7 @@
 import type { QuestGroup } from "@/types";
 
 const questChains: QuestGroup[] = [
+  { id: "storyline", title: "Сюжетные задания" },
   { id: "non-serial", title: "Несерийные задания" },
   { id: "bolshie-gonki", title: "Большие гонки" },
   { id: "trans-tijuana", title: `"Транс Тихуана"` },
