@@ -21,6 +21,7 @@
       <component :is="Component" />
     </keep-alive>
   </router-view>
+  <scroll-to-top />
   <footer class="container main-footer">
     <span>На основе <a href="https://www.rnr-wiki.ru/index.php?title=Побочные_задания_(Дальнобойщики_3)">rnr-wiki.ru</a></span>
     <nav aria-label="Правовая информация">
@@ -32,7 +33,8 @@
 <script setup lang="ts">
 import { useDark } from "@vueuse/core";
 import { IconBrandGithub, IconBrandTelegram, IconHome, IconMoon, IconSun } from "@tabler/icons-vue";
-import SyncButton from "./components/sync-button.vue";
+import ScrollToTop from "@/components/scroll-to-top.vue";
+import SyncButton from "@/components/sync-button.vue";
 
 const isDark = useDark({
   selector: "html",
