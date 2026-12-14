@@ -30,8 +30,6 @@ export interface Quest {
   }
   groupId?: QuestGroup["id"]
   blockers?: Quest["id"][]
-  notes?: string
-  walkthrough?: string
   flags?: {
     shortAcquisitionTimer?: true
     shortDeliveryTimer?: true
@@ -40,4 +38,6 @@ export interface Quest {
     requiresBigRace?: true
     requiresBgPlus?: true
   }
+  notes?: string
+  walkthrough?: string
 }

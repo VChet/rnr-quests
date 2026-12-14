@@ -300,7 +300,6 @@ const quests: Quest[] = [
     type: "trailer",
     giver: "Департамент полиции Сан-Хосе",
     acquisition: "news",
-    blockers: ["gumanitarnaya-pomosch"],
     locations: {
       acquisition: [
         { description: "Если отъехать от порта Окленда в сторону Сакраменто" },
@@ -309,6 +308,7 @@ const quests: Quest[] = [
       start: [{ description: "Севернее Сан-Хосе, напротив АЗС" }],
       finish: [{ description: "Южнее Фресно, у тракстопа напротив строящийся дороги" }]
     },
+    blockers: ["gumanitarnaya-pomosch"],
     flags: {
       shortAcquisitionTimer: true
     },
@@ -1459,10 +1459,10 @@ const quests: Quest[] = [
       start: [{ description: "Бар на тракстопе в Сан-Хосе" }],
       finish: [{ description: "По дороге из Сан-Хосе в Сан-Франциско за аэропортом" }]
     },
+    blockers: ["tainstvennaya-posylka"],
     flags: {
       requiresBgPlus: true
     },
-    blockers: ["tainstvennaya-posylka"],
     notes: "Маркер не указан. По прибытии получаем продолжение задания."
   },
   {
@@ -1624,10 +1624,10 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар в Сан-Хосе" }]
     },
+    blockers: ["polomka-na-trasse"],
     flags: {
       requiresBgPlus: true
-    },
-    blockers: ["polomka-na-trasse"]
+    }
   },
   {
     id: "poputchik-do-berni",
@@ -1655,10 +1655,10 @@ const quests: Quest[] = [
       start: [{ description: "Ми-Вук-Виллидж, напротив базы" }],
       finish: [{ description: "Орленд, напротив базы" }]
     },
+    blockers: ["passazhir-do-mantiki"],
     flags: {
       requiresBgPlus: true
-    },
-    blockers: ["passazhir-do-mantiki"]
+    }
   },
   {
     id: "zapasnoe-koleso",
@@ -2130,10 +2130,10 @@ const quests: Quest[] = [
       finish: [{ description: "Пасифика, центр города у жилых домов" }]
     },
     groupId: "bolshie-gonki",
-    notes: "Продолжение линейки заданий про Майка.",
     flags: {
       requiresBigRace: true
     },
+    notes: "Продолжение линейки заданий про Майка.",
     walkthrough: "https://www.youtube.com/watch?v=68EaQIAO0Po"
   },
   {
@@ -2148,10 +2148,10 @@ const quests: Quest[] = [
       finish: [{ description: "Бар в Сан-Симионе" }]
     },
     groupId: "bolshie-gonki",
-    notes: "Окончание линейки заданий про Майка.",
     flags: {
       requiresBigRace: true
     },
+    notes: "Окончание линейки заданий про Майка.",
     walkthrough: "https://www.youtube.com/watch?v=NUPKNpSFYD8"
   },
   {
