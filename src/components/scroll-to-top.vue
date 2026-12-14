@@ -15,14 +15,16 @@ const isActive = computed<boolean>(() => y.value > 450);
 </script>
 <style>
 .scroll-top {
+  --size: 3rem;
   position: fixed;
-  right: max(1.25rem, env(safe-area-inset-right));
-  bottom: calc(1.25rem + env(safe-area-inset-bottom));
+  right: auto;
+  bottom: calc(2rem + env(safe-area-inset-bottom));
+  left: calc(50% - var(--size) / 2);
   z-index: 10;
   display: grid;
   place-items: center;
-  width: 3rem;
-  height: 3rem;
+  width: var(--size);
+  height: var(--size);
   padding: 0;
   background-color: var(--surface);
   border-radius: 50%;
@@ -30,11 +32,9 @@ const isActive = computed<boolean>(() => y.value > 450);
   &:active {
     transform: scale(0.94);
   }
-}
-@media (hover: hover) {
-  .scroll-top:hover {
+  &:hover {
     background-color: var(--surface-raised);
-    transform: translateY(-2px);
+    transform: translateY(-0.125rem);
   }
 }
 .fade-enter-active,
