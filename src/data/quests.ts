@@ -177,7 +177,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Тракстоп севернее Бриджпорта" }],
       start: [{ description: "База в горах возле Ми-Вук-Виллидж" }],
-      finish: [{ description: "Ми-Вук-Виллидж, бар" }]
+      finish: [{ description: "Окснард, офис Nick Trucking" }]
     },
     groupId: "storyline",
     blockers: ["vstrecha-na-trakstope"],
