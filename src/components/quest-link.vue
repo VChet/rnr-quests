@@ -1,18 +1,27 @@
 <template>
-  <a :href="`#${questId}`" class="quest-link" :style>
-    <icon-puzzle v-if="data?.flags?.requiresBgPlus" style="color: var(--purple);" title="Требуется BGPlus" />
-    {{ data?.title }}
+  <a v-if="quest" :href="`#${questId}`" class="quest-link" :style>
+    <icon-puzzle
+      v-if="quest.flags?.requiresBgPlus"
+      style="color: var(--purple);"
+      title="Требуется BGPlus"
+    />
+    <icon-tir
+      v-if="quest.flags?.requiresBigRace"
+      style="color: var(--purple);"
+      title="Требуется дополнение Большие гонки"
+    />
+    {{ quest?.title }}
   </a>
 </template>
 <script setup lang="ts">
 import { computed, type CSSProperties } from "vue";
-import { IconPuzzle } from "@tabler/icons-vue";
+import { IconPuzzle, IconTir } from "@tabler/icons-vue";
 import { getQuestData } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
 import type { Quest } from "@/types";
 
 const props = defineProps<{ questId: Quest["id"] }>();
-const data = getQuestData(props.questId);
+const quest = getQuestData(props.questId);
 
 const { isQuestCompleted } = usePlayerStore();
 
