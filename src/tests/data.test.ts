@@ -15,6 +15,13 @@ describe("quest data", () => {
     }
   });
 
+  it("checks whether every quest has acquisition and finish locations", () => {
+    for (const { id, locations } of quests) {
+      expect(locations.acquisition.length, `Quest "${id}" has no acquisition location`).toBeGreaterThan(0);
+      expect(locations.finish.length, `Quest "${id}" has no finish location`).toBeGreaterThan(0);
+    }
+  });
+
   it("checks whether every quest reference exists", () => {
     for (const quest of quests) {
       const { id, blockers = [] } = quest;

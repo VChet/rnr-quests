@@ -145,7 +145,7 @@ const quests: Quest[] = [
     giver: "Мэтью Тирсон",
     acquisition: "radio",
     locations: {
-      acquisition: [],
+      acquisition: [{ description: "В любой точке карты" }],
       start: [],
       finish: [{ description: "Red Rock Canyon, шоссе 14 между Мохаве и Лон-Пайн" }]
     },
@@ -160,7 +160,7 @@ const quests: Quest[] = [
     giver: "Фрэнк Дакота",
     acquisition: "radio",
     locations: {
-      acquisition: [],
+      acquisition: [{ description: "В любой точке карты" }],
       start: [],
       finish: [{ description: "Тракстоп севернее Бриджпорта, возле пересечения шоссе 395 и дороги 108 в сторону Миндена" }]
     },
