@@ -32,6 +32,15 @@
       :confirm-text
       @confirm="confirm"
     />
+    <confirm-dialog
+      ref="conflictDialogElement"
+      title="Данные разошлись"
+      :message="conflictMessage"
+      confirm-text="Использовать локальную версию"
+      cancel-text="Использовать версию из облака"
+      @confirm="resolveSyncConflict('local')"
+      @cancel="resolveSyncConflict('cloud')"
+    />
   </div>
 </template>
 <script setup lang="ts">
@@ -45,15 +54,22 @@ import {
 } from "@tabler/icons-vue";
 import { signInWithDiscord, signOut } from "@/services/auth";
 import { startStoreSync, syncStatus } from "@/services/sync";
+import type { SyncConflict } from "@/helpers/sync";
 import Badge from "@/components/badge.vue";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
 
-onMounted(startStoreSync);
+const pendingConflict = ref<SyncConflict>();
+
+onMounted(() => startStoreSync(askForSyncConflict));
 
 type AuthAction = "signIn" | "signOut";
+type ConflictResolution = "local" | "cloud";
 
 const dialogRef = useTemplateRef("dialogElement");
+const conflictDialogRef = useTemplateRef("conflictDialogElement");
 const pendingAction = ref<AuthAction>();
+const conflictMessage = ref("");
+const pendingConflictResolution = ref<((resolution: ConflictResolution) => void)>();
 
 const dialogTitle = computed(() => {
   return pendingAction.value === "signIn" ? "Включить синхронизацию?" : "Отключить синхронизацию?";
@@ -64,6 +80,24 @@ const dialogMessage = computed(() => {
     "Ваш прогресс останется на этом устройстве, но перестанет обновляться на других.";
 });
 const confirmText = computed(() => pendingAction.value === "signIn" ? "Продолжить" : "Отключить");
+
+function askForSyncConflict(conflict: SyncConflict): Promise<ConflictResolution> {
+  pendingConflict.value = conflict;
+  conflictMessage.value =
+    `В облаке ${conflict.cloudCompletedQuests} пройденных квестов. ` +
+    `Локально ${conflict.localCompletedQuests} пройденных квестов.`;
+
+  return new Promise((resolve) => {
+    pendingConflictResolution.value = resolve;
+    conflictDialogRef.value?.open();
+  });
+}
+function resolveSyncConflict(resolution: ConflictResolution): void {
+  conflictDialogRef.value?.close();
+  pendingConflictResolution.value?.(resolution);
+  pendingConflictResolution.value = undefined;
+  pendingConflict.value = undefined;
+}
 
 function askForConfirmation(action: AuthAction): void {
   pendingAction.value = action;

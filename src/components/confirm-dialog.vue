@@ -2,12 +2,12 @@
   <teleport to="body">
     <dialog ref="dialogElement">
       <h2>{{ title }}</h2>
-      <div>
+      <div v-if="message">
         {{ message }}
       </div>
       <footer>
-        <button type="button" @click="close">
-          Отмена
+        <button type="button" @click="cancel">
+          {{ cancelText }}
         </button>
         <button type="button" @click="emit('confirm')">
           {{ confirmText }}
@@ -23,11 +23,13 @@ interface Props {
   title?: string
   message?: string
   confirmText?: string
+  cancelText?: string
 }
 interface Emits {
   confirm: []
+  cancel: []
 }
-defineProps<Props>();
+withDefaults(defineProps<Props>(), { title: "Потвердите действие", cancelText: "Отмена", confirmText: "Ок" });
 const emit = defineEmits<Emits>();
 
 const dialogRef = useTemplateRef("dialogElement");
@@ -36,6 +38,10 @@ function open() {
 }
 function close() {
   dialogRef.value?.close();
+}
+function cancel() {
+  emit("cancel");
+  close();
 }
 
 defineExpose({ open, close });
