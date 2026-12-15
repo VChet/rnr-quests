@@ -4748,9 +4748,7 @@ const quests: Quest[] = [
       finish: [{ description: "Разъезд с ремонтируемой дорогой напротив тракстопа Фресно" }]
     },
     groupId: "doroti-o-liri",
-    flags: {
-      requiresStoryCompletion: true
-    },
+    blockers: ["vstrecha-v-uschele"],
     notes: "Задания от Дороти последовательны. Это - открывает цепочку.",
     walkthrough: "http://www.youtube.com/watch?v=fApG5b32QI0"
   },
@@ -4766,10 +4764,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, склад за базой" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["vyezdnoy-avtoservis"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["vyezdnoy-avtoservis"]
   },
   {
     id: "khoroshiy-paren",
@@ -4784,9 +4779,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["krepyozhnye-raboty"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     walkthrough: "http://www.youtube.com/watch?v=X8-6i9C2KJ8"
   },
   {
@@ -4801,10 +4793,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар близ Альтураса со стороны Берни" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["khoroshiy-paren"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["khoroshiy-paren"]
   },
   {
     id: "vkusnaya-i-zdorovaya-pischa",
@@ -4818,10 +4807,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар на тракстопе в Окснарде" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["chashechka-kofe"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["chashechka-kofe"]
   },
   {
     id: "v-kino",
@@ -4839,9 +4825,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["vkusnaya-i-zdorovaya-pischa"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -4856,10 +4839,7 @@ const quests: Quest[] = [
       finish: [{ description: "Лос-Анджелес, у выезда с базы" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["v-kino"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["v-kino"]
   },
   {
     id: "na-bilyarde",
@@ -4876,10 +4856,7 @@ const quests: Quest[] = [
       finish: [{ description: "Гринфилд, не доезжая базы с севера по правой стороне за домами" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["premerniy-pokaz"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["premerniy-pokaz"]
   },
   {
     id: "zolotye-vorota",
@@ -4893,10 +4870,7 @@ const quests: Quest[] = [
       finish: [{ description: `Смотровая площадка у северного въезда на мост "Золотые ворота"` }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["na-bilyarde"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["na-bilyarde"]
   },
   {
     id: "v-stendish-za-o-liri",
@@ -4911,9 +4885,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["zolotye-vorota"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -4928,10 +4899,7 @@ const quests: Quest[] = [
       finish: [{ description: "Рино, у заправки" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["v-stendish-za-o-liri"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["v-stendish-za-o-liri"]
   },
   {
     id: "za-o-liri-v-barstou",
@@ -4949,9 +4917,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["monster-truck-shou"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -4966,10 +4931,7 @@ const quests: Quest[] = [
       finish: [{ description: "Викторвилл, заправка напротив базы" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["za-o-liri-v-barstou"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["za-o-liri-v-barstou"]
   },
   {
     id: "po-doroge-v-bridzhport",
@@ -4987,9 +4949,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["kantri"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -5004,10 +4963,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бриджпорт, у южного выезда из города" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["po-doroge-v-bridzhport"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["po-doroge-v-bridzhport"]
   },
   {
     id: "po-doroge-v-kolfaks",
@@ -5022,9 +4978,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["bouling"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -5039,10 +4992,7 @@ const quests: Quest[] = [
       finish: [{ description: "Сакраменто, около офиса" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["po-doroge-v-kolfaks"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["po-doroge-v-kolfaks"]
   },
   {
     id: "dela-semeynye",
@@ -5056,10 +5006,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мохаве, между въездом и выездом с базы" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["bey-po-myachu"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["bey-po-myachu"]
   },
   {
     id: "k-istokam",
@@ -5074,9 +5021,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["dela-semeynye"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: `Может быть заблокировано заданием "Бесы в атаке".`
   },
   {
@@ -5091,10 +5035,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар на тракстопе между Бейкерсфилдом и Лебеком" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["k-istokam"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["k-istokam"]
   },
   {
     id: "v-bar-za-o-liri",
@@ -5109,9 +5050,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["vecherinka-po-trakerski"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -5126,10 +5064,7 @@ const quests: Quest[] = [
       finish: [{ description: "Санта-Барбара, бар, в городе" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["v-bar-za-o-liri"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["v-bar-za-o-liri"]
   },
   {
     id: "karnaval-v-mantike",
@@ -5143,10 +5078,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, склад налево от въезда на базу" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["kaliforniyskiy-mokhito"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["kaliforniyskiy-mokhito"]
   },
   {
     id: "rancho-deadwood",
@@ -5161,9 +5093,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["karnaval-v-mantike"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: `После выполнения этого задания при движении между Мантикой и Сакраменто получаем привет от Дороти по радио в виде "Срочных новостей".`
   },
   {
@@ -5182,9 +5111,6 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["rancho-deadwood"],
-    flags: {
-      requiresStoryCompletion: true
-    },
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -5199,10 +5125,7 @@ const quests: Quest[] = [
       finish: [{ description: "Альтурас, центр города" }]
     },
     groupId: "doroti-o-liri",
-    blockers: ["na-vstrechu-s-doroti"],
-    flags: {
-      requiresStoryCompletion: true
-    }
+    blockers: ["na-vstrechu-s-doroti"]
   },
   {
     id: "po-doroge-v-san-diego",
@@ -5223,7 +5146,6 @@ const quests: Quest[] = [
     groupId: "doroti-o-liri",
     blockers: ["s-vysoty-ptichego-polyota"],
     flags: {
-      requiresStoryCompletion: true,
       requiresBgPlus: true
     },
     notes: "При прибытии получаем продолжение задания."
@@ -5242,7 +5164,6 @@ const quests: Quest[] = [
     groupId: "doroti-o-liri",
     blockers: ["po-doroge-v-san-diego"],
     flags: {
-      requiresStoryCompletion: true,
       requiresBgPlus: true
     }
   },
@@ -5264,7 +5185,6 @@ const quests: Quest[] = [
     groupId: "doroti-o-liri",
     blockers: ["kolybelnaya"],
     flags: {
-      requiresStoryCompletion: true,
       requiresBgPlus: true
     }
   },
@@ -5286,7 +5206,6 @@ const quests: Quest[] = [
     groupId: "doroti-o-liri",
     blockers: ["zapretniy-plod"],
     flags: {
-      requiresStoryCompletion: true,
       requiresBgPlus: true
     },
     notes: "При прибытии получаем продолжение задания."
@@ -5305,7 +5224,6 @@ const quests: Quest[] = [
     groupId: "doroti-o-liri",
     blockers: ["po-doroge-v-rino"],
     flags: {
-      requiresStoryCompletion: true,
       requiresBgPlus: true
     },
     walkthrough: "https://www.youtube.com/watch?v=ZAOWdMjueQQ"
@@ -5327,7 +5245,6 @@ const quests: Quest[] = [
     groupId: "doroti-o-liri",
     blockers: ["barniy-reyd"],
     flags: {
-      requiresStoryCompletion: true,
       requiresBgPlus: true
     },
     notes: "Это заключительное задание от Дороти.",

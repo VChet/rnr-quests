@@ -41,9 +41,6 @@
         <badge v-if="quest.flags.requiresMonsterCup" type="warning">
           <icon-tir title="Требуется дополнение Большие гонки" /> Большие гонки
         </badge>
-        <badge v-if="quest.flags.requiresStoryCompletion" type="warning">
-          <icon-golf title="Требуется завершение сюжетной линии" /> После завершения сюжета
-        </badge>
         <badge v-if="quest.flags.shortAcquisitionTimer" type="danger">
           <icon-clock title="Мало времени на получение задания" /> Мало времени на получение
         </badge>
@@ -127,7 +124,6 @@ import {
   IconBubbleText,
   IconClock,
   IconFlag,
-  IconGolf,
   IconMapPin,
   IconNotes,
   IconPhoneIncoming,
