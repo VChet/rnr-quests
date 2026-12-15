@@ -45,7 +45,6 @@ let pendingUserId: string | null | undefined;
 /** Fetched userId  */
 let loadedUserId: string | null = null;
 
-let accessToken: string | null = null;
 let sessionGeneration: number = 0;
 
 let scheduleSync: () => void;
@@ -265,68 +264,6 @@ export async function syncNow(): Promise<void> {
   }
 }
 
-/** Attempt upload when the page is about to be closed */
-function saveBeforeExit(): void {
-  if (
-    !userId ||
-    loadedUserId !== userId ||
-    !accessToken ||
-    !isDirty ||
-    syncRunState !== "idle"
-  ) { return; }
-
-  const id = userId;
-  const snapshot = store.getSnapshot();
-  const url = new URL(`${import.meta.env.VITE_SUPABASE_URL}/rest/v1/player_data`);
-  url.searchParams.set("user_id", `eq.${id}`);
-  const headers = {
-    "apikey": import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,
-    "Authorization": `Bearer ${accessToken}`,
-    "Content-Type": "application/json",
-    "Prefer": "return=minimal"
-  };
-
-  // Update only if the remote row still matches our baseline.
-  // If another device has already changed it, this request updates zero rows.
-  if (syncBaseline.updatedAt !== null) {
-    url.searchParams.set("updated_at", `eq.${syncBaseline.updatedAt}`);
-
-    fetch(url, {
-      method: "PATCH",
-      keepalive: true,
-      headers, body: JSON.stringify({ data: snapshot, updated_at: new Date().toISOString() })
-    }).then((response) => {
-      if (!response.ok) console.error("Final player sync failed:", response.status);
-    }).catch((error) => {
-      console.error("Final player sync failed:", error);
-    });
-
-    return;
-  }
-
-  // When there was no baseline, insert only if the row still does not exist.
-  // Never overwrite a row that another device may have created in the meantime.
-  url.searchParams.set("on_conflict", "user_id");
-
-  const body = {
-    user_id: id,
-    data: snapshot,
-    updated_at: new Date().toISOString()
-  };
-
-  fetch(url, {
-    method: "POST",
-    keepalive: true,
-    headers: {
-      ...headers,
-      Prefer: "resolution=ignore-duplicates,return=minimal"
-    },
-    body: JSON.stringify(body)
-  }).then((response) => {
-    if (!response.ok) console.error("Final player sync failed:", response.status);
-  }).catch((error) => { console.error("Final player sync failed:", error); });
-}
-
 export function startStoreSync(conflictResolver: ConflictResolver): void {
   if (isStarted || typeof window === "undefined") return;
 
@@ -348,7 +285,6 @@ export function startStoreSync(conflictResolver: ConflictResolver): void {
 
   // Watch auth state change
   const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
-    accessToken = session?.access_token ?? null;
     const nextUserId = session?.user.id ?? null;
 
     // Avoid duplicate initializations for the same pending authenticated user
@@ -375,9 +311,12 @@ export function startStoreSync(conflictResolver: ConflictResolver): void {
   // Periodic sync
   const interval = useIntervalFn(() => { if (loadedUserId) syncNow(); }, SYNC_INTERVAL);
 
-  useEventListener(document, "visibilitychange", () => { if (document.visibilityState === "hidden") syncNow(); });
+  function handleBeforeUnload(event: BeforeUnloadEvent): void {
+    if (!isDirty) return;
+    event.preventDefault();
+  }
 
-  useEventListener(window, "pagehide", saveBeforeExit);
+  useEventListener(window, "beforeunload", handleBeforeUnload);
 
   onScopeDispose(() => {
     // Invalidate pending callbacks and asynchronous requests
@@ -390,7 +329,6 @@ export function startStoreSync(conflictResolver: ConflictResolver): void {
     userId = null;
     pendingUserId = undefined;
     loadedUserId = null;
-    accessToken = null;
     isDirty = false;
     resolveConflict = undefined;
     syncBaseline = { ...EMPTY_BASELINE };
