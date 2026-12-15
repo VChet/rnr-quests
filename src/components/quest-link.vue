@@ -6,7 +6,7 @@
       title="Требуется BGPlus"
     />
     <icon-tir
-      v-if="quest.flags?.requiresBigRace"
+      v-if="quest.flags?.requiresMonsterCup"
       style="color: var(--purple);"
       title="Требуется дополнение Большие гонки"
     />

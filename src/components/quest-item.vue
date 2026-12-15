@@ -38,7 +38,7 @@
         <badge v-if="quest.flags.requiresBgPlus" type="warning">
           <icon-puzzle title="Требуется BGPlus" /> BGPlus
         </badge>
-        <badge v-if="quest.flags.requiresBigRace" type="warning">
+        <badge v-if="quest.flags.requiresMonsterCup" type="warning">
           <icon-tir title="Требуется дополнение Большие гонки" /> Большие гонки
         </badge>
         <badge v-if="quest.flags.requiresStoryCompletion" type="warning">

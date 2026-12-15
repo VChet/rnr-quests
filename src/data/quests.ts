@@ -2016,7 +2016,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     notes: `Открывает цепочку заданий дополнения "Большие Гонки".`
   },
@@ -2037,7 +2037,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["legendarniy-traker"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     }
   },
   {
@@ -2057,7 +2057,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["brakovannye-telefony"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     notes: "ВНИМАНИЕ: Невозможно сдать при включенной опции исправления машин персонажей (в моде BGPlus)."
   },
@@ -2078,7 +2078,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["konfiskovanniy-gruz"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     }
   },
   {
@@ -2095,7 +2095,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["pomosch-konkurentu"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     walkthrough: "https://www.youtube.com/watch?v=4mS2n35AZt4"
   },
@@ -2113,7 +2113,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["novye-dvigateli"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     }
   },
   {
@@ -2130,7 +2130,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["poteryanniy-sudya"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     }
   },
   {
@@ -2147,7 +2147,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["promo-aktsiya"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     walkthrough: "https://www.youtube.com/watch?v=kRkcSWtL6Pw"
   },
@@ -2164,7 +2164,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     walkthrough: "https://www.youtube.com/watch?v=sme7nEBTfUs"
   },
@@ -2181,7 +2181,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     notes: "Можно везти пассажира по секретной дороге."
   },
@@ -2198,7 +2198,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     walkthrough: "https://www.youtube.com/watch?v=gLykegdzeoE"
   },
@@ -2215,7 +2215,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     walkthrough: "https://www.youtube.com/watch?v=vtZww5wsQYE"
   },
@@ -2233,7 +2233,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["turisticheskaya-programma"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     walkthrough: "https://www.youtube.com/watch?v=aHkEcltahf8"
   },
@@ -2250,7 +2250,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     }
   },
   {
@@ -2267,7 +2267,7 @@ const quests: Quest[] = [
     groupId: "bolshie-gonki",
     blockers: ["pivo-klientam"],
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     }
   },
   {
@@ -2283,7 +2283,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     }
   },
   {
@@ -2299,7 +2299,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     notes: "Стартовое задание в линейке про Майка (бывший Чернобыль)."
   },
@@ -2316,7 +2316,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     notes: "Продолжение линейки заданий про Майка.",
     walkthrough: "https://www.youtube.com/watch?v=68EaQIAO0Po"
@@ -2334,7 +2334,7 @@ const quests: Quest[] = [
     },
     groupId: "bolshie-gonki",
     flags: {
-      requiresBigRace: true
+      requiresMonsterCup: true
     },
     notes: "Окончание линейки заданий про Майка.",
     walkthrough: "https://www.youtube.com/watch?v=NUPKNpSFYD8"

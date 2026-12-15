@@ -35,7 +35,7 @@ export interface Quest {
     shortDeliveryTimer?: true
     persistentObject?: true
     requiresStoryCompletion?: true
-    requiresBigRace?: true
+    requiresMonsterCup?: true
     requiresBgPlus?: true
   }
   notes?: string
