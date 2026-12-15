@@ -235,7 +235,8 @@ const quests: Quest[] = [
       acquisition: [{ description: "Между Санта-Барбарой и Атаскадеро" }],
       start: [],
       finish: [{ description: "Южнее Атаскадеро у закрытого поворота (в сторону Санта-Барбары)" }]
-    }
+    },
+    notes: "По прибытии помощь уже не понадобится и задание успешно завершится."
   },
   {
     id: "poputchik-do-lebeka",
@@ -526,7 +527,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "У въезда на разворот-развязку со стороны Окленда" }]
     },
-    notes: "Удобнее выполнять при движении от Окленда к Мантике.",
+    notes: "Удобнее выполнять при движении от Окленда к Мантике. По прибытии помощь уже не понадобится и задание успешно завершится.",
     walkthrough: "http://www.youtube.com/watch?v=E0REC7xLmB4"
   },
   {
@@ -3093,7 +3094,8 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар тракстопа севернее Сан-Хосе" }]
     },
-    groupId: "triksi"
+    groupId: "triksi",
+    blockers: ["triksi"]
   },
   {
     id: "paket-dlya-levisa",
@@ -3402,7 +3404,6 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge" }]
     },
     groupId: "madzhestik-13",
-    blockers: ["nelovkaya-situatsiya"],
     notes: "Открывает цепочку заданий от Маджестик-13. По прибытии получаем продолжение задания.",
     walkthrough: "http://www.youtube.com/watch?v=t76EkNia1sE"
   },
