@@ -23,7 +23,7 @@ const quests: Quest[] = [
     id: "priekhat-v-politsiyu",
     title: "Приехать в полицию",
     type: "other",
-    giver: "Марк Метцгер",
+    giver: "Марк Мецгер",
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Окснарда" }],
@@ -40,7 +40,7 @@ const quests: Quest[] = [
     giver: "Джон До",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "Около Окснарда" }],
+      acquisition: [{ description: "В любой точке карты" }],
       start: [],
       finish: [{ description: "Окснард, северный въезд в город, бар" }]
     },
@@ -61,13 +61,13 @@ const quests: Quest[] = [
     },
     groupId: "storyline",
     blockers: ["vstretitsya-s-neznakomtsem"],
-    notes: "При первом посещении Питера Пена может не оказаться на месте. Бандиты посоветуют приехать на следующий вечер."
+    notes: "При первом посещении Питера Пена не окажется на месте. Бандиты посоветуют приехать на следующий вечер."
   },
   {
     id: "vstretitsya-s-topo",
     title: "Встретиться с Топо",
     type: "other",
-    giver: "Питер Пен",
+    giver: "Николас Перепелов",
     acquisition: "other",
     locations: {
       acquisition: [{ description: "Атаскадеро, конечная точка гонки" }],
@@ -100,10 +100,10 @@ const quests: Quest[] = [
     id: "priekhat-v-politsiyu-2",
     title: "Приехать в полицию",
     type: "other",
-    giver: "Памела Расселл",
+    giver: "Марк Мецгер",
     acquisition: "other",
     locations: {
-      acquisition: [{ description: "Около Окснарда" }],
+      acquisition: [{ description: "Окснард, офис Nick Trucking" }],
       start: [],
       finish: [{ description: "Окснард, полицейский участок" }]
     },
@@ -114,7 +114,7 @@ const quests: Quest[] = [
     id: "vstretitsya-s-kanningom",
     title: "Встретиться с Каннингом",
     type: "other",
-    giver: "Памела Расселл",
+    giver: "Памела Рассел",
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Окснарда" }],
@@ -3393,8 +3393,8 @@ const quests: Quest[] = [
     notes: "Это заключительное задание от Деборы."
   },
   {
-    id: "znakomstvo-s-madzhestik-13",
-    title: `Знакомство с "Маджестик-13"`,
+    id: "zakaz-dlya-madzhestik-13",
+    title: `Заказ для "Маджестик-13" `,
     type: "other",
     giver: "Маджестик-13",
     acquisition: "radio",
@@ -3408,8 +3408,8 @@ const quests: Quest[] = [
     walkthrough: "http://www.youtube.com/watch?v=t76EkNia1sE"
   },
   {
-    id: "zakaz-dlya-madzhestik-13",
-    title: `Заказ для "Маджестик-13"`,
+    id: "znakomstvo-s-madzhestik-13",
+    title: `Знакомство с "Маджестик-13"`,
     type: "trailer",
     giver: "Маджестик-13",
     acquisition: "roadside",
@@ -3419,7 +3419,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы" }]
     },
     groupId: "madzhestik-13",
-    blockers: ["znakomstvo-s-madzhestik-13"]
+    blockers: ["zakaz-dlya-madzhestik-13"]
   },
   {
     id: "ufo-ovtsy",
@@ -3503,7 +3503,7 @@ const quests: Quest[] = [
     giver: "Маджестик-13",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "В р-не Альтураса и Стэндиша" }],
+      acquisition: [{ description: "В районе Альтураса и Стэндиша" }],
       start: [{ description: "Альтурас, близ южного выезда из города" }],
       finish: [{ description: "Мантика, двор особняка напротив базы" }]
     },
@@ -3705,7 +3705,7 @@ const quests: Quest[] = [
     giver: `Марта Вашингтон, "CA daylight"`,
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "В р-не Юкайи" }],
+      acquisition: [{ description: "В районе Юкайи" }],
       start: [{ description: "Юрика, центр города" }],
       finish: [{ description: "Реддинг, центр города" }]
     },
@@ -4600,7 +4600,7 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "В р-не Бейкерсфилда" }],
+      acquisition: [{ description: "В районе Бейкерсфилда" }],
       start: [{ description: "Между Фресно и Кетлмен-Сити, у закрытой части строящейся дороги" }],
       finish: [{ description: "Мохаве, центр города, ближе к тракстопу" }]
     },
@@ -5015,7 +5015,7 @@ const quests: Quest[] = [
     giver: "Дороти",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "В р-не Гринфилда" }],
+      acquisition: [{ description: "В районе Гринфилда" }],
       start: [],
       finish: [{ description: "Гринфилд, среди домов в дальней части города (западная часть)" }]
     },
