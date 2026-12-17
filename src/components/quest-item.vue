@@ -14,7 +14,7 @@
           Выполнено
         </badge>
 
-        <label>
+        <label v-if="!isMap">
           <input
             v-model="completedQuests"
             type="checkbox"
@@ -55,7 +55,7 @@
         </a>
       </div>
 
-      <section v-if="quest.blockers || hasQuestChildren(quest.id)" class="blockers">
+      <section v-if="!isMap && (quest.blockers || hasQuestChildren(quest.id))" class="blockers">
         <div v-if="quest.blockers?.length" class="card">
           Доступно после
           <div class="dependencies">
@@ -144,8 +144,9 @@ import QuestLink from "./quest-link.vue";
 
 interface Props {
   quest: Quest
+  isMap?: boolean
 }
-const props = defineProps<Props>();
+const props = withDefaults(defineProps<Props>(), { isMap: false });
 
 const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
@@ -203,6 +204,7 @@ const acquisitionData = (() => {
   .quest-body {
     font-size: 0.875rem;
     .giver {
+      display: flex;
       margin-block: 0.5rem;
       font-size: 0.75rem;
     }

@@ -1,19 +1,6 @@
 <template>
   <main class="container main-container">
-    <div class="filters">
-      <label>
-        <input v-model="settings.showBgPlus" type="checkbox">
-        Отображать задания <b style="color: var(--purple);">BGPlus</b>
-      </label>
-      <label>
-        <input v-model="settings.showCompleted" type="checkbox">
-        Отображать <b style="color: var(--green);">выполненные</b> задания
-      </label>
-      <label>
-        <input v-model="settings.showBlocked" type="checkbox">
-        Отображать <b style="color: var(--red);">заблокированные</b> задания
-      </label>
-    </div>
+    <quest-filters />
     <p class="progress">
       Выполнено {{ completedCount }} из {{ trackableQuests.length }}
       ({{ progressPercentage }})
@@ -37,6 +24,7 @@ import { confirmKey, type ConfirmOptions } from "@/helpers/confirm";
 import { usePlayerStore } from "@/stores/player";
 import type { Quest } from "@/types";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
+import QuestFilters from "@/components/quest-filters.vue";
 import QuestGroup from "@/components/quest-group.vue";
 
 const { completedQuests, settings, isQuestCompleted, isQuestBlocked } = usePlayerStore();
@@ -95,11 +83,6 @@ const progressPercentage = computed<string>(() => {
 .main-container {
   .progress {
     font-size: 1.25rem;
-  }
-  .filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
   }
   .quest-chain-list {
     display: flex;

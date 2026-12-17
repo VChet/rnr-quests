@@ -1,10 +1,8 @@
-interface MapPoint {
-  x: number
-  y: number
-}
+import type { Coordinates } from "./map";
+
 interface QuestLocation {
   description: string
-  mapPoint?: MapPoint
+  mapPoint?: Coordinates
   screenshot?: string
 }
 

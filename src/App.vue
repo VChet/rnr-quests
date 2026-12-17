@@ -4,6 +4,9 @@
       <router-link to="/">
         <icon-home title="Вернуться на главную" />
       </router-link>
+      <router-link to="/map">
+        <icon-map title="Перейти на карту" />
+      </router-link>
       <button type="button" class="icon" title="Смена цветовой темы" @click="isDark = !isDark">
         <component :is="isDark ? IconSun : IconMoon" />
       </button>
@@ -32,7 +35,7 @@
 </template>
 <script setup lang="ts">
 import { useDark } from "@vueuse/core";
-import { IconBrandGithub, IconBrandTelegram, IconHome, IconMoon, IconSun } from "@tabler/icons-vue";
+import { IconBrandGithub, IconBrandTelegram, IconHome, IconMap, IconMoon, IconSun } from "@tabler/icons-vue";
 import ScrollToTop from "@/components/scroll-to-top.vue";
 import SyncButton from "@/components/sync-button.vue";
 

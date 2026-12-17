@@ -1,0 +1,268 @@
+<template>
+  <section class="quest-map">
+    <svg
+      class="map-canvas"
+      :viewBox
+      xmlns="http://www.w3.org/2000/svg"
+      role="group"
+      @wheel.prevent="onWheel"
+      @pointerdown="handlePointerDown"
+      @pointermove="handlePointerMove"
+      @pointerup="handlePointerUp"
+      @pointercancel="handlePointerCancel"
+      @lostpointercapture="handlePointerCancel"
+    >
+      <image :href="mapImage" x="0" y="0" :width="DIMENSIONS.width" :height="DIMENSIONS.height" draggable="false"></image>
+      <map-point
+        v-for="marker in allMarkers.values()"
+        :key="marker.id"
+        :marker
+        :selected-point="selectedPointId"
+        @select="selectedPointId = $event"
+      />
+      <map-routes :marker="selectedMarker" />
+      <g
+        v-if="temporaryPoint"
+        :transform="`translate(${temporaryPoint.x} ${temporaryPoint.y})`"
+        class="temporary-marker"
+        pointer-events="none"
+      >
+        <circle :r="MARKER_HALF_SIZE"></circle>
+        <path :d="`M ${-MARKER_HALF_SIZE} 0 H ${MARKER_HALF_SIZE} M 0 ${-MARKER_HALF_SIZE} V ${MARKER_HALF_SIZE}`"></path>
+      </g>
+    </svg>
+
+    <aside class="map-toolbar">
+      <div class="note">
+        Отображаются только точки получения
+      </div>
+      <div class="actions">
+        <label v-if="isDev">
+          <input v-model="pointByClick" type="checkbox" @change="clearTemporaryPoint">
+          Координаты по клику
+        </label>
+        <quest-filters />
+      </div>
+
+      <ul v-if="selectedQuests.length" class="selected-quests">
+        <quest-item v-for="quest in selectedQuests" :key="quest.id" :quest is-map />
+      </ul>
+
+      <div v-if="temporaryPoint" class="coords">
+        <code>
+          { x: {{ temporaryPoint.x }}, y: {{ temporaryPoint.y }} }
+        </code>
+      </div>
+    </aside>
+  </section>
+</template>
+<script setup lang="ts">
+import { computed, ref } from "vue";
+import mapImage from "@/assets/map.jpg";
+import { DIMENSIONS, useMapViewport } from "@/composables/useMapViewport";
+import { MARKER_HALF_SIZE } from "@/constants/map";
+import quests from "@/data/quests";
+import { usePlayerStore } from "@/stores/player";
+import type { Quest } from "@/types";
+import type { MapMarker } from "@/types/map";
+import QuestFilters from "../quest-filters.vue";
+import QuestItem from "../quest-item.vue";
+import MapPoint from "./map-point.vue";
+import MapRoutes from "./map-routes.vue";
+
+const isDev = import.meta.env.DEV;
+
+const { viewBox, onPointerDown, onPointerMove, onPointerUp, onWheel } = useMapViewport();
+
+const DRAG_THRESHOLD = 5;
+
+const pointByClick = ref<boolean>(false);
+const temporaryPoint = ref<{ x: number, y: number } | null>(null);
+
+let pointerStart: { id: number, x: number, y: number } | null = null;
+let pointerMoved = false;
+function handlePointerDown(event: PointerEvent): void {
+  if (!event.isPrimary) {
+    pointerMoved = true;
+    return;
+  }
+  if (event.button !== 0) return;
+
+  pointerStart = {
+    id: event.pointerId,
+    x: event.clientX,
+    y: event.clientY
+  };
+
+  pointerMoved = false;
+  onPointerDown(event);
+}
+
+function handlePointerMove(event: PointerEvent): void {
+  if (pointerStart?.id === event.pointerId && !pointerMoved) {
+    const dx = event.clientX - pointerStart.x;
+    const dy = event.clientY - pointerStart.y;
+    if (Math.hypot(dx, dy) > DRAG_THRESHOLD) pointerMoved = true;
+  }
+  onPointerMove(event);
+}
+
+function handlePointerUp(event: PointerEvent): void {
+  const isTap = pointerStart?.id === event.pointerId && !pointerMoved;
+  onPointerUp(event);
+
+  if (isTap) {
+    const marker = document.elementFromPoint(event.clientX, event.clientY)?.closest<SVGGElement>(".map-point");
+    const pointId = marker?.dataset.pointId;
+
+    if (pointId) {
+      selectPoint(pointId);
+    } else {
+      clearSelection();
+      if (pointByClick.value) placeTemporaryPoint(event);
+    }
+  }
+
+  pointerStart = null;
+  pointerMoved = false;
+}
+
+function handlePointerCancel(event: PointerEvent): void {
+  onPointerUp(event);
+  pointerStart = null;
+  pointerMoved = false;
+}
+
+function placeTemporaryPoint(event: PointerEvent): void {
+  const svg = event.currentTarget as SVGSVGElement;
+  const matrix = svg.getScreenCTM();
+  if (!matrix) return;
+
+  const point = svg.createSVGPoint();
+  point.x = event.clientX;
+  point.y = event.clientY;
+
+  const coordinates = point.matrixTransform(matrix.inverse());
+
+  const x = Math.round(coordinates.x);
+  const y = Math.round(coordinates.y);
+  if (x < 0 || x > DIMENSIONS.width || y < 0 || y > DIMENSIONS.height) return;
+
+  temporaryPoint.value = { x, y };
+}
+
+const selectedPointId = ref<string | null>(null);
+
+const { settings, isQuestBlocked, isQuestCompleted } = usePlayerStore();
+
+const allMarkers = computed<Map<string, MapMarker>>(() => {
+  const markers = new Map<string, MapMarker>();
+
+  for (const quest of quests) {
+    const hideBGPlus = !settings.value.showBgPlus && quest.flags?.requiresBgPlus;
+    const hideBlocked = !settings.value.showBlocked && isQuestBlocked(quest);
+    if (hideBGPlus || hideBlocked || isQuestCompleted(quest.id)) continue;
+    for (const location of quest.locations.acquisition) {
+      if (!location.mapPoint) continue;
+
+      const { mapPoint } = location;
+      const id = `${mapPoint.x}-${mapPoint.y}`;
+      const marker = markers.get(id);
+      const description = `${quest.title}: ${location.description}`;
+
+      if (marker) {
+        if (!marker.quests.some((entry) => entry.id === quest.id)) {
+          marker.quests.push(quest);
+          marker.type = "union";
+        }
+        marker.description += `; ${description}`;
+        continue;
+      }
+
+      markers.set(id, { id, quests: [quest], type: "acquisition", description, coords: mapPoint });
+    }
+  }
+
+  return markers;
+});
+
+const selectedMarker = computed<MapMarker | null>(() => {
+  if (!selectedPointId.value) return null;
+  return allMarkers.value.get(selectedPointId.value) ?? null;
+});
+const selectedQuests = computed<Quest[]>(() => selectedMarker.value?.quests ?? []);
+
+function selectPoint(pointId: string): void {
+  selectedPointId.value = selectedPointId.value === pointId ? null : pointId;
+  temporaryPoint.value = null;
+}
+function clearSelection(): void {
+  selectedPointId.value = null;
+}
+function clearTemporaryPoint(): void {
+  temporaryPoint.value = null;
+}
+</script>
+<style>
+.quest-map {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 2fr 1fr;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  @media (width <= 1100px) {
+    grid-template: 1fr 1fr / 1fr;
+  }
+}
+.map-toolbar {
+  display: grid;
+  gap: 0.75rem;
+  align-content: start;
+  justify-items: start;
+  overflow-y: auto;
+  .note, .actions, .coords {
+    padding: 0.75rem 0.5rem;
+  }
+  .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    .quest-filters {
+      flex-direction: column;
+    }
+  }
+  .coords code {
+    padding: 1rem;
+    font-size: 0.875rem;
+    background-color: var(--surface);
+    border-radius: 0.25rem;
+  }
+  .selected-quests {
+    width: 100%;
+  }
+}
+.map-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  border-right: 1px solid var(--border);
+  &:active {
+    cursor: grabbing;
+  }
+  .temporary-marker {
+    circle {
+      fill: rgb(255 60 60 / 20%);
+      stroke: #ff3030;
+      stroke-width: 2;
+    }
+    path {
+      stroke: #ff3030;
+      stroke-width: 2;
+    }
+  }
+}
+</style>
