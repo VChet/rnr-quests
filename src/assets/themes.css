@@ -12,21 +12,22 @@
   --purple: #7a51bf;
   --red: #b83f35;
   --green: #227853;
+  --orange: #c96520;
   --blue: #326da8;
   &[data-theme="dark"] {
     color-scheme: dark;
-    --bg: #0b151c;
+    --bg: #0e1920;
     --bg-muted: #a7bac4;
-    --surface: #132630;
-    --surface-raised: #1b3541;
-    --surface-hover: #244451;
-    --border: #36515d;
-    --border-highlight: #537783;
-    --text: #f3f7f9;
-    --cyan: #51c8da;
-    --purple: #9563e9;
-    --red: #f07869;
-    --green: #68c99a;
-    --blue: #76a9e8;
+    --surface: #172832;
+    --surface-raised: #213540;
+    --border: #324a56;
+    --border-highlight: #5b7885;
+    --text: #eef4f7;
+    --cyan: #4eb7c7;
+    --purple: #8c69d3;
+    --red: #d9534f;
+    --green: #4ec17a;
+    --orange: #e6863b;
+    --blue: #7ea6c4;
   }
 }

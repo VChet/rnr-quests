@@ -220,7 +220,7 @@ const acquisitionData = (() => {
       border: 1px solid var(--border);
       border-radius: var(--radius);
       &.acquisition {
-        --icon-color: var(--blue);
+        --icon-color: var(--orange);
       }
       &.start {
         --icon-color: var(--cyan);

@@ -51,7 +51,7 @@ const typeLabels: Record<MapMarker["type"], string> = {
     stroke-width: 12;
   }
   &.acquisition .shape {
-    fill: var(--blue);
+    fill: var(--orange);
   }
   &.start .shape {
     fill: var(--cyan);
