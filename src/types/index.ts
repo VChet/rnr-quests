@@ -3,7 +3,6 @@ import type { Coordinates } from "./map";
 interface QuestLocation {
   description: string
   mapPoint?: Coordinates
-  screenshot?: string
 }
 
 type QuestType = "passenger" | "parcel" | "trailer" | "other";
