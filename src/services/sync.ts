@@ -274,7 +274,7 @@ export function startStoreSync(conflictResolver: ConflictResolver): void {
 
   // Watch local store changes and schedule an upload
   watch(
-    () => JSON.stringify(store.data.value),
+    () => JSON.stringify(store.getSnapshot()),
     (json) => {
       if (!loadedUserId) return;
       isDirty = json !== syncBaseline.json;

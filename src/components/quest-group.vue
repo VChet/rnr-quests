@@ -31,6 +31,7 @@ import { computed, inject } from "vue";
 import { confirmKey } from "@/helpers/confirm";
 import { getGroupData, getGroupQuests } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
+import { useSettings } from "@/stores/settings";
 import type { Quest, QuestGroup } from "@/types";
 import Accordion from "./accordion.vue";
 import QuestItem from "@/components/quest-item.vue";
@@ -41,7 +42,8 @@ interface Props {
 }
 const props = defineProps<Props>();
 
-const { completedQuests, settings, toggleGroupState } = usePlayerStore();
+const { settings } = useSettings();
+const { completedQuests, toggleGroupState } = usePlayerStore();
 
 const groupData = getGroupData(props.groupId);
 const trackableQuests = computed(() => {

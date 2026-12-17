@@ -9,7 +9,7 @@
 </template>
 <script setup lang="ts">
 import type { VNodeChild } from "vue";
-import { usePlayerStore } from "@/stores/player";
+import { useSettings } from "@/stores/settings";
 
 interface Props {
   id: string
@@ -21,7 +21,7 @@ interface Slots {
 const props = defineProps<Props>();
 defineSlots<Slots>();
 
-const { isGroupOpen, setGroupState } = usePlayerStore();
+const { isGroupOpen, setGroupState } = useSettings();
 function handleToggle(event: Event): void {
   const details = event.currentTarget as HTMLDetailsElement;
   setGroupState(props.id, details.open);

@@ -6,12 +6,7 @@ function createStore(overrides: Partial<PlayerStore> = {}): PlayerStore {
   return {
     ...DEFAULT_STORE,
     completedQuests: [],
-    openedGroups: [],
-    ...overrides,
-    settings: {
-      ...DEFAULT_STORE.settings,
-      ...overrides.settings
-    }
+    ...overrides
   };
 }
 
@@ -30,30 +25,9 @@ describe("mergeGuestData", () => {
     expect(result.completedQuests).toEqual(["quest-1", "quest-2"]);
   });
 
-  it("merges opened groups without duplicates", () => {
-    const local = createStore({ openedGroups: ["group-1", "group-2"] });
-    const remote = createStore({ openedGroups: ["group-2", "group-3"] });
-    const result = mergeGuestData(local, remote);
-    expect(result.openedGroups).toEqual(["group-2", "group-3", "group-1"]);
-  });
-
-  it("prefers local settings when they differ from defaults", () => {
-    const local = createStore({ settings: { ...DEFAULT_STORE.settings, showBgPlus: true } });
-    const remote = createStore({ settings: { ...DEFAULT_STORE.settings, showBlocked: false } });
-    const result = mergeGuestData(local, remote);
-    expect(result.settings).toEqual(local.settings);
-  });
-
-  it("prefers cloud settings when local settings are default", () => {
-    const local = createStore();
-    const remote = createStore({ settings: { ...DEFAULT_STORE.settings, showBlocked: false } });
-    const result = mergeGuestData(local, remote);
-    expect(result.settings).toEqual(remote.settings);
-  });
-
   it("does not mutate the input stores", () => {
-    const local = createStore({ completedQuests: ["quest-1"], openedGroups: ["group-1"] });
-    const remote = createStore({ completedQuests: ["quest-2"], openedGroups: ["group-2"] });
+    const local = createStore({ completedQuests: ["quest-1"] });
+    const remote = createStore({ completedQuests: ["quest-2"] });
 
     const localBefore = structuredClone(local);
     const remoteBefore = structuredClone(remote);
@@ -133,33 +107,19 @@ describe("normalizePlayerStore", () => {
     expect(result.completedQuests).toEqual(["quest-1", "quest-2"]);
   });
 
-  it("removes invalid and duplicate group IDs", () => {
-    const result = normalizePlayerStore({ openedGroups: ["group-1", false, "group-1", "group-2"] });
-    expect(result.openedGroups).toEqual(["group-1", "group-2"]);
-  });
-
-  it("uses defaults for missing settings", () => {
-    const result = normalizePlayerStore({ completedQuests: [] });
-    expect(result.settings).toEqual(DEFAULT_STORE.settings);
-  });
-
-  it("uses defaults for settings with invalid types", () => {
-    const result = normalizePlayerStore({ settings: { showBgPlus: "true", showBlocked: null, showCompleted: 1 } });
-    expect(result.settings).toEqual(DEFAULT_STORE.settings);
-  });
-
-  it("preserves valid settings and replaces invalid ones with defaults", () => {
-    const result = normalizePlayerStore({ settings: { showBgPlus: true, showBlocked: "false", showCompleted: false } });
-
-    expect(result.settings).toEqual({
-      showBgPlus: true,
-      showBlocked: DEFAULT_STORE.settings.showBlocked,
-      showCompleted: false
+  it("keeps only the syncable fields from legacy data", () => {
+    const result = normalizePlayerStore({
+      version: DEFAULT_STORE.version,
+      completedQuests: ["quest-1"],
+      openedGroups: ["group-1"],
+      settings: { showBgPlus: true, showBlocked: false, showCompleted: false }
     });
+
+    expect(result).toEqual({ version: DEFAULT_STORE.version, completedQuests: ["quest-1"] });
   });
 
   it("always sets the current store version", () => {
-    const result = normalizePlayerStore({ version: 999 });
-    expect(result.version).toBe(1);
+    const result = normalizePlayerStore({ version: DEFAULT_STORE.version + 1 });
+    expect(result.version).toBe(DEFAULT_STORE.version);
   });
 });

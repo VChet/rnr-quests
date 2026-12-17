@@ -15,9 +15,9 @@
   </div>
 </template>
 <script setup lang="ts">
-import { usePlayerStore } from "@/stores/player";
+import { useSettings } from "@/stores/settings";
 
-const { settings } = usePlayerStore();
+const { settings } = useSettings();
 </script>
 <style>
 .quest-filters {

@@ -63,6 +63,7 @@ import { DIMENSIONS, useMapViewport } from "@/composables/useMapViewport";
 import { MARKER_HALF_SIZE } from "@/constants/map";
 import quests from "@/data/quests";
 import { usePlayerStore } from "@/stores/player";
+import { useSettings } from "@/stores/settings";
 import type { Quest } from "@/types";
 import type { MapMarker } from "@/types/map";
 import QuestFilters from "../quest-filters.vue";
@@ -153,7 +154,8 @@ function placeTemporaryPoint(event: PointerEvent): void {
 
 const selectedPointId = ref<string | null>(null);
 
-const { settings, isQuestBlocked, isQuestCompleted } = usePlayerStore();
+const { settings } = useSettings();
+const { isQuestBlocked, isQuestCompleted } = usePlayerStore();
 
 const allMarkers = computed<Map<string, MapMarker>>(() => {
   const markers = new Map<string, MapMarker>();

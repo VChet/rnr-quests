@@ -22,12 +22,14 @@ import { computed, provide, ref, useTemplateRef } from "vue";
 import questsData from "@/data/quests";
 import { confirmKey, type ConfirmOptions } from "@/helpers/confirm";
 import { usePlayerStore } from "@/stores/player";
+import { useSettings } from "@/stores/settings";
 import type { Quest } from "@/types";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
 import QuestFilters from "@/components/quest-filters.vue";
 import QuestGroup from "@/components/quest-group.vue";
 
-const { completedQuests, settings, isQuestCompleted, isQuestBlocked } = usePlayerStore();
+const { settings } = useSettings();
+const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
 definePage({ name: "Задания" });
 
