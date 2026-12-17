@@ -1,7 +1,6 @@
 import type { Quest } from ".";
 
 type LocationType = keyof Quest["locations"];
-type MarkerType = LocationType | "union";
 
 export interface Coordinates {
   x: number
@@ -11,14 +10,14 @@ export interface Coordinates {
 export interface MapMarker {
   id: string
   quests: Quest[]
-  type: MarkerType
+  type: LocationType | "union"
   description: string
   coords: Coordinates
 }
 
 export interface MapRoute {
   id: string
-  type: "to-start" | "to-finish"
+  target: Exclude<LocationType, "acquisition">
   from: Coordinates
   to: Coordinates
 }

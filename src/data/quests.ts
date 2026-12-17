@@ -1,51 +1,6 @@
 /* eslint-disable max-lines */
+import locations from "@/constants/map";
 import type { Quest } from "@/types";
-import type { Coordinates } from "@/types/map";
-
-const locations = {
-  Alturas: { x: 1206, y: 165 },
-  Atascadero: { x: 765, y: 2004 },
-  Bakersfield: { x: 1200, y: 1827 },
-  Barstow: { x: 1672, y: 2100 },
-  Bishop: { x: 1359, y: 1278 },
-  Bridgeport: { x: 1269, y: 1065 },
-  Burney: { x: 936, y: 237 },
-  Colfax: { x: 939, y: 675 },
-  Eureka: { x: 84, y: 414 },
-  Fresno: { x: 1062, y: 1540 },
-  Greenfield: { x: 705, y: 1658 },
-  KettlemanCity: { x: 996, y: 1791 },
-  Lebec: { x: 1290, y: 2124 },
-  Leggett: { x: 90, y: 606 },
-  LonePine: { x: 1401, y: 1605 },
-  LosAngeles: { x: 1392, y: 2460 },
-  Manteca: { x: 768, y: 1242 },
-  Merced: { x: 963, y: 1374 },
-  Minden: { x: 1182, y: 780 },
-  MiWukVillage: { x: 1020, y: 1107 },
-  Mojave: { x: 1386, y: 1947 },
-  Oakland: { x: 500, y: 1146 },
-  Orland: { x: 651, y: 621 },
-  Oxnard: { x: 1182, y: 2289 },
-  Pacifica: { x: 177, y: 1332 },
-  Palmdale: { x: 1470, y: 2232 },
-  Patterson: { x: 780, y: 1500 },
-  Redding: { x: 642, y: 424 },
-  Reno: { x: 1167, y: 549 },
-  Sacramento: { x: 714, y: 868 },
-  SanClemente: { x: 1558, y: 2670 },
-  SanDiego: { x: 1647, y: 2855 },
-  SanFrancisco: { x: 260, y: 1245 },
-  SanJose: { x: 613, y: 1474 },
-  SanSimeon: { x: 531, y: 1791 },
-  SantaBarbara: { x: 915, y: 2223 },
-  SantaCruz: { x: 312, y: 1629 },
-  Standish: { x: 1182, y: 384 },
-  Temecula: { x: 1674, y: 2532 },
-  Ukiah: { x: 156, y: 819 },
-  Victorville: { x: 1632, y: 2238 },
-  Weaverville: { x: 363, y: 386 }
-} as const satisfies Record<string, Coordinates>;
 
 const quests: Quest[] = [
   {
@@ -74,7 +29,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
       start: [],
-      finish: [{ description: "Окснард, южное ответвление, полицейский участок", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Окснард, северное ответвление, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
     },
     groupId: "storyline",
     notes: "Первое посещение полицейского участка в сюжетной линии. Отказ от сотрудничества останавливает развитие сюжета."
@@ -88,7 +43,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "В любой точке карты" }],
       start: [],
-      finish: [{ description: "Окснард, северный въезд в город, бар", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Окснард, северный въезд в город, бар", mapPoint: locations.OxnardNorthBar }]
     },
     groupId: "storyline",
     blockers: ["priekhat-v-politsiyu"],
@@ -101,8 +56,8 @@ const quests: Quest[] = [
     giver: "Джон До",
     acquisition: "bar",
     locations: {
-      acquisition: [{ description: "Окснард, северный въезд в город, бар", mapPoint: locations.Oxnard }],
-      start: [{ description: "Санта-Барбара, бар", mapPoint: locations.SantaBarbara }],
+      acquisition: [{ description: "Окснард, северный въезд в город, бар", mapPoint: locations.OxnardNorthBar }],
+      start: [{ description: "Санта-Барбара, бар, в городе", mapPoint: locations.SantaBarbara }],
       finish: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }]
     },
     groupId: "storyline",
@@ -151,7 +106,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Окснард, офис Nick Trucking", mapPoint: locations.Oxnard }],
       start: [],
-      finish: [{ description: "Окснард, полицейский участок", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Окснард, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
     },
     groupId: "storyline",
     blockers: ["dostavka-spetsgruza"]
@@ -241,7 +196,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Окснард, на выезде из города в сторону Санта-Барбары", mapPoint: locations.Oxnard }],
       start: [],
-      finish: [{ description: "Окснард, северный выезд, у поворота на Лебек, под рекламным щитом", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Окснард, северный выезд, у поворота на Лебек, под рекламным щитом", mapPoint: locations.OxnardNorthExit }]
     },
     notes: "По прибытии получаем продолжение задания."
   },
@@ -252,7 +207,7 @@ const quests: Quest[] = [
     giver: "Грегори Ривера",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Окснард, северный выезд, у поворота на Лебек, под рекламным щитом", mapPoint: locations.Oxnard }],
+      acquisition: [{ description: "Окснард, северный выезд, у поворота на Лебек, под рекламным щитом", mapPoint: locations.OxnardNorthExit }],
       start: [],
       finish: [{ description: "Севернее Санта-Барбары, выезд с ближайшего разворота в сторону Окснарда", mapPoint: locations.SantaBarbara }]
     },
@@ -280,7 +235,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Между Санта-Барбарой и Атаскадеро" }],
       start: [],
-      finish: [{ description: "Южнее Атаскадеро у закрытого поворота (в сторону Санта-Барбары)", mapPoint: locations.Atascadero }]
+      finish: [{ description: "Южнее Атаскадеро у закрытого поворота (в сторону Санта-Барбары)", mapPoint: { x: 796, y: 2063 } }]
     },
     notes: "По прибытии помощь уже не понадобится и задание успешно завершится."
   },
@@ -291,7 +246,7 @@ const quests: Quest[] = [
     giver: "Рональд Финли",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Окснард, южное ответвление, около АЗС", mapPoint: locations.Oxnard }],
+      acquisition: [{ description: "Окснард, северное ответвление, около АЗС", mapPoint: locations.OxnardPacificHwy }],
       start: [],
       finish: [{ description: "Лебек, небольшой домик между тракстопом и базой", mapPoint: locations.Lebec }]
     },
@@ -479,7 +434,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Бар тракстопа между Юрикой и Легеттом" }],
       start: [{ description: "Напротив базы Легетт", mapPoint: locations.Leggett }],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     blockers: ["lesozagotovki"]
   },
@@ -506,7 +461,7 @@ const quests: Quest[] = [
     giver: "CWA",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "Окленд, на стоянке порта", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "Окленд, на стоянке порта", mapPoint: locations.OaklandPort }],
       start: [{ description: "Сан-Франциско, при въезде в город из Окленда", mapPoint: locations.SanFrancisco }],
       finish: [{ description: "Гринфилд, не доезжая до базы с севера, по правой стороне, за домами", mapPoint: locations.Greenfield }]
     },
@@ -533,7 +488,7 @@ const quests: Quest[] = [
     acquisition: "news",
     locations: {
       acquisition: [
-        { description: "Если отъехать от порта Окленда в сторону Сакраменто" },
+        { description: "Если отъехать от порта Окленда в сторону Сакраменто", mapPoint: locations.Oakland },
         { description: "Если отъехать от порта Окленда в сторону Мантики", mapPoint: locations.Oakland }
       ],
       start: [{ description: "Севернее Сан-Хосе, напротив АЗС", mapPoint: locations.SanJose }],
@@ -675,7 +630,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Между Орлендом и поворотом на Сакраменто" }],
       start: [],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     walkthrough: "http://www.youtube.com/watch?v=FX6zmQgBrRY"
   },
@@ -687,7 +642,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Оклендом и Сакраменто, чуть восточнее тракстопа" }],
-      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }],
+      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Юкайя, заправка на тракстопе", mapPoint: locations.Ukiah }]
     },
     walkthrough: "http://www.youtube.com/watch?v=qGVDxrKJYFs"
@@ -791,7 +746,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Напротив заправки у базы Палмдейл", mapPoint: locations.Palmdale }],
       start: [],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     notes: "Чтобы взять пассажирку, следует немного завернуть на площадку перед домиком, где она стоит.",
     walkthrough: "http://www.youtube.com/watch?v=SeVuSt-_YmI"
@@ -1033,8 +988,8 @@ const quests: Quest[] = [
     giver: "Аэропорт Сан-Хосе",
     acquisition: "news",
     locations: {
-      acquisition: [{ description: "Окленд, при проезде мимо стоянки порта", mapPoint: locations.Oakland }],
-      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "Окленд, при проезде мимо стоянки порта", mapPoint: locations.OaklandPort }],
+      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Сан-Хосе, севернее базы, не доезжая тракстопа, рядом со зданием аэропорта", mapPoint: locations.SanJose }]
     },
     blockers: ["beton-dlya-poseydona"]
@@ -1132,8 +1087,8 @@ const quests: Quest[] = [
     giver: "Рут Рассел",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "При подъезде к стоянке порта Окленда", mapPoint: locations.Oakland }],
-      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "При подъезде к стоянке порта Окленда", mapPoint: locations.OaklandPort }],
+      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Уивервилл, у въезда в город (со стороны Реддинга)", mapPoint: locations.Weaverville }]
     },
     walkthrough: "http://www.youtube.com/watch?v=llLyW71vDjc"
@@ -1186,7 +1141,7 @@ const quests: Quest[] = [
     giver: "Анжела Рассел",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.Oxnard }],
+      acquisition: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.OxnardBoatStation }],
       start: [],
       finish: [{ description: "Мотель на тракстопе Окснарда", mapPoint: locations.Oxnard }]
     },
@@ -1204,7 +1159,7 @@ const quests: Quest[] = [
         { description: "У базы Лебека", mapPoint: locations.Lebec }
       ],
       start: [],
-      finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.OxnardBoatStation }]
     },
     blockers: ["sluchayniy-passazhir"],
     flags: {
@@ -1220,9 +1175,9 @@ const quests: Quest[] = [
     giver: "Джанет Гриффин",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.Oxnard }],
+      acquisition: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.OxnardBoatStation }],
       start: [],
-      finish: [{ description: "Лебек, за тракстопом, в глубине за деревьями и складом (мясокомбинат)", mapPoint: locations.Lebec }]
+      finish: [{ description: "Лебек, за тракстопом, в глубине за деревьями и складом (мясокомбинат)", mapPoint: { x: 1238, y: 2048 } }]
     },
     blockers: ["kitoboy"]
   },
@@ -1399,7 +1354,7 @@ const quests: Quest[] = [
     acquisition: "bar",
     locations: {
       acquisition: [{ description: "Бары в окрестностях Орленда и Окленда" }],
-      start: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }],
+      start: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Орленд, напротив базы", mapPoint: locations.Orland }]
     },
     blockers: ["dorogi-dolzhny-katitsya"],
@@ -2188,7 +2143,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Бар в Уивервилле", mapPoint: locations.Weaverville }],
       start: [{ description: "Уивервилл, центр города", mapPoint: locations.Weaverville }],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "bolshie-gonki",
     blockers: ["promo-aktsiya"],
@@ -2393,7 +2348,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [
-        { description: "Окленд, стоянка порта, выезд", mapPoint: locations.Oakland },
+        { description: "Окленд, стоянка порта, выезд", mapPoint: locations.OaklandPort },
         { description: "Между Гринфилдом и Сан-Хосе" },
         { description: "При выезде из Сан-Франциско", mapPoint: locations.SanFrancisco }
       ],
@@ -2512,7 +2467,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Бар на тракстопе около Лебека", mapPoint: locations.Lebec }],
       start: [{ description: "На стоянке около бара" }],
-      finish: [{ description: "Окснард, южное ответвление, около АЗС", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Окснард, северное ответвление, около АЗС", mapPoint: locations.OxnardPacificHwy }]
     },
     groupId: "trans-tijuana",
     walkthrough: "https://www.youtube.com/watch?v=9NS5oc16BUA"
@@ -2597,7 +2552,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Вблизи Лебека", mapPoint: locations.Lebec }],
       start: [{ description: "Южнее Сан-Хосе, не доезжая тракстопа", mapPoint: locations.SanJose }],
-      finish: [{ description: "Окснард, южное ответвление, недалеко от ж/д путей", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Окснард, северное ответвление, недалеко от ж/д путей", mapPoint: locations.OxnardPacificHwy }]
     },
     groupId: "rainbow-ltd"
   },
@@ -2744,7 +2699,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Палмдейла", mapPoint: locations.Palmdale }],
-      start: [{ description: "Окснард, южное ответвление, недалеко от ж/д путей", mapPoint: locations.Oxnard }],
+      start: [{ description: "Окснард, северное ответвление, недалеко от ж/д путей", mapPoint: locations.OxnardPacificHwy }],
       finish: [{ description: "Между Сан-Хосе и Гринфилдом, чуть севернее тракстопа" }]
     },
     groupId: "rainbow-ltd",
@@ -2797,7 +2752,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "В Сан-Франциско, в черте города", mapPoint: locations.SanFrancisco }],
-      start: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }],
+      start: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со стороны Сакраменто", mapPoint: locations.Colfax }]
     },
     groupId: "rainbow-ltd"
@@ -2809,7 +2764,7 @@ const quests: Quest[] = [
     giver: `Виктор Колмен, "Rainbow LTD"`,
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "При подъезде к стоянке порта Окленда", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "При подъезде к стоянке порта Окленда", mapPoint: locations.OaklandPort }],
       start: [{ description: "Сан-Франциско, при въезде в город из Окленда", mapPoint: locations.SanFrancisco }],
       finish: [{ description: "Сакраменто, у офиса (стоянка за офисом)", mapPoint: locations.Sacramento }]
     },
@@ -2942,7 +2897,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "На подъезде к Окленду (чуть ранее тракстопа со стороны Сакраменто)" }],
-      start: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }],
+      start: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
     groupId: "dzhozef-fernandez",
@@ -3362,7 +3317,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд" }],
       start: [],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "debora-dzhenkins",
     blockers: ["kholodnoe-myaso"]
@@ -3375,7 +3330,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "При подъезде к Мантике" }],
-      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }],
+      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд" }]
     },
     groupId: "debora-dzhenkins",
@@ -3440,14 +3395,14 @@ const quests: Quest[] = [
   },
   {
     id: "zakaz-dlya-madzhestik-13",
-    title: `Заказ для "Маджестик-13" `,
+    title: `Заказ для "Маджестик-13"`,
     type: "other",
     giver: "Маджестик-13",
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Не доезжая базы Сан-Хосе с юга", mapPoint: locations.SanJose }],
       start: [],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "madzhestik-13",
     notes: "Открывает цепочку заданий от Маджестик-13. По прибытии получаем продолжение задания.",
@@ -3460,7 +3415,7 @@ const quests: Quest[] = [
     giver: "Маджестик-13",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
       start: [],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
@@ -3675,7 +3630,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
       start: [],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "marta-vashington",
     blockers: ["reklamniy-yogurt"],
@@ -3770,7 +3725,7 @@ const quests: Quest[] = [
         { description: "У базы Лебека", mapPoint: locations.Lebec },
         { description: "При заезде на тракстоп Окснарда", mapPoint: locations.Oxnard }
       ],
-      start: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.Oxnard }],
+      start: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.OxnardBoatStation }],
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
     groupId: "marta-vashington",
@@ -3836,7 +3791,7 @@ const quests: Quest[] = [
         { description: "В Окснарде", mapPoint: locations.Oxnard },
         { description: "Близ Лебека", mapPoint: locations.Lebec }
       ],
-      start: [{ description: "Окснард, южное ответвление, около ж/д путей", mapPoint: locations.Oxnard }],
+      start: [{ description: "Окснард, северное ответвление, около ж/д путей", mapPoint: locations.OxnardPacificHwy }],
       finish: [{ description: "Напротив набережной Сан-Диего", mapPoint: locations.SanDiego }]
     },
     groupId: "syuzan-bruks",
@@ -4171,7 +4126,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "В любом баре на всей территории" }],
       start: [{ description: "Севернее Сан-Хосе, недалеко от поворота на тракстоп со стороны Окленда" }],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "morskoy-port-oklenda",
     blockers: ["petushinye-boi"]
@@ -4183,9 +4138,9 @@ const quests: Quest[] = [
     giver: `"Poseidon oil inc", Порт Окленда`,
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "При приближении к Мантике" }],
+      acquisition: [{ description: "При приближении к Мантике", mapPoint: locations.Manteca }],
       start: [{ description: "Мантика, склад за базой", mapPoint: locations.Manteca }],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "morskoy-port-oklenda",
     blockers: ["kontrafakt"],
@@ -4199,11 +4154,11 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [
-        { description: "На подъезде к Темекьюле" },
+        { description: "На подъезде к Темекьюле", mapPoint: locations.Temecula },
         { description: "У тракстопа Уивервилла", mapPoint: locations.Weaverville }
       ],
       start: [{ description: "Недалеко от базы Темекьюла (со стороны Сан-Диего)", mapPoint: locations.Temecula }],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "morskoy-port-oklenda",
     notes: "При сдаче задания сразу же выдаётся новое."
@@ -4215,7 +4170,7 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       start: [],
       finish: [{ description: "Сан-Хосе, около заправки рядом с базой", mapPoint: locations.SanJose }]
     },
@@ -4231,7 +4186,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Между Мантикой и Сакраменто" }],
       start: [{ description: "Сакраменто, у выезда с тракстопа", mapPoint: locations.Sacramento }],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "morskoy-port-oklenda"
   },
@@ -4244,7 +4199,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "В районе смотровой площадки между Реддингом и Берни" }],
       start: [{ description: "Реддинг, в дальней части города между заправками", mapPoint: locations.Redding }],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "morskoy-port-oklenda",
     notes: "При сдаче задания сразу же выдаётся новое."
@@ -4256,7 +4211,7 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
       start: [],
       finish: [{ description: "Сан-Франциско, при въезде в город из Окленда", mapPoint: locations.SanFrancisco }]
     },
@@ -4272,7 +4227,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "На подъездах к Окленду", mapPoint: locations.Oakland }],
       start: [],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "morskoy-port-oklenda",
     notes: "При прибытии получаем продолжение задания."
@@ -4284,7 +4239,7 @@ const quests: Quest[] = [
     giver: "Nippon Hydro Ltd. Порт Окленда",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
       start: [],
       finish: [{ description: "ЛА, заправка у выезда с базы", mapPoint: locations.LosAngeles }]
     },
@@ -4317,7 +4272,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Рино, за базой", mapPoint: locations.Reno }],
       start: [],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }]
+      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "morskoy-port-oklenda",
     blockers: ["srochnaya-utilizatsiya"],
@@ -4330,7 +4285,7 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.Oakland }],
+      acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
       start: [],
       finish: [{ description: "Мантика, склад за базой", mapPoint: locations.Manteca }]
     },
@@ -4493,7 +4448,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }],
       start: [],
-      finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.OxnardBoatStation }]
     },
     groupId: "lovkiy-charli",
     blockers: ["bigfut"],
@@ -4524,7 +4479,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "По дороге из Мантики в Окленд, у разворота (развязки)" }],
-      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.Oakland }],
+      start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "lovkiy-charli",
@@ -4617,11 +4572,11 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [
-        { description: "В районе Гринфилда при движении к Атаскадеро" },
+        { description: "В районе Гринфилда при движении к Атаскадеро", mapPoint: locations.Greenfield },
         { description: "При подъезде к Окснарду со стороны Санта-Барбары", mapPoint: locations.Oxnard }
       ],
       start: [{ description: "Между Санта-Барбарой и Атаскадеро" }],
-      finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.OxnardBoatStation }]
     },
     groupId: "polkovnik-alan-bennet",
     notes: "Полковник стоит со стороны, противоположной той, куда ехать."
@@ -4731,7 +4686,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Палмдейлом и Лебеком" }],
-      start: [{ description: "Окснард, южное ответвление, около ж/д путей", mapPoint: locations.Oxnard }],
+      start: [{ description: "Окснард, северное ответвление, около ж/д путей", mapPoint: locations.OxnardPacificHwy }],
       finish: [{ description: "Чуть восточнее выезда с базы Кетлмен-Сити", mapPoint: locations.KettlemanCity }]
     },
     groupId: "polkovnik-alan-bennet"
@@ -5092,7 +5047,7 @@ const quests: Quest[] = [
     locations: {
       acquisition: [{ description: "На подъездах к Окснарду", mapPoint: locations.Oxnard }],
       start: [],
-      finish: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.Oxnard }]
+      finish: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.OxnardNorthBar }]
     },
     groupId: "doroti-o-liri",
     blockers: ["vecherinka-po-trakerski"],
@@ -5105,7 +5060,7 @@ const quests: Quest[] = [
     giver: "Дороти",
     acquisition: "bar",
     locations: {
-      acquisition: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.Oxnard }],
+      acquisition: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.OxnardNorthBar }],
       start: [],
       finish: [{ description: "Санта-Барбара, бар, в городе", mapPoint: locations.SantaBarbara }]
     },

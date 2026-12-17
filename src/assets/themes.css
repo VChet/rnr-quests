@@ -15,6 +15,11 @@
   --green: #227853;
   --orange: #c96520;
   --blue: #326da8;
+  /* Aliases */
+  --acquisition: var(--orange);
+  --start: var(--cyan);
+  --finish: var(--green);
+  --union: var(--purple);
   &[data-theme="dark"] {
     color-scheme: dark;
     --bg: #0e1920;

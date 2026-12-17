@@ -27,15 +27,22 @@
         class="temporary-marker"
         pointer-events="none"
       >
-        <circle :r="MARKER_HALF_SIZE"></circle>
-        <path :d="`M ${-MARKER_HALF_SIZE} 0 H ${MARKER_HALF_SIZE} M 0 ${-MARKER_HALF_SIZE} V ${MARKER_HALF_SIZE}`"></path>
+        <path :d="composeCrossPath(MARKER_SIZE / 2)"></path>
       </g>
+
+      <foreignObject class="map-legend" x="32" y="32" width="420" height="290" pointer-events="none">
+        <div xmlns="http://www.w3.org/1999/xhtml">
+          <ul>
+            <li><span class="marker acquisition" />Получение задания</li>
+            <li><span class="marker start" />Получение груза</li>
+            <li><span class="marker finish" />Завершение задания</li>
+            <li><span class="marker union" />Несколько заданий</li>
+          </ul>
+        </div>
+      </foreignObject>
     </svg>
 
     <aside class="map-toolbar">
-      <div class="note">
-        Отображаются только точки получения
-      </div>
       <div class="actions">
         <label v-if="isDev">
           <input v-model="pointByClick" type="checkbox" @change="clearTemporaryPoint">
@@ -60,8 +67,8 @@
 import { computed, ref } from "vue";
 import mapImage from "@/assets/map.jpg";
 import { DIMENSIONS, useMapViewport } from "@/composables/useMapViewport";
-import { MARKER_HALF_SIZE } from "@/constants/map";
 import quests from "@/data/quests";
+import { composeCrossPath, MARKER_SIZE } from "@/helpers/map";
 import { usePlayerStore } from "@/stores/player";
 import { useSettings } from "@/stores/settings";
 import type { Quest } from "@/types";
@@ -223,7 +230,7 @@ function clearTemporaryPoint(): void {
   align-content: start;
   justify-items: start;
   overflow-y: auto;
-  .note, .actions, .coords {
+  .actions, .coords {
     padding: 0.75rem 0.5rem;
   }
   .actions {
@@ -256,14 +263,48 @@ function clearTemporaryPoint(): void {
     cursor: grabbing;
   }
   .temporary-marker {
-    circle {
-      fill: rgb(255 60 60 / 20%);
-      stroke: var(--accent);
-      stroke-width: 2;
-    }
     path {
       stroke: var(--accent);
       stroke-width: 2;
+    }
+  }
+  .map-legend {
+    font-size: 2rem;
+    div {
+      padding: 1.5rem;
+      background: var(--surface);
+      border-radius: 0.75rem;
+      opacity: 0.9;
+      ul {
+        display: grid;
+        gap: 0.5rem;
+        li {
+          display: flex;
+          gap: 1rem;
+          align-items: center;
+          .marker {
+            display: inline-block;
+            width: 1.5rem;
+            height: 1.5rem;
+            background: currentcolor;
+            &.acquisition {
+              color: var(--acquisition);
+              border-radius: 50%;
+            }
+            &.start {
+              color: var(--start);
+            }
+            &.finish {
+              color: var(--finish);
+              clip-path: polygon(0 0, 100% 0, 50% 100%);
+            }
+            &.union {
+              color: var(--union);
+              border-radius: 50%;
+            }
+          }
+        }
+      }
     }
   }
 }
