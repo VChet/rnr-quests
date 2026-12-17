@@ -37,15 +37,8 @@ const typeLabels: Record<MapMarker["type"], string> = {
   outline: none;
   .shape {
     stroke: #fff;
-    stroke-width: 6;
+    stroke-width: 8;
     paint-order: stroke;
-    transition: r 0.15s ease;
-  }
-  .selection {
-    fill: none;
-    stroke: #fff;
-    stroke-width: 6;
-    stroke-dasharray: 8 4;
   }
   &:hover .shape {
     stroke-width: 12;
@@ -61,6 +54,9 @@ const typeLabels: Record<MapMarker["type"], string> = {
   }
   &.union .shape {
     fill: var(--purple);
+  }
+  &.selected .shape {
+    fill: var(--accent);
   }
 }
 </style>

@@ -10,15 +10,6 @@
     :y2="route.to.y"
   />
 
-  <circle
-    v-for="point in startPoints"
-    :key="`${point.id}-point`"
-    class="quest-route-point"
-    :cx="point.to.x"
-    :cy="point.to.y"
-    :r="12"
-  />
-
   <defs>
     <marker
       id="quest-route-arrow"
@@ -30,6 +21,19 @@
       orient="auto"
     >
       <path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke" />
+    </marker>
+    <marker
+      id="quest-route-point"
+      viewBox="-12 -12 24 24"
+      refX="0"
+      refY="0"
+      markerWidth="24"
+      markerHeight="24"
+      markerUnits="userSpaceOnUse"
+      orient="0"
+      overflow="visible"
+    >
+      <circle class="quest-route-point" cx="0" cy="0" r="12" />
     </marker>
   </defs>
 </template>
@@ -66,26 +70,22 @@ const routes = computed<MapRoute[]>(() => {
 
   return candidates.filter(({ from, to }) => !isSamePoint(from, to));
 });
-
-const startPoints = computed(() => {
-  return routes.value.filter(({ type }) => type === "to-start").map(({ id, to }) => ({ id, to }));
-});
 </script>
 <style>
+@keyframes route-flow { to { stroke-dashoffset: -32; } }
 .quest-route {
-  stroke: #ffc107;
-  stroke-width: 8;
+  stroke: var(--accent);
+  stroke-width: 10;
   stroke-linecap: round;
+  stroke-dasharray: 16 16;
   marker-end: url("#quest-route-arrow");
+  animation: route-flow 1s linear infinite;
   &.to-start {
-    marker-end: none;
-  }
-  &.to-finish {
-    stroke: #ff3030;
+    marker-end: url("#quest-route-point");
   }
 }
 .quest-route-point {
-  fill: #ff3030;
+  fill: var(--accent);
   stroke: #fff;
   stroke-width: 2;
 }

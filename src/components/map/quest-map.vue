@@ -258,11 +258,11 @@ function clearTemporaryPoint(): void {
   .temporary-marker {
     circle {
       fill: rgb(255 60 60 / 20%);
-      stroke: #ff3030;
+      stroke: var(--accent);
       stroke-width: 2;
     }
     path {
-      stroke: #ff3030;
+      stroke: var(--accent);
       stroke-width: 2;
     }
   }
