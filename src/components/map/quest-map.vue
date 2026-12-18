@@ -179,7 +179,8 @@ const allMarkers = computed<Map<string, MapMarker>>(() => {
   for (const quest of quests) {
     const hideBGPlus = !settings.value.showBgPlus && quest.flags?.requiresBgPlus;
     const hideBlocked = !settings.value.showBlocked && isQuestBlocked(quest);
-    if (hideBGPlus || hideBlocked || isQuestCompleted(quest.id)) continue;
+    const hideCompleted = !settings.value.showCompleted && isQuestCompleted(quest.id);
+    if (hideBGPlus || hideBlocked || hideCompleted) continue;
     for (const location of quest.locations.acquisition) {
       if (!location.mapPoint) continue;
 
