@@ -34,17 +34,17 @@
         <b>{{ quest.giver }}</b>
       </div>
 
-      <div v-if="quest.flags" class="badges">
-        <badge v-if="quest.flags.requiresBgPlus" type="warning">
+      <div v-if="quest.flags || quest.walkthrough" class="badges">
+        <badge v-if="quest.flags?.requiresBgPlus" type="warning">
           <icon-puzzle title="Требуется BGPlus" /> BGPlus
         </badge>
-        <badge v-if="quest.flags.requiresMonsterCup" type="warning">
+        <badge v-if="quest.flags?.requiresMonsterCup" type="warning">
           <icon-tir title="Требуется дополнение Большие гонки" /> Большие гонки
         </badge>
-        <badge v-if="quest.flags.shortAcquisitionTimer" type="danger">
+        <badge v-if="quest.flags?.shortAcquisitionTimer" type="danger">
           <icon-clock title="Мало времени на получение задания" /> Мало времени на получение
         </badge>
-        <badge v-if="quest.flags.shortDeliveryTimer" type="danger">
+        <badge v-if="quest.flags?.shortDeliveryTimer" type="danger">
           <icon-bolt title="Мало времени на доставку" /> Мало времени на выполнение
         </badge>
         <a v-if="quest.walkthrough" :href="quest.walkthrough" target="_blank">
