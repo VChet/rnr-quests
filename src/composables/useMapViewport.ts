@@ -226,11 +226,21 @@ export function useMapViewport() {
     );
   }
 
+  function zoomBy(factor: number) {
+    const anchor = {
+      x: viewport.value.x + viewport.value.width / 2,
+      y: viewport.value.y + viewport.value.height / 2
+    };
+    viewport.value = zoomViewport(viewport.value, anchor, factor);
+  }
+
   return {
     viewBox,
     onPointerDown,
     onPointerMove,
     onPointerUp,
-    onWheel
+    onWheel,
+    zoomIn: () => zoomBy(0.8),
+    zoomOut: () => zoomBy(1.25)
   };
 }

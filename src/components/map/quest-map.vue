@@ -42,6 +42,15 @@
       </foreignObject>
     </svg>
 
+    <div class="map-zoom-controls">
+      <button type="button" title="Увеличить" @click="zoomIn">
+        <icon-plus />
+      </button>
+      <button type="button" title="Уменьшить" @click="zoomOut">
+        <icon-minus />
+      </button>
+    </div>
+
     <aside class="map-toolbar">
       <quest-filters class="actions" />
 
@@ -75,7 +84,7 @@
 </template>
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { IconBrandTelegram } from "@tabler/icons-vue";
+import { IconBrandTelegram, IconMinus, IconPlus } from "@tabler/icons-vue";
 import mapImage from "@/assets/map.jpg";
 import { DIMENSIONS, useMapViewport } from "@/composables/useMapViewport";
 import quests from "@/data/quests";
@@ -89,7 +98,7 @@ import QuestItem from "../quest-item.vue";
 import MapPoint from "./map-point.vue";
 import MapRoutes from "./map-routes.vue";
 
-const { viewBox, onPointerDown, onPointerMove, onPointerUp, onWheel } = useMapViewport();
+const { viewBox, onPointerDown, onPointerMove, onPointerUp, onWheel, zoomIn, zoomOut } = useMapViewport();
 
 const DRAG_THRESHOLD = 5;
 
@@ -224,6 +233,7 @@ function clearTemporaryPoint(): void {
 </script>
 <style>
 .quest-map {
+  position: relative;
   display: grid;
   flex: 1;
   grid-template-columns: 2fr 1fr;
@@ -232,6 +242,24 @@ function clearTemporaryPoint(): void {
   overflow: hidden;
   @media (width <= 1100px) {
     grid-template: 1fr 1fr / 1fr;
+  }
+}
+.map-zoom-controls {
+  display: none;
+  @media (width <= 1100px) {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 1;
+    display: grid;
+    gap: 0.5rem;
+    button {
+      display: grid;
+      place-items: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      background-color: var(--surface);
+    }
   }
 }
 .map-toolbar {
@@ -254,6 +282,9 @@ function clearTemporaryPoint(): void {
     }
   }
   .help {
+    @media (pointer: coarse) {
+      display: none;
+    }
     h2 {
       margin-bottom: 0.5rem;
       font-size: 1.125rem;
