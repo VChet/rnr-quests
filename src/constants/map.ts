@@ -51,11 +51,26 @@ export function isCityPoint(point: Coordinates): boolean {
 }
 
 const locations = {
+  BurneyBar: { x: 1009, y: 195 },
+  BurneyViewpoint: { x: 849, y: 331 },
+  LebecTruckStop: { x: 1255, y: 2071 },
+  LeggettTruckStop: { x: 96, y: 533 },
+  LonePineTruckStop: { x: 1371, y: 1508 },
+  MantecaSacramento: { x: 723, y: 1076 },
+  MojaveWindmills: { x: 1324, y: 1856 },
   OaklandPort: { x: 475, y: 1108 },
-  OxnardPacificHwy: { x: 1125, y: 2319 },
-  OxnardNorthBar: { x: 1089, y: 2285 },
+  OaklandTruckStop: { x: 521, y: 1179 },
   OxnardNorthExit: { x: 1107, y: 2260 },
-  OxnardBoatStation: { x: 1008, y: 2286 }
+  OxnardNorthTruckStop: { x: 1089, y: 2285 },
+  OxnardPacificHwy: { x: 1125, y: 2319 },
+  PattersonNorthTruckStop: { x: 734, y: 1393 },
+  PattersonSouthTruckStop: { x: 931, y: 1668 },
+  SanFranciscoGoldenGate: { x: 211, y: 1129 },
+  SanJoseTruckStop: { x: 426, y: 1377 },
+  SantaBarbaraBoatStation: { x: 1008, y: 2286 },
+  SantaBarbaraTruckStop: { x: 824, y: 2173 },
+  SantaCruzBar: { x: 431, y: 1664 },
+  StandishTruckStop: { x: 1227, y: 342 }
 } as const satisfies Record<string, Coordinates>;
 
 export default { ...cities, ...locations };

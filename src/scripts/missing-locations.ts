@@ -1,20 +1,25 @@
 import quests from "../data/quests.ts";
 
-const missingLocations = quests.flatMap((quest) =>
-  Object.entries(quest.locations).flatMap(([locationType, locations]) =>
-    locations
-      .filter(({ description, mapPoint }) => description && description !== "В любой точке карты" && !mapPoint)
-      .map(({ description }) => ({
-        questId: quest.id,
-        title: quest.title,
-        locationType,
-        description
-      }))
-  )
-);
+let totalLocations = 0;
+const missingLocations = [];
+
+for (const quest of quests) {
+  for (const [pointType, locations] of Object.entries(quest.locations)) {
+    for (const location of locations) {
+      totalLocations++;
+
+      const { description, mapPoint } = location;
+      if (description && description !== "В любой точке карты" && !mapPoint) {
+        missingLocations.push({ type: pointType, title: quest.title, description });
+      }
+    }
+  }
+}
 
 if (missingLocations.length) {
   console.table(missingLocations);
+  const markedLocations = totalLocations - missingLocations.length;
+  console.info(`Локации: ${totalLocations}. Не отмечено: ${missingLocations.length}. Отмечено: ${markedLocations}`);
 } else {
-  console.info("Все локации отмечены на карте");
+  console.info(`Все локации (${totalLocations}) отмечены на карте`);
 }
