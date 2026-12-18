@@ -1,5 +1,5 @@
 /* eslint-disable max-lines */
-import locations from "@/constants/map";
+import locations from "../constants/map.ts";
 import type { Quest } from "@/types";
 
 const quests: Quest[] = [
@@ -224,7 +224,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Санта-Барбара, бар, в городе", mapPoint: locations.SantaBarbara }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=FOAfOnB1KZI"
+    walkthrough: "https://www.youtube.com/watch?v=FOAfOnB1KZI"
   },
   {
     id: "tsenniy-tovar-bez-prismotra",
@@ -250,7 +250,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Лебек, небольшой домик между тракстопом и базой", mapPoint: locations.Lebec }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=R7KRSAPWhEg"
+    walkthrough: "https://www.youtube.com/watch?v=R7KRSAPWhEg"
   },
   {
     id: "pomosch-kollege",
@@ -278,7 +278,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бишоп, у офиса", mapPoint: locations.Bishop }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=bmQ-le4-ryk"
+    walkthrough: "https://www.youtube.com/watch?v=bmQ-le4-ryk"
   },
   {
     id: "grubiyan",
@@ -291,7 +291,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Сакраменто, напротив базы, у съезда в сторону Колфакса", mapPoint: locations.Sacramento }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=a5-vMPBnOHo"
+    walkthrough: "https://www.youtube.com/watch?v=a5-vMPBnOHo"
   },
   {
     id: "chyornaya-marka",
@@ -308,7 +308,7 @@ const quests: Quest[] = [
       shortDeliveryTimer: true
     },
     notes: "Очень мало времени на доставку.",
-    walkthrough: "http://www.youtube.com/watch?v=3rfkzpRSrKA"
+    walkthrough: "https://www.youtube.com/watch?v=3rfkzpRSrKA"
   },
   {
     id: "otkhody-iz-stendisha",
@@ -336,7 +336,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=cPo8TdgrzOw"
+    walkthrough: "https://www.youtube.com/watch?v=cPo8TdgrzOw"
   },
   {
     id: "opasnaya-doroga",
@@ -356,7 +356,7 @@ const quests: Quest[] = [
       shortDeliveryTimer: true
     },
     notes: "Очень мало времени на выполнение. Легче выполнить при движении из Берни, чем из Стэндиша.",
-    walkthrough: "http://www.youtube.com/watch?v=tk5n532DoQQ"
+    walkthrough: "https://www.youtube.com/watch?v=tk5n532DoQQ"
   },
   {
     id: "besplatnoe-morozhenoe",
@@ -400,7 +400,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Альтурас, центр города", mapPoint: locations.Alturas }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=QBTqStF7NLM"
+    walkthrough: "https://www.youtube.com/watch?v=QBTqStF7NLM"
   },
   {
     id: "lesozagotovki",
@@ -452,7 +452,7 @@ const quests: Quest[] = [
       start: [{ description: "На разъезде у базы Рино, при подъезде со стороны Колфакса" }],
       finish: [{ description: "Колфакс, около выезда с базы", mapPoint: locations.Colfax }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=fAtyONU9kfE"
+    walkthrough: "https://www.youtube.com/watch?v=fAtyONU9kfE"
   },
   {
     id: "nelovkaya-situatsiya",
@@ -465,7 +465,7 @@ const quests: Quest[] = [
       start: [{ description: "Сан-Франциско, при въезде в город из Окленда", mapPoint: locations.SanFrancisco }],
       finish: [{ description: "Гринфилд, не доезжая до базы с севера, по правой стороне, за домами", mapPoint: locations.Greenfield }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=EFbdnC24V2g"
+    walkthrough: "https://www.youtube.com/watch?v=EFbdnC24V2g"
   },
   {
     id: "vzaimovyruchka",
@@ -478,7 +478,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "На строящейся дороге между Кетлмен-Сити и Фресно, у развязки" }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=j6iGrVEdAjM"
+    walkthrough: "https://www.youtube.com/watch?v=j6iGrVEdAjM"
   },
   {
     id: "petushinye-boi",
@@ -512,7 +512,7 @@ const quests: Quest[] = [
       finish: [{ description: "Кетлмен-Сити, напротив заправки", mapPoint: locations.KettlemanCity }]
     },
     notes: "Место подбора груза не указано на карте, сразу даётся конечная точка. Комбайн обнаруживаем чисто визуально.",
-    walkthrough: "http://www.youtube.com/watch?v=FuapAljF3vg"
+    walkthrough: "https://www.youtube.com/watch?v=FuapAljF3vg"
   },
   {
     id: "dobrovolnaya-pomosch-politsii",
@@ -529,7 +529,7 @@ const quests: Quest[] = [
       finish: [{ description: "У въезда на разворот-развязку со стороны Окленда", mapPoint: locations.Oakland }]
     },
     notes: "Удобнее выполнять при движении от Окленда к Мантике. По прибытии помощь уже не понадобится и задание успешно завершится.",
-    walkthrough: "http://www.youtube.com/watch?v=E0REC7xLmB4"
+    walkthrough: "https://www.youtube.com/watch?v=E0REC7xLmB4"
   },
   {
     id: "passazhir-do-fresno",
@@ -542,7 +542,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мотель на тракстопе у Мерседа", mapPoint: locations.Merced }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=VSxv7DUTpmg"
+    walkthrough: "https://www.youtube.com/watch?v=VSxv7DUTpmg"
   },
   {
     id: "chistaya-voda",
@@ -558,7 +558,7 @@ const quests: Quest[] = [
       start: [{ description: "Склад напротив тракстопа Паттерсона", mapPoint: locations.Patterson }],
       finish: [{ description: "Смотровая площадка Берни", mapPoint: locations.Burney }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=ogvofGjGh8I"
+    walkthrough: "https://www.youtube.com/watch?v=ogvofGjGh8I"
   },
   {
     id: "avtorskie-ekzemplyary",
@@ -579,7 +579,7 @@ const quests: Quest[] = [
       persistentObject: true
     },
     notes: "При получении задания в районе Орленда времени даётся гораздо больше, хватает на обходные пути и выполнение других заданий.",
-    walkthrough: "http://www.youtube.com/watch?v=cneNhA7nSYo"
+    walkthrough: "https://www.youtube.com/watch?v=cneNhA7nSYo"
   },
   {
     id: "golubinaya-pochta",
@@ -592,7 +592,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар в Уивервилле", mapPoint: locations.Weaverville }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=7kcZd3yNwbY"
+    walkthrough: "https://www.youtube.com/watch?v=7kcZd3yNwbY"
   },
   {
     id: "svezhaya-rybka",
@@ -605,7 +605,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар близ Альтураса, со стороны Берни" }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=-Cty6m8fBFs"
+    walkthrough: "https://www.youtube.com/watch?v=-Cty6m8fBFs"
   },
   {
     id: "krasiviy-vid",
@@ -619,7 +619,7 @@ const quests: Quest[] = [
       finish: [{ description: "Смотровая площадка Берни", mapPoint: locations.Burney }]
     },
     notes: `Чтобы посмотреть, берем "О вреде алкоголя".`,
-    walkthrough: "http://www.youtube.com/watch?v=9OoWfUFFCuI"
+    walkthrough: "https://www.youtube.com/watch?v=9OoWfUFFCuI"
   },
   {
     id: "poputchik-v-port",
@@ -632,7 +632,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=FX6zmQgBrRY"
+    walkthrough: "https://www.youtube.com/watch?v=FX6zmQgBrRY"
   },
   {
     id: "glaz-v-nebo",
@@ -645,7 +645,7 @@ const quests: Quest[] = [
       start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Юкайя, заправка на тракстопе", mapPoint: locations.Ukiah }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=qGVDxrKJYFs"
+    walkthrough: "https://www.youtube.com/watch?v=qGVDxrKJYFs"
   },
   {
     id: "do-uivervillya",
@@ -703,7 +703,7 @@ const quests: Quest[] = [
       finish: [{ description: "Площадка перед въездом в базу Палмдейл", mapPoint: locations.Palmdale }]
     },
     notes: "При движении к Мохаве следует притормозить у разворота чтобы воспользоваться им, дабы не уехать достаточно далеко пока идёт диалог.",
-    walkthrough: "http://www.youtube.com/watch?v=JjdZ_d3lk4U"
+    walkthrough: "https://www.youtube.com/watch?v=JjdZ_d3lk4U"
   },
   {
     id: "poligon",
@@ -749,7 +749,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     notes: "Чтобы взять пассажирку, следует немного завернуть на площадку перед домиком, где она стоит.",
-    walkthrough: "http://www.youtube.com/watch?v=SeVuSt-_YmI"
+    walkthrough: "https://www.youtube.com/watch?v=SeVuSt-_YmI"
   },
   {
     id: "it-khoryok",
@@ -762,7 +762,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Сан-Хосе, около заправки рядом с базой", mapPoint: locations.SanJose }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=fdcNqhM-GF8"
+    walkthrough: "https://www.youtube.com/watch?v=fdcNqhM-GF8"
   },
   {
     id: "igrayut-vse",
@@ -776,7 +776,7 @@ const quests: Quest[] = [
       finish: [{ description: "Атаскадеро, площадка справа при подъезде к тракстопу", mapPoint: locations.Atascadero }]
     },
     blockers: ["tsenniy-tovar-bez-prismotra"],
-    walkthrough: "http://www.youtube.com/watch?v=EaChT8veT6A"
+    walkthrough: "https://www.youtube.com/watch?v=EaChT8veT6A"
   },
   {
     id: "vazhnaya-vesch",
@@ -813,7 +813,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе между Оклендом и Мантикой" }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=d5JBhh79QIM"
+    walkthrough: "https://www.youtube.com/watch?v=d5JBhh79QIM"
   },
   {
     id: "ochen-srochnaya-dostavka",
@@ -826,7 +826,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бишоп, центр города, напротив кафе", mapPoint: locations.Bishop }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=004b3EKB6dQ"
+    walkthrough: "https://www.youtube.com/watch?v=004b3EKB6dQ"
   },
   {
     id: "moloko-ekspress",
@@ -839,7 +839,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Рино, напротив базы", mapPoint: locations.Reno }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=u3t6cdXa3eM"
+    walkthrough: "https://www.youtube.com/watch?v=u3t6cdXa3eM"
   },
   {
     id: "bolshoy-dzho",
@@ -852,7 +852,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "У тракстопа между ЛА и Сан-Клементе" }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=pykdIzRvegw"
+    walkthrough: "https://www.youtube.com/watch?v=pykdIzRvegw"
   },
   {
     id: "zvezda-indii",
@@ -865,7 +865,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Набережная Сан-Диего", mapPoint: locations.SanDiego }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=5AHALREDnyY"
+    walkthrough: "https://www.youtube.com/watch?v=5AHALREDnyY"
   },
   {
     id: "urozhayniy-god",
@@ -878,7 +878,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар между Сан-Диего и Сан-Клементе" }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=8H0b1H0llxI"
+    walkthrough: "https://www.youtube.com/watch?v=8H0b1H0llxI"
   },
   {
     id: "avtovozvrat",
@@ -924,7 +924,7 @@ const quests: Quest[] = [
       start: [{ description: "У самого въезда на базу Барстоу", mapPoint: locations.Barstow }],
       finish: [{ description: "Заправка напротив базы Викторвилл", mapPoint: locations.Victorville }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=f1FbCqtw0Xo"
+    walkthrough: "https://www.youtube.com/watch?v=f1FbCqtw0Xo"
   },
   {
     id: "govyadina-billa",
@@ -937,7 +937,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Тракстоп чуть южнее Фресно, бар", mapPoint: locations.Fresno }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=KHN1yzvjw0I"
+    walkthrough: "https://www.youtube.com/watch?v=KHN1yzvjw0I"
   },
   {
     id: "den-mula",
@@ -951,7 +951,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бишоп, центр города, напротив кафе", mapPoint: locations.Bishop }]
     },
     blockers: ["muly"],
-    walkthrough: "http://www.youtube.com/watch?v=TjqztGir350"
+    walkthrough: "https://www.youtube.com/watch?v=TjqztGir350"
   },
   {
     id: "kristina",
@@ -1009,7 +1009,7 @@ const quests: Quest[] = [
       shortDeliveryTimer: true
     },
     notes: "Времени на выполнение мало, при этом клиент стоит со стороны противоположной той, куда ехать и называет Кетлмен-Сити. Не слушаем его и не смотрим на навигатор, едем сразу в сторону Паттерсона.",
-    walkthrough: "http://www.youtube.com/watch?v=_3iwEJ7bptM"
+    walkthrough: "https://www.youtube.com/watch?v=_3iwEJ7bptM"
   },
   {
     id: "passazhir-do-pattersona",
@@ -1022,7 +1022,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Паттерсон, напротив базы, под мостом", mapPoint: locations.Patterson }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=e0MNaaSz2xc"
+    walkthrough: "https://www.youtube.com/watch?v=e0MNaaSz2xc"
   },
   {
     id: "vsyo-luchshee-detyam",
@@ -1036,7 +1036,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     notes: "Это задание активирует цепочку заданий от Ловкого Чарли.",
-    walkthrough: "http://www.youtube.com/watch?v=HNoS7fx_hb4"
+    walkthrough: "https://www.youtube.com/watch?v=HNoS7fx_hb4"
   },
   {
     id: "poputchik-do-uivervilla",
@@ -1062,7 +1062,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=lXy-uuB7qE8"
+    walkthrough: "https://www.youtube.com/watch?v=lXy-uuB7qE8"
   },
   {
     id: "rezkiy-paren",
@@ -1091,7 +1091,7 @@ const quests: Quest[] = [
       start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Уивервилл, у въезда в город (со стороны Реддинга)", mapPoint: locations.Weaverville }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=llLyW71vDjc"
+    walkthrough: "https://www.youtube.com/watch?v=llLyW71vDjc"
   },
   {
     id: "poputchik-do-orlenda",
@@ -1104,7 +1104,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе Орленда", mapPoint: locations.Orland }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=Emf-VFtsKig"
+    walkthrough: "https://www.youtube.com/watch?v=Emf-VFtsKig"
   },
   {
     id: "osminog",
@@ -1118,7 +1118,7 @@ const quests: Quest[] = [
       finish: [{ description: "Сан-Хосе, около заправки рядом с базой", mapPoint: locations.SanJose }]
     },
     notes: "Через некоторое время после доставки появляются новости о безобразиях осьминога в бассейне. Точка взятия груза не указана, прицеп ищем сами.",
-    walkthrough: "http://www.youtube.com/watch?v=vfMMhqtI2mk"
+    walkthrough: "https://www.youtube.com/watch?v=vfMMhqtI2mk"
   },
   {
     id: "skoroportyaschiesya-produkty",
@@ -1132,7 +1132,7 @@ const quests: Quest[] = [
       finish: [{ description: "Лебек, в середине тракстопа, около мотеля", mapPoint: locations.Lebec }]
     },
     notes: " Возможно несанкционированное перемещение прицепа с начальной точки.",
-    walkthrough: "http://www.youtube.com/watch?v=XlE_uB8jtwY"
+    walkthrough: "https://www.youtube.com/watch?v=XlE_uB8jtwY"
   },
   {
     id: "sluchayniy-passazhir",
@@ -1145,7 +1145,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мотель на тракстопе Окснарда", mapPoint: locations.Oxnard }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=Emxzaq4jFaI"
+    walkthrough: "https://www.youtube.com/watch?v=Emxzaq4jFaI"
   },
   {
     id: "kitoboy",
@@ -1166,7 +1166,7 @@ const quests: Quest[] = [
       shortAcquisitionTimer: true
     },
     notes: "Времени на активацию около игровых суток.",
-    walkthrough: "http://www.youtube.com/watch?v=Lz_7PVXALaY"
+    walkthrough: "https://www.youtube.com/watch?v=Lz_7PVXALaY"
   },
   {
     id: "kitoboy-2",
@@ -1193,7 +1193,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мохаве, напротив въезда на базу", mapPoint: locations.Mojave }]
     },
     notes: "По прибытии получаем продолжение задания.",
-    walkthrough: "http://www.youtube.com/watch?v=UN8h-Isymk0"
+    walkthrough: "https://www.youtube.com/watch?v=UN8h-Isymk0"
   },
   {
     id: "dengi-dlya-levisa",
@@ -1238,7 +1238,7 @@ const quests: Quest[] = [
       finish: [{ description: "Напротив набережной Сан-Диего", mapPoint: locations.SanDiego }]
     },
     notes: "До выполнения этого задания цепочка от казино продолжаться не будет.",
-    walkthrough: "http://www.youtube.com/watch?v=kuXLqrb_x-I"
+    walkthrough: "https://www.youtube.com/watch?v=kuXLqrb_x-I"
   },
   {
     id: "passazhir-do-mantiki",
@@ -1251,7 +1251,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мантика, перед заправкой, не доезжая базы", mapPoint: locations.Manteca }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=MFOAcDLaBdQ"
+    walkthrough: "https://www.youtube.com/watch?v=MFOAcDLaBdQ"
   },
   {
     id: "avtostop",
@@ -1278,7 +1278,7 @@ const quests: Quest[] = [
       finish: [{ description: "Сан-Диего, близ поворота с набережной (у казино)", mapPoint: locations.SanDiego }]
     },
     notes: "Открывает цепочку заданий от Казино.",
-    walkthrough: "http://www.youtube.com/watch?v=JL89I84oBBI"
+    walkthrough: "https://www.youtube.com/watch?v=JL89I84oBBI"
   },
   {
     id: "doroga-k-oskaru",
@@ -1304,7 +1304,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бишоп, центр города, около гостиницы", mapPoint: locations.Bishop }]
     },
     blockers: ["poputchik-do-los-andzhelesa"],
-    walkthrough: "http://www.youtube.com/watch?v=T_qcselQCHY"
+    walkthrough: "https://www.youtube.com/watch?v=T_qcselQCHY"
   },
   {
     id: "avtostopom-po-kalifornii",
@@ -1318,7 +1318,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар между Стэндишем и Альтурасом" }]
     },
     blockers: ["doroga-k-oskaru"],
-    walkthrough: "http://www.youtube.com/watch?v=z7KHESMHAak"
+    walkthrough: "https://www.youtube.com/watch?v=z7KHESMHAak"
   },
   {
     id: "posylka-v-bar",
@@ -1371,7 +1371,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Гринфилд, у домов напротив базы", mapPoint: locations.Greenfield }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=XL5hdwIxcng"
+    walkthrough: "https://www.youtube.com/watch?v=XL5hdwIxcng"
   },
   {
     id: "tsvety-dlya-pobeditelya",
@@ -1430,7 +1430,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=tFizmd0CO1U"
+    walkthrough: "https://www.youtube.com/watch?v=tFizmd0CO1U"
   },
   {
     id: "kaliforniyskiy-begun",
@@ -1470,7 +1470,7 @@ const quests: Quest[] = [
       finish: [{ description: "Тракстоп в Окленде (в сторону Мантики), бар", mapPoint: locations.Oakland }]
     },
     blockers: ["passazhir-do-fresno"],
-    walkthrough: "http://www.youtube.com/watch?v=cvJdY-abUhM"
+    walkthrough: "https://www.youtube.com/watch?v=cvJdY-abUhM"
   },
   {
     id: "poputchik-do-kolfaksa",
@@ -1484,7 +1484,7 @@ const quests: Quest[] = [
       finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со стороны Сакраменто", mapPoint: locations.Colfax }]
     },
     blockers: ["vsyo-luchshee-detyam"],
-    walkthrough: "http://www.youtube.com/watch?v=WLN1h3hgC4E"
+    walkthrough: "https://www.youtube.com/watch?v=WLN1h3hgC4E"
   },
   {
     id: "zastenchivaya-posylka",
@@ -1552,7 +1552,7 @@ const quests: Quest[] = [
       persistentObject: true
     },
     notes: "С точкой за базой Рино связано очень много заданий. Это задание может некоторое время блокировать все остальные.",
-    walkthrough: "http://www.youtube.com/watch?v=4UmQaQf6AOA"
+    walkthrough: "https://www.youtube.com/watch?v=4UmQaQf6AOA"
   },
   {
     id: "dengi-dlya-dochurki",
@@ -1593,7 +1593,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Немного не доезжая базы Темекьюла (на въезде в город)", mapPoint: locations.Temecula }]
     },
-    walkthrough: "http://www.youtube.com/watch?v=zD8rsP_swew"
+    walkthrough: "https://www.youtube.com/watch?v=zD8rsP_swew"
   },
   {
     id: "chernorabochiy",
@@ -1609,7 +1609,7 @@ const quests: Quest[] = [
     flags: {
       requiresBgPlus: true
     },
-    walkthrough: "http://www.youtube.com/watch?v=FlfGnpt0kO0"
+    walkthrough: "https://www.youtube.com/watch?v=FlfGnpt0kO0"
   },
   {
     id: "raskopki",
@@ -2357,7 +2357,7 @@ const quests: Quest[] = [
     },
     groupId: "trans-tijuana",
     notes: "По прибытии получаем продолжение задания.",
-    walkthrough: "http://www.youtube.com/watch?v=IXl-yIjaDdU"
+    walkthrough: "https://www.youtube.com/watch?v=IXl-yIjaDdU"
   },
   {
     id: "evakuatsiya-prodolzhenie",
@@ -2902,7 +2902,7 @@ const quests: Quest[] = [
     },
     groupId: "dzhozef-fernandez",
     notes: "При сдаче задания сразу же выдаётся новое.",
-    walkthrough: "http://www.youtube.com/watch?v=uzU4SYP9sxA"
+    walkthrough: "https://www.youtube.com/watch?v=uzU4SYP9sxA"
   },
   {
     id: "nesrochniy-vozvrat",
@@ -2917,7 +2917,7 @@ const quests: Quest[] = [
     },
     groupId: "dzhozef-fernandez",
     blockers: ["tv-dlya-neonovogo-vavilona"],
-    walkthrough: "http://www.youtube.com/watch?v=Nq9eebeNKBU"
+    walkthrough: "https://www.youtube.com/watch?v=Nq9eebeNKBU"
   },
   {
     id: "domashnee-video",
@@ -2932,7 +2932,7 @@ const quests: Quest[] = [
     },
     groupId: "dzhozef-fernandez",
     notes: "При сдаче задания сразу же выдаётся новое.",
-    walkthrough: "http://www.youtube.com/watch?v=PQts-XN4aio"
+    walkthrough: "https://www.youtube.com/watch?v=PQts-XN4aio"
   },
   {
     id: "pischevye-otkhody",
@@ -2947,7 +2947,7 @@ const quests: Quest[] = [
     },
     groupId: "dzhozef-fernandez",
     blockers: ["domashnee-video"],
-    walkthrough: "http://www.youtube.com/watch?v=aeeK62GPK-I"
+    walkthrough: "https://www.youtube.com/watch?v=aeeK62GPK-I"
   },
   {
     id: "cd",
@@ -2964,7 +2964,7 @@ const quests: Quest[] = [
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
     groupId: "dzhozef-fernandez",
-    walkthrough: "http://www.youtube.com/watch?v=jTqp6ccyBJs"
+    walkthrough: "https://www.youtube.com/watch?v=jTqp6ccyBJs"
   },
   {
     id: "super-plazma",
@@ -2979,7 +2979,7 @@ const quests: Quest[] = [
     },
     groupId: "dzhozef-fernandez",
     notes: "При сдаче задания сразу же выдаётся новое.",
-    walkthrough: "http://www.youtube.com/watch?v=FQNs2YZX2AA"
+    walkthrough: "https://www.youtube.com/watch?v=FQNs2YZX2AA"
   },
   {
     id: "ochen-vazhniy-klient",
@@ -2994,7 +2994,7 @@ const quests: Quest[] = [
     },
     groupId: "dzhozef-fernandez",
     blockers: ["super-plazma"],
-    walkthrough: "http://www.youtube.com/watch?v=-ayuF9vRtds"
+    walkthrough: "https://www.youtube.com/watch?v=-ayuF9vRtds"
   },
   {
     id: "steklyannye-aksessuary",
@@ -3274,7 +3274,7 @@ const quests: Quest[] = [
     },
     groupId: "debora-dzhenkins",
     notes: "При сдаче задания сразу же выдаётся новое.",
-    walkthrough: "http://www.youtube.com/watch?v=ONIHWzTV7eM"
+    walkthrough: "https://www.youtube.com/watch?v=ONIHWzTV7eM"
   },
   {
     id: "dorogoy-metallolom",
@@ -3406,7 +3406,7 @@ const quests: Quest[] = [
     },
     groupId: "madzhestik-13",
     notes: "Открывает цепочку заданий от Маджестик-13. По прибытии получаем продолжение задания.",
-    walkthrough: "http://www.youtube.com/watch?v=t76EkNia1sE"
+    walkthrough: "https://www.youtube.com/watch?v=t76EkNia1sE"
   },
   {
     id: "znakomstvo-s-madzhestik-13",
@@ -3439,7 +3439,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "madzhestik-13",
-    walkthrough: "http://www.youtube.com/watch?v=6GGXhWcwNkU"
+    walkthrough: "https://www.youtube.com/watch?v=6GGXhWcwNkU"
   },
   {
     id: "neopoznanniy-material",
@@ -3540,7 +3540,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "madzhestik-13",
-    walkthrough: "http://www.youtube.com/watch?v=_QouGzmCKLc"
+    walkthrough: "https://www.youtube.com/watch?v=_QouGzmCKLc"
   },
   {
     id: "podozritelniy-grunt",
@@ -3619,7 +3619,7 @@ const quests: Quest[] = [
     },
     groupId: "marta-vashington",
     notes: "При сдаче задания сразу же выдаётся новое.",
-    walkthrough: "http://www.youtube.com/watch?v=CWB7rksxGEI"
+    walkthrough: "https://www.youtube.com/watch?v=CWB7rksxGEI"
   },
   {
     id: "syomki-v-oklende",
@@ -3634,7 +3634,7 @@ const quests: Quest[] = [
     },
     groupId: "marta-vashington",
     blockers: ["reklamniy-yogurt"],
-    walkthrough: "http://www.youtube.com/watch?v=ZmeStwIIduQ"
+    walkthrough: "https://www.youtube.com/watch?v=ZmeStwIIduQ"
   },
   {
     id: "polnoe-pokrytie",
@@ -3651,7 +3651,7 @@ const quests: Quest[] = [
       finish: [{ description: "Барстоу, у въезда на тракстоп", mapPoint: locations.Barstow }]
     },
     groupId: "marta-vashington",
-    walkthrough: "http://www.youtube.com/watch?v=vyfjP7SLQ8Q"
+    walkthrough: "https://www.youtube.com/watch?v=vyfjP7SLQ8Q"
   },
   {
     id: "novye-vozmozhnosti",
@@ -3680,7 +3680,7 @@ const quests: Quest[] = [
     },
     groupId: "marta-vashington",
     blockers: ["novye-vozmozhnosti"],
-    walkthrough: "http://www.youtube.com/watch?v=brlvV8ORCxM"
+    walkthrough: "https://www.youtube.com/watch?v=brlvV8ORCxM"
   },
   {
     id: "zvyozdniy-domik",
@@ -3697,7 +3697,7 @@ const quests: Quest[] = [
       finish: [{ description: "Между Бейкерсфилдом и Мохаве, район ветряков" }]
     },
     groupId: "marta-vashington",
-    walkthrough: "http://www.youtube.com/watch?v=mv1rMfrsBSo"
+    walkthrough: "https://www.youtube.com/watch?v=mv1rMfrsBSo"
   },
   {
     id: "tyazhyolye-dekoratsii",
@@ -3711,7 +3711,7 @@ const quests: Quest[] = [
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
     groupId: "marta-vashington",
-    walkthrough: "http://www.youtube.com/watch?v=EziHcFZlvKY"
+    walkthrough: "https://www.youtube.com/watch?v=EziHcFZlvKY"
   },
   {
     id: "obratniy-reys",
@@ -3731,7 +3731,7 @@ const quests: Quest[] = [
     groupId: "marta-vashington",
     blockers: ["sluchayniy-passazhir"],
     notes: "При сдаче задания сразу же выдаётся новое.",
-    walkthrough: "http://www.youtube.com/watch?v=hx0ID3jGoyw"
+    walkthrough: "https://www.youtube.com/watch?v=hx0ID3jGoyw"
   },
   {
     id: "nemnogo-opasnaya-rabota",
@@ -3764,7 +3764,7 @@ const quests: Quest[] = [
     },
     groupId: "syuzan-bruks",
     blockers: ["poputchik-do-la"],
-    walkthrough: "http://www.youtube.com/watch?v=N7Q7YFddVyg"
+    walkthrough: "https://www.youtube.com/watch?v=N7Q7YFddVyg"
   },
   {
     id: "chempion-mira",
@@ -3778,7 +3778,7 @@ const quests: Quest[] = [
       finish: [{ description: "Сан-Диего, близ поворота с набережной", mapPoint: locations.SanDiego }]
     },
     groupId: "syuzan-bruks",
-    walkthrough: "http://www.youtube.com/watch?v=qj1Ea9hTJk4"
+    walkthrough: "https://www.youtube.com/watch?v=qj1Ea9hTJk4"
   },
   {
     id: "amerikanskaya-ruletka",
@@ -3797,7 +3797,7 @@ const quests: Quest[] = [
     groupId: "syuzan-bruks",
     blockers: ["legendarniy-traker", "chyorniy-brat"],
     notes: "При сдаче задания сразу же выдаётся новое.",
-    walkthrough: "http://www.youtube.com/watch?v=9z6ePP_dWp4"
+    walkthrough: "https://www.youtube.com/watch?v=9z6ePP_dWp4"
   },
   {
     id: "kazino-v-temekyule",
@@ -3812,7 +3812,7 @@ const quests: Quest[] = [
     },
     groupId: "syuzan-bruks",
     blockers: ["amerikanskaya-ruletka"],
-    walkthrough: "http://www.youtube.com/watch?v=Wdy6_I_rbaw"
+    walkthrough: "https://www.youtube.com/watch?v=Wdy6_I_rbaw"
   },
   {
     id: "svezhee-belyo",
@@ -4308,7 +4308,7 @@ const quests: Quest[] = [
     },
     groupId: "reddings-builders",
     notes: "При получении задания в районе Орленда времени немного больше.",
-    walkthrough: "http://www.youtube.com/watch?v=Q3kojJulKyQ"
+    walkthrough: "https://www.youtube.com/watch?v=Q3kojJulKyQ"
   },
   {
     id: "fanera-dlya-stroiteley",
@@ -4356,7 +4356,7 @@ const quests: Quest[] = [
     },
     groupId: "reddings-builders",
     notes: "Бульдозер появляется около Сакраменто самостоятельно, когда созреют все условия.",
-    walkthrough: "http://www.youtube.com/watch?v=vlzK1kuwFR0"
+    walkthrough: "https://www.youtube.com/watch?v=vlzK1kuwFR0"
   },
   {
     id: "za-chistotu-reddinga",
@@ -4388,7 +4388,7 @@ const quests: Quest[] = [
     groupId: "lovkiy-charli",
     blockers: ["vsyo-luchshee-detyam"],
     notes: "Открывает цепочку заданий от Ловкого Чарли.",
-    walkthrough: "http://www.youtube.com/watch?v=NnYQuobWSYc"
+    walkthrough: "https://www.youtube.com/watch?v=NnYQuobWSYc"
   },
   {
     id: "podyomnik-dlya-lovkogo-charli",
@@ -4406,7 +4406,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "lovkiy-charli",
-    walkthrough: "http://www.youtube.com/watch?v=DmzMo4hocQQ"
+    walkthrough: "https://www.youtube.com/watch?v=DmzMo4hocQQ"
   },
   {
     id: "r-n-b-dzhip",
@@ -4420,7 +4420,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "lovkiy-charli",
-    walkthrough: "http://www.youtube.com/watch?v=rfMYvXOQuYs"
+    walkthrough: "https://www.youtube.com/watch?v=rfMYvXOQuYs"
   },
   {
     id: "bigfut",
@@ -4452,7 +4452,7 @@ const quests: Quest[] = [
     },
     groupId: "lovkiy-charli",
     blockers: ["bigfut"],
-    walkthrough: "http://www.youtube.com/watch?v=VkuvwtrHPpc"
+    walkthrough: "https://www.youtube.com/watch?v=VkuvwtrHPpc"
   },
   {
     id: "formula-raz",
@@ -4469,7 +4469,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "lovkiy-charli",
-    walkthrough: "http://www.youtube.com/watch?v=aCDFlU3naIM"
+    walkthrough: "https://www.youtube.com/watch?v=aCDFlU3naIM"
   },
   {
     id: "vintovaya-tyaga",
@@ -4484,7 +4484,7 @@ const quests: Quest[] = [
     },
     groupId: "lovkiy-charli",
     notes: "При сдаче задания сразу же выдаётся новое.",
-    walkthrough: "http://www.youtube.com/watch?v=wWg-rIzvG0M"
+    walkthrough: "https://www.youtube.com/watch?v=wWg-rIzvG0M"
   },
   {
     id: "prizovoy-yaguar",
@@ -4512,7 +4512,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "lovkiy-charli",
-    walkthrough: "http://www.youtube.com/watch?v=o7fTbo-j1SY"
+    walkthrough: "https://www.youtube.com/watch?v=o7fTbo-j1SY"
   },
   {
     id: "bronirovannaya-rep-mashina",
@@ -4544,7 +4544,7 @@ const quests: Quest[] = [
     groupId: "polkovnik-alan-bennet",
     blockers: ["pritsep-s-kivi"],
     notes: "При прибытии получаем продолжение задания.",
-    walkthrough: "http://www.youtube.com/watch?v=5UcFeLYVW5k"
+    walkthrough: "https://www.youtube.com/watch?v=5UcFeLYVW5k"
   },
   {
     id: "voennye-igry",
@@ -4751,7 +4751,7 @@ const quests: Quest[] = [
     groupId: "doroti-o-liri",
     blockers: ["vstrecha-v-uschele"],
     notes: "Задания от Дороти последовательны. Это - открывает цепочку.",
-    walkthrough: "http://www.youtube.com/watch?v=fApG5b32QI0"
+    walkthrough: "https://www.youtube.com/watch?v=fApG5b32QI0"
   },
   {
     id: "krepyozhnye-raboty",
@@ -4780,7 +4780,7 @@ const quests: Quest[] = [
     },
     groupId: "doroti-o-liri",
     blockers: ["krepyozhnye-raboty"],
-    walkthrough: "http://www.youtube.com/watch?v=X8-6i9C2KJ8"
+    walkthrough: "https://www.youtube.com/watch?v=X8-6i9C2KJ8"
   },
   {
     id: "chashechka-kofe",
