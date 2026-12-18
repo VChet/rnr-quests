@@ -109,6 +109,7 @@ a {
     gap: 0.125rem;
     align-items: center;
     min-width: 0;
+    vertical-align: bottom;
   }
   &:hover {
     color: var(--blue);

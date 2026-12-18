@@ -54,7 +54,7 @@ const shapeClassList = computed(() => ({
   cursor: pointer;
   outline: none;
   .quest-count {
-    font-size: 16px;
+    font-size: 1.5rem;
     font-weight: 700;
     pointer-events: none;
     fill: #fff;
@@ -65,7 +65,7 @@ const shapeClassList = computed(() => ({
       transform: scale(1.25);
     }
     &.compact {
-      font-size: 0.375rem;
+      font-size: 0.5rem;
       font-weight: normal;
     }
   }

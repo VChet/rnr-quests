@@ -43,28 +43,39 @@
     </svg>
 
     <aside class="map-toolbar">
-      <div class="actions">
-        <label v-if="isDev">
-          <input v-model="pointByClick" type="checkbox" @change="clearTemporaryPoint">
-          Координаты по клику
-        </label>
-        <quest-filters />
-      </div>
+      <quest-filters class="actions" />
 
       <ul v-if="selectedQuests.length" class="selected-quests">
         <quest-item v-for="quest in selectedQuests" :key="quest.id" :quest is-map />
       </ul>
 
-      <div v-if="temporaryPoint" class="coords">
-        <code>
-          { x: {{ temporaryPoint.x }}, y: {{ temporaryPoint.y }} }
-        </code>
+      <div class="actions help">
+        <h2>Помочь с картой</h2>
+        <label>
+          <input v-model="pointByClick" type="checkbox" @change="clearTemporaryPoint">
+          Указывать координаты по клику
+        </label>
+        <p v-if="pointByClick">
+          Нажмите на карту, где требуется поставить метку. Координаты появятся ниже.
+          Отправьте их в
+          <a href="https://t.me/rnr_quests" target="_blank" title="Группа проекта в Telegram">
+            <icon-brand-telegram /> Telegram
+          </a>
+          вместе с названием квеста.
+        </p>
+        <p v-else>
+          Включите режим, чтобы указать место на карте, которого не хватает для квеста.
+        </p>
+        <div v-if="temporaryPoint" class="coords">
+          <code>{ x: {{ temporaryPoint.x }}, y: {{ temporaryPoint.y }} }</code>
+        </div>
       </div>
     </aside>
   </section>
 </template>
 <script setup lang="ts">
 import { computed, ref } from "vue";
+import { IconBrandTelegram } from "@tabler/icons-vue";
 import mapImage from "@/assets/map.jpg";
 import { DIMENSIONS, useMapViewport } from "@/composables/useMapViewport";
 import quests from "@/data/quests";
@@ -77,8 +88,6 @@ import QuestFilters from "../quest-filters.vue";
 import QuestItem from "../quest-item.vue";
 import MapPoint from "./map-point.vue";
 import MapRoutes from "./map-routes.vue";
-
-const isDev = import.meta.env.DEV;
 
 const { viewBox, onPointerDown, onPointerMove, onPointerUp, onWheel } = useMapViewport();
 
@@ -225,7 +234,8 @@ function clearTemporaryPoint(): void {
   }
 }
 .map-toolbar {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 0.75rem;
   align-content: start;
   justify-items: start;
@@ -233,22 +243,31 @@ function clearTemporaryPoint(): void {
   .actions, .coords {
     padding: 0.75rem 0.5rem;
   }
-  .actions {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    .quest-filters {
-      flex-direction: column;
-    }
-  }
-  .coords code {
-    padding: 1rem;
-    font-size: 0.875rem;
-    background-color: var(--surface);
-    border-radius: 0.25rem;
-  }
   .selected-quests {
     width: 100%;
+  }
+  .actions {
+    flex-direction: column;
+    &:last-of-type {
+      margin-top: auto;
+    }
+  }
+  .help {
+    h2 {
+      margin-bottom: 0.5rem;
+      font-size: 1.125rem;
+    }
+    p {
+      margin-block: 0.5rem;
+    }
+    .coords {
+      display: grid;
+      gap: 0.25rem;
+      place-items: center;
+      font-size: 0.875rem;
+      background-color: var(--surface);
+      border-radius: 0.25rem;
+    }
   }
 }
 .map-canvas {

@@ -71,7 +71,11 @@
       </section>
 
       <section v-show="!isCompleted" class="locations">
-        <div v-if="quest.locations.acquisition.length" class="card acquisition">
+        <div
+          v-if="quest.locations.acquisition.length"
+          class="card acquisition"
+          :class="{ missing: isMap && missingLocations.acquisition }"
+        >
           <h4 class="inline">
             <icon-zoom />
             Получение
@@ -83,7 +87,11 @@
           </ul>
         </div>
 
-        <div v-if="quest.locations.start.length" class="card start">
+        <div
+          v-if="quest.locations.start.length"
+          class="card start"
+          :class="{ missing: isMap && missingLocations.start }"
+        >
           <h4 class="inline">
             <icon-map-pin />
             Начало
@@ -95,7 +103,11 @@
           </ul>
         </div>
 
-        <div v-if="quest.locations.finish.length" class="card finish">
+        <div
+          v-if="quest.locations.finish.length"
+          class="card finish"
+          :class="{ missing: isMap && missingLocations.finish }"
+        >
           <h4 class="inline">
             <icon-flag />
             Завершение
@@ -152,6 +164,12 @@ const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
 const isCompleted = computed<boolean>(() => isQuestCompleted(props.quest.id));
 const isBlocked = computed<boolean>(() => isQuestBlocked(props.quest));
+
+const missingLocations = (() => ({
+  acquisition: props.quest.locations.acquisition.some(({ mapPoint }) => !mapPoint),
+  start: props.quest.locations.start.some(({ mapPoint }) => !mapPoint),
+  finish: props.quest.locations.finish.some(({ mapPoint }) => !mapPoint)
+}))();
 
 const titleStyle = computed<CSSProperties>(() => ({
   color: isCompleted.value ? "var(--green)" : isBlocked.value ? "var(--red)" : undefined
@@ -219,6 +237,10 @@ const acquisitionData = (() => {
       background: var(--surface-raised);
       border: 1px solid var(--border);
       border-radius: var(--radius);
+      &.missing {
+        outline: 0.125rem solid var(--red);
+        outline-offset: -1px;
+      }
       &.acquisition {
         --icon-color: var(--acquisition);
       }
