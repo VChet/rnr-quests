@@ -51,9 +51,14 @@ export function isCityPoint(point: Coordinates): boolean {
 }
 
 const locations = {
+  AlturasTruckStop: { x: 1172, y: 124 },
+  BridgeportTruckStop: { x: 1222, y: 995 },
   BurneyBar: { x: 1009, y: 195 },
+  BakersfieldJunction: { x: 1126, y: 1935 },
+  BishopCity: { x: 1387, y: 1301 },
   BurneyViewpoint: { x: 849, y: 331 },
-  LebecTruckStop: { x: 1255, y: 2071 },
+  LebecNorthTruckStop: { x: 1255, y: 2071 },
+  LebecSouthTruckStop: { x: 1314, y: 2256 },
   LeggettTruckStop: { x: 96, y: 533 },
   LonePineTruckStop: { x: 1371, y: 1508 },
   MantecaSacramento: { x: 723, y: 1076 },
@@ -65,12 +70,16 @@ const locations = {
   OxnardPacificHwy: { x: 1125, y: 2319 },
   PattersonNorthTruckStop: { x: 734, y: 1393 },
   PattersonSouthTruckStop: { x: 931, y: 1668 },
+  RedRockCanyon: { x: 1441, y: 1789 },
+  SacramentoTruckStop: { x: 775, y: 838 },
   SanFranciscoGoldenGate: { x: 211, y: 1129 },
+  SanJoseOakland: { x: 362, y: 1377 },
   SanJoseTruckStop: { x: 426, y: 1377 },
   SantaBarbaraBoatStation: { x: 1008, y: 2286 },
   SantaBarbaraTruckStop: { x: 824, y: 2173 },
   SantaCruzBar: { x: 431, y: 1664 },
-  StandishTruckStop: { x: 1227, y: 342 }
+  StandishTruckStop: { x: 1227, y: 342 },
+  VictorvilleTruckStop: { x: 1632, y: 2322 }
 } as const satisfies Record<string, Coordinates>;
 
 export default { ...cities, ...locations };
