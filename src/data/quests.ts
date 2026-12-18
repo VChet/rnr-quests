@@ -3758,7 +3758,7 @@ const quests: Quest[] = [
       start: [{ description: "Около въезда на базу Сан-Клементе", mapPoint: locations.SanClemente }],
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
-    groupId: "syuzan-bruks",
+    groupId: "new-el-rancho",
     blockers: ["poputchik-do-la"],
     walkthrough: "https://www.youtube.com/watch?v=N7Q7YFddVyg"
   },
@@ -3773,7 +3773,7 @@ const quests: Quest[] = [
       start: [{ description: "На разъезде Сан-Клементе-Темекьюла-ЛА", mapPoint: { x: 1417, y: 2406 } }],
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
-    groupId: "syuzan-bruks",
+    groupId: "new-el-rancho",
     walkthrough: "https://www.youtube.com/watch?v=qj1Ea9hTJk4"
   },
   {
@@ -3790,7 +3790,7 @@ const quests: Quest[] = [
       start: [{ description: "Окснард, северное ответвление, около ж/д путей", mapPoint: locations.OxnardPacificHwy }],
       finish: [{ description: "Напротив набережной Сан-Диего", mapPoint: locations.SanDiego }]
     },
-    groupId: "syuzan-bruks",
+    groupId: "new-el-rancho",
     blockers: ["legendarniy-traker", "chyorniy-brat"],
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=9z6ePP_dWp4"
@@ -3806,7 +3806,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Темекьюла, недалеко от базы", mapPoint: locations.Temecula }]
     },
-    groupId: "syuzan-bruks",
+    groupId: "new-el-rancho",
     blockers: ["amerikanskaya-ruletka"],
     walkthrough: "https://www.youtube.com/watch?v=Wdy6_I_rbaw"
   },
@@ -3824,7 +3824,7 @@ const quests: Quest[] = [
       start: [{ description: "Палмдейл, напротив заправки перед базой (площадка у домика)", mapPoint: locations.Palmdale }],
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
-    groupId: "syuzan-bruks"
+    groupId: "new-el-rancho"
   },
   {
     id: "avariynoe-osveschenie",
@@ -3837,7 +3837,7 @@ const quests: Quest[] = [
       start: [{ description: "Викторвилл, около тракстопа", mapPoint: locations.Victorville }],
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
-    groupId: "syuzan-bruks"
+    groupId: "new-el-rancho"
   },
   {
     id: "seyf-dlya-new-el-rancho",
@@ -3853,7 +3853,7 @@ const quests: Quest[] = [
       start: [{ description: "Мохаве, между въездом и выездом с базы", mapPoint: locations.Mojave }],
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
-    groupId: "syuzan-bruks"
+    groupId: "new-el-rancho"
   },
   {
     id: "vino-dlya-kazino",
@@ -3866,7 +3866,7 @@ const quests: Quest[] = [
       start: [{ description: "Недалеко от базы Темекьюла (со стороны Сан-Диего)", mapPoint: locations.Temecula }],
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
-    groupId: "syuzan-bruks"
+    groupId: "new-el-rancho"
   },
   {
     id: "totalniy-kontrol",
@@ -3883,7 +3883,7 @@ const quests: Quest[] = [
       start: [{ description: "Тракстоп в Лебеке", mapPoint: locations.Lebec }],
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
-    groupId: "syuzan-bruks",
+    groupId: "new-el-rancho",
     flags: {
       requiresBgPlus: true
     },
@@ -3900,7 +3900,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Сан-Диего - Темекьюла в начале развязки, напротив площадки со стоянкой" }]
     },
-    groupId: "syuzan-bruks",
+    groupId: "new-el-rancho",
     blockers: ["totalniy-kontrol"],
     flags: {
       requiresBgPlus: true
