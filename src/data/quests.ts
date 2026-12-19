@@ -683,8 +683,8 @@ const quests: Quest[] = [
     giver: `"Caltrak"`,
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "При подъезде к Мохаве", mapPoint: locations.Mojave }],
-      start: [{ description: "Мохаве, центр города", mapPoint: locations.Mojave }],
+      acquisition: [{ description: "При подъезде к Мохаве", mapPoint: { x: 1392, y: 1999 } }],
+      start: [{ description: "Мохаве, тракстоп", mapPoint: { x: 1376, y: 1897 } }],
       finish: [{ description: "Тракстоп между Лебеком и ЛА, у СТО", mapPoint: locations.LebecSouthTruckStop }]
     }
   },
@@ -695,8 +695,8 @@ const quests: Quest[] = [
     giver: "Хуан Лонг",
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "Севернее Палмдейла, у разворота где офис", mapPoint: locations.Palmdale }],
-      start: [{ description: "Склад напротив тракстопа в Палмдейле", mapPoint: locations.Palmdale }],
+      acquisition: [{ description: "Севернее Палмдейла, у разворота где офис", mapPoint: { x: 1428, y: 2106 } }],
+      start: [{ description: "Склад напротив тракстопа в Палмдейле", mapPoint: { x: 1439, y: 2154 } }],
       finish: [{ description: "Площадка перед въездом в базу Палмдейл", mapPoint: locations.Palmdale }]
     },
     notes: "При движении к Мохаве следует притормозить у разворота чтобы воспользоваться им, дабы не уехать достаточно далеко пока идёт диалог.",
