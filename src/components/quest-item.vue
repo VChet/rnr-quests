@@ -71,27 +71,20 @@
       </section>
 
       <section v-show="!isCompleted" class="locations">
-        <div
-          v-if="quest.locations.acquisition.length"
-          class="card acquisition"
-          :class="{ missing: isMap && missingLocations.acquisition }"
-        >
+        <div v-if="quest.locations.acquisition.length" class="card acquisition">
           <h4 class="inline">
-            <icon-zoom />
+            <icon-circle-dot />
             Получение
           </h4>
           <ul>
             <li v-for="(acquisition, index) in quest.locations.acquisition" :key="`${quest.id}-acquisition-${index}`">
               {{ acquisition.description }}
+              <icon-zoom-question v-if="isMap && !acquisition.mapPoint" title="Отсутствует точка на карте" />
             </li>
           </ul>
         </div>
 
-        <div
-          v-if="quest.locations.start.length"
-          class="card start"
-          :class="{ missing: isMap && missingLocations.start }"
-        >
+        <div v-if="quest.locations.start.length" class="card start">
           <h4 class="inline">
             <icon-map-pin />
             Начало
@@ -99,15 +92,12 @@
           <ul>
             <li v-for="(start, index) in quest.locations.start" :key="`${quest.id}-start-${index}`">
               {{ start.description }}
+              <icon-zoom-question v-if="isMap && !start.mapPoint" title="Отсутствует точка на карте" />
             </li>
           </ul>
         </div>
 
-        <div
-          v-if="quest.locations.finish.length"
-          class="card finish"
-          :class="{ missing: isMap && missingLocations.finish }"
-        >
+        <div v-if="quest.locations.finish.length" class="card finish">
           <h4 class="inline">
             <icon-flag />
             Завершение
@@ -115,6 +105,7 @@
           <ul>
             <li v-for="(finish, index) in quest.locations.finish" :key="`${quest.id}-finish-${index}`">
               {{ finish.description }}
+              <icon-zoom-question v-if="isMap && !finish.mapPoint" title="Отсутствует точка на карте" />
             </li>
           </ul>
         </div>
@@ -134,6 +125,7 @@ import {
   IconBox,
   IconBrandYoutube,
   IconBubbleText,
+  IconCircleDot,
   IconClock,
   IconFlag,
   IconMapPin,
@@ -146,7 +138,7 @@ import {
   IconTir,
   IconToolsKitchen2,
   IconUser,
-  IconZoom
+  IconZoomQuestion
 } from "@tabler/icons-vue";
 import { getQuestChildren, hasQuestChildren } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
@@ -164,12 +156,6 @@ const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
 const isCompleted = computed<boolean>(() => isQuestCompleted(props.quest.id));
 const isBlocked = computed<boolean>(() => isQuestBlocked(props.quest));
-
-const missingLocations = (() => ({
-  acquisition: props.quest.locations.acquisition.some(({ mapPoint }) => !mapPoint),
-  start: props.quest.locations.start.some(({ mapPoint }) => !mapPoint),
-  finish: props.quest.locations.finish.some(({ mapPoint }) => !mapPoint)
-}))();
 
 const titleStyle = computed<CSSProperties>(() => ({
   color: isCompleted.value ? "var(--green)" : isBlocked.value ? "var(--red)" : undefined
@@ -237,9 +223,8 @@ const acquisitionData = (() => {
       background: var(--surface-raised);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      &.missing {
-        outline: 0.125rem solid var(--red);
-        outline-offset: -1px;
+      li > .tabler-icon-zoom-question {
+        color: var(--red);
       }
       &.acquisition {
         --icon-color: var(--acquisition);
