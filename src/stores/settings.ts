@@ -1,8 +1,10 @@
 import { computed } from "vue";
 import { createGlobalState, useLocalStorage } from "@vueuse/core";
+import { DEFAULT_VIEWPORT, type Viewport } from "@/composables/useMapViewport";
 
 interface SettingsStore {
   openedGroups: string[]
+  mapViewport: Viewport
   settings: {
     showBgPlus: boolean
     showBlocked: boolean
@@ -12,6 +14,7 @@ interface SettingsStore {
 
 const DEFAULT_STORE: SettingsStore = {
   openedGroups: [],
+  mapViewport: { ...DEFAULT_VIEWPORT },
   settings: {
     showBgPlus: false,
     showBlocked: true,
@@ -25,6 +28,10 @@ export const useSettings = createGlobalState(() => {
   const openedGroups = computed({
     get: () => preferences.value.openedGroups,
     set: (value) => { preferences.value.openedGroups = value; }
+  });
+  const viewport = computed({
+    get: () => preferences.value.mapViewport,
+    set: (value) => { preferences.value.mapViewport = value; }
   });
   const settings = computed({
     get: () => preferences.value.settings,
@@ -43,5 +50,5 @@ export const useSettings = createGlobalState(() => {
       openedGroups.value.filter((openId) => openId !== id);
   }
 
-  return { settings, isGroupOpen, setGroupState };
+  return { settings, viewport, isGroupOpen, setGroupState };
 });

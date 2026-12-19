@@ -90,10 +90,12 @@
 </template>
 <script setup lang="ts">
 import { computed, ref, watch } from "vue";
+import { useThrottleFn } from "@vueuse/core";
 import { IconBrandTelegram, IconMinus, IconPlus } from "@tabler/icons-vue";
 import mapImage from "@/assets/map.jpg";
 import { DIMENSIONS, useMapViewport } from "@/composables/useMapViewport";
 import quests from "@/data/quests";
+import { convertToMs, round } from "@/helpers/format";
 import { composeCrossPath, MARKER_SIZE } from "@/helpers/map";
 import { usePlayerStore } from "@/stores/player";
 import { useSettings } from "@/stores/settings";
@@ -104,7 +106,26 @@ import QuestItem from "../quest-item.vue";
 import MapPoint from "./map-point.vue";
 import MapRoutes from "./map-routes.vue";
 
-const { viewBox, onPointerDown, onPointerMove, onPointerUp, onWheel, zoomIn, zoomOut } = useMapViewport();
+const { settings, viewport } = useSettings();
+const {
+  mapViewport,
+  viewBox,
+  onPointerDown,
+  onPointerMove,
+  onPointerUp,
+  onWheel,
+  zoomIn,
+  zoomOut
+} = useMapViewport(viewport.value);
+
+watch(mapViewport, useThrottleFn((mapVP) => {
+  viewport.value = {
+    x: round(mapVP.x),
+    y: round(mapVP.y),
+    width: round(mapVP.width),
+    height: round(mapVP.height)
+  };
+}, convertToMs(2, "seconds")));
 
 const DRAG_THRESHOLD = 5;
 
@@ -186,7 +207,6 @@ function placeTemporaryPoint(event: PointerEvent): void {
 const selectedPointId = ref<string | null>(null);
 const selectedQuestId = ref<Quest["id"] | null>(null);
 
-const { settings } = useSettings();
 const { isQuestBlocked, isQuestCompleted } = usePlayerStore();
 
 const allMarkers = computed<Map<string, MapMarker>>(() => {
