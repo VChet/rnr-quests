@@ -7,7 +7,7 @@ export const DIMENSIONS = {
 };
 
 const MIN_ZOOM = 1;
-const MAX_ZOOM = 6;
+const MAX_ZOOM = 16;
 
 export interface Viewport {
   x: number
