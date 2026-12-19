@@ -6,6 +6,16 @@
         {{ quest.title }}
       </h3>
 
+      <button
+        v-if="isMap"
+        type="button"
+        class="show-route"
+        title="Показать маршрут на карте"
+        @click="emit('selectQuest')"
+      >
+        <icon-zoom-pan />
+      </button>
+
       <div class="state">
         <badge v-if="isBlocked" type="danger">
           Заблокировано
@@ -138,6 +148,7 @@ import {
   IconTir,
   IconToolsKitchen2,
   IconUser,
+  IconZoomPan,
   IconZoomQuestion
 } from "@tabler/icons-vue";
 import { getQuestChildren, hasQuestChildren } from "@/helpers/quests";
@@ -150,7 +161,11 @@ interface Props {
   quest: Quest
   isMap?: boolean
 }
+interface Emits {
+  selectQuest: []
+}
 const props = withDefaults(defineProps<Props>(), { isMap: false });
+const emit = defineEmits<Emits>();
 
 const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
@@ -195,6 +210,11 @@ const acquisitionData = (() => {
     h3 {
       margin-right: auto;
       font-size: 1.125rem;
+    }
+    .show-route {
+      display: grid;
+      place-items: center;
+      padding: 0.25rem;
     }
     .state {
       display: inline-flex;

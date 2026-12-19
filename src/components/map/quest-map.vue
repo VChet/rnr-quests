@@ -18,9 +18,9 @@
         :key="marker.id"
         :marker
         :selected-point="selectedPointId"
-        @select="selectedPointId = $event"
+        @select="selectPoint"
       />
-      <map-routes :marker="selectedMarker" />
+      <map-routes v-if="selectedQuest && selectedMarker" :quest="selectedQuest" :acquisition="selectedMarker.coords" />
       <g
         v-if="temporaryPoint"
         :transform="`translate(${temporaryPoint.x} ${temporaryPoint.y})`"
@@ -54,8 +54,14 @@
     <aside class="map-toolbar">
       <quest-filters class="actions" />
 
-      <ul v-if="selectedQuests.length" class="selected-quests">
-        <quest-item v-for="quest in selectedQuests" :key="quest.id" :quest is-map />
+      <ul v-if="markerQuests.length" class="selected-quests">
+        <quest-item
+          v-for="quest in markerQuests"
+          :key="quest.id"
+          :quest
+          is-map
+          @select-quest="selectedQuestId = quest.id"
+        />
       </ul>
 
       <div class="actions help">
@@ -83,7 +89,7 @@
   </section>
 </template>
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { computed, ref, watch } from "vue";
 import { IconBrandTelegram, IconMinus, IconPlus } from "@tabler/icons-vue";
 import mapImage from "@/assets/map.jpg";
 import { DIMENSIONS, useMapViewport } from "@/composables/useMapViewport";
@@ -178,6 +184,7 @@ function placeTemporaryPoint(event: PointerEvent): void {
 }
 
 const selectedPointId = ref<string | null>(null);
+const selectedQuestId = ref<Quest["id"] | null>(null);
 
 const { settings } = useSettings();
 const { isQuestBlocked, isQuestCompleted } = usePlayerStore();
@@ -218,12 +225,23 @@ const selectedMarker = computed<MapMarker | null>(() => {
   if (!selectedPointId.value) return null;
   return allMarkers.value.get(selectedPointId.value) ?? null;
 });
-const selectedQuests = computed<Quest[]>(() => selectedMarker.value?.quests ?? []);
+const markerQuests = computed<Quest[]>(() => selectedMarker.value?.quests ?? []);
+const selectedQuest = computed<Quest | null>(() => {
+  return markerQuests.value.find(({ id }) => id === selectedQuestId.value) ?? null;
+});
 
 function selectPoint(pointId: string): void {
   selectedPointId.value = selectedPointId.value === pointId ? null : pointId;
   temporaryPoint.value = null;
 }
+watch(selectedPointId, (pointId) => {
+  if (pointId) {
+    selectedQuestId.value = markerQuests.value.length === 1 ? markerQuests.value[0].id : null;
+  } else {
+    selectedQuestId.value = null;
+  }
+  temporaryPoint.value = null;
+});
 function clearSelection(): void {
   selectedPointId.value = null;
 }

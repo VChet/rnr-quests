@@ -20,36 +20,36 @@
 </template>
 <script setup lang="ts">
 import { computed } from "vue";
-import type { MapMarker, MapRoute } from "@/types/map";
+import type { Quest } from "@/types";
+import type { Coordinates, MapRoute } from "@/types/map";
 import MapPointShape from "./map-point-shape.vue";
 
 interface Props {
-  marker: MapMarker | null
+  quest: Quest
+  acquisition: Coordinates
 }
 const props = defineProps<Props>();
 
-const isSamePoint = (a: MapMarker["coords"], b: MapMarker["coords"]) => a.x === b.x && a.y === b.y;
+function isSamePoint(a: Coordinates, b: Coordinates): boolean {
+  return a.x === b.x && a.y === b.y;
+}
 
 const routes = computed<MapRoute[]>(() => {
-  if (props.marker?.type !== "acquisition") return [];
+  const { id, locations } = props.quest;
 
-  const [quest] = props.marker.quests;
-
-  const [startEntry] = quest.locations.start;
+  const [startEntry] = locations.start;
   const start = startEntry?.mapPoint;
   if (startEntry && !start) return []; // Ignore routes with start without coordinates
 
-  const finish = quest.locations.finish.find(({ mapPoint }) => mapPoint)?.mapPoint;
+  const finish = locations.finish.find(({ mapPoint }) => mapPoint)?.mapPoint;
   if (!finish) return [];
 
-  const acquisition = props.marker.coords;
-
-  const candidates = start ?
+  const candidates: MapRoute[] = start ?
     [
-      { id: `${quest.id}-acquisition-start`, target: "start" as const, from: acquisition, to: start },
-      { id: `${quest.id}-start-finish`, target: "finish" as const, from: start, to: finish }
+      { id: `${id}-acquisition-start`, target: "start", from: props.acquisition, to: start },
+      { id: `${id}-start-finish`, target: "finish", from: start, to: finish }
     ] :
-    [{ id: `${quest.id}-acquisition-finish`, target: "finish" as const, from: acquisition, to: finish }];
+    [{ id: `${id}-acquisition-finish`, target: "finish", from: props.acquisition, to: finish }];
 
   return candidates.filter(({ from, to }) => !isSamePoint(from, to));
 });
