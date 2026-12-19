@@ -77,14 +77,15 @@ function getInverseMatrix(svg: SVGSVGElement): DOMMatrix | null {
 }
 
 function zoomViewport(viewport: Viewport, anchor: Coordinates, factor: number): Viewport {
-  const width = viewport.width * factor;
-  const height = viewport.height * factor;
+  const { width } = clampViewport({ ...viewport, width: viewport.width * factor });
+
+  const scale = width / viewport.width;
 
   return clampViewport({
-    x: anchor.x - (anchor.x - viewport.x) * factor,
-    y: anchor.y - (anchor.y - viewport.y) * factor,
-    width,
-    height
+    x: anchor.x - (anchor.x - viewport.x) * scale,
+    y: anchor.y - (anchor.y - viewport.y) * scale,
+    width, // same as `viewport.width * scale`
+    height: viewport.height * scale
   });
 }
 
