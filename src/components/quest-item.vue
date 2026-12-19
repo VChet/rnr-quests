@@ -24,12 +24,13 @@
           Выполнено
         </badge>
 
-        <label v-if="!isMap">
+        <label>
           <input
             v-model="completedQuests"
             type="checkbox"
             :value="quest.id"
             :aria-label="`Отметить ${quest.title} как выполненный`"
+            @click="handleCompletion"
           >
         </label>
       </div>
@@ -129,7 +130,7 @@
   </li>
 </template>
 <script setup lang="ts">
-import { computed, type CSSProperties } from "vue";
+import { computed, inject, type CSSProperties } from "vue";
 import {
   IconBolt,
   IconBox,
@@ -151,6 +152,7 @@ import {
   IconZoomPan,
   IconZoomQuestion
 } from "@tabler/icons-vue";
+import { confirmKey } from "@/helpers/confirm";
 import { getQuestChildren, hasQuestChildren } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
 import type { Quest } from "@/types";
@@ -171,6 +173,26 @@ const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
 const isCompleted = computed<boolean>(() => isQuestCompleted(props.quest.id));
 const isBlocked = computed<boolean>(() => isQuestBlocked(props.quest));
+
+const confirmDialog = inject(confirmKey);
+function handleCompletion(event: MouseEvent): void {
+  if (!props.isMap || !confirmDialog) return;
+
+  event.preventDefault();
+
+  const shouldComplete = !isCompleted.value;
+  confirmDialog.ask({
+    title: shouldComplete ? "Отметить квест выполненным?" : "Снять отметку о выполнении?",
+    message: `Квест "${props.quest.title}" будет отмечен как ${shouldComplete ? "выполненный" : "невыполненный"}.`,
+    confirmText: shouldComplete ? "Выполнить" : "Снять отметку",
+    action: () => {
+      const updatedQuests = completedQuests.value;
+      if (shouldComplete) updatedQuests.add(props.quest.id);
+      else updatedQuests.delete(props.quest.id);
+      completedQuests.value = updatedQuests;
+    }
+  });
+}
 
 const titleStyle = computed<CSSProperties>(() => ({
   color: isCompleted.value ? "var(--green)" : isBlocked.value ? "var(--red)" : undefined

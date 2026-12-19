@@ -8,23 +8,14 @@
     <ul class="quest-chain-list">
       <quest-group v-for="(quests, groupId) of questChains" :key="groupId" :quests :group-id />
     </ul>
-    <confirm-dialog
-      ref="dialogElement"
-      :title="options?.title"
-      :message="options?.message"
-      :confirm-text="options?.confirmText"
-      @confirm="confirm"
-    />
   </main>
 </template>
 <script setup lang="ts">
-import { computed, provide, ref, useTemplateRef } from "vue";
+import { computed } from "vue";
 import questsData from "@/data/quests";
-import { confirmKey, type ConfirmOptions } from "@/helpers/confirm";
 import { usePlayerStore } from "@/stores/player";
 import { useSettings } from "@/stores/settings";
 import type { Quest } from "@/types";
-import ConfirmDialog from "@/components/confirm-dialog.vue";
 import QuestFilters from "@/components/quest-filters.vue";
 import QuestGroup from "@/components/quest-group.vue";
 
@@ -53,23 +44,6 @@ const questChains = computed(() => {
     return acc;
   }, {});
 });
-
-// Reset
-const dialogRef = useTemplateRef("dialogElement");
-const options = ref<ConfirmOptions>();
-
-function ask(optionsValue: ConfirmOptions): void {
-  options.value = optionsValue;
-  dialogRef.value?.open();
-}
-function confirm() {
-  try {
-    options.value?.action();
-  } finally {
-    dialogRef.value?.close();
-  }
-}
-provide(confirmKey, { ask });
 
 // Progress
 const completedCount = computed(() => {
