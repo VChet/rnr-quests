@@ -167,13 +167,16 @@ const quests: Quest[] = [
     },
     groupId: "storyline",
     blockers: ["vstretitsya-s-metyu"],
+    flags: {
+      shortDeliveryTimer: true
+    },
     notes: "На встречу отводится около 5 минут. Лучше заранее подъехать поближе, но не заезжать на территорию стоянки до получения задания."
   },
   {
     id: "vstrecha-v-uschele",
     title: "Встреча в ущелье",
     type: "other",
-    giver: "Джон О'Лири",
+    giver: "Фрэнк Дакота",
     acquisition: "other",
     locations: {
       acquisition: [{ description: "Тракстоп севернее Бриджпорта", mapPoint: locations.BridgeportTruckStop }],
@@ -262,13 +265,14 @@ const quests: Quest[] = [
       acquisition: [{ description: "Около Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage }],
       start: [],
       finish: [{ description: "Немного восточнее Ми-Вук-Виллидж (со стороны Бриджпорта)", mapPoint: { x: 1083, y: 1086 } }]
-    }
+    },
+    notes: "По прибытии помощь уже не понадобится и задание успешно завершится."
   },
   {
     id: "intervyu-v-doline-smerti",
-    title: "Интервью в Долине смерти",
+    title: "Интервью в Долине Смерти",
     type: "passenger",
-    giver: "Джек Аллен",
+    giver: "Джек Ален",
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Не доезжая базы Бриджпорт, со стороны Ми-Вук-Виллидж", mapPoint: { x: 1233, y: 1020 } }],
@@ -794,6 +798,9 @@ const quests: Quest[] = [
       acquisition: [{ description: "Небольшая площадка между Бриджпортом и Ми-Вук-Виллидж около посёлка в горах", mapPoint: { x: 1127, y: 1064 } }],
       start: [],
       finish: [{ description: "Ми-Вук-Виллидж, напротив базы", mapPoint: locations.MiWukVillage }]
+    },
+    flags: {
+      shortDeliveryTimer: true
     }
   },
   {
@@ -811,7 +818,7 @@ const quests: Quest[] = [
   },
   {
     id: "ochen-srochnaya-dostavka",
-    title: "Очень срочная доставка",
+    title: `"Очень Срочная Доставка"`,
     type: "passenger",
     giver: "Сара Барнес",
     acquisition: "roadside",
@@ -970,7 +977,7 @@ const quests: Quest[] = [
       start: [{ description: "Тракстоп между Бишопом и Бриджпортом", mapPoint: { x: 1301, y: 1147 } }],
       finish: [{ description: "У въезда на базу Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage }]
     },
-    notes: `Чтобы сдать, берем "Кристину".`
+    notes: `Если не получается сдать груз, берем попутчика по заданию "Кристина".`
   },
   {
     id: "dostavka-aviazapchastey",
