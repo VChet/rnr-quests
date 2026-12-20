@@ -1,20 +1,19 @@
 <template>
   <li :id="quest.id" class="quest-item">
     <header class="quest-header" :style="titleStyle">
-      <component :is="typeData.icon" :title="typeData.text" />
-      <h3>
-        {{ quest.title }}
-      </h3>
-
-      <button
-        v-if="isMap"
-        type="button"
-        class="show-route"
-        title="Показать маршрут на карте"
-        @click="emit('selectQuest')"
-      >
-        <icon-zoom-pan />
-      </button>
+      <div class="quest-title">
+        <component :is="typeData.icon" :title="typeData.text" />
+        <h3>{{ quest.title }}</h3>
+        <button
+          v-if="isMap"
+          type="button"
+          class="show-route"
+          title="Показать маршрут на карте"
+          @click="emit('selectQuest')"
+        >
+          <icon-zoom-pan />
+        </button>
+      </div>
 
       <div class="state">
         <badge v-if="isBlocked" type="danger">
@@ -29,7 +28,7 @@
             v-model="completedQuests"
             type="checkbox"
             :value="quest.id"
-            :aria-label="`Отметить ${quest.title} как выполненный`"
+            :title="`Отметить ${quest.title} как выполненный`"
             @click="handleCompletion"
           >
         </label>
@@ -226,17 +225,20 @@ const acquisitionData = (() => {
   .quest-header {
     display: flex;
     gap: 0.5rem;
-    align-items: center;
     justify-content: space-between;
     min-height: 1.5rem;
-    h3 {
-      margin-right: auto;
-      font-size: 1.125rem;
-    }
-    .show-route {
-      display: grid;
-      place-items: center;
-      padding: 0.25rem;
+    .quest-title {
+      display: inline-flex;
+      gap: 0.5rem;
+      align-items: center;
+      h3 {
+        font-size: 1.125rem;
+      }
+      .show-route {
+        display: grid;
+        place-items: center;
+        padding: 0.25rem;
+      }
     }
     .state {
       display: inline-flex;
