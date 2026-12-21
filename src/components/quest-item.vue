@@ -158,8 +158,8 @@ import {
   IconPhoneIncoming,
   IconPuzzle,
   IconRadio,
+  IconRoad,
   IconSemiTrailer,
-  IconThumbUp,
   IconTir,
   IconToolsKitchen2,
   IconUser,
@@ -225,7 +225,7 @@ const acquisitionData = (() => {
   switch (props.quest.acquisition) {
     case "radio": return { text: "СВ-радио", icon: IconPhoneIncoming };
     case "news": return { text: "Срочные новости", icon: IconRadio };
-    case "roadside": return { text: "Попутчик", icon: IconThumbUp };
+    case "roadside": return { text: "У дороги", icon: IconRoad };
     case "bar": return { text: "Бар", icon: IconToolsKitchen2 };
     case "newspaper": return { text: "Газета в баре", icon: IconNews };
     case "other": default: return { text: "Прочее", icon: IconBubbleText };
