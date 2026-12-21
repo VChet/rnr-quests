@@ -65,17 +65,17 @@
         </a>
       </div>
 
-      <section v-if="!isMap && (quest.blockers || hasQuestChildren(quest.id))" class="blockers">
+      <section v-if="quest.blockers || hasQuestChildren(quest.id)" class="blockers">
         <div v-if="quest.blockers?.length" class="card">
           Доступно после
           <div class="dependencies">
-            <quest-link v-for="parentId in quest.blockers" :key="parentId" :quest-id="parentId" />
+            <quest-link v-for="parentId in quest.blockers" :key="parentId" :quest-id="parentId" :is-map />
           </div>
         </div>
         <div v-if="hasQuestChildren(quest.id)" class="card">
           Открывает
           <div class="dependencies">
-            <quest-link v-for="child in getQuestChildren(quest.id)" :key="child.id" :quest-id="child.id" />
+            <quest-link v-for="child in getQuestChildren(quest.id)" :key="child.id" :quest-id="child.id" :is-map />
           </div>
         </div>
       </section>
@@ -305,13 +305,9 @@ const acquisitionData = (() => {
       grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
       .card {
         display: flex;
+        flex-wrap: wrap;
         gap: 0.25rem;
         align-items: center;
-      }
-      a {
-        font-style: italic;
-        font-weight: bold;
-        text-decoration: none;
       }
     }
     .locations {
