@@ -139,6 +139,7 @@ import {
   IconClock,
   IconFlag,
   IconMapPin,
+  IconNews,
   IconNotes,
   IconPhoneIncoming,
   IconPuzzle,
@@ -212,6 +213,7 @@ const acquisitionData = (() => {
     case "news": return { text: "Срочные новости", icon: IconRadio };
     case "roadside": return { text: "Попутчик", icon: IconThumbUp };
     case "bar": return { text: "Бар", icon: IconToolsKitchen2 };
+    case "newspaper": return { text: "Газета в баре", icon: IconNews };
     case "other": default: return { text: "Прочее", icon: IconBubbleText };
   }
 })();

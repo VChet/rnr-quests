@@ -6,7 +6,7 @@ interface QuestLocation {
 }
 
 type QuestType = "passenger" | "parcel" | "trailer" | "other";
-type QuestAcquisitionMethod = "radio" | "news" | "roadside" | "bar" | "other";
+type QuestAcquisitionMethod = "radio" | "news" | "roadside" | "bar" | "newspaper" | "other";
 
 export interface QuestGroup {
   id: string

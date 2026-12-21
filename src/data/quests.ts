@@ -316,7 +316,7 @@ const quests: Quest[] = [
     title: "Отходы из Стэндиша",
     type: "trailer",
     giver: "Мэрия города Стэндиш",
-    acquisition: "bar",
+    acquisition: "newspaper",
     locations: {
       acquisition: [
         { description: `Бар около Колфакса: "Вывоз бытового мусора"`, mapPoint: locations.Colfax },
@@ -444,7 +444,7 @@ const quests: Quest[] = [
     title: "Супер-трак мусор",
     type: "trailer",
     giver: "Мэрия города Рино",
-    acquisition: "bar",
+    acquisition: "newspaper",
     locations: {
       acquisition: [
         { description: "Бар, около Колфакса", mapPoint: locations.Colfax },
@@ -626,7 +626,7 @@ const quests: Quest[] = [
     title: "Красивый вид",
     type: "other",
     giver: "Николас Перепелов",
-    acquisition: "bar",
+    acquisition: "newspaper",
     locations: {
       acquisition: [{ description: "Бары в окрестностях Берни", mapPoint: locations.Burney }],
       start: [],
@@ -873,7 +873,7 @@ const quests: Quest[] = [
     title: `"Звезда Индии"`,
     type: "other",
     giver: "Николас Перепелов",
-    acquisition: "bar",
+    acquisition: "newspaper",
     locations: {
       acquisition: [{ description: "Бары около Сан-Диего", mapPoint: locations.SanDiego }],
       start: [],
@@ -981,7 +981,7 @@ const quests: Quest[] = [
     title: "Старые покрышки",
     type: "trailer",
     giver: "Роберт Джонсон",
-    acquisition: "bar",
+    acquisition: "newspaper",
     locations: {
       acquisition: [
         { description: "Бар около Бишопа", mapPoint: locations.Bishop },
@@ -1366,7 +1366,7 @@ const quests: Quest[] = [
     title: "Турбина",
     type: "trailer",
     giver: "Барбара Кларк",
-    acquisition: "bar",
+    acquisition: "newspaper",
     locations: {
       acquisition: [
         { description: "Бары в окрестностях Орленда", mapPoint: locations.Orland },
@@ -4156,7 +4156,7 @@ const quests: Quest[] = [
     title: "Контрафакт",
     type: "trailer",
     giver: `"Полицейский департамент Сан-Хосе"`,
-    acquisition: "bar",
+    acquisition: "newspaper",
     locations: {
       acquisition: [{ description: "В любом баре на всей территории" }],
       start: [{ description: "Севернее Сан-Хосе, недалеко от поворота на тракстоп со стороны Окленда", mapPoint: locations.SanJoseOakland }],
@@ -4402,7 +4402,7 @@ const quests: Quest[] = [
     title: "За чистоту Реддинга",
     type: "trailer",
     giver: `"Redding's Builders"`,
-    acquisition: "bar",
+    acquisition: "newspaper",
     locations: {
       acquisition: [
         { description: "Бар около Колфакса", mapPoint: locations.Colfax },
