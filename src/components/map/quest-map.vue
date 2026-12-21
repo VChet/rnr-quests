@@ -71,14 +71,11 @@
           Указывать координаты по клику
         </label>
         <p v-if="pointByClick">
-          Нажмите на карту, где требуется поставить метку. Координаты появятся ниже.
+          Нажмите на карту, чтобы получить координаты метки.
           Отправьте их в
           <a href="https://t.me/rnr_quests" target="_blank" title="Группа проекта в Telegram">
             <icon-brand-telegram /> Telegram
           </a> вместе с названием задания.
-        </p>
-        <p v-else>
-          Включите режим, чтобы указать место на карте, которого не хватает для задания.
         </p>
         <div v-if="temporaryPoint" class="coords">
           <code>{ x: {{ temporaryPoint.x }}, y: {{ temporaryPoint.y }} }</code>
@@ -171,6 +168,7 @@ function handlePointerUp(event: PointerEvent): void {
       selectPoint(pointId);
     } else {
       clearSelection();
+      temporaryPoint.value = null;
       if (pointByClick.value) placeTemporaryPoint(event);
     }
   }
@@ -260,7 +258,6 @@ watch(selectedPointId, (pointId) => {
   } else {
     selectedQuestId.value = null;
   }
-  temporaryPoint.value = null;
 });
 function clearSelection(): void {
   selectedPointId.value = null;
