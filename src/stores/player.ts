@@ -1,5 +1,6 @@
 import { computed } from "vue";
 import { createGlobalState, useLocalStorage } from "@vueuse/core";
+import { MIGRATIONS } from "@/helpers/migration";
 import type { Quest } from "@/types";
 
 export interface PlayerStore {
@@ -8,31 +9,39 @@ export interface PlayerStore {
 }
 
 export const DEFAULT_STORE: PlayerStore = {
-  version: 1,
+  version: 2,
   completedQuests: []
 };
 
 export function normalizePlayerStore(value: unknown): PlayerStore {
   const raw = value && typeof value === "object" ? value as Partial<PlayerStore> : {};
 
-  function stringify(payload: unknown): string[] {
-    return Array.isArray(payload) ?
-      [...new Set(payload.filter((item) => typeof item === "string"))] :
-      [];
+  const version = Number.isInteger(raw.version) && raw.version! >= 1 ? raw.version! : 1;
+  const completedQuests = Array.isArray(raw.completedQuests) ?
+    [...new Set(raw.completedQuests.filter((item) => typeof item === "string"))] :
+    [];
+
+  let store: PlayerStore = { version, completedQuests };
+  if (store.version > DEFAULT_STORE.version) throw new Error(`Unsupported store version: ${store.version}`);
+
+  while (store.version < DEFAULT_STORE.version) {
+    const migrate = MIGRATIONS[store.version];
+    if (!migrate) throw new Error(`Missing migration for version: ${store.version}`);
+    const nextStore = migrate(store);
+    if (nextStore.version !== store.version + 1) throw new Error(`Invalid migration from version ${store.version}`);
+    store = nextStore;
   }
 
-  return {
-    version: DEFAULT_STORE.version,
-    completedQuests: stringify(raw.completedQuests)
-  };
+  return store;
 }
 
 export const usePlayerStore = createGlobalState(() => {
-  const player = useLocalStorage<PlayerStore>("player", DEFAULT_STORE, { mergeDefaults: true });
+  const player = useLocalStorage<PlayerStore>("player", DEFAULT_STORE);
+  player.value = normalizePlayerStore(player.value);
 
   // Sync
   function getSnapshot(): PlayerStore {
-    return normalizePlayerStore(player.value);
+    return player.value;
   }
   function replaceStore(value: unknown): void {
     player.value = normalizePlayerStore(value);

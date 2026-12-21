@@ -118,8 +118,27 @@ describe("normalizePlayerStore", () => {
     expect(result).toEqual({ version: DEFAULT_STORE.version, completedQuests: ["quest-1"] });
   });
 
-  it("always sets the current store version", () => {
-    const result = normalizePlayerStore({ version: DEFAULT_STORE.version + 1 });
-    expect(result.version).toBe(DEFAULT_STORE.version);
+  it("migrates completed quest IDs from version 1", () => {
+    const result = normalizePlayerStore({
+      version: 1,
+      completedQuests: ["konfiskovanniy-gruz", "BRM=ForfeitCargo", "quest-unknown"]
+    });
+
+    expect(result).toEqual({ version: DEFAULT_STORE.version, completedQuests: ["BRM=ForfeitCargo", "quest-unknown"] });
+  });
+
+  it("treats stores without a version as version 1 and migrates them", () => {
+    const result = normalizePlayerStore({ completedQuests: ["konfiskovanniy-gruz"] });
+    expect(result).toEqual({ version: DEFAULT_STORE.version, completedQuests: ["BRM=ForfeitCargo"] });
+  });
+
+  it("does not remigrate stores already at the current version", () => {
+    const result = normalizePlayerStore({ version: DEFAULT_STORE.version, completedQuests: ["konfiskovanniy-gruz"] });
+    expect(result.completedQuests).toEqual(["konfiskovanniy-gruz"]);
+  });
+
+  it("rejects stores from a newer version", () => {
+    expect(() => normalizePlayerStore({ version: DEFAULT_STORE.version + 1 }))
+      .toThrow(`Unsupported store version: ${DEFAULT_STORE.version + 1}`);
   });
 });
