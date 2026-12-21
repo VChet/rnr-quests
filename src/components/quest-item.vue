@@ -73,7 +73,12 @@
         <div v-if="quest.blockers?.length" class="card">
           Доступно после
           <div class="dependencies">
-            <quest-link v-for="parentId in quest.blockers" :key="parentId" :quest-id="parentId" :is-map />
+            <template v-for="(group, groupIndex) in getBlockerGroups(quest.blockers)" :key="groupIndex">
+              <template v-for="(blockerId, blockerIndex) in group" :key="blockerId">
+                <span v-if="blockerIndex > 0">или</span>
+                <quest-link :quest-id="blockerId" :is-map />
+              </template>
+            </template>
           </div>
         </div>
         <div v-if="hasQuestChildren(quest.id)" class="card">
@@ -158,7 +163,7 @@ import {
   IconZoomQuestion
 } from "@tabler/icons-vue";
 import { confirmKey } from "@/helpers/confirm";
-import { getQuestChildren, hasQuestChildren } from "@/helpers/quests";
+import { getBlockerGroups, getQuestChildren, hasQuestChildren } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
 import type { Quest } from "@/types";
 import Badge from "./badge.vue";
@@ -301,6 +306,7 @@ const { copy } = useClipboard();
       .dependencies {
         display: inline-flex;
         gap: 0.5rem;
+        align-items: center;
       }
     }
     .blockers,

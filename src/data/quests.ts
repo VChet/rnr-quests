@@ -1611,7 +1611,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Немного не доезжая базы Темекьюла (на въезде в город)", mapPoint: locations.Temecula }]
     },
-    blockers: ["dnm=copyofhorses", "dnm=copyofhorses_back", "dnm=Black_devil"],
+    blockers: [["dnm=copyofhorses", "dnm=copyofhorses_back", "dnm=Black_devil"]],
     notes: `Задание появится только если уничтожить груз заданий "Скачки в Сан-Диего", "Возвращение лошадей", "Продажа "Черного Дьявола"".`,
     walkthrough: "https://www.youtube.com/watch?v=zD8rsP_swew"
   },
@@ -2571,7 +2571,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бриджпорт, напротив выезда с базы", mapPoint: locations.Bridgeport }]
     },
     groupId: "rainbow-ltd",
-    blockers: ["qDineev=qPoputchik6", "short_2_1=promo_mat", "short_2_1=wine"],
+    blockers: ["qDineev=qPoputchik6", ["short_2_1=promo_mat", "short_2_1=wine"]],
     walkthrough: "https://www.youtube.com/watch?v=BtYSdzKu9lc"
   },
   {
@@ -2586,7 +2586,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окснард, северное ответвление, недалеко от ж/д путей", mapPoint: locations.OxnardPacificHwy }]
     },
     groupId: "rainbow-ltd",
-    blockers: ["short_2_1=postman_2", "short_2_1=cards", "short_2_1=beer"]
+    blockers: [["short_2_1=postman_2", "short_2_1=cards", "short_2_1=beer"]]
   },
   {
     id: "short_2_1=svord_info_1",
@@ -2600,7 +2600,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар на тракстопе между Стэндишем и Рино" }]
     },
     groupId: "rainbow-ltd",
-    blockers: ["short_2_1=suvenir", "short_2_1=zaglushka"],
+    blockers: [["short_2_1=suvenir", "short_2_1=zaglushka"]],
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -2643,7 +2643,7 @@ const quests: Quest[] = [
       finish: [{ description: "Площадка перед въездом в базу Палмдейл", mapPoint: locations.Palmdale }]
     },
     groupId: "rainbow-ltd",
-    blockers: ["short_2_1=postman_2", "short_2_1=cards", "short_2_1=zaglushka"]
+    blockers: [["short_2_1=postman_2", "short_2_1=cards", "short_2_1=zaglushka"]]
   },
   {
     id: "short_2_1=gun",
@@ -2692,7 +2692,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар на тракстопе в Сакраменто", mapPoint: locations.SacramentoTruckStop }]
     },
     groupId: "rainbow-ltd",
-    blockers: ["short_2_1=cards", "short_2_1=beer"],
+    blockers: [["short_2_1=cards", "short_2_1=beer"]],
     flags: {
       requiresBgPlus: true
     },
@@ -2727,7 +2727,7 @@ const quests: Quest[] = [
       finish: [{ description: "Атаскадеро, площадка справа при подъезде к тракстопу", mapPoint: locations.Atascadero }]
     },
     groupId: "rainbow-ltd",
-    blockers: ["short_2_1=postman_2", "short_2_1=raduga_1"]
+    blockers: [["short_2_1=postman_2", "short_2_1=raduga_1"]]
   },
   {
     id: "short_2_1=zaglushka_2",
@@ -2946,7 +2946,7 @@ const quests: Quest[] = [
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
     groupId: "reno-electronics",
-    blockers: ["short_market=market_holod", "short_market=market_slots"],
+    blockers: [["short_market=market_holod", "short_market=market_slots"]],
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=uzU4SYP9sxA"
   },
@@ -3010,7 +3010,7 @@ const quests: Quest[] = [
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
     groupId: "reno-electronics",
-    blockers: ["short_market=market_brak", "short_market=market_mobila"],
+    blockers: [["short_market=market_brak", "short_market=market_mobila"]],
     walkthrough: "https://www.youtube.com/watch?v=jTqp6ccyBJs"
   },
   {
@@ -3351,7 +3351,7 @@ const quests: Quest[] = [
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
     groupId: "south-sf-airport",
-    blockers: ["short_port=musor_4", "short_aeroport=aero_meteo", "short_aeroport=aero_radio"],
+    blockers: ["short_port=musor_4", ["short_aeroport=aero_meteo", "short_aeroport=aero_radio"]],
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3485,7 +3485,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "majestic-13",
-    blockers: ["short_ufo=ufo_eqip", "short_ufo=ufo_rosuel"],
+    blockers: [["short_ufo=ufo_eqip", "short_ufo=ufo_rosuel"]],
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3515,7 +3515,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "majestic-13",
-    blockers: ["altman_4=rab_2", "short_ufo=ufo_animal", "short_ufo=ufo_rosuel"]
+    blockers: ["altman_4=rab_2", ["short_ufo=ufo_animal", "short_ufo=ufo_rosuel"]]
   },
   {
     id: "short_ufo=ufo_art",
@@ -3529,7 +3529,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "majestic-13",
-    blockers: ["short_ufo=ufo_eqip", "short_ufo=ufo_disk"],
+    blockers: [["short_ufo=ufo_eqip", "short_ufo=ufo_disk"]],
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3558,7 +3558,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "majestic-13",
-    blockers: ["short_ufo=ufo_lab", "short_ufo=ufo_art"],
+    blockers: [["short_ufo=ufo_lab", "short_ufo=ufo_art"]],
     walkthrough: "https://www.youtube.com/watch?v=_QouGzmCKLc"
   },
   {
@@ -3673,7 +3673,7 @@ const quests: Quest[] = [
       finish: [{ description: "Барстоу, у въезда на тракстоп", mapPoint: locations.Barstow }]
     },
     groupId: "ca-daylight",
-    blockers: ["short_video=video_dekor", "short_video=video_reklama"],
+    blockers: [["short_video=video_dekor", "short_video=video_reklama"]],
     walkthrough: "https://www.youtube.com/watch?v=vyfjP7SLQ8Q"
   },
   {
@@ -3688,7 +3688,7 @@ const quests: Quest[] = [
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
     groupId: "ca-daylight",
-    blockers: ["short_video=video_clip"],
+    blockers: [["short_video=video_clip", "short_video=video_retrans"]],
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3721,7 +3721,7 @@ const quests: Quest[] = [
       finish: [{ description: "Между Бейкерсфилдом и Мохаве, район ветряков", mapPoint: locations.MojaveWindmills }]
     },
     groupId: "ca-daylight",
-    blockers: ["short_video=video_terror", "short_video=video_beisboll"],
+    blockers: [["short_video=video_terror", "short_video=video_beisboll"]],
     walkthrough: "https://www.youtube.com/watch?v=mv1rMfrsBSo"
   },
   {
@@ -3755,7 +3755,7 @@ const quests: Quest[] = [
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
     groupId: "ca-daylight",
-    blockers: ["altman_4=passenger", "short_video=video_zavod"],
+    blockers: ["altman_4=passenger", ["short_video=video_zavod", "short_video=video_retrans"]],
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=hx0ID3jGoyw"
   },
@@ -3855,7 +3855,7 @@ const quests: Quest[] = [
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
     groupId: "new-el-rancho",
-    blockers: ["short_casino=casino_bar", "short_casino=casino_ruletka_2"]
+    blockers: [["short_casino=casino_bar", "short_casino=casino_ruletka_2"]]
   },
   {
     id: "short_casino=casino_generator",
@@ -3869,7 +3869,7 @@ const quests: Quest[] = [
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
     groupId: "new-el-rancho",
-    blockers: ["short_casino=casino_vip", "short_casino=casino_hotel"]
+    blockers: [["short_casino=casino_vip", "short_casino=casino_hotel"]]
   },
   {
     id: "short_casino=casino_seif",
@@ -3900,7 +3900,7 @@ const quests: Quest[] = [
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
     groupId: "new-el-rancho",
-    blockers: ["short_casino=casino_box", "short_casino=casino_ruletka"]
+    blockers: [["short_casino=casino_box", "short_casino=casino_ruletka"]]
   },
   {
     id: "short_casino=casino_ohrana",
@@ -3918,7 +3918,7 @@ const quests: Quest[] = [
       finish: [{ description: "Сан-Диего, около поворота с набережной", mapPoint: locations.SanDiego }]
     },
     groupId: "new-el-rancho",
-    blockers: ["short_casino=casino_hotel", "short_casino=casino_bar"],
+    blockers: [["short_casino=casino_hotel", "short_casino=casino_bar"]],
     flags: {
       requiresBgPlus: true
     },
@@ -4016,7 +4016,7 @@ const quests: Quest[] = [
       finish: [{ description: "Минден, центр города", mapPoint: locations.Minden }]
     },
     groupId: "mitchells-apple",
-    blockers: ["short_1=navoz_1", "short_1=appricot_1"],
+    blockers: [["short_1=navoz_1", "short_1=appricot_1"]],
     flags: {
       requiresBgPlus: true
     }
@@ -4033,7 +4033,7 @@ const quests: Quest[] = [
       finish: [{ description: "Паттерсон, напротив базы, под мостом", mapPoint: locations.Patterson }]
     },
     groupId: "mitchells-apple",
-    blockers: ["altman_4=legenda", "short_1=appls_1", "short_1=navoz_1"],
+    blockers: ["altman_4=legenda", ["short_1=appls_1", "short_1=navoz_1"]],
     flags: {
       requiresBgPlus: true
     },
@@ -4051,7 +4051,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар между Мантикой и Паттерсоном", mapPoint: locations.PattersonNorthTruckStop }]
     },
     groupId: "mitchells-apple",
-    blockers: ["short_1=himia", "short_1=appls_1"],
+    blockers: [["short_1=himia", "short_1=appls_1"]],
     flags: {
       requiresBgPlus: true
     },
@@ -4090,7 +4090,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар между Мантикой и Паттерсоном", mapPoint: locations.PattersonNorthTruckStop }]
     },
     groupId: "mitchells-apple",
-    blockers: ["short_1=himia", "short_1=many_2"],
+    blockers: [["short_1=himia", "short_1=many_2"]],
     flags: {
       requiresBgPlus: true
     },
@@ -4224,7 +4224,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "oakland-port",
-    blockers: ["short_port=port_oil", "short_port=port_coal"]
+    blockers: [["short_port=port_oil", "short_port=port_coal"]]
   },
   {
     id: "short_port=port_uran",
@@ -4238,7 +4238,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "oakland-port",
-    blockers: ["short_port=port_coal", "short_port=port_motor"],
+    blockers: [["short_port=port_coal", "short_port=port_motor"]],
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -4299,7 +4299,7 @@ const quests: Quest[] = [
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
     groupId: "oakland-port",
-    blockers: ["short_port=port_oil", "short_port=musor_5"],
+    blockers: [["short_port=port_oil", "short_port=musor_5"]],
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -4459,7 +4459,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "mantica-auto-repair",
-    blockers: ["short_avtoservis=avto_lift", "short_avtoservis=avto_vint"],
+    blockers: [["short_avtoservis=avto_lift", "short_avtoservis=avto_vint"]],
     walkthrough: "https://www.youtube.com/watch?v=rfMYvXOQuYs"
   },
   {
@@ -4477,7 +4477,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "mantica-auto-repair",
-    blockers: ["short_avtoservis=avto_uaguar", "short_avtoservis=avto_jeep"],
+    blockers: [["short_avtoservis=avto_uaguar", "short_avtoservis=avto_jeep"]],
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -4510,7 +4510,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "mantica-auto-repair",
-    blockers: ["short_avtoservis=avto_retro", "short_avtoservis=avto_jeep"],
+    blockers: [["short_avtoservis=avto_retro", "short_avtoservis=avto_jeep"]],
     walkthrough: "https://www.youtube.com/watch?v=aCDFlU3naIM"
   },
   {
@@ -4555,7 +4555,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "mantica-auto-repair",
-    blockers: ["short_avtoservis=avto_bolid", "short_avtoservis=avto_baggy"],
+    blockers: [["short_avtoservis=avto_bolid", "short_avtoservis=avto_baggy"]],
     walkthrough: "https://www.youtube.com/watch?v=o7fTbo-j1SY"
   },
   {
@@ -4620,12 +4620,26 @@ const quests: Quest[] = [
         { description: "В районе Гринфилда при движении к Атаскадеро", mapPoint: locations.Greenfield },
         { description: "При подъезде к Окснарду со стороны Санта-Барбары", mapPoint: locations.Oxnard }
       ],
-      start: [{ description: "Между Санта-Барбарой и Атаскадеро" }],
+      start: [],
+      finish: [{ description: "Между Санта-Барбарой и Атаскадеро" }]
+    },
+    groupId: "colonel-alan-bennet",
+    blockers: [["short_army=army_mans", "short_army=army_dizel"]],
+    notes: "Полковник стоит со стороны, противоположной той, куда ехать. Начинает выполнение следующего задания."
+  },
+  {
+    id: "short_army=army_draiver_2",
+    title: "На службе",
+    type: "passenger",
+    giver: "Полковник Алан Беннет",
+    acquisition: "other",
+    locations: {
+      acquisition: [{ description: "Между Санта-Барбарой и Атаскадеро" }],
+      start: [],
       finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.SantaBarbaraBoatStation }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: ["short_army=army_mans", "short_army=army_dizel"],
-    notes: "Полковник стоит со стороны, противоположной той, куда ехать."
+    blockers: ["short_army=army_draiver", ["short_army=army_mans", "short_army=army_dizel"]]
   },
   {
     id: "short_army=army_beton",
@@ -4639,7 +4653,7 @@ const quests: Quest[] = [
       finish: [{ description: "Южнее Мохаве, недалеко от отдельно стоящего мотеля, у закрытого въезда на полигон", mapPoint: locations.Mojave }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: ["short_army=army_mans"]
+    blockers: [["short_army=army_draiver_2", "short_army=army_mans"]]
   },
   {
     id: "short_army=army_mans",
@@ -4667,7 +4681,7 @@ const quests: Quest[] = [
       finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: ["short_army=army_beton"],
+    blockers: [["short_army=army_beton", "short_army=army_draiver_2"]],
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -4757,7 +4771,7 @@ const quests: Quest[] = [
       finish: [{ description: "Викторвилл, не доезжая базы, под рекламным щитом (на въезде в город)", mapPoint: locations.Victorville }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: ["short_army=army_med", "short_army=army_dress"]
+    blockers: [["short_army=army_med", "short_army=army_dress"]]
   },
   {
     id: "short_army=army_mex",
@@ -4774,7 +4788,7 @@ const quests: Quest[] = [
       finish: [{ description: "Тракстоп около Сан-Диего (в сторону Темекьюлы), у мотеля", mapPoint: locations.SanDiego }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: ["short_army=army_dress", "short_army=army_med"]
+    blockers: [["short_army=army_dress", "short_army=army_med"]]
   },
   {
     id: "short_army=army_dizel_2",
@@ -4788,7 +4802,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бишоп, центр города, напротив стадиона", mapPoint: locations.BishopCity }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: ["short_army=army_food", "short_army=army_mex"],
+    blockers: [["short_army=army_food", "short_army=army_mex"]],
     notes: "Это заключительное задание от Полковника."
   },
   {

@@ -1,6 +1,7 @@
 import { computed } from "vue";
 import { createGlobalState, useLocalStorage } from "@vueuse/core";
 import { MIGRATIONS } from "@/helpers/migration";
+import { getBlockerGroups } from "@/helpers/quests";
 import type { Quest } from "@/types";
 
 export interface PlayerStore {
@@ -57,7 +58,7 @@ export const usePlayerStore = createGlobalState(() => {
     return completedQuests.value.has(questId);
   }
   function isQuestBlocked(quest: Quest): boolean {
-    return quest.blockers?.some((id) => !isQuestCompleted(id)) ?? false;
+    return getBlockerGroups(quest.blockers).some((group) => !group.some(isQuestCompleted));
   }
   function toggleGroupState(quests: Quest[]): void {
     const questIds = quests.map(({ id }) => id);

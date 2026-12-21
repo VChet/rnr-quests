@@ -7,6 +7,7 @@ interface QuestLocation {
 
 type QuestType = "passenger" | "parcel" | "trailer" | "other";
 type QuestAcquisitionMethod = "radio" | "news" | "roadside" | "bar" | "newspaper" | "other";
+export type QuestBlocker = Quest["id"] | Quest["id"][];
 
 export interface QuestGroup {
   id: string
@@ -26,7 +27,7 @@ export interface Quest {
     finish: QuestLocation[]
   }
   groupId?: QuestGroup["id"]
-  blockers?: Quest["id"][]
+  blockers?: QuestBlocker[]
   flags?: {
     shortAcquisitionTimer?: true
     shortDeliveryTimer?: true

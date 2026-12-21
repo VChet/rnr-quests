@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import quests from "@/data/quests";
-import { getGroupData, getQuestData } from "@/helpers/quests";
+import { getBlockerGroups, getGroupData, getQuestData } from "@/helpers/quests";
 
 describe("quest data", () => {
   it("uses unique quest IDs", () => {
@@ -25,9 +25,15 @@ describe("quest data", () => {
   it("checks whether every quest reference exists", () => {
     for (const quest of quests) {
       const { id, blockers = [] } = quest;
-      expect(new Set(blockers).size, `Quest "${id}" contains duplicate blockers`).toBe(blockers.length);
+      const blockerIds = getBlockerGroups(blockers).flat();
 
-      for (const blockerId of blockers) {
+      expect(new Set(blockerIds).size, `Quest "${id}" contains duplicate blockers`).toBe(blockerIds.length);
+
+      for (const group of getBlockerGroups(blockers)) {
+        expect(group.length, `Quest "${id}" contains an empty blocker group`).toBeGreaterThan(0);
+      }
+
+      for (const blockerId of blockerIds) {
         expect(getQuestData(blockerId), `Quest "${id}" references missing blocker "${blockerId}"`).toBeTruthy();
         expect(blockerId, `Quest "${id}" references itself as a blocker`).not.toBe(id);
       }
@@ -56,23 +62,20 @@ describe("quest data", () => {
     );
   }, 30_000);
 
-  it("checks whether quest dependencies contain cycles", () => {
-    const visited = new Set<string>();
-    const visiting = new Set<string>();
+  it("checks whether every quest is reachable", () => {
+    const reachable = new Set<string>();
 
-    function visit(questId: string): void {
-      if (visiting.has(questId)) throw new Error(`Dependency cycle detected at quest "${questId}"`);
-      if (visited.has(questId)) return;
+    while (true) {
+      const newlyReachable = quests.filter((quest) => {
+        if (reachable.has(quest.id)) return false;
+        return getBlockerGroups(quest.blockers).every((group) => group.some((id) => reachable.has(id)));
+      });
+      if (!newlyReachable.length) break;
 
-      visiting.add(questId);
-
-      const quest = getQuestData(questId);
-      for (const blockerId of quest?.blockers ?? []) visit(blockerId);
-
-      visiting.delete(questId);
-      visited.add(questId);
+      for (const quest of newlyReachable) reachable.add(quest.id);
     }
 
-    for (const quest of quests) visit(quest.id);
+    const unreachable = quests.filter(({ id }) => !reachable.has(id)).map(({ id }) => id);
+    expect(unreachable, "Some quests are unreachable due to unresolved dependencies").toEqual([]);
   });
 });
