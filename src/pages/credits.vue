@@ -9,10 +9,8 @@
       <li>
         <p>
           Основная информация о побочных заданиях игры собрана на основе материалов
-
           <a href="https://rnr-wiki.ru" target="_blank" rel="noopener noreferrer">
-            <icon-brand-wikipedia />
-            RnR Wiki
+            <icon-brand-wikipedia /> RnR Wiki
           </a>.
         </p>
         <p>Авторы оригинальных материалов:</p>
@@ -23,31 +21,32 @@
       </li>
     </ul>
 
-    <h2>Сообщество мододелов</h2>
+    <h2>Игровые файлы</h2>
     <p>
-      Благодарность участникам сообщества
-      <a href="https://t.me/kotrchat" target="_blank" rel="noopener noreferrer">
-        <icon-brand-telegram />
-        RignRoll | Hard Truck | King of the Road
-      </a> за исследование игровых файлов и предоставленные материалы.
+      Благодарность
+      <a href="https://github.com/aleko2144" target="_blank" rel="noopener noreferrer">
+        <icon-brand-github /> aleko2144
+      </a> за скрипты для шифрации и дешифрации XML-файлов.
     </p>
-
-    <h2>Расшифрованные игровые файлы</h2>
     <p>
       Благодарность
       <a href="https://github.com/JosueCA/RigNRoll-modding" target="_blank" rel="noopener noreferrer">
-        <icon-brand-github />
-        JosueCA
+        <icon-brand-github /> JosueCA
       </a> за исследование и публикацию расшифрованных игровых файлов.
       Эти материалы позволили точнее идентифицировать задания.
+    </p>
+    <p>
+      Благодарность участникам сообщества
+      <a href="https://t.me/kotrchat" target="_blank" rel="noopener noreferrer">
+        <icon-brand-telegram /> RignRoll | Hard Truck | King of the Road
+      </a> за исследование игровых файлов и предоставленные материалы.
     </p>
 
     <h2>Видеопрохождение</h2>
     <p>
       Также использованы материалы канала
       <a href="https://www.youtube.com/playlist?list=PLSIPspxbleeE" target="_blank" rel="noopener noreferrer">
-        <icon-brand-youtube />
-        WePlayAllGame
+        <icon-brand-youtube /> WePlayAllGame
       </a>, которые помогли дополнить и проверить информацию о заданиях.
     </p>
 
@@ -61,8 +60,7 @@
     <p>
       Исходный код проекта открыт:
       <a href="https://github.com/VChet/rnr-quests" target="_blank" rel="noopener noreferrer">
-        <icon-brand-github />
-        RnR Quests
+        <icon-brand-github /> RnR Quests
       </a>.
     </p>
 
@@ -71,18 +69,15 @@
         <b>Нашли ошибку? Есть предложение?</b>
         Сообщите о них в
         <a href="https://t.me/rnr_quests" target="_blank" rel="noopener noreferrer">
-          <icon-brand-telegram />
-          сообществе проекта
+          <icon-brand-telegram /> сообществе проекта
         </a>.
       </li>
       <li>
         <b>Хотите помочь с разработкой?</b>
         Поставьте ⭐
         <a href="https://github.com/VChet/rnr-quests" target="_blank" rel="noopener noreferrer">
-          <icon-brand-github />
-          репозиторию
-        </a>
-        или отправьте Pull Request с исправлениями.
+          <icon-brand-github /> репозиторию
+        </a> или отправьте Pull Request с исправлениями.
       </li>
     </ul>
 
