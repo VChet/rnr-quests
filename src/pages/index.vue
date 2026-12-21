@@ -12,6 +12,7 @@
 </template>
 <script setup lang="ts">
 import { computed } from "vue";
+import { SIDE_QUESTS_ID } from "@/data/quest-groups";
 import questsData from "@/data/quests";
 import { usePlayerStore } from "@/stores/player";
 import { useSettings } from "@/stores/settings";
@@ -41,7 +42,7 @@ const displayedQuests = computed<Quest[]>(() => {
 
 const questChains = computed(() => {
   return displayedQuests.value.reduce<Record<string, Quest[]>>((acc, quest) => {
-    const key = quest.groupId ?? "non-serial";
+    const key = quest.groupId ?? SIDE_QUESTS_ID;
     if (!acc[key]) acc[key] = [];
     acc[key].push(quest);
     return acc;

@@ -1,6 +1,9 @@
 import { computed } from "vue";
 import { createGlobalState, useLocalStorage } from "@vueuse/core";
 import { DEFAULT_VIEWPORT, type Viewport } from "@/composables/useMapViewport";
+import questGroups from "@/data/quest-groups";
+
+const questGroupIds = new Set(questGroups.map(({ id }) => id));
 
 interface SettingsStore {
   openedGroups: string[]
@@ -29,7 +32,7 @@ export const useSettings = createGlobalState(() => {
 
   const openedGroups = computed({
     get: () => preferences.value.openedGroups,
-    set: (value) => { preferences.value.openedGroups = value; }
+    set: (value) => { preferences.value.openedGroups = value.filter((id) => questGroupIds.has(id)); }
   });
   const viewport = computed({
     get: () => preferences.value.mapViewport,

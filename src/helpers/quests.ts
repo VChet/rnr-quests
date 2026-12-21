@@ -1,10 +1,10 @@
-import groupData from "@/data/quest-groups";
+import groupData, { SIDE_QUESTS_ID } from "@/data/quest-groups";
 import quests from "@/data/quests";
 import type { Quest, QuestGroup } from "@/types";
 
 export const questMap = new Map(quests.map((quest) => [quest.id, quest]));
 const groupMap = new Map(groupData.map((group) => [group.id, group]));
-const groupQuestsMap = Map.groupBy(quests, (quest) => quest.groupId ?? "non-serial");
+const groupQuestsMap = Map.groupBy(quests, (quest) => quest.groupId ?? SIDE_QUESTS_ID);
 
 const childrenMap = new Map<string, Quest[]>();
 for (const quest of quests) {

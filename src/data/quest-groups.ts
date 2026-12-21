@@ -1,24 +1,26 @@
 import type { QuestGroup } from "@/types";
 
-const questChains: QuestGroup[] = [
-  { id: "storyline", title: "Сюжетные задания" },
-  { id: "non-serial", title: "Несерийные задания" },
-  { id: "bolshie-gonki", title: "Большие гонки" },
+export const SIDE_QUESTS_ID = "side-quests";
+
+const questGroups: QuestGroup[] = [
+  { id: "main-story", title: "Сюжетные задания" },
+  { id: SIDE_QUESTS_ID, title: "Побочные задания" },
+  { id: "monster-cup", title: "Большие гонки" },
   { id: "trans-tijuana", title: `"Trans Tijuana"` },
-  { id: "rainbow-ltd", title: `Виктор Колмен, Билл Уолкер · "Rainbow LTD"` },
-  { id: "dzhozef-fernandez", title: "Джозеф Фернандез · Магазин электроники в Рино" },
-  { id: "laura-rouz", title: "Лаура Роуз · Бутики Гламур" },
-  { id: "triksi", title: "Трикси" },
-  { id: "debora-dzhenkins", title: "Дебора Дженкинс · Южный аэропорт Сан-Франциско" },
-  { id: "madzhestik-13", title: `"Маджестик-13"` },
-  { id: "marta-vashington", title: `Марта Вашингтон · Телекомпания "CA daylight"` },
-  { id: "new-el-rancho", title: `Сьюзен Брукс · Казино "New El Rancho" в Сан-Диего` },
-  { id: "kevin-mitchel", title: `Кевин Митчел · "Mitchell's Apple"` },
-  { id: "morskoy-port-oklenda", title: "Морской порт Окленда" },
-  { id: "reddings-builders", title: `Строители из Реддинга · "Redding's Builders"` },
-  { id: "lovkiy-charli", title: "Ловкий Чарли · Автосервис в Мантике" },
-  { id: "polkovnik-alan-bennet", title: "Полковник Алан Беннет" },
-  { id: "doroti-o-liri", title: "Дороти О'Лири" }
+  { id: "rainbow-ltd", title: `"Rainbow LTD" · Виктор Колмен, Билл Уолкер` },
+  { id: "reno-electronics", title: "Магазин электроники в Рино · Джозеф Фернандез" },
+  { id: "glamour-boutiques", title: `Бутики "Гламур" · Лаура Роуз` },
+  { id: "trixy", title: "Трикси" },
+  { id: "south-sf-airport", title: "Южный аэропорт Сан-Франциско · Дебора Дженкинс" },
+  { id: "majestic-13", title: `"Маджестик-13"` },
+  { id: "ca-daylight", title: `Телекомпания "CA daylight" · Марта Вашингтон` },
+  { id: "new-el-rancho", title: `Казино "New El Rancho" · Сьюзен Брукс` },
+  { id: "mitchells-apple", title: `"Mitchell's Apple" · Кевин Митчел` },
+  { id: "oakland-port", title: "Морской порт Окленда" },
+  { id: "reddings-builders", title: `"Redding's Builders" · Строители из Реддинга` },
+  { id: "mantica-auto-repair", title: "Автосервис в Мантике · Ловкий Чарли" },
+  { id: "colonel-alan-bennet", title: "Полковник Алан Беннет" },
+  { id: "dorothy-oleary", title: "Дороти О'Лири" }
 ];
 
-export default questChains;
+export default questGroups;

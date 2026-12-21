@@ -14,7 +14,7 @@ const quests: Quest[] = [
       start: [{ description: "Окснард, бар", mapPoint: locations.Oxnard }],
       finish: [{ description: "В любой точке карты" }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     flags: {
       shortAcquisitionTimer: true
     },
@@ -31,7 +31,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окснард, северное ответвление, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     notes: "Первое посещение полицейского участка в сюжетной линии. Отказ от сотрудничества останавливает развитие сюжета."
   },
   {
@@ -45,7 +45,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окснард, северный въезд в город, бар", mapPoint: locations.OxnardNorthTruckStop }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["priekhat-v-politsiyu"],
     notes: "Джон До появляется в баре вечером; приезжать слишком рано не стоит."
   },
@@ -60,7 +60,7 @@ const quests: Quest[] = [
       start: [{ description: "Санта-Барбара, бар в городе", mapPoint: locations.SantaBarbara }],
       finish: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["vstretitsya-s-neznakomtsem"],
     notes: "При первом посещении Питера Пена не окажется на месте. Бандиты посоветуют приехать на следующий вечер."
   },
@@ -76,7 +76,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окснард, офис компании Flat Sole", mapPoint: locations.Oxnard }
       ]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["vstretitsya-s-penom"]
   },
   {
@@ -90,7 +90,7 @@ const quests: Quest[] = [
       start: [{ description: "Окснард, полуприцеп перед офисом Flat Sole", mapPoint: locations.Oxnard }],
       finish: [{ description: "Палмдейл, шоссе 14, возле припаркованного чёрного грузовика", mapPoint: { x: 1369, y: 2184 } }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["vstretitsya-s-topo"],
     flags: {
       shortDeliveryTimer: true
@@ -108,7 +108,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окснард, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["dostavka-spetsgruza"]
   },
   {
@@ -122,7 +122,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окснард, офис Nick Trucking", mapPoint: locations.Oxnard }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["priekhat-v-politsiyu-2"]
   },
   {
@@ -136,7 +136,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окснард, офис Nick Trucking", mapPoint: locations.Oxnard }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["vstretitsya-s-kanningom"]
   },
   {
@@ -150,7 +150,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Red Rock Canyon, шоссе 14 между Мохаве и Лон-Пайн", mapPoint: locations.RedRockCanyon }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["vstretitsya-s-dakotoy"],
     notes: "Встреча необязательная. При согласии возможна отмена текущего заказа."
   },
@@ -165,7 +165,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Тракстоп севернее Бриджпорта, возле пересечения шоссе 395 и дороги 108 в сторону Миндена", mapPoint: locations.BridgeportTruckStop }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["vstretitsya-s-metyu"],
     flags: {
       shortDeliveryTimer: true
@@ -183,7 +183,7 @@ const quests: Quest[] = [
       start: [{ description: "База в горах возле Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage }],
       finish: [{ description: "Окснард, офис Nick Trucking", mapPoint: locations.Oxnard }]
     },
-    groupId: "storyline",
+    groupId: "main-story",
     blockers: ["vstrecha-na-trakstope"],
     flags: {
       shortDeliveryTimer: true
@@ -2018,7 +2018,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар между Сан-Симион и Санта-Круз", mapPoint: locations.SantaCruzBar }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     flags: {
       requiresMonsterCup: true
     },
@@ -2038,7 +2038,7 @@ const quests: Quest[] = [
       start: [{ description: "Атаскадеро", mapPoint: locations.Atascadero }],
       finish: [{ description: "Сан-Симион - Санта-Круз", mapPoint: { x: 478, y: 1738 } }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["legendarniy-traker"],
     flags: {
       requiresMonsterCup: true
@@ -2058,7 +2058,7 @@ const quests: Quest[] = [
       start: [{ description: "Тракстоп между Оклендом и развязкой Реддинг - Мантика" }],
       finish: [{ description: "Пасифика, в центре напротив АЗС", mapPoint: locations.Pacifica }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["brakovannye-telefony"],
     flags: {
       requiresMonsterCup: true
@@ -2079,7 +2079,7 @@ const quests: Quest[] = [
       start: [{ description: "Бриджпорт, напротив базы", mapPoint: locations.Bridgeport }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["konfiskovanniy-gruz"],
     flags: {
       requiresMonsterCup: true
@@ -2096,7 +2096,7 @@ const quests: Quest[] = [
       start: [{ description: "Рино, у развязки со стороны Колфакса", mapPoint: locations.Reno }],
       finish: [{ description: "Сан-Франциско, в черте города", mapPoint: locations.SanFrancisco }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["pomosch-konkurentu"],
     flags: {
       requiresMonsterCup: true
@@ -2114,7 +2114,7 @@ const quests: Quest[] = [
       start: [{ description: "Бар между Сан-Симион и Санта-Круз", mapPoint: locations.SantaCruzBar }],
       finish: [{ description: "Легетт, перекрёсток напротив базы", mapPoint: locations.Leggett }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["novye-dvigateli"],
     flags: {
       requiresMonsterCup: true
@@ -2131,7 +2131,7 @@ const quests: Quest[] = [
       start: [{ description: "Кетлмен-Сити, напротив кафе", mapPoint: locations.KettlemanCity }],
       finish: [{ description: "Окснард, за базой", mapPoint: locations.Oxnard }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["poteryanniy-sudya"],
     flags: {
       requiresMonsterCup: true
@@ -2148,7 +2148,7 @@ const quests: Quest[] = [
       start: [{ description: "Уивервилл, центр города", mapPoint: locations.Weaverville }],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["promo-aktsiya"],
     flags: {
       requiresMonsterCup: true
@@ -2166,7 +2166,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Минден, центр города", mapPoint: locations.Minden }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     flags: {
       requiresMonsterCup: true
     },
@@ -2183,7 +2183,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Тракстоп между Кетлмен-Сити и Паттерсоном", mapPoint: locations.PattersonSouthTruckStop }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     flags: {
       requiresMonsterCup: true
     },
@@ -2203,7 +2203,7 @@ const quests: Quest[] = [
       start: [{ description: "Севернее Бриджпорта", mapPoint: locations.BridgeportTruckStop }],
       finish: [{ description: `Бишоп, около кафе "Ok Food Service"`, mapPoint: locations.BishopCity }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     flags: {
       requiresMonsterCup: true
     },
@@ -2220,7 +2220,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Орленд, у развязки (в сторону Сакраменто)", mapPoint: locations.Orland }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     flags: {
       requiresMonsterCup: true
     },
@@ -2237,7 +2237,7 @@ const quests: Quest[] = [
       start: [{ description: "Атаскадеро, около тракстопа", mapPoint: locations.Atascadero }],
       finish: [{ description: "Между Гринфилдом и Сан-Хосе", mapPoint: { x: 677, y: 1601 } }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["turisticheskaya-programma"],
     flags: {
       requiresMonsterCup: true
@@ -2255,7 +2255,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бейкерсфилд, севернее офиса у съезда с базы", mapPoint: locations.Bakersfield }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     flags: {
       requiresMonsterCup: true
     }
@@ -2271,7 +2271,7 @@ const quests: Quest[] = [
       start: [{ description: "Между Бишопом и Бриджпортом" }],
       finish: [{ description: "Юрика, центр города, после поворота", mapPoint: locations.Eureka }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     blockers: ["pivo-klientam"],
     flags: {
       requiresMonsterCup: true
@@ -2288,7 +2288,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар между Сан-Франциско и Санта-Круз" }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     flags: {
       requiresMonsterCup: true
     }
@@ -2304,7 +2304,7 @@ const quests: Quest[] = [
       start: [{ description: "Сан-Диего, напротив набережной", mapPoint: locations.SanDiego }],
       finish: [{ description: "Рино, у заправки", mapPoint: locations.Reno }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
     flags: {
       requiresMonsterCup: true
     },
@@ -2321,7 +2321,8 @@ const quests: Quest[] = [
       start: [{ description: "Атаскадеро, под мостом", mapPoint: locations.Atascadero }],
       finish: [{ description: "Пасифика, центр города у жилых домов", mapPoint: locations.Pacifica }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
+    blockers: ["skandalniy-pevets"],
     flags: {
       requiresMonsterCup: true
     },
@@ -2339,7 +2340,8 @@ const quests: Quest[] = [
       start: [{ description: "Между Сан-Франциско и Санта-Круз", mapPoint: locations.SanFrancisco }],
       finish: [{ description: "Бар в Сан-Симионе", mapPoint: locations.SanSimeon }]
     },
-    groupId: "bolshie-gonki",
+    groupId: "monster-cup",
+    blockers: ["podgotovka-kontserta"],
     flags: {
       requiresMonsterCup: true
     },
@@ -2866,7 +2868,7 @@ const quests: Quest[] = [
       start: [{ description: "Колфакс, у заправки напортив базы", mapPoint: locations.Colfax }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "dzhozef-fernandez",
+    groupId: "reno-electronics",
     notes: "Открывает цепочку от Фернандеза."
   },
   {
@@ -2880,7 +2882,7 @@ const quests: Quest[] = [
       start: [{ description: "Бриджпорт, напротив базы", mapPoint: locations.Bridgeport }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "dzhozef-fernandez"
+    groupId: "reno-electronics"
   },
   {
     id: "detskie-igry",
@@ -2893,7 +2895,7 @@ const quests: Quest[] = [
       start: [{ description: "Мантика, склад около ж/д путей", mapPoint: locations.Manteca }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "dzhozef-fernandez"
+    groupId: "reno-electronics"
   },
   {
     id: "tv-dlya-neonovogo-vavilona",
@@ -2906,7 +2908,7 @@ const quests: Quest[] = [
       start: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "dzhozef-fernandez",
+    groupId: "reno-electronics",
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=uzU4SYP9sxA"
   },
@@ -2921,7 +2923,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "У базы Берни между въездом и выездом", mapPoint: locations.Burney }]
     },
-    groupId: "dzhozef-fernandez",
+    groupId: "reno-electronics",
     blockers: ["tv-dlya-neonovogo-vavilona"],
     walkthrough: "https://www.youtube.com/watch?v=Nq9eebeNKBU"
   },
@@ -2936,7 +2938,7 @@ const quests: Quest[] = [
       start: [{ description: "Минден, у южного выезда из города", mapPoint: locations.Minden }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "dzhozef-fernandez",
+    groupId: "reno-electronics",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -2950,7 +2952,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бишоп, южный въезд в город (у автобусной остановки)", mapPoint: locations.BishopCity }]
     },
-    groupId: "dzhozef-fernandez",
+    groupId: "reno-electronics",
     blockers: ["domashnee-video"],
     walkthrough: "https://www.youtube.com/watch?v=aeeK62GPK-I"
   },
@@ -2968,7 +2970,7 @@ const quests: Quest[] = [
       start: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "dzhozef-fernandez",
+    groupId: "reno-electronics",
     walkthrough: "https://www.youtube.com/watch?v=jTqp6ccyBJs"
   },
   {
@@ -2982,7 +2984,7 @@ const quests: Quest[] = [
       start: [{ description: "Палмдейл, площадка около шоссе у поворота к тракстопу", mapPoint: locations.Palmdale }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "dzhozef-fernandez",
+    groupId: "reno-electronics",
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=FQNs2YZX2AA"
   },
@@ -2997,7 +2999,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бриджпорт, площадка напротив выезда с базы", mapPoint: locations.Bridgeport }]
     },
-    groupId: "dzhozef-fernandez",
+    groupId: "reno-electronics",
     blockers: ["super-plazma"],
     walkthrough: "https://www.youtube.com/watch?v=-ayuF9vRtds"
   },
@@ -3015,7 +3017,7 @@ const quests: Quest[] = [
       start: [{ description: "Напротив заправки, около магазина АМС (от Сан-Хосе к Окленду)" }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "laura-rouz",
+    groupId: "glamour-boutiques",
     notes: "Первое задание для Бутиков Гламур."
   },
   {
@@ -3029,7 +3031,7 @@ const quests: Quest[] = [
       start: [{ description: "Уивервилл, центр города, напротив выезда с базы", mapPoint: locations.Weaverville }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "laura-rouz"
+    groupId: "glamour-boutiques"
   },
   {
     id: "kosmetika",
@@ -3042,7 +3044,7 @@ const quests: Quest[] = [
       start: [{ description: "ЛА, у заправки на выезде с базы", mapPoint: locations.LosAngeles }],
       finish: [{ description: "Сан-Диего, центр города, у поворота на набережную (у казино)", mapPoint: locations.SanDiego }]
     },
-    groupId: "laura-rouz"
+    groupId: "glamour-boutiques"
   },
   {
     id: "kozhanye-aksessuary",
@@ -3055,7 +3057,7 @@ const quests: Quest[] = [
       start: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "laura-rouz"
+    groupId: "glamour-boutiques"
   },
   {
     id: "izyskannaya-sol-dlya-vann",
@@ -3068,7 +3070,7 @@ const quests: Quest[] = [
       start: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "laura-rouz",
+    groupId: "glamour-boutiques",
     notes: "Это заключительное задание от Бутиков Гламур.",
     walkthrough: "https://www.youtube.com/watch?v=T5ieE9VJZI4"
   },
@@ -3083,7 +3085,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе между Окснардом и Санта-Барбарой", mapPoint: locations.OxnardNorthTruckStop }]
     },
-    groupId: "triksi",
+    groupId: "trixy",
     notes: "Открывает цепочку заданий от Трикси."
   },
   {
@@ -3097,7 +3099,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар тракстопа севернее Сан-Хосе", mapPoint: locations.SanJoseTruckStop }]
     },
-    groupId: "triksi",
+    groupId: "trixy",
     blockers: ["triksi"]
   },
   {
@@ -3111,7 +3113,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Колфакс, у выезда с базы", mapPoint: locations.Colfax }]
     },
-    groupId: "triksi",
+    groupId: "trixy",
     blockers: ["pokatushki-s-triksi"]
   },
   {
@@ -3125,7 +3127,7 @@ const quests: Quest[] = [
       start: [{ description: `Смотровая площадка у северного въезда на мост "Золотые ворота"` }],
       finish: [{ description: "Гринфилд, чуть южнее тракстопа со стороны Атаскадеро", mapPoint: { x: 735, y: 1733 } }]
     },
-    groupId: "triksi",
+    groupId: "trixy",
     flags: {
       shortAcquisitionTimer: true
     },
@@ -3145,7 +3147,7 @@ const quests: Quest[] = [
       start: [{ description: "У поворота к тракстопу Сан-Диего-Темекьюла", mapPoint: { x: 1728, y: 2735 } }],
       finish: [{ description: "Альтурас, на углу", mapPoint: locations.Alturas }]
     },
-    groupId: "triksi",
+    groupId: "trixy",
     notes: "Крайне выгодное задание. После сдачи появляются: газета в нескольких барах и сообщение по СВ-радио, которых так и не удалось обнаружить."
   },
   {
@@ -3159,7 +3161,7 @@ const quests: Quest[] = [
       start: [{ description: "Бар на тракстопе у Мерседа", mapPoint: locations.Merced }],
       finish: [{ description: "Бар на тракстопе в Атаскадеро", mapPoint: locations.Atascadero }]
     },
-    groupId: "triksi"
+    groupId: "trixy"
   },
   {
     id: "prosto-posylka",
@@ -3175,7 +3177,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе в Лебеке", mapPoint: locations.Lebec }]
     },
-    groupId: "triksi",
+    groupId: "trixie",
     flags: {
       requiresBgPlus: true
     },
@@ -3192,7 +3194,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Рино, южный выезд", mapPoint: locations.Reno }]
     },
-    groupId: "triksi",
+    groupId: "trixy",
     blockers: ["prosto-posylka"],
     flags: {
       requiresBgPlus: true
@@ -3213,7 +3215,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе между Мантикой и Паттерсоном", mapPoint: locations.PattersonNorthTruckStop }]
     },
-    groupId: "triksi",
+    groupId: "trixy",
     flags: {
       requiresBgPlus: true
     },
@@ -3231,7 +3233,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Рино, южный выезд", mapPoint: locations.Reno }]
     },
-    groupId: "triksi",
+    groupId: "trixie",
     blockers: ["ot-triksi-s-lyubovyu"],
     flags: {
       requiresBgPlus: true
@@ -3254,7 +3256,7 @@ const quests: Quest[] = [
       start: [{ description: "Гринфилд, в дальней, западной, части города между домами", mapPoint: locations.Greenfield }],
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     notes: "Открывает цепочку заданий от Южного аэропорта Сан-Франциско."
   },
   {
@@ -3272,7 +3274,7 @@ const quests: Quest[] = [
       start: [{ description: "Паттерсон, у заправки с противоположной стороне от тракстопа", mapPoint: locations.PattersonNorthTruckStop }],
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=ONIHWzTV7eM"
   },
@@ -3287,7 +3289,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со стороны Сакраменто", mapPoint: locations.Colfax }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     blockers: ["beysbol-na-eksport"]
   },
   {
@@ -3305,7 +3307,7 @@ const quests: Quest[] = [
       start: [{ description: "Мерсед, у выезда с тракстопа", mapPoint: locations.Merced }],
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3319,7 +3321,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     blockers: ["kholodnoe-myaso"]
   },
   {
@@ -3333,7 +3335,7 @@ const quests: Quest[] = [
       start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     blockers: ["kontrafakt"],
     notes: "При сдаче задания сразу же выдаётся новое."
   },
@@ -3348,7 +3350,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мантика, склад за базой", mapPoint: locations.Manteca }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     blockers: ["korotkiy-reys"]
   },
   {
@@ -3362,7 +3364,7 @@ const quests: Quest[] = [
       start: [{ description: "Минден, центр города", mapPoint: locations.Minden }],
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3376,7 +3378,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Недалеко от Сакраменто, сразу за развязкой", mapPoint: locations.Sacramento }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     blockers: ["usilenie-bezopasnosti"]
   },
   {
@@ -3390,7 +3392,7 @@ const quests: Quest[] = [
       start: [{ description: "Мохаве, напротив въезда на базу", mapPoint: locations.Mojave }],
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
-    groupId: "debora-dzhenkins",
+    groupId: "south-sf-airport",
     notes: "Это заключительное задание от Деборы."
   },
   {
@@ -3404,7 +3406,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     notes: "Открывает цепочку заданий от Маджестик-13. По прибытии получаем продолжение задания.",
     walkthrough: "https://www.youtube.com/watch?v=t76EkNia1sE"
   },
@@ -3419,7 +3421,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     blockers: ["zakaz-dlya-madzhestik-13"]
   },
   {
@@ -3436,7 +3438,7 @@ const quests: Quest[] = [
       start: [{ description: "Чуть севернее выезда с тракстопа Мерседа", mapPoint: locations.Merced }],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     walkthrough: "https://www.youtube.com/watch?v=6GGXhWcwNkU"
   },
   {
@@ -3450,7 +3452,7 @@ const quests: Quest[] = [
       start: [{ description: "Между Рино и Минденом" }],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
-    groupId: "madzhestik-13"
+    groupId: "majestic-13"
   },
   {
     id: "nlo",
@@ -3463,7 +3465,7 @@ const quests: Quest[] = [
       start: [{ description: "Мохаве, напротив въезда на базу", mapPoint: locations.Mojave }],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3477,7 +3479,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Около Реддинга, немного в сторону Берни", mapPoint: locations.Redding }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     blockers: ["nlo"],
     notes: "Если не активирована цепочка Виктора Колмена, в месте сдачи получаем звонок от него."
   },
@@ -3492,7 +3494,7 @@ const quests: Quest[] = [
       start: [{ description: "У поворота к базе Сан-Хосе (в сторону Гринфилда)", mapPoint: locations.SanJose }],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     blockers: ["otpusk-dlya-biznesmena"]
   },
   {
@@ -3506,7 +3508,7 @@ const quests: Quest[] = [
       start: [{ description: "Альтурас, около южного выезда из города", mapPoint: locations.Alturas }],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3520,7 +3522,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Небольшая площадка между Бриджпортом и Ми-Вук-Виллидж напротив посёлка в горах" }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     blockers: ["naskalnaya-zhivopis"]
   },
   {
@@ -3534,7 +3536,7 @@ const quests: Quest[] = [
       start: [{ description: "Недалеко от Фресно, у поворота на Кетлмен-Сити", mapPoint: locations.Fresno }],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     walkthrough: "https://www.youtube.com/watch?v=_QouGzmCKLc"
   },
   {
@@ -3548,7 +3550,7 @@ const quests: Quest[] = [
       start: [{ description: "Паттерсон, дополнительная дорога со стороны офиса, на углу, у выезда с базы (около южного переезда через водный канал)", mapPoint: locations.Patterson }],
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3562,7 +3564,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "У самого въезда на базу Барстоу", mapPoint: locations.Barstow }]
     },
-    groupId: "madzhestik-13",
+    groupId: "majestic-13",
     blockers: ["podozritelniy-grunt"],
     notes: `Заключительное задание от "Маджестик-13". Завершают историю о пропавшем самолёте.`
   },
@@ -3580,7 +3582,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     blockers: ["bryovna-dlya-stroiteley"],
     notes: "По прибытии получаем продолжение задания. Открывает цепочку заданий от телевизионщиков."
   },
@@ -3595,7 +3597,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бишоп, у заправки на повороте в центре города, напротив стадиона", mapPoint: locations.BishopCity }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     blockers: ["pervoe-znakomstvo"]
   },
   {
@@ -3612,7 +3614,7 @@ const quests: Quest[] = [
       start: [{ description: "Около въезда на базу Мерседа", mapPoint: locations.Merced }],
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=CWB7rksxGEI"
   },
@@ -3627,7 +3629,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     blockers: ["reklamniy-yogurt"],
     walkthrough: "https://www.youtube.com/watch?v=ZmeStwIIduQ"
   },
@@ -3646,7 +3648,7 @@ const quests: Quest[] = [
       start: [{ description: "Мантика, склад около ж/д путей", mapPoint: locations.Manteca }],
       finish: [{ description: "Барстоу, у въезда на тракстоп", mapPoint: locations.Barstow }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     walkthrough: "https://www.youtube.com/watch?v=vyfjP7SLQ8Q"
   },
   {
@@ -3660,7 +3662,7 @@ const quests: Quest[] = [
       start: [{ description: "Сан-Хосе, за базой в сторону Окленда", mapPoint: locations.SanJose }],
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -3674,7 +3676,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Фресно, у съезда от базы в сторону Мерседа", mapPoint: locations.Fresno }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     blockers: ["novye-vozmozhnosti"],
     walkthrough: "https://www.youtube.com/watch?v=brlvV8ORCxM"
   },
@@ -3692,7 +3694,7 @@ const quests: Quest[] = [
       start: [{ description: "Атаскадеро, площадка справа при подъезде к тракстопу, ближе к повороту с трассы", mapPoint: locations.Atascadero }],
       finish: [{ description: "Между Бейкерсфилдом и Мохаве, район ветряков", mapPoint: locations.MojaveWindmills }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     walkthrough: "https://www.youtube.com/watch?v=mv1rMfrsBSo"
   },
   {
@@ -3706,7 +3708,7 @@ const quests: Quest[] = [
       start: [{ description: "Юрика, центр города", mapPoint: locations.Eureka }],
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     walkthrough: "https://www.youtube.com/watch?v=EziHcFZlvKY"
   },
   {
@@ -3724,7 +3726,7 @@ const quests: Quest[] = [
       start: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.SantaBarbaraBoatStation }],
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     blockers: ["sluchayniy-passazhir"],
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=hx0ID3jGoyw"
@@ -3740,7 +3742,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Берни, у западного выезда из города", mapPoint: locations.Burney }]
     },
-    groupId: "marta-vashington",
+    groupId: "ca-daylight",
     blockers: ["obratniy-reys"]
   },
   {
@@ -3919,7 +3921,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     blockers: ["avtostop"],
     notes: `С самого начала игры во всех барах есть объявление "Mitchel's Apple ищет водителя", которое следует прочитать.`
   },
@@ -3934,7 +3936,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Тракстоп в Окленде (в сторону Мантики), мотель", mapPoint: locations.Oakland }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     blockers: ["vstrecha-s-mitchelom"]
   },
   {
@@ -3948,7 +3950,7 @@ const quests: Quest[] = [
       start: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
       finish: [{ description: "Сан-Хосе, чуть севернее базы, за АЗС", mapPoint: locations.SanJose }]
     },
-    groupId: "kevin-mitchel"
+    groupId: "mitchells-apple"
   },
   {
     id: "srochnaya-dostavka-udobreniy",
@@ -3964,7 +3966,7 @@ const quests: Quest[] = [
       start: [{ description: "Между Фресно и Кетлмен-Сити, у закрытой части строящейся дороги" }],
       finish: [{ description: "Напротив офиса в Паттерсоне (у северного переезда через водный канал)", mapPoint: locations.Patterson }]
     },
-    groupId: "kevin-mitchel"
+    groupId: "mitchells-apple"
   },
   {
     id: "yablochniy-kevin-1",
@@ -3977,7 +3979,7 @@ const quests: Quest[] = [
       start: [{ description: "Между Рино и Минденом, смотровая площадка" }],
       finish: [{ description: "Минден, центр города", mapPoint: locations.Minden }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     flags: {
       requiresBgPlus: true
     }
@@ -3993,7 +3995,7 @@ const quests: Quest[] = [
       start: [{ description: "Сан-Диего, на север, в конце набережной", mapPoint: locations.SanDiego }],
       finish: [{ description: "Паттерсон, напротив базы, под мостом", mapPoint: locations.Patterson }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     blockers: ["bolshoy-dzho"],
     flags: {
       requiresBgPlus: true
@@ -4011,7 +4013,7 @@ const quests: Quest[] = [
       start: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
       finish: [{ description: "Бар между Мантикой и Паттерсоном", mapPoint: locations.PattersonNorthTruckStop }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     flags: {
       requiresBgPlus: true
     },
@@ -4028,7 +4030,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Перед въездом на базу Мерседа", mapPoint: locations.Merced }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     blockers: ["yablochniy-kevin"],
     flags: {
       requiresBgPlus: true
@@ -4049,7 +4051,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар между Мантикой и Паттерсоном", mapPoint: locations.PattersonNorthTruckStop }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     flags: {
       requiresBgPlus: true
     },
@@ -4066,7 +4068,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мантика, между южной развязкой 5 и 120 маршрутов и базой", mapPoint: locations.Manteca }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     blockers: ["vazhnoe-delo"],
     flags: {
       requiresBgPlus: true
@@ -4086,7 +4088,7 @@ const quests: Quest[] = [
       start: [{ description: "Мантика, между южной развязкой 5 и 120 маршрутов и базой", mapPoint: locations.Manteca }],
       finish: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     flags: {
       requiresBgPlus: true
     }
@@ -4102,7 +4104,7 @@ const quests: Quest[] = [
       start: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
       finish: [{ description: "Мантика, между южной развязкой 5 и 120 маршрутов и базой", mapPoint: locations.Manteca }]
     },
-    groupId: "kevin-mitchel",
+    groupId: "mitchells-apple",
     flags: {
       requiresBgPlus: true
     },
@@ -4119,7 +4121,7 @@ const quests: Quest[] = [
       start: [{ description: "Севернее Сан-Хосе, недалеко от поворота на тракстоп со стороны Окленда", mapPoint: locations.SanJoseOakland }],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     blockers: ["petushinye-boi"]
   },
   {
@@ -4133,7 +4135,7 @@ const quests: Quest[] = [
       start: [{ description: "Мантика, склад за базой", mapPoint: locations.Manteca }],
       finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     blockers: ["kontrafakt"],
     notes: "Фактически открывает цепочку заданий для порта Окленда."
   },
@@ -4151,7 +4153,7 @@ const quests: Quest[] = [
       start: [{ description: "Недалеко от базы Темекьюла (со стороны Сан-Диего)", mapPoint: locations.Temecula }],
       finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -4165,7 +4167,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Сан-Хосе, около заправки рядом с базой", mapPoint: locations.SanJose }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     blockers: ["deshyovoe-vino"]
   },
   {
@@ -4179,7 +4181,7 @@ const quests: Quest[] = [
       start: [{ description: "Сакраменто, у выезда с тракстопа", mapPoint: locations.SacramentoTruckStop }],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "morskoy-port-oklenda"
+    groupId: "oakland-port"
   },
   {
     id: "mirniy-atom-dlya-meksiki",
@@ -4192,7 +4194,7 @@ const quests: Quest[] = [
       start: [{ description: "Реддинг, в дальней части города между заправками", mapPoint: locations.Redding }],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -4206,7 +4208,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Сан-Франциско, при въезде в город из Окленда", mapPoint: locations.SanFrancisco }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     blockers: ["mirniy-atom-dlya-meksiki"]
   },
   {
@@ -4220,7 +4222,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -4234,7 +4236,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "ЛА, заправка у выезда с базы", mapPoint: locations.LosAngeles }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     blockers: ["vechnoe-toplivo"]
   },
   {
@@ -4251,7 +4253,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -4265,7 +4267,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     blockers: ["srochnaya-utilizatsiya"],
     notes: "При сдаче задания сразу же выдаётся новое."
   },
@@ -4280,7 +4282,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мантика, склад за базой", mapPoint: locations.Manteca }]
     },
-    groupId: "morskoy-port-oklenda",
+    groupId: "oakland-port",
     blockers: ["srochnaya-utilizatsiya-2"]
   },
   {
@@ -4376,7 +4378,7 @@ const quests: Quest[] = [
       start: [{ description: "Колфакс, напротив базы", mapPoint: locations.Colfax }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     blockers: ["vsyo-luchshee-detyam"],
     notes: "Открывает цепочку заданий от Ловкого Чарли.",
     walkthrough: "https://www.youtube.com/watch?v=NnYQuobWSYc"
@@ -4395,7 +4397,7 @@ const quests: Quest[] = [
       start: [{ description: "Недалеко от северного выезда из Сан-Франциско", mapPoint: locations.SanFrancisco }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     walkthrough: "https://www.youtube.com/watch?v=DmzMo4hocQQ"
   },
   {
@@ -4409,7 +4411,7 @@ const quests: Quest[] = [
       start: [{ description: "Окснард, около конторы Топокинаки (чуть севернее офиса Ника)", mapPoint: locations.Oxnard }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     walkthrough: "https://www.youtube.com/watch?v=rfMYvXOQuYs"
   },
   {
@@ -4426,7 +4428,7 @@ const quests: Quest[] = [
       start: [{ description: "Тракстоп между Колфаксом и Рино" }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     notes: "При сдаче задания сразу же выдаётся новое."
   },
   {
@@ -4440,7 +4442,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.SantaBarbaraBoatStation }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     blockers: ["bigfut"],
     walkthrough: "https://www.youtube.com/watch?v=VkuvwtrHPpc"
   },
@@ -4458,7 +4460,7 @@ const quests: Quest[] = [
       start: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     walkthrough: "https://www.youtube.com/watch?v=aCDFlU3naIM"
   },
   {
@@ -4472,7 +4474,7 @@ const quests: Quest[] = [
       start: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=wWg-rIzvG0M"
   },
@@ -4487,7 +4489,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Рино, у офиса", mapPoint: locations.Reno }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     blockers: ["vintovaya-tyaga"]
   },
   {
@@ -4501,7 +4503,7 @@ const quests: Quest[] = [
       start: [{ description: "Атаскадеро, площадка между базой и тракстопом, у поворота", mapPoint: locations.Atascadero }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "lovkiy-charli",
+    groupId: "mantica-auto-repair",
     walkthrough: "https://www.youtube.com/watch?v=o7fTbo-j1SY"
   },
   {
@@ -4518,7 +4520,7 @@ const quests: Quest[] = [
       start: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "lovkiy-charli"
+    groupId: "mantica-auto-repair"
   },
   {
     id: "dobro-pozhalovat-v-armiyu",
@@ -4531,7 +4533,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
     },
-    groupId: "polkovnik-alan-bennet",
+    groupId: "colonel-alan-bennet",
     blockers: ["pritsep-s-kivi"],
     notes: "При прибытии получаем продолжение задания.",
     walkthrough: "https://www.youtube.com/watch?v=5UcFeLYVW5k"
@@ -4547,7 +4549,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Между Кетлмен-Сити и Атаскадеро" }]
     },
-    groupId: "polkovnik-alan-bennet",
+    groupId: "colonel-alan-bennet",
     blockers: ["dobro-pozhalovat-v-armiyu"],
     flags: {
       shortDeliveryTimer: true
@@ -4568,7 +4570,7 @@ const quests: Quest[] = [
       start: [{ description: "Между Санта-Барбарой и Атаскадеро" }],
       finish: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.SantaBarbaraBoatStation }]
     },
-    groupId: "polkovnik-alan-bennet",
+    groupId: "colonel-alan-bennet",
     notes: "Полковник стоит со стороны, противоположной той, куда ехать."
   },
   {
@@ -4582,7 +4584,7 @@ const quests: Quest[] = [
       start: [{ description: "Площадка перед въездом в базу Палмдейл", mapPoint: locations.Palmdale }],
       finish: [{ description: "Южнее Мохаве, недалеко от отдельно стоящего мотеля, у закрытого въезда на полигон", mapPoint: locations.Mojave }]
     },
-    groupId: "polkovnik-alan-bennet"
+    groupId: "colonel-alan-bennet"
   },
   {
     id: "ostorozhno-lyudi",
@@ -4595,7 +4597,7 @@ const quests: Quest[] = [
       start: [{ description: "Между Фресно и Кетлмен-Сити, у закрытой части строящейся дороги" }],
       finish: [{ description: "Мохаве, центр города, ближе к тракстопу", mapPoint: locations.Mojave }]
     },
-    groupId: "polkovnik-alan-bennet"
+    groupId: "colonel-alan-bennet"
   },
   {
     id: "tochno-v-tsel",
@@ -4608,7 +4610,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
     },
-    groupId: "polkovnik-alan-bennet",
+    groupId: "colonel-alan-bennet",
     notes: "При прибытии получаем продолжение задания."
   },
   {
@@ -4622,7 +4624,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Фресно, у офиса", mapPoint: locations.Fresno }]
     },
-    groupId: "polkovnik-alan-bennet",
+    groupId: "colonel-alan-bennet",
     blockers: ["tochno-v-tsel"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -4637,7 +4639,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мерсед, на мосту, ведущему с базы (слева по ходу движения)", mapPoint: locations.Merced }]
     },
-    groupId: "polkovnik-alan-bennet",
+    groupId: "colonel-alan-bennet",
     blockers: ["tsel-no-raz"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -4652,7 +4654,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Около Мантики, немного в сторону Ми-Вук-Виллидж, справа, площадка у дома", mapPoint: locations.Manteca }]
     },
-    groupId: "polkovnik-alan-bennet",
+    groupId: "colonel-alan-bennet",
     blockers: ["tsel-no-2"]
   },
   {
@@ -4666,7 +4668,7 @@ const quests: Quest[] = [
       start: [{ description: "Гринфилд, не доезжая базы с севера по правой стороне за домами", mapPoint: locations.Greenfield }],
       finish: [{ description: "Чуть восточнее выезда с базы Кетлмен-Сити", mapPoint: locations.KettlemanCity }]
     },
-    groupId: "polkovnik-alan-bennet"
+    groupId: "colonel-alan-bennet"
   },
   {
     id: "novaya-forma",
@@ -4679,7 +4681,7 @@ const quests: Quest[] = [
       start: [{ description: "Окснард, северное ответвление, около ж/д путей", mapPoint: locations.OxnardPacificHwy }],
       finish: [{ description: "Чуть восточнее выезда с базы Кетлмен-Сити", mapPoint: locations.KettlemanCity }]
     },
-    groupId: "polkovnik-alan-bennet"
+    groupId: "colonel-alan-bennet"
   },
   {
     id: "polevaya-kukhnya",
@@ -4695,7 +4697,7 @@ const quests: Quest[] = [
       start: [{ description: "У самого въезда на базу Барстоу", mapPoint: locations.Barstow }],
       finish: [{ description: "Викторвилл, не доезжая базы, под рекламным щитом (на въезде в город)", mapPoint: locations.Victorville }]
     },
-    groupId: "polkovnik-alan-bennet"
+    groupId: "colonel-alan-bennet"
   },
   {
     id: "gospomosch",
@@ -4711,7 +4713,7 @@ const quests: Quest[] = [
       start: [{ description: "Сан-Диего, напротив набережной", mapPoint: locations.SanDiego }],
       finish: [{ description: "Тракстоп около Сан-Диего (в сторону Темекьюлы), у мотеля", mapPoint: locations.SanDiego }]
     },
-    groupId: "polkovnik-alan-bennet"
+    groupId: "colonel-alan-bennet"
   },
   {
     id: "toplivo-dlya-polkovnika",
@@ -4724,7 +4726,7 @@ const quests: Quest[] = [
       start: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
       finish: [{ description: "Бишоп, центр города, напротив стадиона", mapPoint: locations.BishopCity }]
     },
-    groupId: "polkovnik-alan-bennet",
+    groupId: "colonel-alan-bennet",
     notes: "Это заключительное задание от Полковника."
   },
   {
@@ -4738,7 +4740,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Разъезд с ремонтируемой дорогой напротив тракстопа Фресно", mapPoint: { x: 1146, y: 1664 } }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["vstrecha-v-uschele"],
     notes: "Задания от Дороти последовательны. Это - открывает цепочку.",
     walkthrough: "https://www.youtube.com/watch?v=fApG5b32QI0"
@@ -4754,7 +4756,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мантика, склад за базой", mapPoint: locations.Manteca }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["vyezdnoy-avtoservis"]
   },
   {
@@ -4768,7 +4770,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Недалеко от Лебека в сторону Палмдейла", mapPoint: { x: 1369, y: 2184 } }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["krepyozhnye-raboty"],
     walkthrough: "https://www.youtube.com/watch?v=X8-6i9C2KJ8"
   },
@@ -4783,7 +4785,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар около Альтураса", mapPoint: locations.AlturasTruckStop }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["khoroshiy-paren"]
   },
   {
@@ -4797,7 +4799,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе в Окснарде", mapPoint: locations.Oxnard }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["chashechka-kofe"]
   },
   {
@@ -4814,7 +4816,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Выезд из тоннеля при повороте на Лебек со стороны ЛА" }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["vkusnaya-i-zdorovaya-pischa"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -4829,7 +4831,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Лос-Анджелес, у выезда с базы", mapPoint: locations.LosAngeles }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["v-kino"]
   },
   {
@@ -4846,7 +4848,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Гринфилд, не доезжая базы с севера по правой стороне за домами", mapPoint: locations.Greenfield }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["premerniy-pokaz"]
   },
   {
@@ -4860,7 +4862,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: `Смотровая площадка у северного въезда на мост "Золотые ворота"` }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["na-bilyarde"]
   },
   {
@@ -4874,7 +4876,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Стэндиш, напротив выезда с базы", mapPoint: locations.Standish }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["zolotye-vorota"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -4889,7 +4891,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Рино, у заправки", mapPoint: locations.Reno }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["v-stendish-za-o-liri"]
   },
   {
@@ -4906,7 +4908,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "У въезда на тракстоп Барстоу", mapPoint: locations.Barstow }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["monster-truck-shou"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -4921,7 +4923,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Викторвилл, заправка напротив базы", mapPoint: locations.Victorville }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["za-o-liri-v-barstou"]
   },
   {
@@ -4938,7 +4940,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе у Бриджпорта", mapPoint: locations.BridgeportTruckStop }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["kantri"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -4953,7 +4955,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бриджпорт, у южного выезда из города", mapPoint: locations.Bridgeport }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["po-doroge-v-bridzhport"]
   },
   {
@@ -4967,7 +4969,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со сторону Сакраменто" }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["bouling"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -4982,7 +4984,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Сакраменто, около офиса", mapPoint: locations.Sacramento }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["po-doroge-v-kolfaks"]
   },
   {
@@ -4996,7 +4998,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мохаве, между въездом и выездом с базы", mapPoint: locations.Mojave }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["bey-po-myachu"]
   },
   {
@@ -5010,7 +5012,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Гринфилд, среди домов в дальней части города (западная часть)", mapPoint: locations.Greenfield }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["dela-semeynye"],
     notes: `Может быть заблокировано заданием "Бесы в атаке".`
   },
@@ -5025,7 +5027,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе между Бейкерсфилдом и Лебеком", mapPoint: locations.LebecNorthTruckStop }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["k-istokam"]
   },
   {
@@ -5039,7 +5041,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.OxnardNorthTruckStop }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["vecherinka-po-trakerski"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -5054,7 +5056,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Санта-Барбара, бар в городе", mapPoint: locations.SantaBarbara }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["v-bar-za-o-liri"]
   },
   {
@@ -5068,7 +5070,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мантика, склад налево от въезда на базу", mapPoint: locations.Manteca }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["kaliforniyskiy-mokhito"]
   },
   {
@@ -5082,7 +5084,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Тракстоп между Бишопом и Лон-Пайн, бар", mapPoint: locations.LonePineTruckStop }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["karnaval-v-mantike"],
     notes: `После выполнения этого задания при движении между Мантикой и Сакраменто получаем привет от Дороти по радио в виде "Срочных новостей".`
   },
@@ -5100,7 +5102,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Напротив поворота к тракстопу около Берни", mapPoint: locations.Burney }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["rancho-deadwood"],
     notes: "При прибытии получаем продолжение задания."
   },
@@ -5115,7 +5117,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Альтурас, центр города", mapPoint: locations.Alturas }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["na-vstrechu-s-doroti"]
   },
   {
@@ -5134,7 +5136,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "В Сан Диего, на север, в конце набережной перед перекрестком", mapPoint: locations.SanDiego }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["s-vysoty-ptichego-polyota"],
     flags: {
       requiresBgPlus: true
@@ -5152,7 +5154,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Мотель на тракстопе между Сан-Клементе и Сан-Диего" }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["po-doroge-v-san-diego"],
     flags: {
       requiresBgPlus: true
@@ -5173,7 +5175,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар в Сан-Хосе", mapPoint: locations.SanJose }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["kolybelnaya"],
     flags: {
       requiresBgPlus: true
@@ -5194,7 +5196,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Бар между Минденом и Рино" }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["zapretniy-plod"],
     flags: {
       requiresBgPlus: true
@@ -5212,7 +5214,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Рино, у заправки", mapPoint: locations.Reno }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["po-doroge-v-rino"],
     flags: {
       requiresBgPlus: true
@@ -5230,7 +5232,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: `Атаскадеро, у тракстопа возле здания с вывеской "The Home Depot"`, mapPoint: locations.Atascadero }]
     },
-    groupId: "doroti-o-liri",
+    groupId: "dorothy-oleary",
     blockers: ["barniy-reyd"],
     flags: {
       requiresBgPlus: true
