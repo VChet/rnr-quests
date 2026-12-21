@@ -38,6 +38,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    'Источники': RouteRecordInfo<
+      'Источники',
+      '/credits',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     'Карта': RouteRecordInfo<
       'Карта',
       '/map',
@@ -75,6 +82,14 @@ declare module 'vue-router/auto-routes' {
     'src/pages/index.vue': {
       routes:
         | 'Задания'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/credits.vue': {
+      routes:
+        | 'Источники'
       views:
         | never
       pathParamNames:

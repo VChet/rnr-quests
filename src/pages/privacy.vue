@@ -1,5 +1,5 @@
 <template>
-  <main class="container main-container">
+  <main class="container main-container privacy-page">
     <h1>Политика конфиденциальности</h1>
     <p>Дата обновления: 13 декабря 2026 года</p>
     <p>
@@ -60,8 +60,8 @@
 <script setup lang="ts">
 definePage({ name: "Политика конфиденциальности" });
 </script>
-<style scoped>
-.main-container {
+<style>
+.privacy-page {
   gap: 0.5rem;
   ul {
     padding-left: 1rem;

@@ -1,5 +1,5 @@
 <template>
-  <main class="container main-container">
+  <main class="container main-container terms-page">
     <h1>Условия использования</h1>
     <p>Дата обновления: 13 декабря 2026 года</p>
     <p>
@@ -68,7 +68,7 @@
 definePage({ name: "Условия использования" });
 </script>
 <style scoped>
-.main-container {
+.terms-page {
   gap: 0.5rem;
   ul {
     padding-left: 1rem;

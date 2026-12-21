@@ -1,11 +1,11 @@
 <template>
-  <main class="container main-container">
+  <main class="container main-container main-page">
     <quest-filters />
     <p class="progress">
       Выполнено {{ completedCount }} из {{ trackableQuests.length }}
       ({{ progressPercentage }})
     </p>
-    <ul class="quest-chain-list">
+    <ul class="quest-groups">
       <quest-group v-for="(quests, groupId) of questChains" :key="groupId" :quests :group-id />
     </ul>
   </main>
@@ -60,11 +60,11 @@ const progressPercentage = computed<string>(() => {
 });
 </script>
 <style>
-.main-container {
+.main-page {
   .progress {
     font-size: 1.25rem;
   }
-  .quest-chain-list {
+  .quest-groups {
     display: flex;
     flex-direction: column;
     gap: 1rem;

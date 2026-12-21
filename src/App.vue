@@ -13,9 +13,6 @@
       <a href="https://t.me/rnr_quests" target="_blank" title="Группа проекта в Telegram">
         <icon-brand-telegram />
       </a>
-      <a href="https://github.com/VChet/rnr-quests" target="_blank" title="Репозиторий с исходным кодом">
-        <icon-brand-github />
-      </a>
     </nav>
     <sync-button />
   </header>
@@ -33,7 +30,7 @@
   />
   <scroll-to-top />
   <footer class="container main-footer">
-    <span>На основе <a href="https://www.rnr-wiki.ru/index.php?title=Побочные_задания_(Дальнобойщики_3)">rnr-wiki.ru</a></span>
+    <router-link to="/credits">Источники</router-link>
     <nav aria-label="Правовая информация">
       <router-link to="/privacy">Конфиденциальность</router-link>
       <router-link to="/terms">Условия использования</router-link>
@@ -43,7 +40,7 @@
 <script setup lang="ts">
 import { provide, ref, useTemplateRef } from "vue";
 import { useDark } from "@vueuse/core";
-import { IconBrandGithub, IconBrandTelegram, IconHome, IconMap, IconMoon, IconSun } from "@tabler/icons-vue";
+import { IconBrandTelegram, IconHome, IconMap, IconMoon, IconSun } from "@tabler/icons-vue";
 import { confirmKey, type ConfirmOptions } from "@/helpers/confirm";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
 import ScrollToTop from "@/components/scroll-to-top.vue";
