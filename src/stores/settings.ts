@@ -7,6 +7,7 @@ interface SettingsStore {
   mapViewport: Viewport
   settings: {
     showBgPlus: boolean
+    showMonsterCup: boolean
     showBlocked: boolean
     showCompleted: boolean
   }
@@ -17,6 +18,7 @@ const DEFAULT_STORE: SettingsStore = {
   mapViewport: { ...DEFAULT_VIEWPORT },
   settings: {
     showBgPlus: false,
+    showMonsterCup: false,
     showBlocked: true,
     showCompleted: true
   }

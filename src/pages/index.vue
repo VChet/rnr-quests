@@ -24,11 +24,14 @@ const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
 definePage({ name: "Задания" });
 
-const trackableQuests = computed(() => {
-  return questsData.filter((quest) => settings.value.showBgPlus || !quest.flags?.requiresBgPlus);
+const trackableQuests = computed<Quest[]>(() => {
+  return questsData.filter(({ flags }) => (
+    (settings.value.showBgPlus || !flags?.requiresBgPlus) &&
+    (settings.value.showMonsterCup || !flags?.requiresMonsterCup)
+  ));
 });
 
-const displayedQuests = computed(() => {
+const displayedQuests = computed<Quest[]>(() => {
   return trackableQuests.value.filter((quest) => {
     if (!settings.value.showCompleted && isQuestCompleted(quest.id)) return false;
     if (!settings.value.showBlocked && isQuestBlocked(quest)) return false;

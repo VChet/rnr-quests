@@ -5,6 +5,10 @@
       Отображать задания <b style="color: var(--purple);">BGPlus</b>
     </label>
     <label>
+      <input v-model="settings.showMonsterCup" type="checkbox">
+      Отображать задания <b style="color: var(--purple);">Большие Гонки</b>
+    </label>
+    <label>
       <input v-model="settings.showCompleted" type="checkbox">
       Отображать <b style="color: var(--green);">выполненные</b> задания
     </label>

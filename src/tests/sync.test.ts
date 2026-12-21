@@ -112,7 +112,7 @@ describe("normalizePlayerStore", () => {
       version: DEFAULT_STORE.version,
       completedQuests: ["quest-1"],
       openedGroups: ["group-1"],
-      settings: { showBgPlus: true, showBlocked: false, showCompleted: false }
+      settings: { showBgPlus: true, showMonsterCup: true, showBlocked: false, showCompleted: false }
     });
 
     expect(result).toEqual({ version: DEFAULT_STORE.version, completedQuests: ["quest-1"] });

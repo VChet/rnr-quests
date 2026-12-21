@@ -214,9 +214,10 @@ const allMarkers = computed<Map<string, MapMarker>>(() => {
 
   for (const quest of quests) {
     const hideBGPlus = !settings.value.showBgPlus && quest.flags?.requiresBgPlus;
+    const hideMonsterCup = !settings.value.showMonsterCup && quest.flags?.requiresMonsterCup;
     const hideBlocked = !settings.value.showBlocked && isQuestBlocked(quest);
     const hideCompleted = !settings.value.showCompleted && isQuestCompleted(quest.id);
-    if (hideBGPlus || hideBlocked || hideCompleted) continue;
+    if (hideBGPlus || hideMonsterCup || hideBlocked || hideCompleted) continue;
     for (const location of quest.locations.acquisition) {
       if (!location.mapPoint) continue;
 

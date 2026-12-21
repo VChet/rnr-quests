@@ -46,10 +46,13 @@ const { settings } = useSettings();
 const { completedQuests, toggleGroupState } = usePlayerStore();
 
 const groupData = getGroupData(props.groupId);
-const trackableQuests = computed(() => {
-  return getGroupQuests(props.groupId).filter((quest) => settings.value.showBgPlus || !quest.flags?.requiresBgPlus);
+const trackableQuests = computed<Quest[]>(() => {
+  return getGroupQuests(props.groupId).filter(({ flags }) => (
+    (settings.value.showBgPlus || !flags?.requiresBgPlus) &&
+    (settings.value.showMonsterCup || !flags?.requiresMonsterCup)
+  ));
 });
-const completedCount = computed(() => {
+const completedCount = computed<number>(() => {
   return trackableQuests.value.filter(({ id }) => completedQuests.value.has(id)).length;
 });
 
