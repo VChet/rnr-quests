@@ -296,7 +296,7 @@ const quests: Quest[] = [
   },
   {
     id: "Storm_Express=storm_3",
-    title: "Чёрная марка",
+    title: "Черная марка",
     type: "parcel",
     giver: `"Очень специальная доставка"`,
     acquisition: "roadside",
@@ -315,7 +315,7 @@ const quests: Quest[] = [
     id: "altman_4=musor_2",
     title: "Отходы из Стэндиша",
     type: "trailer",
-    giver: null,
+    giver: "Мэрия города Стэндиш",
     acquisition: "bar",
     locations: {
       acquisition: [
@@ -363,7 +363,7 @@ const quests: Quest[] = [
     id: "qDineev=bonus",
     title: "Бесплатное мороженое",
     type: "other",
-    giver: "Ник",
+    giver: `"Nick Trucking"`,
     acquisition: "news",
     locations: {
       acquisition: [
@@ -443,7 +443,7 @@ const quests: Quest[] = [
     id: "altman_4=musor_3",
     title: "Супер-трак мусор",
     type: "trailer",
-    giver: "Мэрия г. Рино",
+    giver: "Мэрия города Рино",
     acquisition: "bar",
     locations: {
       acquisition: [
@@ -486,7 +486,7 @@ const quests: Quest[] = [
     id: "altman_4=ko_ko",
     title: "Петушиные бои",
     type: "other",
-    giver: "Департамент полиции Сан-Хосе",
+    giver: "Полицейский департамент Сан-Хосе",
     acquisition: "news",
     locations: {
       acquisition: [
@@ -506,7 +506,7 @@ const quests: Quest[] = [
     id: "altman_4=ko_ko_2",
     title: "Петушиные бои, часть 2",
     type: "trailer",
-    giver: "Департамент полиции Сан-Хосе",
+    giver: "Полицейский департамент Сан-Хосе",
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Севернее Сан-Хосе, напротив АЗС", mapPoint: locations.SanJose }],
@@ -625,7 +625,7 @@ const quests: Quest[] = [
     id: "qDineev=qVizit2",
     title: "Красивый вид",
     type: "other",
-    giver: "Ник",
+    giver: "Николас Перепелов",
     acquisition: "bar",
     locations: {
       acquisition: [{ description: "Бары в окрестностях Берни", mapPoint: locations.Burney }],
@@ -676,7 +676,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=transport",
-    title: "Казённый бензин",
+    title: "Казенный бензин",
     type: "trailer",
     giver: "Джек Монтойя",
     acquisition: "radio",
@@ -764,7 +764,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=horek_2",
-    title: "IT-хорёк",
+    title: "IT хорек",
     type: "parcel",
     giver: "Грегори Ривера",
     acquisition: "roadside",
@@ -870,9 +870,9 @@ const quests: Quest[] = [
   },
   {
     id: "qDineev=qVizit3",
-    title: "Звезда Индии",
+    title: `"Звезда Индии"`,
     type: "other",
-    giver: "Ник",
+    giver: "Николас Перепелов",
     acquisition: "bar",
     locations: {
       acquisition: [{ description: "Бары около Сан-Диего", mapPoint: locations.SanDiego }],
@@ -1037,7 +1037,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=bus",
-    title: "Всё лучшее детям",
+    title: "Все лучшее - детям",
     type: "passenger",
     giver: "Мэри Рамирез",
     acquisition: "roadside",
@@ -1238,7 +1238,7 @@ const quests: Quest[] = [
   },
   {
     id: "Storm_Express=black_1",
-    title: "Чёрный брат",
+    title: "Черный брат",
     type: "passenger",
     giver: "Тимоти Беннет",
     acquisition: "roadside",
@@ -1278,7 +1278,7 @@ const quests: Quest[] = [
   },
   {
     id: "qDineev=qPoputchik7",
-    title: "По Сан-Диего",
+    title: "Попутчик до LA",
     type: "passenger",
     giver: "Джейсон Нэш",
     acquisition: "roadside",
@@ -1361,7 +1361,7 @@ const quests: Quest[] = [
   },
   {
     id: "qDineev=qTransportInfo1",
-    title: "Турбина в Орленд",
+    title: "Турбина",
     type: "trailer",
     giver: "Барбара Кларк",
     acquisition: "bar",
@@ -1393,7 +1393,7 @@ const quests: Quest[] = [
     id: "altman_4=flowers",
     title: "Цветы для победителя",
     type: "trailer",
-    giver: "Кэрол Тейлор (L.A. Show)",
+    giver: `"L. A. SHOW"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -1407,7 +1407,7 @@ const quests: Quest[] = [
   },
   {
     id: "qDineev=qTransport7",
-    title: "Запчасти к вертолёту",
+    title: "Запчасти к вертолету",
     type: "trailer",
     giver: "Гарри Бреннан",
     acquisition: "radio",
@@ -1602,7 +1602,7 @@ const quests: Quest[] = [
     id: "dnm=horses_revenge1",
     title: "Призрак лошади",
     type: "other",
-    giver: "Ник",
+    giver: "Николас Перепелов",
     acquisition: "bar",
     locations: {
       acquisition: [{ description: "Бар на тракстопе около Сан-Диего (в сторону Темекьюлы)", mapPoint: locations.SanDiego }],
@@ -1648,7 +1648,7 @@ const quests: Quest[] = [
   },
   {
     id: "dnm=HK1",
-    title: "Hendelson Katapulten",
+    title: "Hendelson Katapulten, GmbH",
     type: "other",
     giver: "Бертольд Шварц",
     acquisition: "radio",
@@ -1671,7 +1671,7 @@ const quests: Quest[] = [
     id: "dnm=HK2",
     title: "Астральный сегрегатор",
     type: "trailer",
-    giver: "Джон Гонсалез",
+    giver: "Hendelson Katapulten, GmbH",
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "По дороге из Сан-Хосе в Сан-Франциско за аэропортом" }],
@@ -1784,7 +1784,7 @@ const quests: Quest[] = [
   },
   {
     id: "dnm=Black_devil",
-    title: `Продажа "Черного дьявола"`,
+    title: `Продажа "Черного Дьявола"`,
     type: "trailer",
     giver: `Ипподром "Счастливая кобыла"`,
     acquisition: "roadside",
@@ -1909,7 +1909,7 @@ const quests: Quest[] = [
   },
   {
     id: "qDineev=qPoputchik1",
-    title: "Попутчик до Лос-Анджелеса",
+    title: "Попутчик до LA",
     type: "passenger",
     giver: "Грегори Вилкокс",
     acquisition: "roadside",
@@ -2006,7 +2006,7 @@ const quests: Quest[] = [
   },
   {
     id: "dnm=qTransport3",
-    title: "Энергия Солнца",
+    title: "Энергия солнца",
     type: "trailer",
     giver: "Фред Брукс",
     acquisition: "bar",
@@ -2325,7 +2325,7 @@ const quests: Quest[] = [
   },
   {
     id: "BRM=ConcertOrganization",
-    title: "Подготовка концерта",
+    title: "Подготовка Концерта",
     type: "trailer",
     giver: "Майкл Дэвенпорт",
     acquisition: "radio",
@@ -2396,7 +2396,7 @@ const quests: Quest[] = [
   },
   {
     id: "Storm_Express=call_3",
-    title: "Пиво - клиентам",
+    title: "Пиво - клиентам!",
     type: "trailer",
     giver: `"Trans Tijuana"`,
     acquisition: "radio",
@@ -2481,7 +2481,7 @@ const quests: Quest[] = [
   },
   {
     id: "Storm_Express=storm_1",
-    title: "Больные рёбра",
+    title: "Больные ребра",
     type: "trailer",
     giver: `"Trans Tijuana"`,
     acquisition: "bar",
@@ -2497,7 +2497,7 @@ const quests: Quest[] = [
     id: "short_2_1=pigs",
     title: "Мясо для чемпиона",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Shasta Festival"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -2514,7 +2514,7 @@ const quests: Quest[] = [
     id: "short_2_1=beer",
     title: "Пенистое пиво",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Реддинга (из Берни)", mapPoint: locations.Redding }],
@@ -2527,7 +2527,7 @@ const quests: Quest[] = [
     id: "short_2_1=wine",
     title: "Вино из солнечного местечка",
     type: "trailer",
-    giver: "Билл Уолкер",
+    giver: `"Shasta Festival"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около тракстопа Викторвилл", mapPoint: locations.VictorvilleTruckStop }],
@@ -2540,7 +2540,7 @@ const quests: Quest[] = [
     id: "short_2_1=promo_mat",
     title: "Реклама в Рино",
     type: "trailer",
-    giver: `Билл Уолкер для "Shasta Festival"`,
+    giver: `"Shasta Festival"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Рино", mapPoint: locations.Reno }],
@@ -2553,7 +2553,7 @@ const quests: Quest[] = [
     id: "short_2_1=horses",
     title: "Пони-экспресс",
     type: "trailer",
-    giver: "Билл Уолкер",
+    giver: `"Shasta Festival"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Мантики", mapPoint: locations.Manteca }],
@@ -2568,7 +2568,7 @@ const quests: Quest[] = [
     id: "short_2_1=zaglushka",
     title: `"Katapulten" снова в строю?`,
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Лебека", mapPoint: locations.Lebec }],
@@ -2581,7 +2581,7 @@ const quests: Quest[] = [
     id: "short_2_1=svord_info_1",
     title: "Цветы для старины Билла",
     type: "other",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "При движении от Колфакса к Рино, у турникетов" }],
@@ -2595,7 +2595,7 @@ const quests: Quest[] = [
     id: "short_2_1=sword",
     title: "Цветы для старины Билла, часть 2",
     type: "parcel",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "bar",
     locations: {
       acquisition: [{ description: "Бар на тракстопе между Стэндишем и Рино" }],
@@ -2609,7 +2609,7 @@ const quests: Quest[] = [
     id: "short_2_1=raduga_1",
     title: "Здоровая конкуренция",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Мантики", mapPoint: locations.Manteca }],
@@ -2622,7 +2622,7 @@ const quests: Quest[] = [
     id: "short_2_1=suvenir",
     title: "Цветной металл",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Сан-Клементе", mapPoint: locations.SanClemente }],
@@ -2635,7 +2635,7 @@ const quests: Quest[] = [
     id: "short_2_1=gun",
     title: "Посылка для Кабояши",
     type: "other",
-    giver: "Билл Уолкер",
+    giver: "Тоширо Кабояши",
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Район Альтураса", mapPoint: locations.Alturas }],
@@ -2652,7 +2652,7 @@ const quests: Quest[] = [
     id: "short_2_1=gun_finish",
     title: "Посылка для Кабояши, часть 2",
     type: "parcel",
-    giver: "Билл Уолкер",
+    giver: "Тоширо Кабояши",
     acquisition: "bar",
     locations: {
       acquisition: [{ description: "Бар в Альтурасе", mapPoint: locations.Alturas }],
@@ -2669,7 +2669,7 @@ const quests: Quest[] = [
     id: "short_2_1=postman_1",
     title: "Посылка для мистера О.Ж.",
     type: "other",
-    giver: "Виктор Колмен",
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Сакраменто", mapPoint: locations.Sacramento }],
@@ -2703,7 +2703,7 @@ const quests: Quest[] = [
     id: "short_2_1=raduga_2",
     title: "Праздник мистера О.Ж.",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Тракстоп южнее Гринфилда", mapPoint: locations.Greenfield }],
@@ -2716,7 +2716,7 @@ const quests: Quest[] = [
     id: "short_2_1=zaglushka_2",
     title: `"Katapulten" снова в строю?`,
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Палмдейла", mapPoint: locations.Palmdale }],
@@ -2728,9 +2728,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_2_1=cards",
-    title: "Красные пики, чёрные червы",
+    title: "Красные пики, черные червы",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Колфаксом и Рино у турникетов (в сторону Рино)" }],
@@ -2741,7 +2741,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_2_1=nm",
-    title: "Nuclear Meltdowns",
+    title: `"Nuclear Meltdowns"`,
     type: "passenger",
     giver: "Майкл Дэвенпорт",
     acquisition: "roadside",
@@ -2756,7 +2756,7 @@ const quests: Quest[] = [
     id: "short_2_1=rock",
     title: "Шоу должно начинаться",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Гринфилда", mapPoint: locations.Greenfield }],
@@ -2769,7 +2769,7 @@ const quests: Quest[] = [
     id: "short_2_1=raduga_3",
     title: "Особо выгодный контракт",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"."Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "В Сан-Франциско, в черте города", mapPoint: locations.SanFrancisco }],
@@ -2782,7 +2782,7 @@ const quests: Quest[] = [
     id: "short_2_1=rock_2",
     title: "На столицу!",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "При подъезде к стоянке порта Окленда", mapPoint: locations.OaklandPort }],
@@ -2796,7 +2796,7 @@ const quests: Quest[] = [
     id: "short_2_1=rock_3",
     title: "Концерт в Мантике",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "По выезде из Мантики в сторону Сакраменто", mapPoint: locations.Manteca }],
@@ -2810,7 +2810,7 @@ const quests: Quest[] = [
     id: "short_2_1=rock_4",
     title: "Транс-ядерное Фресно",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -2827,7 +2827,7 @@ const quests: Quest[] = [
     id: "short_2_1=rock_5",
     title: "Из Фресно с любовью",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Если отъехать от Фресно", mapPoint: locations.Fresno }],
@@ -2840,7 +2840,7 @@ const quests: Quest[] = [
     id: "short_2_1=rock_6",
     title: "Палмдейл Meltdown",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Бейкерсфилдом и Мохаве, район ветряков", mapPoint: locations.MojaveWindmills }],
@@ -2854,7 +2854,7 @@ const quests: Quest[] = [
     id: "short_2_1=rock_7",
     title: "Финишная прямая",
     type: "trailer",
-    giver: `Виктор Колмен, "Rainbow LTD"`,
+    giver: `"Rainbow LTD"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -2869,7 +2869,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_market=market_start",
-    title: "Спасённый свет",
+    title: "Спасенный свет",
     type: "trailer",
     giver: "Джозеф Фернандез",
     acquisition: "radio",
@@ -3221,7 +3221,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_start",
     title: "Гуманитарная помощь",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3240,7 +3240,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_beisbol",
     title: "Бейсбол на экспорт",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3259,7 +3259,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_meteo",
     title: "Дорогой металлолом",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }],
@@ -3273,7 +3273,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_meat",
     title: "Холодное мясо",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3291,7 +3291,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_radio",
     title: "Под списание",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }],
@@ -3305,7 +3305,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_stanok",
     title: "Короткий рейс",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "При подъезде к Мантике", mapPoint: locations.Manteca }],
@@ -3318,9 +3318,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_aeroport=aero_util",
-    title: "Запрещённые предметы",
+    title: "Запрещенные предметы",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }],
@@ -3334,7 +3334,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_scaner",
     title: "Усиление безопасности",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Сакраменто и Колфаксом" }],
@@ -3348,7 +3348,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_bagaj",
     title: "Потерявшийся багаж",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }],
@@ -3362,7 +3362,7 @@ const quests: Quest[] = [
     id: "short_aeroport=aero_fuel",
     title: "Редкое топливо",
     type: "trailer",
-    giver: "Дебора Дженкинс, Южный аэропорт СФ",
+    giver: `"SF South Airport"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "На повороте от Бейкерсфилда к Мохаве", mapPoint: locations.Bakersfield }],
@@ -3376,7 +3376,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_lift",
     title: `Заказ для "Маджестик-13"`,
     type: "other",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Не доезжая базы Сан-Хосе с юга", mapPoint: locations.SanJose }],
@@ -3391,7 +3391,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_lift_2",
     title: `Знакомство с "Маджестик-13"`,
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
@@ -3405,7 +3405,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_animal",
     title: "УФО-овцы",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3422,7 +3422,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_rosuel",
     title: "Неопознанный материал",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "В окрестностях Рино", mapPoint: locations.Reno }],
@@ -3435,7 +3435,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_disk",
     title: "НЛО",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "При движении в различных направлениях от и к Мохаве", mapPoint: locations.Mojave }],
@@ -3449,7 +3449,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_lab",
     title: "Мобильная лаборатория",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }],
@@ -3464,7 +3464,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_eqip",
     title: "Научный прибор",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "По дороге от тракстопа Сан-Хосе к повороту на Окленд" }],
@@ -3478,7 +3478,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_art",
     title: "Наскальная живопись",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "В районе Альтураса и Стэндиша", mapPoint: locations.Alturas }],
@@ -3492,7 +3492,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_shar",
     title: "Шпионский шар",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }],
@@ -3506,7 +3506,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_list",
     title: "Список Шелдона",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около тракстопа Мерседа (при движении к Фресно)", mapPoint: { x: 978, y: 1458 } }],
@@ -3520,7 +3520,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_grunt",
     title: "Подозрительный грунт",
     type: "trailer",
-    giver: "Маджестик-13",
+    giver: `"Маджестик-13"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Мантикой и Мерседом" }],
@@ -3549,7 +3549,7 @@ const quests: Quest[] = [
     id: "short_video=video_start",
     title: "Первое знакомство",
     type: "other",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3565,9 +3565,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_video=video_dolina",
-    title: "К Долине Смерти",
+    title: "К Долине смерти",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
@@ -3581,7 +3581,7 @@ const quests: Quest[] = [
     id: "short_video=video_reklama",
     title: "Рекламный йогурт",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3597,9 +3597,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_video=video_zavod",
-    title: "Съёмки в Окленде",
+    title: "Съемки в Окленде",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
@@ -3614,7 +3614,7 @@ const quests: Quest[] = [
     id: "short_video=video_retrans",
     title: "Полное покрытие",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3632,7 +3632,7 @@ const quests: Quest[] = [
     id: "short_video=video_comp",
     title: "Новые возможности",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Недалеко от Сан-Хосе", mapPoint: locations.SanJose }],
@@ -3646,7 +3646,7 @@ const quests: Quest[] = [
     id: "short_video=video_beisboll",
     title: "Калифорнийский бейсбол",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
@@ -3659,9 +3659,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_video=video_star",
-    title: "Звёздный домик",
+    title: "Звездный домик",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3676,9 +3676,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_video=video_dekor",
-    title: "Тяжёлые декорации",
+    title: "Тяжелые декорации",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Юкайи", mapPoint: locations.Ukiah }],
@@ -3692,7 +3692,7 @@ const quests: Quest[] = [
     id: "short_video=video_clip",
     title: "Обратный рейс",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3712,7 +3712,7 @@ const quests: Quest[] = [
     id: "short_video=video_terror",
     title: "Немного опасная работа",
     type: "trailer",
-    giver: `Марта Вашингтон, "CA daylight"`,
+    giver: `"CA daylight"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
@@ -3726,7 +3726,7 @@ const quests: Quest[] = [
     id: "short_casino=casino_bandit",
     title: "Однорукий бандит",
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3744,7 +3744,7 @@ const quests: Quest[] = [
     id: "short_casino=casino_box",
     title: "Чемпион мира",
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около ЛА", mapPoint: locations.LosAngeles }],
@@ -3758,7 +3758,7 @@ const quests: Quest[] = [
     id: "short_casino=casino_ruletka",
     title: "Американская рулетка",
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3777,7 +3777,7 @@ const quests: Quest[] = [
     id: "short_casino=casino_ruletka_2",
     title: "Казино в Темекьюле",
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Напротив набережной Сан-Диего", mapPoint: locations.SanDiego }],
@@ -3790,9 +3790,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_casino=casino_hotel",
-    title: "Свежее бельё",
+    title: "Свежее белье",
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3808,7 +3808,7 @@ const quests: Quest[] = [
     id: "short_casino=casino_generator",
     title: "Аварийное освещение",
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Темекьюлы", mapPoint: locations.Temecula }],
@@ -3819,9 +3819,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_casino=casino_seif",
-    title: "Сейф для New El Rancho",
+    title: `Сейф для "New El Rancho"`,
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3837,7 +3837,7 @@ const quests: Quest[] = [
     id: "short_casino=casino_bar",
     title: "Вино для казино",
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "У тракстопа Викторвилла", mapPoint: locations.VictorvilleTruckStop }],
@@ -3850,7 +3850,7 @@ const quests: Quest[] = [
     id: "short_casino=casino_ohrana",
     title: "Тотальный контроль",
     type: "trailer",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3871,7 +3871,7 @@ const quests: Quest[] = [
     id: "short_casino=casino_vip",
     title: "Устранение последствий",
     type: "other",
-    giver: `Сьюзен Брукс, казино "New El Rancho"`,
+    giver: `"New El Rancho"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: `Сан-Диего, север, напротив отеля "Hyatt"`, mapPoint: locations.SanDiego }],
@@ -3888,7 +3888,7 @@ const quests: Quest[] = [
     id: "short_1=frukt",
     title: "Встреча с Митчелом",
     type: "other",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3906,7 +3906,7 @@ const quests: Quest[] = [
     id: "short_1=frukt_2",
     title: "Дыни Митчела",
     type: "trailer",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
@@ -3920,7 +3920,7 @@ const quests: Quest[] = [
     id: "short_1=appricot_1",
     title: "Силиконовые абрикосы",
     type: "trailer",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Сакраменто и Мантикой" }],
@@ -3933,7 +3933,7 @@ const quests: Quest[] = [
     id: "short_1=navoz_1",
     title: "Срочная доставка удобрений",
     type: "trailer",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -3947,9 +3947,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_1=appls_1",
-    title: "Яблочный Кевин 1",
+    title: "Яблочный Кевин",
     type: "trailer",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Между Колфаксом и Рино, у турникетов" }],
@@ -3965,7 +3965,7 @@ const quests: Quest[] = [
     id: "short_1=himia",
     title: "Чистое производство",
     type: "trailer",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Около Сан-Диего", mapPoint: locations.SanDiego }],
@@ -3983,7 +3983,7 @@ const quests: Quest[] = [
     id: "short_1=many",
     title: "Яблочный Кевин",
     type: "trailer",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "Паттерсон - Кетлмен-Сити" }],
@@ -4000,7 +4000,7 @@ const quests: Quest[] = [
     id: "short_1=many_2",
     title: "Яблочный Кевин, часть 2",
     type: "trailer",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
@@ -4017,7 +4017,7 @@ const quests: Quest[] = [
     id: "short_1=wine_info",
     title: "Важное дело",
     type: "other",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -4038,7 +4038,7 @@ const quests: Quest[] = [
     id: "short_1=copy_wine_3",
     title: "Плодовое вино",
     type: "trailer",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
@@ -4055,7 +4055,7 @@ const quests: Quest[] = [
     id: "short_1=wine_4",
     title: "Плодовое вино, часть 2",
     type: "other",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -4074,7 +4074,7 @@ const quests: Quest[] = [
     id: "short_1=wine_5",
     title: "Китайский контракт",
     type: "other",
-    giver: `Кевин Митчел, "Mitchell's Apple"`,
+    giver: `"Mitchell's Apple"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "При выезде из Мантики", mapPoint: locations.Manteca }],
@@ -4091,7 +4091,7 @@ const quests: Quest[] = [
     id: "short_port=musor_4",
     title: "Контрафакт",
     type: "trailer",
-    giver: "Департамент полиции Сан-Хосе",
+    giver: `"Полицейский департамент Сан-Хосе"`,
     acquisition: "bar",
     locations: {
       acquisition: [{ description: "В любом баре на всей территории" }],
@@ -4105,7 +4105,7 @@ const quests: Quest[] = [
     id: "short_port=musor_5",
     title: "Бетон для Посейдона",
     type: "trailer",
-    giver: `"Poseidon oil inc", Порт Окленда`,
+    giver: `"Poseidon oil inc"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "При приближении к Мантике", mapPoint: locations.Manteca }],
@@ -4118,9 +4118,9 @@ const quests: Quest[] = [
   },
   {
     id: "short_port=wine_2",
-    title: "Дешёвое вино",
+    title: "Дешевое вино",
     type: "trailer",
-    giver: "Джеффри Дэвис, Порт Окленда",
+    giver: `"Temecula Old Wine"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -4206,7 +4206,7 @@ const quests: Quest[] = [
     id: "short_port=avto_2",
     title: "Вечное топливо, продолжение",
     type: "trailer",
-    giver: "Nippon Hydro Ltd. Порт Окленда",
+    giver: `"Nippon Hydro Ltd."`,
     acquisition: "roadside",
     locations: {
       acquisition: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
@@ -4220,7 +4220,7 @@ const quests: Quest[] = [
     id: "short_port=truba",
     title: "Срочная утилизация",
     type: "other",
-    giver: "Джеффри Дэвис, Порт Окленда",
+    giver: `"Nick Trucking"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -4264,9 +4264,9 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=krok",
-    title: "Крокодил из Реддинга",
+    title: "Крокодил из Рединга",
     type: "other",
-    giver: "Redding's Builders",
+    giver: `"Redding's Builders"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -4284,7 +4284,7 @@ const quests: Quest[] = [
     id: "qDineev=qTransport10",
     title: "Фанера для строителей",
     type: "trailer",
-    giver: "Redding's Builders",
+    giver: `"Redding's Builders"`,
     acquisition: "radio",
     locations: {
       acquisition: [{ description: "По дороге из Рино в сторону Миндена" }],
@@ -4295,9 +4295,9 @@ const quests: Quest[] = [
   },
   {
     id: "qDineev=qTransport8",
-    title: "Брёвна для строителей",
+    title: "Бревна для строителей",
     type: "trailer",
-    giver: "Redding's Builders",
+    giver: `"Redding's Builders"`,
     acquisition: "radio",
     locations: {
       acquisition: [
@@ -4314,7 +4314,7 @@ const quests: Quest[] = [
     id: "altman_4=most",
     title: "Бульдозер едет в Реддинг",
     type: "trailer",
-    giver: "Redding's Builders",
+    giver: `"Redding's Builders"`,
     acquisition: "bar",
     locations: {
       acquisition: [
@@ -4332,7 +4332,7 @@ const quests: Quest[] = [
     id: "altman_4=musor_1",
     title: "За чистоту Реддинга",
     type: "trailer",
-    giver: "Redding's Builders",
+    giver: `"Redding's Builders"`,
     acquisition: "bar",
     locations: {
       acquisition: [
@@ -4346,7 +4346,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_avtoservis=avto_shina",
-    title: "Большие Колёса",
+    title: "Большие колеса",
     type: "trailer",
     giver: "Ловкий Чарли",
     acquisition: "radio",
@@ -4362,7 +4362,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_avtoservis=avto_lift",
-    title: "Подъёмник для Ловкого Чарли",
+    title: "Подъемник для Ловкого Чарли",
     type: "trailer",
     giver: "Ловкий Чарли",
     acquisition: "radio",
@@ -4501,7 +4501,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_start",
-    title: "Добро пожаловать в армию",
+    title: "Добро пожаловать в армию!",
     type: "other",
     giver: "Полковник Алан Беннет",
     acquisition: "radio",
@@ -4535,7 +4535,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_draiver",
-    title: "На службе (Личный водитель полковника)",
+    title: "Личный водитель полковника",
     type: "passenger",
     giver: "Полковник Алан Беннет",
     acquisition: "radio",
@@ -4592,7 +4592,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_cel_1",
-    title: "Цель № раз",
+    title: "Цель номер раз",
     type: "other",
     giver: "Полковник Алан Беннет",
     acquisition: "roadside",
@@ -4607,7 +4607,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_cel_2",
-    title: "Цель № 2",
+    title: "Цель номер два",
     type: "other",
     giver: "Полковник Алан Беннет",
     acquisition: "radio",
@@ -4622,7 +4622,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_cel_3",
-    title: "Цель № 3",
+    title: "Цель номер три",
     type: "other",
     giver: "Полковник Алан Беннет",
     acquisition: "radio",
@@ -4694,7 +4694,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_dizel_2",
-    title: "Топливо для Полковника",
+    title: "Топливо для полковника",
     type: "trailer",
     giver: "Полковник Алан Беннет",
     acquisition: "radio",
@@ -4724,7 +4724,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=car_helper",
-    title: "Крепёжные работы",
+    title: "Крепежные работы",
     type: "other",
     giver: "Дороти",
     acquisition: "radio",
@@ -4830,7 +4830,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=golden_gate",
-    title: "Золотые ворота",
+    title: "Золотые Ворота",
     type: "other",
     giver: "Дороти",
     acquisition: "radio",
@@ -4995,7 +4995,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=drunk",
-    title: "Вечеринка по тракерски",
+    title: "Вечеринка по-тракерски",
     type: "other",
     giver: "Дороти",
     acquisition: "radio",
@@ -5024,7 +5024,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=beach_2",
-    title: "Калифорнийский Мохито",
+    title: "Калифорнийский мохито",
     type: "passenger",
     giver: "Дороти",
     acquisition: "bar",
@@ -5085,7 +5085,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=shar_2",
-    title: "С высоты птичьего полёта",
+    title: "С высоты птичьего полета",
     type: "passenger",
     giver: "Дороти",
     acquisition: "roadside",

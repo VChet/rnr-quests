@@ -18,7 +18,7 @@ export interface Quest {
   id: string
   title: string
   type: QuestType
-  giver: string | null
+  giver: string
   acquisition: QuestAcquisitionMethod
   locations: {
     acquisition: QuestLocation[]
