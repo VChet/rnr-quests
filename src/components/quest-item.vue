@@ -48,7 +48,7 @@
         <b>{{ quest.giver }}</b>
       </div>
 
-      <div v-if="quest.flags || quest.walkthrough" class="badges">
+      <div v-if="quest.flags || quest.parentFor || quest.walkthrough" class="badges">
         <badge v-if="quest.flags?.requiresBgPlus" type="warning">
           <icon-puzzle title="Требуется BGPlus" /> BGPlus
         </badge>
@@ -60,6 +60,9 @@
         </badge>
         <badge v-if="quest.flags?.shortDeliveryTimer" type="danger">
           <icon-bolt title="Мало времени на доставку" /> Мало времени на выполнение
+        </badge>
+        <badge v-if="quest.parentFor" type="info">
+          <icon-link title="Начинает следующий квест" /> Начинает следующий квест
         </badge>
         <a v-if="quest.walkthrough" :href="quest.walkthrough" target="_blank">
           <badge type="info">
@@ -148,6 +151,7 @@ import {
   IconCircleDot,
   IconClock,
   IconFlag,
+  IconLink,
   IconMapPin,
   IconNews,
   IconNotes,

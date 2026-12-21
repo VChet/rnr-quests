@@ -40,6 +40,18 @@ describe("quest data", () => {
     }
   });
 
+  it("checks whether every parentFor quest lists its parent as a blocker", () => {
+    for (const { id, parentFor } of quests) {
+      if (!parentFor) continue;
+
+      const child = getQuestData(parentFor);
+      expect(child, `Quest "${id}" references missing parentFor quest "${parentFor}"`).toBeTruthy();
+      if (!child) continue;
+
+      expect(getBlockerGroups(child.blockers).flat(), `Quest "${parentFor}" must list "${id}" as a blocker`).toContain(id);
+    }
+  });
+
   it("checks whether every walkthrough video is available on YouTube", async () => {
     const videos = new Map<string, string>();
 

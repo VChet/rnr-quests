@@ -27,6 +27,8 @@ export interface Quest {
     finish: QuestLocation[]
   }
   groupId?: QuestGroup["id"]
+  /** Starts next quest after completion */
+  parentFor?: Quest["id"]
   blockers?: QuestBlocker[]
   flags?: {
     shortAcquisitionTimer?: true

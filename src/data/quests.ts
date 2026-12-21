@@ -192,6 +192,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=poezd_help",
+    parentFor: "altman_4=poezd_help2",
     title: "Поезд задерживается",
     type: "other",
     giver: "Грегори Ривера",
@@ -200,8 +201,7 @@ const quests: Quest[] = [
       acquisition: [{ description: "Окснард, на выезде из города в сторону Санта-Барбары", mapPoint: locations.Oxnard }],
       start: [],
       finish: [{ description: "Окснард, северный выезд, у поворота на Лебек, под рекламным щитом", mapPoint: locations.OxnardNorthExit }]
-    },
-    notes: "По прибытии получаем продолжение задания."
+    }
   },
   {
     id: "altman_4=poezd_help2",
@@ -405,6 +405,7 @@ const quests: Quest[] = [
   },
   {
     id: "dnm=WoodDelivery1",
+    parentFor: "dnm=WoodDelivery_2",
     title: "Лесозаготовки",
     type: "other",
     giver: "Антонио Мартинез",
@@ -424,7 +425,7 @@ const quests: Quest[] = [
     flags: {
       shortAcquisitionTimer: true
     },
-    notes: "Времени на активацию не более минуты (около 40 сек.), затем автоматический отказ. По прибытии даётся продолжение задания."
+    notes: "Времени на активацию не более минуты (около 40 сек.), затем автоматический отказ."
   },
   {
     id: "dnm=WoodDelivery_2",
@@ -484,6 +485,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=ko_ko",
+    parentFor: "altman_4=ko_ko_2",
     title: "Петушиные бои",
     type: "other",
     giver: "Полицейский департамент Сан-Хосе",
@@ -721,6 +723,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=poligon",
+    parentFor: "altman_4=poligon_2",
     title: "Полигон",
     type: "other",
     giver: `"Bred Motors Bild"`,
@@ -733,7 +736,7 @@ const quests: Quest[] = [
     flags: {
       shortAcquisitionTimer: true
     },
-    notes: "Времени на активацию около игровых суток. По прибытии получаем продолжение задания."
+    notes: "Времени на активацию около игровых суток."
   },
   {
     id: "altman_4=poligon_2",
@@ -897,6 +900,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=cars",
+    parentFor: "altman_4=cars_2",
     title: "Автовозврат",
     type: "other",
     giver: `"Capital Motors"`,
@@ -1159,6 +1163,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=big_kit",
+    parentFor: "altman_4=big_kit_2",
     title: "Китобой",
     type: "other",
     giver: "Джанет Гриффин",
@@ -1193,6 +1198,7 @@ const quests: Quest[] = [
   },
   {
     id: "altman_4=vis_test",
+    parentFor: "altman_4=vis_test_2",
     title: "Батлер в коробке",
     type: "other",
     giver: "Фред Батлер",
@@ -1203,7 +1209,6 @@ const quests: Quest[] = [
       finish: [{ description: "Мохаве, напротив въезда на базу", mapPoint: locations.Mojave }]
     },
     blockers: ["altman_4=car_viever"],
-    notes: "По прибытии получаем продолжение задания.",
     walkthrough: "https://www.youtube.com/watch?v=UN8h-Isymk0"
   },
   {
@@ -1652,6 +1657,7 @@ const quests: Quest[] = [
   },
   {
     id: "dnm=HK1",
+    parentFor: "dnm=HK2",
     title: "Hendelson Katapulten, GmbH",
     type: "other",
     giver: "Бертольд Шварц",
@@ -1669,7 +1675,7 @@ const quests: Quest[] = [
     flags: {
       requiresBgPlus: true
     },
-    notes: "Маркер не указан. По прибытии получаем продолжение задания."
+    notes: "Маркер не указан."
   },
   {
     id: "dnm=HK2",
@@ -1772,6 +1778,7 @@ const quests: Quest[] = [
   },
   {
     id: "dnm=copyofhorses_back",
+    parentFor: "dnm=Black_devil",
     title: "Возвращение лошадей",
     type: "trailer",
     giver: `Ипподром "Счастливая кобыла"`,
@@ -1784,8 +1791,7 @@ const quests: Quest[] = [
     blockers: ["dnm=copyofhorses"],
     flags: {
       requiresBgPlus: true
-    },
-    notes: "По прибытии получаем продолжение задания."
+    }
   },
   {
     id: "dnm=Black_devil",
@@ -2369,6 +2375,7 @@ const quests: Quest[] = [
   },
   {
     id: "Storm_Express=call",
+    parentFor: "Storm_Express=call_2",
     title: "Эвакуация",
     type: "other",
     giver: `"Trans Tijuana"`,
@@ -2383,7 +2390,6 @@ const quests: Quest[] = [
       finish: [{ description: "Бар тракстопа севернее Сан-Хосе", mapPoint: locations.SanJoseTruckStop }]
     },
     groupId: "trans-tijuana",
-    notes: "По прибытии получаем продолжение задания.",
     walkthrough: "https://www.youtube.com/watch?v=IXl-yIjaDdU"
   },
   {
@@ -2415,6 +2421,7 @@ const quests: Quest[] = [
   },
   {
     id: "Storm_Express=call_4",
+    parentFor: "Storm_Express=call_5",
     title: "Почтовый вызов",
     type: "other",
     giver: `"Trans Tijuana"`,
@@ -2428,8 +2435,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар на тракстопе между Колфаксом и Сакраменто", mapPoint: { x: 899, y: 716 } }]
     },
     groupId: "trans-tijuana",
-    blockers: ["altman_4=musor_2", "Storm_Express=call", "Storm_Express=call_2", "Storm_Express=call_3"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["altman_4=musor_2", "Storm_Express=call", "Storm_Express=call_2", "Storm_Express=call_3"]
   },
   {
     id: "Storm_Express=call_5",
@@ -2590,6 +2596,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_2_1=svord_info_1",
+    parentFor: "short_2_1=sword",
     title: "Цветы для старины Билла",
     type: "other",
     giver: `"Rainbow LTD"`,
@@ -2600,8 +2607,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар на тракстопе между Стэндишем и Рино" }]
     },
     groupId: "rainbow-ltd",
-    blockers: [["short_2_1=suvenir", "short_2_1=zaglushka"]],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: [["short_2_1=suvenir", "short_2_1=zaglushka"]]
   },
   {
     id: "short_2_1=sword",
@@ -2647,6 +2653,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_2_1=gun",
+    parentFor: "short_2_1=gun_finish",
     title: "Посылка для Кабояши",
     type: "other",
     giver: "Тоширо Кабояши",
@@ -2660,8 +2667,7 @@ const quests: Quest[] = [
     blockers: ["short_2_1=horses"],
     flags: {
       requiresBgPlus: true
-    },
-    notes: "По прибытии получаем продолжение задания."
+    }
   },
   {
     id: "short_2_1=gun_finish",
@@ -2682,6 +2688,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_2_1=postman_1",
+    parentFor: "short_2_1=postman_2",
     title: "Посылка для мистера О.Ж.",
     type: "other",
     giver: `"Rainbow LTD"`,
@@ -2695,8 +2702,7 @@ const quests: Quest[] = [
     blockers: [["short_2_1=cards", "short_2_1=beer"]],
     flags: {
       requiresBgPlus: true
-    },
-    notes: "По прибытии получаем продолжение задания."
+    }
   },
   {
     id: "short_2_1=postman_2",
@@ -2936,6 +2942,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_market=market_TV",
+    parentFor: "short_market=market_brak",
     title: "ТВ для Неонового Вавилона",
     type: "trailer",
     giver: "Джозеф Фернандез",
@@ -2947,7 +2954,6 @@ const quests: Quest[] = [
     },
     groupId: "reno-electronics",
     blockers: [["short_market=market_holod", "short_market=market_slots"]],
-    notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=uzU4SYP9sxA"
   },
   {
@@ -2967,6 +2973,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_market=market_mobila",
+    parentFor: "short_market=market_food",
     title: "Домашнее видео",
     type: "trailer",
     giver: "Джозеф Фернандез",
@@ -2977,8 +2984,7 @@ const quests: Quest[] = [
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
     groupId: "reno-electronics",
-    blockers: ["short_market=market_TV"],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: ["short_market=market_TV"]
   },
   {
     id: "short_market=market_food",
@@ -3015,6 +3021,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_market=market_plazma",
+    parentFor: "short_market=market_vip",
     title: "Супер-плазма",
     type: "trailer",
     giver: "Джозеф Фернандез",
@@ -3026,7 +3033,6 @@ const quests: Quest[] = [
     },
     groupId: "reno-electronics",
     blockers: ["short_market=market_cd"],
-    notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=FQNs2YZX2AA"
   },
   {
@@ -3275,6 +3281,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_aeroport=aero_beisbol",
+    parentFor: "short_aeroport=aero_meteo",
     title: "Бейсбол на экспорт",
     type: "trailer",
     giver: `"SF South Airport"`,
@@ -3289,7 +3296,6 @@ const quests: Quest[] = [
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
     groupId: "south-sf-airport",
-    notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=ONIHWzTV7eM"
   },
   {
@@ -3308,6 +3314,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_aeroport=aero_meat",
+    parentFor: "short_aeroport=aero_radio",
     title: "Холодное мясо",
     type: "trailer",
     giver: `"SF South Airport"`,
@@ -3322,8 +3329,7 @@ const quests: Quest[] = [
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
     groupId: "south-sf-airport",
-    blockers: ["short_aeroport=aero_beisbol"],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: ["short_aeroport=aero_beisbol"]
   },
   {
     id: "short_aeroport=aero_radio",
@@ -3341,6 +3347,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_aeroport=aero_stanok",
+    parentFor: "short_aeroport=aero_util",
     title: "Короткий рейс",
     type: "trailer",
     giver: `"SF South Airport"`,
@@ -3351,8 +3358,7 @@ const quests: Quest[] = [
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
     groupId: "south-sf-airport",
-    blockers: ["short_port=musor_4", ["short_aeroport=aero_meteo", "short_aeroport=aero_radio"]],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: ["short_port=musor_4", ["short_aeroport=aero_meteo", "short_aeroport=aero_radio"]]
   },
   {
     id: "short_aeroport=aero_util",
@@ -3370,6 +3376,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_aeroport=aero_scaner",
+    parentFor: "short_aeroport=aero_bagaj",
     title: "Усиление безопасности",
     type: "trailer",
     giver: `"SF South Airport"`,
@@ -3380,8 +3387,7 @@ const quests: Quest[] = [
       finish: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.SanJoseOakland }]
     },
     groupId: "south-sf-airport",
-    blockers: ["short_aeroport=aero_stanok"],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: ["short_aeroport=aero_stanok"]
   },
   {
     id: "short_aeroport=aero_bagaj",
@@ -3414,6 +3420,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_ufo=ufo_lift",
+    parentFor: "short_ufo=ufo_lift_2",
     title: `Заказ для "Маджестик-13"`,
     type: "other",
     giver: `"Маджестик-13"`,
@@ -3424,7 +3431,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "majestic-13",
-    notes: "Открывает цепочку заданий от Маджестик-13. По прибытии получаем продолжение задания.",
+    notes: "Открывает цепочку заданий от Маджестик-13.",
     walkthrough: "https://www.youtube.com/watch?v=t76EkNia1sE"
   },
   {
@@ -3475,6 +3482,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_ufo=ufo_disk",
+    parentFor: "short_ufo=ufo_lab",
     title: "НЛО",
     type: "trailer",
     giver: `"Маджестик-13"`,
@@ -3485,8 +3493,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "majestic-13",
-    blockers: [["short_ufo=ufo_eqip", "short_ufo=ufo_rosuel"]],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: [["short_ufo=ufo_eqip", "short_ufo=ufo_rosuel"]]
   },
   {
     id: "short_ufo=ufo_lab",
@@ -3519,6 +3526,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_ufo=ufo_art",
+    parentFor: "short_ufo=ufo_shar",
     title: "Наскальная живопись",
     type: "trailer",
     giver: `"Маджестик-13"`,
@@ -3529,8 +3537,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "majestic-13",
-    blockers: [["short_ufo=ufo_eqip", "short_ufo=ufo_disk"]],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: [["short_ufo=ufo_eqip", "short_ufo=ufo_disk"]]
   },
   {
     id: "short_ufo=ufo_shar",
@@ -3563,6 +3570,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_ufo=ufo_grunt",
+    parentFor: `short_ufo=ufo_ot"ezd`,
     title: "Подозрительный грунт",
     type: "trailer",
     giver: `"Маджестик-13"`,
@@ -3573,8 +3581,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }]
     },
     groupId: "majestic-13",
-    blockers: ["short_ufo=ufo_list"],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: ["short_ufo=ufo_list"]
   },
   {
     id: `short_ufo=ufo_ot"ezd`,
@@ -3593,6 +3600,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_video=video_start",
+    parentFor: "short_video=video_dolina",
     title: "Первое знакомство",
     type: "other",
     giver: `"CA daylight"`,
@@ -3607,7 +3615,7 @@ const quests: Quest[] = [
     },
     groupId: "ca-daylight",
     blockers: ["qDineev=qTransport8"],
-    notes: "По прибытии получаем продолжение задания. Открывает цепочку заданий от телевизионщиков."
+    notes: "Открывает цепочку заданий от телевизионщиков."
   },
   {
     id: "short_video=video_dolina",
@@ -3625,6 +3633,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_video=video_reklama",
+    parentFor: "short_video=video_zavod",
     title: "Рекламный йогурт",
     type: "trailer",
     giver: `"CA daylight"`,
@@ -3639,7 +3648,6 @@ const quests: Quest[] = [
     },
     groupId: "ca-daylight",
     blockers: ["short_video=video_dolina"],
-    notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=CWB7rksxGEI"
   },
   {
@@ -3678,6 +3686,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_video=video_comp",
+    parentFor: "short_video=video_beisboll",
     title: "Новые возможности",
     type: "trailer",
     giver: `"CA daylight"`,
@@ -3688,8 +3697,7 @@ const quests: Quest[] = [
       finish: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }]
     },
     groupId: "ca-daylight",
-    blockers: [["short_video=video_clip", "short_video=video_retrans"]],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: [["short_video=video_clip", "short_video=video_retrans"]]
   },
   {
     id: "short_video=video_beisboll",
@@ -3741,6 +3749,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_video=video_clip",
+    parentFor: "short_video=video_terror",
     title: "Обратный рейс",
     type: "trailer",
     giver: `"CA daylight"`,
@@ -3756,7 +3765,6 @@ const quests: Quest[] = [
     },
     groupId: "ca-daylight",
     blockers: ["altman_4=passenger", ["short_video=video_zavod", "short_video=video_retrans"]],
-    notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=hx0ID3jGoyw"
   },
   {
@@ -3808,6 +3816,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_casino=casino_ruletka",
+    parentFor: "short_casino=casino_ruletka_2",
     title: "Американская рулетка",
     type: "trailer",
     giver: `"New El Rancho"`,
@@ -3822,7 +3831,6 @@ const quests: Quest[] = [
     },
     groupId: "new-el-rancho",
     blockers: ["BRM=WorldChampion", "Storm_Express=black_1", "short_casino=casino_box"],
-    notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=9z6ePP_dWp4"
   },
   {
@@ -3904,6 +3912,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_casino=casino_ohrana",
+    parentFor: "short_casino=casino_vip",
     title: "Тотальный контроль",
     type: "trailer",
     giver: `"New El Rancho"`,
@@ -3921,8 +3930,7 @@ const quests: Quest[] = [
     blockers: [["short_casino=casino_hotel", "short_casino=casino_bar"]],
     flags: {
       requiresBgPlus: true
-    },
-    notes: "По прибытии получаем продолжение задания."
+    }
   },
   {
     id: "short_casino=casino_vip",
@@ -3943,6 +3951,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_1=frukt",
+    parentFor: "short_1=frukt_2",
     title: "Встреча с Митчелом",
     type: "other",
     giver: `"Mitchell's Apple"`,
@@ -4041,6 +4050,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_1=many",
+    parentFor: "short_1=many_2",
     title: "Яблочный Кевин",
     type: "trailer",
     giver: `"Mitchell's Apple"`,
@@ -4054,8 +4064,7 @@ const quests: Quest[] = [
     blockers: [["short_1=himia", "short_1=appls_1"]],
     flags: {
       requiresBgPlus: true
-    },
-    notes: "По прибытии получаем продолжение задания."
+    }
   },
   {
     id: "short_1=many_2",
@@ -4076,6 +4085,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_1=wine_info",
+    parentFor: "short_1=copy_wine_3",
     title: "Важное дело",
     type: "other",
     giver: `"Mitchell's Apple"`,
@@ -4093,8 +4103,7 @@ const quests: Quest[] = [
     blockers: [["short_1=himia", "short_1=many_2"]],
     flags: {
       requiresBgPlus: true
-    },
-    notes: "По прибытии получаем продолжение задания."
+    }
   },
   {
     id: "short_1=copy_wine_3",
@@ -4182,6 +4191,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_port=wine_2",
+    parentFor: "short_port=port_oil",
     title: "Дешевое вино",
     type: "trailer",
     giver: `"Temecula Old Wine"`,
@@ -4195,8 +4205,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "oakland-port",
-    blockers: ["short_port=musor_4"],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: ["short_port=musor_4"]
   },
   {
     id: "short_port=port_oil",
@@ -4228,6 +4237,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_port=port_uran",
+    parentFor: "short_port=port_comp",
     title: "Мирный атом для Мексики",
     type: "trailer",
     giver: "Джеффри Дэвис, Порт Окленда",
@@ -4238,8 +4248,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "oakland-port",
-    blockers: [["short_port=port_coal", "short_port=port_motor"]],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: [["short_port=port_coal", "short_port=port_motor"]]
   },
   {
     id: "short_port=port_comp",
@@ -4257,6 +4266,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_port=avto",
+    parentFor: "short_port=avto_2",
     title: "Вечное топливо",
     type: "other",
     giver: "Джеффри Дэвис, Порт Окленда",
@@ -4267,8 +4277,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "oakland-port",
-    blockers: ["short_port=port_comp"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["short_port=port_comp"]
   },
   {
     id: "short_port=avto_2",
@@ -4286,6 +4295,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_port=truba",
+    parentFor: "short_port=truba_2",
     title: "Срочная утилизация",
     type: "other",
     giver: `"Nick Trucking"`,
@@ -4299,11 +4309,11 @@ const quests: Quest[] = [
       finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
     },
     groupId: "oakland-port",
-    blockers: [["short_port=port_oil", "short_port=musor_5"]],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: [["short_port=port_oil", "short_port=musor_5"]]
   },
   {
     id: "short_port=truba_2",
+    parentFor: "short_port=port_coal",
     title: "Срочная утилизация, часть 2",
     type: "trailer",
     giver: "Алан Макинтайр, Порт Окленда",
@@ -4314,8 +4324,7 @@ const quests: Quest[] = [
       finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
     },
     groupId: "oakland-port",
-    blockers: ["short_port=truba"],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: ["short_port=truba"]
   },
   {
     id: "short_port=port_coal",
@@ -4464,6 +4473,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_avtoservis=avto_baggy",
+    parentFor: "short_avtoservis=avto_retro",
     title: "Бигфут",
     type: "trailer",
     giver: "Ловкий Чарли",
@@ -4477,8 +4487,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }]
     },
     groupId: "mantica-auto-repair",
-    blockers: [["short_avtoservis=avto_uaguar", "short_avtoservis=avto_jeep"]],
-    notes: "При сдаче задания сразу же выдаётся новое."
+    blockers: [["short_avtoservis=avto_uaguar", "short_avtoservis=avto_jeep"]]
   },
   {
     id: "short_avtoservis=avto_retro",
@@ -4515,6 +4524,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_avtoservis=avto_vint",
+    parentFor: "short_avtoservis=avto_uaguar",
     title: "Винтовая тяга",
     type: "trailer",
     giver: "Ловкий Чарли",
@@ -4526,7 +4536,6 @@ const quests: Quest[] = [
     },
     groupId: "mantica-auto-repair",
     blockers: ["short_avtoservis=avto_lift"],
-    notes: "При сдаче задания сразу же выдаётся новое.",
     walkthrough: "https://www.youtube.com/watch?v=wWg-rIzvG0M"
   },
   {
@@ -4577,6 +4586,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_start",
+    parentFor: "short_army=army_dizel",
     title: "Добро пожаловать в армию!",
     type: "other",
     giver: "Полковник Алан Беннет",
@@ -4588,7 +4598,6 @@ const quests: Quest[] = [
     },
     groupId: "colonel-alan-bennet",
     blockers: ["qDineev=qTransport11"],
-    notes: "При прибытии получаем продолжение задания.",
     walkthrough: "https://www.youtube.com/watch?v=5UcFeLYVW5k"
   },
   {
@@ -4611,6 +4620,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_draiver",
+    parentFor: "short_army=army_draiver_2",
     title: "Личный водитель полковника",
     type: "passenger",
     giver: "Полковник Алан Беннет",
@@ -4625,7 +4635,7 @@ const quests: Quest[] = [
     },
     groupId: "colonel-alan-bennet",
     blockers: [["short_army=army_mans", "short_army=army_dizel"]],
-    notes: "Полковник стоит со стороны, противоположной той, куда ехать. Начинает выполнение следующего задания."
+    notes: "Полковник стоит со стороны, противоположной той, куда ехать."
   },
   {
     id: "short_army=army_draiver_2",
@@ -4671,6 +4681,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_army=army_cel",
+    parentFor: "short_army=army_cel_1",
     title: "Точно в цель",
     type: "other",
     giver: "Полковник Алан Беннет",
@@ -4681,11 +4692,11 @@ const quests: Quest[] = [
       finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: [["short_army=army_beton", "short_army=army_draiver_2"]],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: [["short_army=army_beton", "short_army=army_draiver_2"]]
   },
   {
     id: "short_army=army_cel_1",
+    parentFor: "short_army=army_cel_2",
     title: "Цель номер раз",
     type: "other",
     giver: "Полковник Алан Беннет",
@@ -4696,11 +4707,11 @@ const quests: Quest[] = [
       finish: [{ description: "Фресно, у офиса", mapPoint: locations.Fresno }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: ["short_army=army_cel"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["short_army=army_cel"]
   },
   {
     id: "short_army=army_cel_2",
+    parentFor: "short_army=army_cel_3",
     title: "Цель номер два",
     type: "other",
     giver: "Полковник Алан Беннет",
@@ -4711,8 +4722,7 @@ const quests: Quest[] = [
       finish: [{ description: "Мерсед, на мосту, ведущему с базы (слева по ходу движения)", mapPoint: locations.Merced }]
     },
     groupId: "colonel-alan-bennet",
-    blockers: ["short_army=army_cel_1"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["short_army=army_cel_1"]
   },
   {
     id: "short_army=army_cel_3",
@@ -4880,6 +4890,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=cinema",
+    parentFor: "o'Leary=cinema_2",
     title: "В кино",
     type: "other",
     giver: "Дороти",
@@ -4893,8 +4904,7 @@ const quests: Quest[] = [
       finish: [{ description: "Выезд из тоннеля при повороте на Лебек со стороны ЛА" }]
     },
     groupId: "dorothy-oleary",
-    blockers: ["o'Leary=lunch_n"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["o'Leary=lunch_n"]
   },
   {
     id: "o'Leary=cinema_2",
@@ -4943,6 +4953,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=big_gonki_1",
+    parentFor: "o'Leary=big_gonki2",
     title: "В Стэндиш за О'Лири",
     type: "other",
     giver: "Дороти",
@@ -4953,8 +4964,7 @@ const quests: Quest[] = [
       finish: [{ description: "Стэндиш, напротив выезда с базы", mapPoint: locations.Standish }]
     },
     groupId: "dorothy-oleary",
-    blockers: ["o'Leary=golden_gate"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["o'Leary=golden_gate"]
   },
   {
     id: "o'Leary=big_gonki2",
@@ -4972,6 +4982,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=koncert_3",
+    parentFor: "o'Leary=koncert_4",
     title: "В Барстоу за О'Лири",
     type: "other",
     giver: "Дороти",
@@ -4985,8 +4996,7 @@ const quests: Quest[] = [
       finish: [{ description: "У въезда на тракстоп Барстоу", mapPoint: locations.Barstow }]
     },
     groupId: "dorothy-oleary",
-    blockers: ["o'Leary=big_gonki2"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["o'Leary=big_gonki2"]
   },
   {
     id: "o'Leary=koncert_4",
@@ -5004,6 +5014,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=bowling_n",
+    parentFor: "o'Leary=bowling_2_n",
     title: "По дороге в Бриджпорт",
     type: "other",
     giver: "Дороти",
@@ -5017,8 +5028,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар на тракстопе у Бриджпорта", mapPoint: locations.BridgeportTruckStop }]
     },
     groupId: "dorothy-oleary",
-    blockers: ["o'Leary=koncert_4"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["o'Leary=koncert_4"]
   },
   {
     id: "o'Leary=bowling_2_n",
@@ -5036,6 +5046,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=truks_nn",
+    parentFor: "o'Leary=truks_2",
     title: "По дороге в Колфакс",
     type: "other",
     giver: "Дороти",
@@ -5046,8 +5057,7 @@ const quests: Quest[] = [
       finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со сторону Сакраменто" }]
     },
     groupId: "dorothy-oleary",
-    blockers: ["o'Leary=bowling_2_n"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["o'Leary=bowling_2_n"]
   },
   {
     id: "o'Leary=truks_2",
@@ -5108,6 +5118,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=beach",
+    parentFor: "o'Leary=beach_2",
     title: "В бар за О'Лири",
     type: "other",
     giver: "Дороти",
@@ -5118,8 +5129,7 @@ const quests: Quest[] = [
       finish: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.OxnardNorthTruckStop }]
     },
     groupId: "dorothy-oleary",
-    blockers: ["o'Leary=drunk"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["o'Leary=drunk"]
   },
   {
     id: "o'Leary=beach_2",
@@ -5166,6 +5176,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=shar",
+    parentFor: "o'Leary=shar_2",
     title: "На встречу с Дороти",
     type: "other",
     giver: "Дороти",
@@ -5179,8 +5190,7 @@ const quests: Quest[] = [
       finish: [{ description: "Напротив поворота к тракстопу около Берни", mapPoint: locations.Burney }]
     },
     groupId: "dorothy-oleary",
-    blockers: ["o'Leary=rancho"],
-    notes: "При прибытии получаем продолжение задания."
+    blockers: ["o'Leary=rancho"]
   },
   {
     id: "o'Leary=shar_2",
@@ -5198,6 +5208,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=koncert",
+    parentFor: "o'Leary=koncert_2",
     title: "По дороге в Сан-Диего",
     type: "other",
     giver: "Дороти",
@@ -5216,8 +5227,7 @@ const quests: Quest[] = [
     blockers: ["o'Leary=shar_2"],
     flags: {
       requiresBgPlus: true
-    },
-    notes: "При прибытии получаем продолжение задания."
+    }
   },
   {
     id: "o'Leary=koncert_2",
@@ -5259,6 +5269,7 @@ const quests: Quest[] = [
   },
   {
     id: "o'Leary=carnival",
+    parentFor: "o'Leary=carnival_2",
     title: "По дороге в Рино",
     type: "other",
     giver: "Дороти",
@@ -5276,8 +5287,7 @@ const quests: Quest[] = [
     blockers: ["o'Leary=chiken"],
     flags: {
       requiresBgPlus: true
-    },
-    notes: "При прибытии получаем продолжение задания."
+    }
   },
   {
     id: "o'Leary=carnival_2",
