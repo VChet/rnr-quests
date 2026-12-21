@@ -22,6 +22,13 @@ describe("quest data", () => {
     }
   });
 
+  it("checks whether every quest has unique acquisition map points", () => {
+    for (const { id, locations } of quests) {
+      const mapPoints = locations.acquisition.flatMap(({ mapPoint }) => mapPoint ? [`${mapPoint.x},${mapPoint.y}`] : []);
+      expect(new Set(mapPoints).size, `Quest "${id}" contains duplicate acquisition map points`).toBe(mapPoints.length);
+    }
+  });
+
   it("checks whether every quest reference exists", () => {
     for (const quest of quests) {
       const { id, blockers = [] } = quest;

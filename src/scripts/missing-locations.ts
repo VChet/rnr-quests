@@ -9,7 +9,7 @@ for (const quest of quests) {
       totalLocations++;
 
       const { description, mapPoint } = location;
-      if (description && description !== "В любой точке карты" && !mapPoint) {
+      if (description && description !== "В любой точке карты" && description !== "В любом баре" && !mapPoint) {
         missingLocations.push({ type: pointType, title: quest.title, description });
       }
     }
