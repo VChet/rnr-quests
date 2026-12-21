@@ -36,6 +36,10 @@
     </header>
 
     <section class="quest-body">
+      <badge v-if="showId" @click="copy(quest.id)">
+        {{ quest.id }}
+      </badge>
+
       <div class="inline giver">
         <badge type="info">
           <component :is="acquisitionData.icon" />
@@ -130,6 +134,7 @@
 </template>
 <script setup lang="ts">
 import { computed, inject, type CSSProperties } from "vue";
+import { useClipboard, useLocalStorage } from "@vueuse/core";
 import {
   IconBolt,
   IconBox,
@@ -217,6 +222,10 @@ const acquisitionData = (() => {
     case "other": default: return { text: "Прочее", icon: IconBubbleText };
   }
 })();
+
+// Dev
+const showId = useLocalStorage("show-id", false);
+const { copy } = useClipboard();
 </script>
 <style>
 .quest-item {
