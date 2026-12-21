@@ -84,8 +84,8 @@ const confirmText = computed(() => pendingAction.value === "signIn" ? "Прод�
 function askForSyncConflict(conflict: SyncConflict): Promise<ConflictResolution> {
   pendingConflict.value = conflict;
   conflictMessage.value =
-    `В облаке ${conflict.cloudCompletedQuests} пройденных квестов. ` +
-    `Локально ${conflict.localCompletedQuests} пройденных квестов.`;
+    `В облаке ${conflict.cloudCompletedQuests} пройденных заданий. ` +
+    `Локально ${conflict.localCompletedQuests} пройденных заданий.`;
 
   return new Promise((resolve) => {
     pendingConflictResolution.value = resolve;

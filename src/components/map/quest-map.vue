@@ -75,11 +75,10 @@
           Отправьте их в
           <a href="https://t.me/rnr_quests" target="_blank" title="Группа проекта в Telegram">
             <icon-brand-telegram /> Telegram
-          </a>
-          вместе с названием квеста.
+          </a> вместе с названием задания.
         </p>
         <p v-else>
-          Включите режим, чтобы указать место на карте, которого не хватает для квеста.
+          Включите режим, чтобы указать место на карте, которого не хватает для задания.
         </p>
         <div v-if="temporaryPoint" class="coords">
           <code>{ x: {{ temporaryPoint.x }}, y: {{ temporaryPoint.y }} }</code>

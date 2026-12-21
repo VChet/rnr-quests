@@ -62,7 +62,7 @@
           <icon-bolt title="Мало времени на доставку" /> Мало времени на выполнение
         </badge>
         <badge v-if="quest.parentFor" type="info">
-          <icon-link title="Начинает следующий квест" /> Начинает следующий квест
+          <icon-link title="Начинает следующее задание" /> Начинает следующее задание
         </badge>
         <a v-if="quest.walkthrough" :href="quest.walkthrough" target="_blank">
           <badge type="info">
@@ -196,8 +196,8 @@ function handleCompletion(event: MouseEvent): void {
 
   const shouldComplete = !isCompleted.value;
   confirmDialog.ask({
-    title: shouldComplete ? "Отметить квест выполненным?" : "Снять отметку о выполнении?",
-    message: `Квест "${props.quest.title}" будет отмечен как ${shouldComplete ? "выполненный" : "невыполненный"}.`,
+    title: shouldComplete ? "Отметить выполненным?" : "Снять отметку о выполнении?",
+    message: `"${props.quest.title}" будет отмечено как ${shouldComplete ? "выполненное" : "невыполненное"}.`,
     confirmText: shouldComplete ? "Выполнить" : "Снять отметку",
     action: () => {
       const updatedQuests = completedQuests.value;
