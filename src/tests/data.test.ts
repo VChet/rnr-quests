@@ -8,6 +8,22 @@ describe("quest data", () => {
     expect(duplicates.map(({ id, title }) => ({ id, title })), "Duplicate IDs found").toEqual([]);
   });
 
+  it("checks quest titles and givers have consistent spacing", () => {
+    for (const { id, title, giver } of quests) {
+      for (const [field, value] of [["title", title], ["giver", giver]] as const) {
+        expect(value, `Quest "${id}" has leading or trailing whitespace in ${field}`).toBe(value.trim());
+      }
+    }
+  });
+
+  it("checks quest notes have consistent punctuation and spacing", () => {
+    for (const { id, notes } of quests) {
+      if (!notes) continue;
+      expect(notes, `Quest "${id}" has leading or trailing whitespace in notes`).toBe(notes.trim());
+      expect(notes, `Quest "${id}" notes do not end with a period`).toMatch(/\.$/);
+    }
+  });
+
   it("checks whether every quest group exists", () => {
     for (const { id, groupId } of quests) {
       if (!groupId) continue;
