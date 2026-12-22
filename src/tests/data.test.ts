@@ -59,7 +59,25 @@ describe("quest data", () => {
     }
   });
 
-  it("checks whether every walkthrough video is available on YouTube", async () => {
+  it("checks whether every quest is reachable", () => {
+    const reachable = new Set<string>();
+
+    while (true) {
+      const newlyReachable = quests.filter((quest) => {
+        if (reachable.has(quest.id)) return false;
+        return getBlockerGroups(quest.blockers).every((group) => group.some((id) => reachable.has(id)));
+      });
+      if (!newlyReachable.length) break;
+
+      for (const quest of newlyReachable) reachable.add(quest.id);
+    }
+
+    const unreachable = quests.filter(({ id }) => !reachable.has(id)).map(({ id }) => id);
+    expect(unreachable, "Some quests are unreachable due to unresolved dependencies").toEqual([]);
+  });
+
+  // Skip by default to keep tests fast and independent of network
+  it.skip("checks whether every walkthrough video is available on YouTube", async () => {
     const videos = new Map<string, string>();
 
     for (const { id, walkthrough } of quests) {
@@ -80,21 +98,4 @@ describe("quest data", () => {
       })
     );
   }, 30_000);
-
-  it("checks whether every quest is reachable", () => {
-    const reachable = new Set<string>();
-
-    while (true) {
-      const newlyReachable = quests.filter((quest) => {
-        if (reachable.has(quest.id)) return false;
-        return getBlockerGroups(quest.blockers).every((group) => group.some((id) => reachable.has(id)));
-      });
-      if (!newlyReachable.length) break;
-
-      for (const quest of newlyReachable) reachable.add(quest.id);
-    }
-
-    const unreachable = quests.filter(({ id }) => !reachable.has(id)).map(({ id }) => id);
-    expect(unreachable, "Some quests are unreachable due to unresolved dependencies").toEqual([]);
-  });
 });
