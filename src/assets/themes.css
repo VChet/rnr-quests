@@ -1,6 +1,7 @@
 :root {
   color-scheme: light;
   --radius: 0.375rem;
+  --white: #fff;
   --accent: #ff3030;
   --bg: #e7edf0;
   --bg-muted: #61747d;

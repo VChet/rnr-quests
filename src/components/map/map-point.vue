@@ -10,29 +10,21 @@
       {{ typeLabels[marker.type] }}: {{ marker.quests.map((quest) => quest.title).join(", ") }}
     </title>
 
-    <map-point-shape :type="marker.type" :coords="marker.coords" :class="shapeClassList" />
-    <text
-      v-if="marker.type === 'union'"
-      class="quest-count"
-      :class="{ compact: !isCityPoint(marker.coords) }"
-      x="0"
-      y="0"
-      text-anchor="middle"
-      dominant-baseline="central"
-    >
-      {{ marker.quests.length }}
-    </text>
+    <map-point-shape
+      :type="marker.type"
+      :coords="marker.coords"
+      :count="marker.quests.length"
+      :class="{ selected }"
+    />
   </g>
 </template>
 <script setup lang="ts">
-import { computed } from "vue";
-import { isCityPoint } from "@/constants/map";
 import type { MapMarker } from "@/types/map";
 import MapPointShape from "./map-point-shape.vue";
 
 interface Props {
   marker: MapMarker
-  selectedPoint: MapMarker["id"] | null
+  selected: boolean
 }
 const props = defineProps<Props>();
 
@@ -42,32 +34,10 @@ const typeLabels: Record<MapMarker["type"], string> = {
   finish: "Завершение",
   union: "Несколько"
 };
-
-const shapeClassList = computed(() => ({
-  shape: true,
-  [props.marker.type]: true,
-  selected: props.marker.id === props.selectedPoint
-}));
 </script>
 <style>
 .map-point {
   cursor: pointer;
   outline: none;
-  .quest-count {
-    font-size: 1.5rem;
-    font-weight: 700;
-    pointer-events: none;
-    fill: #fff;
-    transform-origin: center;
-    transform-box: fill-box;
-    transition: transform 300ms ease;
-    .map-point:hover & {
-      transform: scale(1.25);
-    }
-    &.compact {
-      font-size: 0.5rem;
-      font-weight: normal;
-    }
-  }
 }
 </style>

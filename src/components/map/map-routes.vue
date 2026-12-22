@@ -10,12 +10,8 @@
     :y2="route.to.y"
   />
 
-  <g
-    v-for="route in routes"
-    :key="route.id"
-    :transform="`translate(${route.to.x} ${route.to.y})`"
-  >
-    <map-point-shape :type="route.target" :coords="route.to" class="shape" :class="[route.target]" />
+  <g v-for="route in routes" :key="route.id" :transform="`translate(${route.to.x} ${route.to.y})`">
+    <map-point-shape :type="route.target" :coords="route.to" :class="[route.target]" />
   </g>
 </template>
 <script setup lang="ts">
@@ -37,10 +33,7 @@ function isSamePoint(a: Coordinates, b: Coordinates): boolean {
 const routes = computed<MapRoute[]>(() => {
   const { id, locations } = props.quest;
 
-  const [startEntry] = locations.start;
-  const start = startEntry?.mapPoint;
-  if (startEntry && !start) return []; // Ignore routes with start without coordinates
-
+  const start = locations.start.find(({ mapPoint }) => mapPoint)?.mapPoint;
   const finish = locations.finish.find(({ mapPoint }) => mapPoint)?.mapPoint;
   if (!finish) return [];
 
@@ -62,5 +55,6 @@ const routes = computed<MapRoute[]>(() => {
   stroke-linecap: round;
   stroke-dasharray: 16 16;
   animation: route-flow 1s linear infinite;
+  @media (prefers-reduced-motion: reduce) { animation: none; }
 }
 </style>

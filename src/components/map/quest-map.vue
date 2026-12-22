@@ -17,7 +17,7 @@
         v-for="marker in allMarkers.values()"
         :key="marker.id"
         :marker
-        :selected-point="selectedPointId"
+        :selected="marker.id === selectedPointId"
         @select="selectPoint"
       />
       <map-routes v-if="selectedQuest && selectedMarker" :quest="selectedQuest" :acquisition="selectedMarker.coords" />
@@ -373,6 +373,7 @@ function clearTemporaryPoint(): void {
             width: 1.5rem;
             height: 1.5rem;
             background: currentcolor;
+            border: 0.125rem solid var(--white);
             &.acquisition {
               color: var(--acquisition);
               border-radius: 50%;
@@ -382,7 +383,7 @@ function clearTemporaryPoint(): void {
             }
             &.finish {
               color: var(--finish);
-              clip-path: polygon(0 0, 100% 0, 50% 100%);
+              border-radius: 50%;
             }
             &.union {
               color: var(--union);

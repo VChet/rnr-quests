@@ -23,8 +23,8 @@ export interface Quest {
   acquisition: QuestAcquisitionMethod
   locations: {
     acquisition: QuestLocation[]
-    start: QuestLocation[]
-    finish: QuestLocation[]
+    start: [] | [QuestLocation]
+    finish: [QuestLocation]
   }
   groupId?: QuestGroup["id"]
   /** Starts next quest after completion */
