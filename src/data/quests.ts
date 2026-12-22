@@ -382,7 +382,7 @@ const quests: Quest[] = [
     id: "qDineev=qUFO1",
     title: "Увидеть НЛО!",
     type: "other",
-    giver: "Ник",
+    giver: "Николас Перепелов",
     acquisition: "news",
     locations: {
       acquisition: [{ description: "Между Мохаве и Палмдейлом", mapPoint: { x: 1435, y: 2120 } }],
@@ -476,9 +476,12 @@ const quests: Quest[] = [
     giver: `"Paloma Post"`,
     acquisition: "radio",
     locations: {
-      acquisition: [{ description: "Кетлмен-Сити, на выезде с базы", mapPoint: locations.KettlemanCity }],
+      acquisition: [
+        { description: "Кетлмен-Сити, на выезде с базы", mapPoint: locations.KettlemanCity },
+        { description: "Около Фресно", mapPoint: { x: 1114, y: 1623 } }
+      ],
       start: [],
-      finish: [{ description: "На строящейся дороге между Кетлмен-Сити и Фресно, у развязки", mapPoint: { x: 1079, y: 1717 } }]
+      finish: [{ description: "На строящейся дороге между Кетлмен-Сити и Фресно, у развязки", mapPoint: { x: 1078, y: 1727 } }]
     },
     notes: "По прибытии помощь уже не понадобится и задание успешно завершится.",
     walkthrough: "https://www.youtube.com/watch?v=j6iGrVEdAjM"
@@ -530,6 +533,19 @@ const quests: Quest[] = [
     },
     notes: "Место подбора груза не указано на карте, сразу даётся конечная точка. Комбайн обнаруживаем чисто визуально.",
     walkthrough: "https://www.youtube.com/watch?v=FuapAljF3vg"
+  },
+  {
+    id: "qDineev=qTransport2bis",
+    title: "Возврат комбайна",
+    type: "trailer",
+    giver: "Дэвид Перез",
+    acquisition: "radio",
+    locations: {
+      acquisition: [{ description: "У заправки в Кетлмен-Сити", mapPoint: { x: 996, y: 1835 } }],
+      start: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
+      finish: [{ description: "У поворота на Фресно за заправкой", mapPoint: locations.Fresno }]
+    },
+    blockers: ["qDineev=qTransport2"]
   },
   {
     id: "altman_4=avaria",
@@ -1073,7 +1089,7 @@ const quests: Quest[] = [
     giver: "Роберт Симонс",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Под мостом на разъезде Фресно-тракстоп-ремонтируемая дорога", mapPoint: locations.Fresno }],
+      acquisition: [{ description: "Под мостом на разъезде Фресно-тракстоп-ремонтируемая дорога", mapPoint: { x: 1146, y: 1664 } }],
       start: [],
       finish: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }]
     },
@@ -1141,11 +1157,11 @@ const quests: Quest[] = [
     giver: "Хосе Рамирез",
     acquisition: "roadside",
     locations: {
-      acquisition: [{ description: "Недалеко от Кетлмен-Сити (из Фресно)", mapPoint: locations.KettlemanCity }],
+      acquisition: [{ description: "Фресно - Кетлмен-Сити, после СТО", mapPoint: { x: 1047, y: 1742 } }],
       start: [],
-      finish: [{ description: "Лебек, в середине тракстопа, около мотеля", mapPoint: locations.Lebec }]
+      finish: [{ description: "Лебек, в середине тракстопа, около мотеля", mapPoint: locations.LebecNorthTruckStop }]
     },
-    notes: " Возможно несанкционированное перемещение прицепа с начальной точки.",
+    notes: "Возможно несанкционированное перемещение прицепа с начальной точки.",
     walkthrough: "https://www.youtube.com/watch?v=XlE_uB8jtwY"
   },
   {
@@ -1466,19 +1482,6 @@ const quests: Quest[] = [
       finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
     },
     blockers: ["short_army=army_dress"]
-  },
-  {
-    id: "qDineev=qTransport2bis",
-    title: "Возврат комбайна",
-    type: "trailer",
-    giver: "Дэвид Перез",
-    acquisition: "radio",
-    locations: {
-      acquisition: [{ description: "У заправки в Кетлмен-Сити", mapPoint: locations.KettlemanCity }],
-      start: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
-      finish: [{ description: "У поворота на Фресно за заправкой", mapPoint: locations.Fresno }]
-    },
-    blockers: ["qDineev=qTransport2"]
   },
   {
     id: "qDineev=qParcel4",
@@ -2478,20 +2481,6 @@ const quests: Quest[] = [
     blockers: ["Storm_Express=armatura"]
   },
   {
-    id: "Storm_Express=storm_2",
-    title: "Неисправный рефрижератор",
-    type: "trailer",
-    giver: `"Trans Tijuana"`,
-    acquisition: "roadside",
-    locations: {
-      acquisition: [{ description: "При подъезде из Лебека к развилке Бейкерсфилда", mapPoint: locations.BakersfieldJunction }],
-      start: [],
-      finish: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }]
-    },
-    groupId: "trans-tijuana",
-    blockers: ["Storm_Express=storm_1"]
-  },
-  {
     id: "Storm_Express=storm_1",
     title: "Больные ребра",
     type: "trailer",
@@ -2504,6 +2493,20 @@ const quests: Quest[] = [
     },
     groupId: "trans-tijuana",
     walkthrough: "https://www.youtube.com/watch?v=9NS5oc16BUA"
+  },
+  {
+    id: "Storm_Express=storm_2",
+    title: "Неисправный рефрижератор",
+    type: "trailer",
+    giver: `"Trans Tijuana"`,
+    acquisition: "roadside",
+    locations: {
+      acquisition: [{ description: "При подъезде из Лебека к развилке Бейкерсфилда", mapPoint: locations.BakersfieldJunction }],
+      start: [],
+      finish: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }]
+    },
+    groupId: "trans-tijuana",
+    blockers: ["Storm_Express=storm_1"]
   },
   {
     id: "short_2_1=pigs",
@@ -3267,9 +3270,7 @@ const quests: Quest[] = [
     acquisition: "radio",
     locations: {
       acquisition: [
-        { description: "У въезда в базу Кетлмен-Сити", mapPoint: locations.KettlemanCity },
-        { description: "Недалеко от Атаскадеро на 41-м", mapPoint: locations.Atascadero },
-        { description: "При движении от Атаскадеро к Санта-Барбаре", mapPoint: { x: 840, y: 2143 } },
+        { description: "При выезде из Атаскадеро в любую сторону", mapPoint: locations.Atascadero },
         { description: "Севернее Сан-Хосе", mapPoint: locations.OaklandSanJose }
       ],
       start: [{ description: "Гринфилд, в дальней, западной, части города между домами", mapPoint: locations.Greenfield }],
