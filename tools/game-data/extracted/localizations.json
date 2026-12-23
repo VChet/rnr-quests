@@ -1,0 +1,1183 @@
+{
+  "BRM=ForfeitCargo": {
+    "title": "Конфискованный груз"
+  },
+  "BRM=WorldChampion": {
+    "title": "Легендарный тракер"
+  },
+  "BRM=BrokenPhone": {
+    "title": "Бракованные телефоны"
+  },
+  "BRM=LostInTranslate": {
+    "title": "Трудности перевода"
+  },
+  "BRM=Singer": {
+    "title": "Скандальный певец"
+  },
+  "BRM=ConcertOrganization": {
+    "title": "Подготовка Концерта"
+  },
+  "BRM=MikeReturns": {
+    "title": "Возвращение Майка"
+  },
+  "BRM=HCompetitor": {
+    "title": "Помощь конкуренту"
+  },
+  "BRM=GirlsLike": {
+    "title": "Девушки любят спортсменов"
+  },
+  "BRM=VaxHole": {
+    "title": "Досадная ошибка"
+  },
+  "BRM=PasDeliv": {
+    "title": "Калифорнийское братство"
+  },
+  "BRM=MysHit": {
+    "title": "Загадочный попутчик"
+  },
+  "BRM=NewEngine": {
+    "title": "Новые двигатели"
+  },
+  "BRM=LostJudge": {
+    "title": "Потерянный судья"
+  },
+  "BRM=Promo": {
+    "title": "Промо-акция"
+  },
+  "BRM=LostTrl": {
+    "title": "Потерянный трейлер"
+  },
+  "BRM=WorldTour": {
+    "title": "Туристическая программа"
+  },
+  "BRM=MRoman": {
+    "title": "Кузен Роман"
+  },
+  "BRM=TOPDRIVER": {
+    "title": "Перевозчик"
+  },
+  "Storm_Express=storm_1": {
+    "giver": "\"Trans Tijuana\"",
+    "title": "Больные ребра"
+  },
+  "Storm_Express=storm_2": {
+    "giver": "\"Trans Tijuana\"",
+    "title": "Неисправный рефрижератор"
+  },
+  "Storm_Express=storm_3": {
+    "giver": "\"Очень специальная доставка\".",
+    "title": "Черная марка"
+  },
+  "Storm_Express=storm_4": {
+    "giver": "\"Paloma Post\"",
+    "title": "Голубиная почта"
+  },
+  "Storm_Express=armatura_2": {
+    "giver": "\"Trans Tijuana\"",
+    "title": "Чужая работа"
+  },
+  "Storm_Express=call": {
+    "giver": "\"Trans Tijuana\".",
+    "title": "Эвакуация"
+  },
+  "Storm_Express=call_2": {
+    "giver": "\"Trans Tijuana\"",
+    "title": "Эвакуация, продолжение"
+  },
+  "Storm_Express=call_3": {
+    "giver": "\"Trans Tijuana\"",
+    "title": "Пиво - клиентам!"
+  },
+  "Storm_Express=call_4": {
+    "giver": "\"Trans Tijuana\"",
+    "title": "Почтовый вызов"
+  },
+  "Storm_Express=call_5": {
+    "giver": "\"Trans Tijuana\"",
+    "title": "Почтовая доставка"
+  },
+  "Storm_Express=storm_9": {
+    "giver": "\"Paloma Post\"",
+    "title": "Взаимовыручка"
+  },
+  "Storm_Express=police_4": {
+    "giver": "Ф.Б.Р.К.",
+    "title": "Трудности слежки"
+  },
+  "Storm_Express=gopstop": {
+    "giver": "CWA",
+    "title": "Неловкая ситуация"
+  },
+  "Storm_Express=Taxi_info": {
+    "title": "Тревожные вести"
+  },
+  "Storm_Express=black_1": {
+    "title": "Черный брат"
+  },
+  "Storm_Express=bad_boy": {
+    "title": "Резкий парень"
+  },
+  "Storm_Express=bad_boy_dead": {
+    "title": "Смерть резкого парня"
+  },
+  "Storm_Express=armatura": {
+    "title": "Газета и арматура"
+  },
+  "Storm_Express=taxi_info_2": {
+    "title": "\"Тени сгущаются\""
+  },
+  "Storm_Express=storm_5": {
+    "title": "С тонущего корабля"
+  },
+  "Storm_Express=storm_6": {
+    "title": "Пешком до Рино"
+  },
+  "Storm_Express=helper": {
+    "title": "Опасная дорога"
+  },
+  "Storm_Express=storm_7": {
+    "title": "Цветы зла"
+  },
+  "Storm_Express=storm_8": {
+    "title": "Товар или жизнь"
+  },
+  "Storm_Express=passajir": {
+    "title": "\"Очень Срочная Доставка\""
+  },
+  "Storm_Express=storm_10": {
+    "title": "Увольнительная"
+  },
+  "Storm_Express=helper_2": {
+    "title": "Быстрая доставка"
+  },
+  "Storm_Express=helper_3": {
+    "title": "Вспоротые колеса"
+  },
+  "Storm_Express=storm_info_3": {
+    "title": "Усиление мер безопасности"
+  },
+  "Storm_Express=storm_info_4": {
+    "title": "\"Добрые советы\""
+  },
+  "Storm_Express=storm_info_5": {
+    "title": "Первые успехи"
+  },
+  "Storm_Express=alko": {
+    "title": "О вреде алкоголя"
+  },
+  "Storm_Express=avaria_1": {
+    "title": "Пристегните ремни"
+  },
+  "altman_4=most": {
+    "giver": "\"Redding's builders\"",
+    "title": "Бульдозер едет в Реддинг"
+  },
+  "altman_4=poezd": {
+    "giver": "\"Caltrak\"",
+    "title": "Дороги должны катиться"
+  },
+  "altman_4=musor_1": {
+    "giver": "\"Redding's builders\"",
+    "title": "За чистоту Реддинга"
+  },
+  "altman_4=musor_2": {
+    "giver": "Мэрия города Стэндиш",
+    "title": "Отходы из Стэндиша"
+  },
+  "altman_4=musor_3": {
+    "giver": "Мэрия города Рино",
+    "title": "Супер-трак мусор"
+  },
+  "altman_4=trans": {
+    "giver": "\"Caltrak\"",
+    "title": "Полная автоматизация"
+  },
+  "altman_4=trans_2": {
+    "giver": "\"Caltrak\"",
+    "title": "Глаз в небо"
+  },
+  "altman_4=sekta": {
+    "giver": "\"Очень специальная доставка\".",
+    "title": "Важная вещь"
+  },
+  "altman_4=woter_chip": {
+    "giver": "\"Hedelson Katapulten\"",
+    "title": "Чистая вода"
+  },
+  "altman_4=krok": {
+    "giver": "\"Redding's builders\"",
+    "title": "Крокодил из Рединга"
+  },
+  "altman_4=flowers": {
+    "giver": "\"L. A. SHOW\"",
+    "title": "Цветы для победителя"
+  },
+  "altman_4=ko_ko": {
+    "giver": "Полицейский департамент Сан-Хосе.",
+    "title": "Петушиные бои"
+  },
+  "altman_4=ko_ko_2": {
+    "giver": "Полицейский департамент Сан-Хосе.",
+    "title": "Петушиные бои, часть 2"
+  },
+  "altman_4=poligon": {
+    "giver": "\"Bred Motors Bild\"",
+    "title": "Полигон"
+  },
+  "altman_4=poligon_2": {
+    "giver": "\"Bred Motors Bild\"",
+    "title": "Земля сектантам"
+  },
+  "altman_4=cars": {
+    "giver": "\"Capital Motors\"",
+    "title": "Автовозврат"
+  },
+  "altman_4=cars_2": {
+    "giver": "\"Capital Motors\"",
+    "title": "Автовозврат, часть 2"
+  },
+  "altman_4=casino_man": {
+    "title": "Человек удачи"
+  },
+  "altman_4=casino_man2": {
+    "title": "Деньги для дочурки"
+  },
+  "altman_4=car_viever": {
+    "title": "Попутчик до Орленда"
+  },
+  "altman_4=most_info": {
+    "title": "Бульдозер CAD 305"
+  },
+  "altman_4=poezd_info": {
+    "title": "Топливо для дизеля"
+  },
+  "altman_4=rab": {
+    "title": "Отпускник из Паттерсона"
+  },
+  "altman_4=rab_2": {
+    "title": "Отпуск для бизнесмена"
+  },
+  "altman_4=cor": {
+    "title": "Интервью в Долине Смерти"
+  },
+  "altman_4=bus": {
+    "title": "Все лучшее - детям"
+  },
+  "altman_4=vis_test": {
+    "title": "Батлер в коробке"
+  },
+  "altman_4=vis_test_2": {
+    "title": "Деньги для Лэвиса"
+  },
+  "altman_4=shina": {
+    "title": "Старые покрышки"
+  },
+  "altman_4=legenda": {
+    "title": "Большой Джо"
+  },
+  "altman_4=avaria": {
+    "title": "Добровольная помощь полиции"
+  },
+  "altman_4=poput_3": {
+    "title": "Попутчик Брюс"
+  },
+  "altman_4=transport": {
+    "title": "Казенный бензин"
+  },
+  "altman_4=passenger": {
+    "title": "Случайный пассажир"
+  },
+  "altman_4=postman_6": {
+    "title": "Немножечко вуду"
+  },
+  "altman_4=qDivorce": {
+    "title": "Дело о разводе"
+  },
+  "altman_4=help_2": {
+    "title": "Ценный товар без присмотра"
+  },
+  "altman_4=cd_games": {
+    "title": "Играют все"
+  },
+  "altman_4=big_kit": {
+    "title": "Китобой"
+  },
+  "altman_4=big_kit_2": {
+    "title": "Китобой, часть 2"
+  },
+  "altman_4=horek": {
+    "title": "О хорьках"
+  },
+  "altman_4=horek_2": {
+    "title": "IT хорек"
+  },
+  "altman_4=straus": {
+    "title": "Калифорнийский бегун"
+  },
+  "altman_4=straus_2": {
+    "title": "Калифорнийский бегун"
+  },
+  "altman_4=poezd_help": {
+    "title": "Поезд задерживается"
+  },
+  "altman_4=poezd_help2": {
+    "title": "Поезд задерживается, часть 2"
+  },
+  "altman_4=postman_3": {
+    "title": "Урожайный год"
+  },
+  "altman_4=postman_5": {
+    "title": "Свежая рыбка"
+  },
+  "dnm=HK1": {
+    "giver": "Hendelson Katapulten, HmbH",
+    "title": "Hendelson Katapulten, HmbH"
+  },
+  "dnm=HK2": {
+    "giver": "Hendelson Katapulten, GmbH",
+    "title": "Астральный сегрегатор"
+  },
+  "dnm=HK1-1": {
+    "giver": "Hendelson Katapulten, HmbH",
+    "title": "Hendelson Katapulten, HmbH"
+  },
+  "dnm=HK2-1": {
+    "giver": "Hendelson Katapulten, GmbH",
+    "title": "Астральный сегрегатор"
+  },
+  "dnm=copyofhorses": {
+    "giver": "Ипподром \"Счастливая кобыла\"",
+    "title": "Скачки в Сан-Диего"
+  },
+  "dnm=copyofhorses_back": {
+    "giver": "Ипподром \"Счастливая кобыла\"",
+    "title": "Возвращение лошадей"
+  },
+  "dnm=Black_devil": {
+    "giver": "Ипподром \"Счастливая кобыла\"",
+    "title": "Продажа \"Черного Дьявола\""
+  },
+  "dnm=horses_revenge1": {
+    "giver": "Николай Перепелов",
+    "title": "Призрак лошади"
+  },
+  "dnm=WoodDelivery1": {
+    "title": "Лесозаготовки"
+  },
+  "dnm=WoodDelivery_2": {
+    "title": "Лесозаготовки"
+  },
+  "dnm=brocken_car": {
+    "title": "Поломка на трассе"
+  },
+  "dnm=jessica_bc": {
+    "title": "Таинственная посылка"
+  },
+  "dnm=HK0": {
+    "title": "Hendelson Katapulten, HmbH"
+  },
+  "dnm=HK0-1": {
+    "title": "Hendelson Katapulten, HmbH"
+  },
+  "dnm=drunk_driver": {
+    "title": "Абрикосы"
+  },
+  "dnm=qTransport3": {
+    "title": "Энергия солнца"
+  },
+  "dnm=help": {
+    "title": "Бесы в атаке"
+  },
+  "dnm=buffalo_bill": {
+    "title": "Говядина Билла"
+  },
+  "dnm=qPoputchik3": {
+    "title": "Попутчик до Уивервилла"
+  },
+  "dnm=bulldozer": {
+    "title": "Раскопки"
+  },
+  "dnm=writer": {
+    "title": "Авторские экземпляры"
+  },
+  "dnm=car_garbage": {
+    "title": "Необычный стройматериал"
+  },
+  "dnm=horsesinfo": {
+    "title": "Скачки в Сан-Диего"
+  },
+  "dnm=package_tv": {
+    "title": "Телевизор для бабушки"
+  },
+  "dnm=package_diesel": {
+    "title": "Генератор на ферму"
+  },
+  "dnm=peterson_a1": {
+    "title": "Попутчица до Санта-Барбары"
+  },
+  "dnm=hitchhicker2": {
+    "title": "Автостопом по Калифорнии"
+  },
+  "dnm=hitchhicker4": {
+    "title": "Попутчик"
+  },
+  "dnm=hitchhicker5": {
+    "title": "Автостоп"
+  },
+  "dnm=mule_show": {
+    "title": "День мула"
+  },
+  "o'Leary=koleso_n": {
+    "title": "Выездной автосервис"
+  },
+  "o'Leary=car_helper": {
+    "title": "Крепежные работы"
+  },
+  "o'Leary=girl_helper": {
+    "title": "Хороший парень"
+  },
+  "o'Leary=kofe_girl": {
+    "title": "Чашечка кофе"
+  },
+  "o'Leary=lunch_n": {
+    "title": "Вкусная и здоровая пища"
+  },
+  "o'Leary=cinema": {
+    "title": "В кино"
+  },
+  "o'Leary=cinema_2": {
+    "title": "Премьерный показ"
+  },
+  "o'Leary=biliard": {
+    "title": "На бильярде"
+  },
+  "o'Leary=golden_gate": {
+    "title": "Золотые Ворота"
+  },
+  "o'Leary=big_gonki_1": {
+    "title": "В Стэндиш за О'Лири"
+  },
+  "o'Leary=big_gonki2": {
+    "title": "Monster Truck шоу"
+  },
+  "o'Leary=koncert_3": {
+    "title": "В Барстоу за О'Лири"
+  },
+  "o'Leary=koncert_4": {
+    "title": "Кантри"
+  },
+  "o'Leary=bowling_n": {
+    "title": "По дороге в Бриджпорт"
+  },
+  "o'Leary=bowling_2_n": {
+    "title": "Боулинг"
+  },
+  "o'Leary=truks_nn": {
+    "title": "По дороге в Колфакс"
+  },
+  "o'Leary=truks_2": {
+    "title": "Бей по мячу!"
+  },
+  "o'Leary=prezent": {
+    "title": "Дела семейные"
+  },
+  "o'Leary=retro_n": {
+    "title": "К истокам"
+  },
+  "o'Leary=drunk": {
+    "title": "Вечеринка по-тракерски"
+  },
+  "o'Leary=beach": {
+    "title": "В бар за О'Лири"
+  },
+  "o'Leary=beach_2": {
+    "title": "Калифорнийский мохито"
+  },
+  "o'Leary=real_carnival_2": {
+    "title": "Карнавал в Мантике"
+  },
+  "o'Leary=rancho": {
+    "title": "Ранчо \"Deadwood\""
+  },
+  "o'Leary=hello_nick": {
+    "title": "Крутому парню"
+  },
+  "o'Leary=shar": {
+    "title": "На встречу с Дороти"
+  },
+  "o'Leary=shar_2": {
+    "title": "С высоты птичьего полета"
+  },
+  "o'Leary=koncert": {
+    "title": "По дороге в Сан-Диего"
+  },
+  "o'Leary=koncert_2": {
+    "title": "Колыбельная"
+  },
+  "o'Leary=chiken": {
+    "title": "Запретный плод"
+  },
+  "o'Leary=carnival": {
+    "title": "По дороге в Рино"
+  },
+  "o'Leary=carnival_2": {
+    "title": "Барный рейд"
+  },
+  "o'Leary=tatoo": {
+    "title": "Тату"
+  },
+  "qDineev=bonus": {
+    "giver": "\"Nick Trucking \"",
+    "title": "Бесплатное мороженое"
+  },
+  "qDineev=qTransport6": {
+    "giver": "Аэропорт Сан-Хосе",
+    "title": "Доставка авиазапчастей"
+  },
+  "qDineev=qVizit2": {
+    "giver": "Я",
+    "title": "Красивый вид"
+  },
+  "qDineev=qVizit3": {
+    "giver": "Я",
+    "title": "\"Звезда Индии\""
+  },
+  "qDineev=qTransport8": {
+    "giver": "\"Redding's Builders\"",
+    "title": "Бревна для строителей"
+  },
+  "qDineev=qTransport10": {
+    "giver": "\"Redding's Builders\"",
+    "title": "Фанера для строителей"
+  },
+  "qDineev=qTrixy1": {
+    "title": "Трикси"
+  },
+  "qDineev=qTrixy2": {
+    "title": "Покатушки с Трикси"
+  },
+  "qDineev=qTrixy2a": {
+    "title": "Пакет для Лэвиса"
+  },
+  "qDineev=qParcel1": {
+    "title": "Запасное колесо"
+  },
+  "qDineev=qLostTrailer": {
+    "title": "Молоко-экспресс"
+  },
+  "qDineev=qUFO1": {
+    "title": "Увидеть НЛО!"
+  },
+  "qDineev=qTransportInfo1": {
+    "title": "Турбина"
+  },
+  "qDineev=qTransport2": {
+    "title": "Перевозка комбайна"
+  },
+  "qDineev=qTransport2bis": {
+    "title": "Возврат комбайна"
+  },
+  "qDineev=star": {
+    "title": "Дорога к \"Оскару\""
+  },
+  "qDineev=qParcel3": {
+    "title": "Чернорабочий"
+  },
+  "qDineev=qTransport4": {
+    "title": "Осьминог"
+  },
+  "qDineev=qTransport5": {
+    "title": "Мулы"
+  },
+  "qDineev=qTransportInfo2": {
+    "title": "Бишопские мулы"
+  },
+  "qDineev=qVizit1": {
+    "title": "Помощь коллеге"
+  },
+  "qDineev=qTransport4bis": {
+    "title": "Осьминог к сроку"
+  },
+  "qDineev=qSquid": {
+    "title": "Пять жертв осьминога"
+  },
+  "qDineev=qTrixy3": {
+    "title": "Опять Трикси"
+  },
+  "qDineev=qTrixy4": {
+    "title": "Скотовоз"
+  },
+  "qDineev=qTrixy5": {
+    "title": "Встреча с Трикси"
+  },
+  "qDineev=qTrixy6": {
+    "title": "\"Просто посылка\""
+  },
+  "qDineev=qTrixy7": {
+    "title": "От Трикси с любовью"
+  },
+  "qDineev=qTransport17": {
+    "title": "Американские сувениры"
+  },
+  "qDineev=qTransport1": {
+    "title": "Турбина в Орленд"
+  },
+  "qDineev=qPoputchik1": {
+    "title": "Попутчик до LA"
+  },
+  "qDineev=qPoputchik2": {
+    "title": "Пассажир до Фресно"
+  },
+  "qDineev=qParcel2": {
+    "title": "Посылка в бар"
+  },
+  "qDineev=qPoputchik4": {
+    "title": "Пассажир до Паттерсона"
+  },
+  "qDineev=qPoputchik5": {
+    "title": "Пассажир до Гринфилда"
+  },
+  "qDineev=qPoputchik6": {
+    "title": "Пассажир до Мантики"
+  },
+  "qDineev=qPoputchik7": {
+    "title": "Попутчик до LA"
+  },
+  "qDineev=qTransport7": {
+    "title": "Запчасти к вертолету"
+  },
+  "qDineev=qPoputchik8": {
+    "title": "Кристина"
+  },
+  "qDineev=qPoputchik9": {
+    "title": "Попутчик до Лебека"
+  },
+  "qDineev=qParcel4": {
+    "title": "Посылка Рут Батлер"
+  },
+  "qDineev=qPoputchik10": {
+    "title": "Попутчик до Колфакса"
+  },
+  "qDineev=qTransport9": {
+    "title": "Скоропортящиеся продукты"
+  },
+  "qDineev=qParcel5": {
+    "title": "Посылка сестре"
+  },
+  "qDineev=qPoputchik11": {
+    "title": "Попутчик в порт"
+  },
+  "qDineev=qParcel6": {
+    "title": "Застенчивая посылка"
+  },
+  "qDineev=qPoputchik12": {
+    "title": "Грубиян"
+  },
+  "qDineev=qTransport11": {
+    "title": "Прицеп с киви"
+  },
+  "qDineev=qPoputchik13": {
+    "title": "Попутчик до Берни"
+  },
+  "qDineev=qTransport12": {
+    "title": "Свежая рыба"
+  },
+  "qDineev=qTransport13": {
+    "title": "Стеклянные аксессуары"
+  },
+  "qDineev=qTransport14": {
+    "title": "Деревянные аксессуары"
+  },
+  "qDineev=qTransport15": {
+    "title": "Кожаные аксессуары"
+  },
+  "qDineev=qTransport16": {
+    "title": "Косметика"
+  },
+  "qDineev=qTransport18": {
+    "title": "Изысканная соль для ванн"
+  },
+  "qDineev=qPoputchik14": {
+    "title": "До Уивервилля"
+  },
+  "qDineev=qPoputchik15": {
+    "title": "Турист"
+  },
+  "qDineev=qParcel7": {
+    "title": "Генератор в бар"
+  },
+  "short_1=frukt": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Встреча с Митчелом"
+  },
+  "short_1=frukt_2": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Дыни Митчела"
+  },
+  "short_1=appricot_1": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Силиконовые абрикосы"
+  },
+  "short_1=navoz_1": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Срочная доставка удобрений"
+  },
+  "short_1=appls_1": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Яблочный Кевин"
+  },
+  "short_1=himia": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Чистое производство"
+  },
+  "short_1=many": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Яблочный Кевин"
+  },
+  "short_1=many_2": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Яблочный Кевин"
+  },
+  "short_1=wine_info": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Важное дело"
+  },
+  "short_1=copy_wine_3": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Плодовое вино"
+  },
+  "short_1=wine_4": {
+    "giver": "\"Mitchell's Apple\"",
+    "title": "Плодовое вино"
+  },
+  "short_1=wine_5": {
+    "giver": "\"Mitchell's Apple\".",
+    "title": "Китайский контракт"
+  },
+  "short_1=frukt_info_1": {
+    "title": "Тракер для Mitchell's Apple"
+  },
+  "short_2_1=pigs": {
+    "giver": "\"Компания Shasta Festival\"",
+    "title": "Мясо для чемпиона"
+  },
+  "short_2_1=wine": {
+    "giver": "\"Shasta Festival\"",
+    "title": "Вино из солнечного местечка"
+  },
+  "short_2_1=promo_mat": {
+    "giver": "\"Shasta Festival\"",
+    "title": "Реклама в Рино"
+  },
+  "short_2_1=horses": {
+    "giver": "\"Shasta Festival\"",
+    "title": "Пони-экспресс"
+  },
+  "short_2_1=gun": {
+    "giver": "Тоширо Кабояши",
+    "title": "Посылка для Кабояши"
+  },
+  "short_2_1=gun_finish": {
+    "giver": "Тоширо Кабояши",
+    "title": "Посылка для Кабояши, часть 2"
+  },
+  "short_2_1=beer": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Пенистое пиво"
+  },
+  "short_2_1=cards": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Красные пики, черные червы"
+  },
+  "short_2_1=postman_1": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Посылка для мистера О.Ж."
+  },
+  "short_2_1=raduga_1": {
+    "giver": "\"Rainbow LTD\".",
+    "title": "Здоровая конкуренция"
+  },
+  "short_2_1=raduga_2": {
+    "giver": "\"Rainbow LTD\".",
+    "title": "Праздник мистера О.Ж."
+  },
+  "short_2_1=raduga_3": {
+    "giver": "\"Rainbow LTD\".\"Rainbow LTD\".",
+    "title": "Особо выгодный контракт"
+  },
+  "short_2_1=zaglushka": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "\"Katapulten\" снова в строю?"
+  },
+  "short_2_1=zaglushka_2": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "\"Katapulten\" снова в строю?"
+  },
+  "short_2_1=suvenir": {
+    "giver": "\"Rainbow LTD\".",
+    "title": "Цветной металл"
+  },
+  "short_2_1=svord_info_1": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Цветы для старины Билла"
+  },
+  "short_2_1=sword": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Цветы для старины Билла"
+  },
+  "short_2_1=rock": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Шоу должно начинаться"
+  },
+  "short_2_1=rock_2": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "На столицу!"
+  },
+  "short_2_1=rock_3": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Концерт в Мантике"
+  },
+  "short_2_1=rock_4": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Транс-ядерное Фресно"
+  },
+  "short_2_1=rock_5": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Из Фресно с любовью"
+  },
+  "short_2_1=rock_6": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Палмдейл Meltdown"
+  },
+  "short_2_1=rock_7": {
+    "giver": "\"Rainbow LTD\"",
+    "title": "Финишная прямая"
+  },
+  "short_2_1=nm": {
+    "title": "\"Nuclear Meltdowns\""
+  },
+  "short_2_1=postman_2": {
+    "title": "Трубка для господина О.Ж."
+  },
+  "short_aeroport=aero_start": {
+    "giver": "\"SF South Airport\".",
+    "title": "Гуманитарная помощь"
+  },
+  "short_aeroport=aero_beisbol": {
+    "giver": "\"SF South Airport\".",
+    "title": "Бейсбол на экспорт"
+  },
+  "short_aeroport=aero_meteo": {
+    "giver": "\"SF South Airport\".",
+    "title": "Дорогой металлолом"
+  },
+  "short_aeroport=aero_meat": {
+    "giver": "\"SF South Airport\".",
+    "title": "Холодное мясо"
+  },
+  "short_aeroport=aero_radio": {
+    "giver": "\"SF South Airport\".",
+    "title": "Под списание"
+  },
+  "short_aeroport=aero_stanok": {
+    "giver": "\"SF South Airport\".",
+    "title": "Короткий рейс"
+  },
+  "short_aeroport=aero_util": {
+    "giver": "\"SF South Airport\".",
+    "title": "Запрещенные предметы"
+  },
+  "short_aeroport=aero_scaner": {
+    "giver": "\"SF South Airport\".",
+    "title": "Усиление безопасности"
+  },
+  "short_aeroport=aero_bagaj": {
+    "giver": "\"SF South Airport\".",
+    "title": "Потерявшийся багаж"
+  },
+  "short_aeroport=aero_fuel": {
+    "giver": "\"SF South Airport\".",
+    "title": "Редкое топливо"
+  },
+  "short_army=army_start": {
+    "title": "Добро пожаловать в армию!"
+  },
+  "short_army=army_dizel": {
+    "title": "Военные игры"
+  },
+  "short_army=army_mans": {
+    "title": "Осторожно, люди"
+  },
+  "short_army=army_draiver": {
+    "title": "Личный водитель полковника"
+  },
+  "short_army=army_draiver_2": {
+    "title": "На службе"
+  },
+  "short_army=army_beton": {
+    "title": "Исполнительный солдат"
+  },
+  "short_army=army_cel": {
+    "title": "Точно в цель"
+  },
+  "short_army=army_cel_1": {
+    "title": "Цель номер раз"
+  },
+  "short_army=army_cel_2": {
+    "title": "Цель номер два"
+  },
+  "short_army=army_cel_3": {
+    "title": "Цель номер три"
+  },
+  "short_army=army_med": {
+    "title": "Солдатский аспирин"
+  },
+  "short_army=army_dress": {
+    "title": "Новая форма"
+  },
+  "short_army=army_mex": {
+    "title": "Госпомощь"
+  },
+  "short_army=army_food": {
+    "title": "Полевая кухня"
+  },
+  "short_army=army_dizel_2": {
+    "title": "Топливо для полковника"
+  },
+  "short_avtoservis=avto_shina": {
+    "title": "Большие колеса"
+  },
+  "short_avtoservis=avto_lift": {
+    "title": "Подъемник для Ловкого Чарли"
+  },
+  "short_avtoservis=avto_vint": {
+    "title": "Винтовая тяга"
+  },
+  "short_avtoservis=avto_uaguar": {
+    "title": "Призовой \"Ягуар\""
+  },
+  "short_avtoservis=avto_jeep": {
+    "title": "R'n'B Джип"
+  },
+  "short_avtoservis=avto_baggy": {
+    "title": "Бигфут"
+  },
+  "short_avtoservis=avto_retro": {
+    "title": "Ретро-кабриолет"
+  },
+  "short_avtoservis=avto_bolid": {
+    "title": "Формула Раз"
+  },
+  "short_avtoservis=avto_plazma": {
+    "title": "Рекламная плазма"
+  },
+  "short_avtoservis=avto_bmp": {
+    "title": "Бронированная Рэп-Машина"
+  },
+  "short_casino=casino_bandit": {
+    "giver": "\"New El Rancho\"",
+    "title": "Однорукий бандит"
+  },
+  "short_casino=casino_box": {
+    "giver": "\"New El Rancho\".",
+    "title": "Чемпион мира"
+  },
+  "short_casino=casino_ruletka": {
+    "giver": "\"New El Rancho\".",
+    "title": "Американская рулетка"
+  },
+  "short_casino=casino_ruletka_2": {
+    "giver": "\"New El Rancho\".",
+    "title": "Казино в Темекьюле"
+  },
+  "short_casino=casino_bar": {
+    "giver": "\"New El Rancho\".",
+    "title": "Вино для казино"
+  },
+  "short_casino=casino_hotel": {
+    "giver": "\"New El Rancho\".",
+    "title": "Свежее белье"
+  },
+  "short_casino=casino_ohrana": {
+    "giver": "\"New El Rancho\".",
+    "title": "Тотальный контроль"
+  },
+  "short_casino=casino_vip": {
+    "giver": "\"New El Rancho\".",
+    "title": "Устранение последствий"
+  },
+  "short_casino=casino_generator": {
+    "giver": "\"New El Rancho\".",
+    "title": "Аварийное освещение"
+  },
+  "short_casino=casino_seif": {
+    "giver": "\"New El Rancho\".",
+    "title": "Сейф для \"New El Rancho\"."
+  },
+  "short_market=market_start": {
+    "title": "Спасенный свет"
+  },
+  "short_market=market_holod": {
+    "title": "Проверка связи"
+  },
+  "short_market=market_slots": {
+    "title": "Детские игры"
+  },
+  "short_market=market_TV": {
+    "title": "ТВ для Неонового Вавилона"
+  },
+  "short_market=market_brak": {
+    "title": "Несрочный возврат"
+  },
+  "short_market=market_mobila": {
+    "title": "Домашнее видео"
+  },
+  "short_market=market_food": {
+    "title": "Пищевые отходы"
+  },
+  "short_market=market_cd": {
+    "title": "CD"
+  },
+  "short_market=market_plazma": {
+    "title": "Супер-плазма"
+  },
+  "short_market=market_vip": {
+    "title": "Очень важный клиент"
+  },
+  "short_port=musor_4": {
+    "giver": "\"Полицейский департамент Сан-Хосе\".",
+    "title": "Контрафакт"
+  },
+  "short_port=musor_5": {
+    "giver": "\"Poseidon oil inc\"",
+    "title": "Бетон для Посейдона"
+  },
+  "short_port=wine_2": {
+    "giver": "\"Temecula Old Wine\"",
+    "title": "Дешевое вино"
+  },
+  "short_port=truba": {
+    "giver": "\"Nick Trucking\"",
+    "title": "Срочная утилизация"
+  },
+  "short_port=avto_2": {
+    "giver": "\"Nippon Hydro Ltd.\"",
+    "title": "Вечное топливо, продолжение"
+  },
+  "short_port=port_oil": {
+    "title": "Морская нефть"
+  },
+  "short_port=truba_2": {
+    "title": "Срочная утилизация, часть 2"
+  },
+  "short_port=port_coal": {
+    "title": "Уголь"
+  },
+  "short_port=port_motor": {
+    "title": "Портовые краны"
+  },
+  "short_port=port_uran": {
+    "title": "Мирный атом для Мексики"
+  },
+  "short_port=port_comp": {
+    "title": "Доставка компьютеров"
+  },
+  "short_port=avto": {
+    "title": "Вечное топливо"
+  },
+  "short_ufo=ufo_lift": {
+    "giver": "\"Маджестик-13\"",
+    "title": "Заказ для \"Маджестик-13\"."
+  },
+  "short_ufo=ufo_lift_2": {
+    "giver": "\"Маджестик-13\"",
+    "title": "Знакомство с \"Маджестик-13\"."
+  },
+  "short_ufo=ufo_animal": {
+    "giver": "\"Маджестик-13\".",
+    "title": "УФО-овцы."
+  },
+  "short_ufo=ufo_rosuel": {
+    "giver": "\"Маджестик-13 \".",
+    "title": "Неопознанный материал."
+  },
+  "short_ufo=ufo_eqip": {
+    "giver": "\"Маджестик-13\".",
+    "title": "Научный прибор."
+  },
+  "short_ufo=ufo_disk": {
+    "giver": "\"Маджестик-13\".",
+    "title": "НЛО."
+  },
+  "short_ufo=ufo_lab": {
+    "giver": "\"Маджестик-13\".",
+    "title": "Мобильная лаборатория."
+  },
+  "short_ufo=ufo_art": {
+    "giver": "\"Маджестик-13\"",
+    "title": "Наскальная живопись."
+  },
+  "short_ufo=ufo_shar": {
+    "giver": "\"Маджестик-13\"",
+    "title": "Шпионский шар."
+  },
+  "short_ufo=ufo_list": {
+    "giver": "\"Маджестик 13\".",
+    "title": "Список Шелдона."
+  },
+  "short_ufo=ufo_grunt": {
+    "giver": "\"Маджестик-13\"",
+    "title": "Подозрительный грунт."
+  },
+  "short_ufo=ufo_ot\"ezd": {
+    "giver": "\"Маджестик-13\"",
+    "title": "Уфо-эвакуация."
+  },
+  "short_ufo=ufo_info": {
+    "title": "Последний полет уфолога."
+  },
+  "short_video=video_start": {
+    "giver": "\"CA daylight\".",
+    "title": "Первое знакомство"
+  },
+  "short_video=video_dolina": {
+    "giver": "\"CA daylight\"",
+    "title": "К Долине смерти"
+  },
+  "short_video=video_dekor": {
+    "giver": "\"CA daylight\".",
+    "title": "Тяжелые декорации"
+  },
+  "short_video=video_reklama": {
+    "giver": "\"CA daylight\".",
+    "title": "Рекламный йогурт"
+  },
+  "short_video=video_zavod": {
+    "giver": "\"CA daylight\".",
+    "title": "Съемки в Окленде"
+  },
+  "short_video=video_retrans": {
+    "giver": "\"CA daylight\".",
+    "title": "Полное покрытие"
+  },
+  "short_video=video_clip": {
+    "giver": "\"CA daylight\".",
+    "title": "Обратный рейс"
+  },
+  "short_video=video_terror": {
+    "giver": "\"CA daylight\".",
+    "title": "Немного опасная работа"
+  },
+  "short_video=video_comp": {
+    "giver": "\"CA daylight\".",
+    "title": "Новые возможности"
+  },
+  "short_video=video_beisboll": {
+    "giver": "\"CA daylight\".",
+    "title": "Калифорнийский бейсбол"
+  },
+  "short_video=video_star": {
+    "giver": "\"CA daylight\".",
+    "title": "Звездный домик"
+  }
+}

@@ -23,7 +23,7 @@ const SORT_IMPORT_CUSTOM_GROUPS = [{
 
 export default antfu({
   isInEditor: false,
-  ignores: ["**/typed-router.ts"]
+  ignores: ["**/typed-router.ts", "tools/**/*.json"]
 }, {
   name: "javascript/overrides",
   rules: {

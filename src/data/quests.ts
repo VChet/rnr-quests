@@ -518,7 +518,7 @@ const quests: Quest[] = [
     parentFor: "altman_4=ko_ko_2",
     title: "Петушиные бои",
     type: "other",
-    giver: "Полицейский департамент Сан-Хосе",
+    giver: `"Полицейский департамент Сан-Хосе"`,
     offer: "news",
     locations: {
       offer: [
@@ -542,7 +542,7 @@ const quests: Quest[] = [
     id: "altman_4=ko_ko_2",
     title: "Петушиные бои, часть 2",
     type: "trailer",
-    giver: "Полицейский департамент Сан-Хосе",
+    giver: `"Полицейский департамент Сан-Хосе"`,
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_SJ_03],
@@ -1764,7 +1764,7 @@ const quests: Quest[] = [
     parentFor: "dnm=HK2",
     title: "Hendelson Katapulten, GmbH",
     type: "other",
-    giver: "Бертольд Шварц",
+    giver: "Hendelson Katapulten, GmbH",
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_SJ_GF_02],

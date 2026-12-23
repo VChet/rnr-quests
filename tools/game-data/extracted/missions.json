@@ -1,0 +1,6788 @@
+{
+  "BRM=ForfeitCargo": {
+    "offerPoints": [
+      "MP_OK_04",
+      "MP_SR_03"
+    ],
+    "pickupPoint": "MP_bar_OkSc",
+    "finishPoint": "MP_SF_SZ_09",
+    "bounded": false,
+    "requiresCompleted": [
+      "BRM=BrokenPhone"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_THOMAS_3"
+        ]
+      }
+    ]
+  },
+  "BRM=WorldChampion": {
+    "offerPoints": [
+      "MP_Room_SD_SC_Bar"
+    ],
+    "pickupPoint": "MP_Room_SD_SC_Bar",
+    "finishPoint": "MP_bar_SF_01",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_LARRY_1"
+        ]
+      }
+    ]
+  },
+  "BRM=BrokenPhone": {
+    "offerPoints": [
+      "MP_KM_AT_02",
+      "MP_GF_AT_02",
+      "MP_Oxnard_Bar_01"
+    ],
+    "pickupPoint": "MP_SB_AT_04",
+    "finishPoint": "MP_SZ_SS_08",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_FRED_4"
+        ]
+      }
+    ]
+  },
+  "BRM=LostInTranslate": {
+    "offerPoints": [
+      "MP_RE_05"
+    ],
+    "pickupPoint": "MP_RE_05",
+    "finishPoint": "MP_MD_03",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_AMANDA_4"
+        ]
+      }
+    ]
+  },
+  "BRM=Singer": {
+    "offerPoints": [
+      "MP_LA_05",
+      "MP_PD_01",
+      "MP_LB_01"
+    ],
+    "pickupPoint": "MP_SD_04",
+    "finishPoint": "MP_RE_05",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BILL_4"
+        ]
+      }
+    ]
+  },
+  "BRM=ConcertOrganization": {
+    "offerPoints": [
+      "MP_SB_AT_01",
+      "MP_KM_AT_02",
+      "MP_GF_AT_02"
+    ],
+    "pickupPoint": "MP_SS_AT_02",
+    "finishPoint": "MP_SF_SZ_08",
+    "bounded": false,
+    "requiresCompleted": [
+      "BRM=Singer"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MICHAEL_R_4"
+        ]
+      }
+    ]
+  },
+  "BRM=MikeReturns": {
+    "offerPoints": [
+      "MP_SF_AA_01",
+      "MP_SF_SJ_02"
+    ],
+    "pickupPoint": "MP_SF_SZ_11",
+    "finishPoint": "MP_Bar_SS",
+    "bounded": false,
+    "requiresCompleted": [
+      "BRM=ConcertOrganization"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MICHAEL_R_4"
+        ]
+      }
+    ]
+  },
+  "BRM=HCompetitor": {
+    "offerPoints": [
+      "MP_BI_BR_01",
+      "MP_MD_02",
+      "MP_MT_11"
+    ],
+    "pickupPoint": "MP_BR_03",
+    "finishPoint": "MP_MT_05",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_LARRY_1"
+        ]
+      }
+    ]
+  },
+  "BRM=GirlsLike": {
+    "offerPoints": [
+      "MP_BR_MW_01",
+      "MP_RE_MD_02"
+    ],
+    "pickupPoint": "MP_BR_MD_02",
+    "finishPoint": "MP_BI_04",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_CLUB"
+        ]
+      }
+    ]
+  },
+  "BRM=VaxHole": {
+    "offerPoints": [
+      "MP_bar_SZ_SS"
+    ],
+    "pickupPoint": "MP_bar_SZ_SS",
+    "finishPoint": "MP_KM_PT_01",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_JOHN_3"
+        ]
+      }
+    ]
+  },
+  "BRM=PasDeliv": {
+    "offerPoints": [
+      "MP_EU_03"
+    ],
+    "pickupPoint": "MP_BI_BR_01",
+    "finishPoint": "MP_BK_MJ_02",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_ANTONIO_4"
+        ]
+      }
+    ]
+  },
+  "BRM=MysHit": {
+    "offerPoints": [
+      "MP_OV_08"
+    ],
+    "pickupPoint": "MP_OV_08",
+    "finishPoint": "MP_BK_02",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_KEVIN_4"
+        ]
+      }
+    ]
+  },
+  "BRM=NewEngine": {
+    "offerPoints": [
+      "MP_SZ_SS_09",
+      "MP_KM_03"
+    ],
+    "pickupPoint": "MP_SZ_02",
+    "finishPoint": "MP_SF_01",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_THOMAS_4"
+        ]
+      }
+    ]
+  },
+  "BRM=LostJudge": {
+    "offerPoints": [
+      "MP_SS_02",
+      "MP_MJ_04"
+    ],
+    "pickupPoint": "MP_bar_SZ_SS",
+    "finishPoint": "MP_LG_UK_01",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JASON_1"
+        ]
+      }
+    ]
+  },
+  "BRM=Promo": {
+    "offerPoints": [
+      "MP_SZ_SS_08"
+    ],
+    "pickupPoint": "MP_KM_02",
+    "finishPoint": "MP_OV_09",
+    "bounded": false,
+    "requiresCompleted": [
+      "BRM=LostJudge"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JASON_1"
+        ]
+      }
+    ]
+  },
+  "BRM=LostTrl": {
+    "offerPoints": [
+      "MP_bar_RD",
+      "MP_bar_eu_lgt_02"
+    ],
+    "pickupPoint": "MP_WV_02",
+    "finishPoint": "MP_OK_01",
+    "bounded": false,
+    "requiresCompleted": [
+      "BRM=Promo"
+    ],
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_JASON_1"
+        ]
+      }
+    ]
+  },
+  "BRM=WorldTour": {
+    "offerPoints": [
+      "MP_CF_01"
+    ],
+    "pickupPoint": "MP_CF_01",
+    "finishPoint": "MP_OL_04",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_AMANDA_3"
+        ]
+      }
+    ]
+  },
+  "BRM=MRoman": {
+    "offerPoints": [
+      "MP_OV_SB_03",
+      "MP_KM_LB_02"
+    ],
+    "pickupPoint": "MP_AT_07",
+    "finishPoint": "MP_SJ_GF_03",
+    "bounded": false,
+    "requiresCompleted": [
+      "BRM=WorldTour"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_RONALD_3"
+        ]
+      }
+    ]
+  },
+  "BRM=TOPDRIVER": {
+    "offerPoints": [
+      "MP_bar_SF_01"
+    ],
+    "pickupPoint": "MP_bar_SF_01",
+    "finishPoint": "MP_Bar_SF_SZ_01",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_FISCAL"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_1": {
+    "offerPoints": [
+      "MP_bar_lb"
+    ],
+    "pickupPoint": "MP_bar_lb",
+    "finishPoint": "MP_OV_01",
+    "notes": "Доставка прицепа из Лебека в Окснард.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_JACK_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=Taxi_info": {
+    "offerPoints": [
+      "MP_OV_11",
+      "MP_OV_SB_01",
+      "MP_OV_SB_02",
+      "MP_office_OV_01",
+      "MP_LA_LB_01",
+      "MP_LB_02"
+    ],
+    "notes": "Первое из цепи радиоосообщений о \"Storm Express\"",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_2": {
+    "offerPoints": [
+      "MP_BK_LB_04"
+    ],
+    "pickupPoint": "MP_BK_LB_04",
+    "finishPoint": "MP_BK_02",
+    "notes": "Доставка прицепа со стороны Лебека в Бекерсфилд.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JACK_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=black_1": {
+    "offerPoints": [
+      "MP_SD_SC_02"
+    ],
+    "pickupPoint": "MP_SD_SC_02",
+    "finishPoint": "MP_SD_03",
+    "notes": "Попутчик со стороны Сан-Клементе в Сан-Диего.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_TIMOTHY_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=bad_boy": {
+    "offerPoints": [
+      "MP_LA_02"
+    ],
+    "pickupPoint": "MP_LA_02",
+    "finishPoint": "MP_Room_SC_LA_Bar",
+    "notes": "Попутчик из Л.А. в сторону Сан-Клементе.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MICHAEL_R_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=bad_boy_dead": {
+    "offerPoints": [
+      "MP_BK_MJ_01",
+      "MP_MJ_LP_02",
+      "MP_MJ_BS_02",
+      "MP_PD_09",
+      "MP_PD_05"
+    ],
+    "finishPoint": "MP_bar_MJ_01",
+    "notes": "Визит в Мохаве.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_TIMOTHY_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=armatura": {
+    "offerPoints": [
+      "MP_PS_MT_01"
+    ],
+    "pickupPoint": "MP_PS_MT_01",
+    "finishPoint": "MP_MT_03",
+    "notes": "Попутчик до Мантики. ПЕРЕДЕЛАТЬ",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_DAVID_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_3": {
+    "offerPoints": [
+      "MP_CF_RN_02"
+    ],
+    "finishPoint": "MP_CF_02",
+    "notes": "ПЕРЕДЕЛАТЬ Визит из окрестностей Колфакса в Колфакс.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_SARAH_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_4": {
+    "offerPoints": [
+      "MP_RD_WV_01"
+    ],
+    "pickupPoint": "MP_RD_WV_01",
+    "finishPoint": "MP_bar_WV_01",
+    "notes": "Доставка посылки со стороны Рединга в Уивервилл.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JEFFREY_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=taxi_info_2": {
+    "offerPoints": [
+      "MP_SB_01",
+      "MP_KM_LB_02",
+      "MP_BK_MJ_01",
+      "MP_MJ_BS_02",
+      "MP_LA_04",
+      "MP_SC_01",
+      "MP_VV_LA_01",
+      "MP_BS_VV_01",
+      "MP_MJ_04"
+    ],
+    "notes": "Второе из цепи радиоосообщений о \"Storm Express\"",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_5": {
+    "offerPoints": [
+      "MP_KM_AT_02"
+    ],
+    "pickupPoint": "MP_KM_AT_02",
+    "finishPoint": "MP_AT_04",
+    "notes": "ТУТ Попутчик со стороны Кеттелмена до Атаскадеро.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JOSE_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=armatura_2": {
+    "offerPoints": [
+      "MP_SJ_GF_01",
+      "MP_GF_AT_02"
+    ],
+    "pickupPoint": "MP_GF_01",
+    "finishPoint": "MP_AT_07",
+    "notes": "Доставка прицепа из Гринфилда в Атаскадеро.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DAVID_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_6": {
+    "offerPoints": [
+      "MP_RE_MD_02"
+    ],
+    "pickupPoint": "MP_RE_MD_02",
+    "finishPoint": "MP_office_RE_01",
+    "notes": "Попутчик со стороны Миндена до Рино.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_RONALD_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=helper": {
+    "offerPoints": [
+      "MP_AL_02",
+      "MP_AL_07",
+      "MP_BN_AL_01",
+      "MP_BN_03"
+    ],
+    "finishPoint": "MP_BN_AL_04",
+    "notes": "Визит в точку между Альтурасом и Берни.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KENNETH_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_7": {
+    "offerPoints": [
+      "MP_MJ_BS_01",
+      "MP_BS_VV_02",
+      "MP_VV_LA_01"
+    ],
+    "pickupPoint": "MP_BS_01",
+    "finishPoint": "MP_gs_VV_02",
+    "notes": "Доставка прицепа из Барстоу в Викторвилл",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KENNETH_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_8": {
+    "offerPoints": [
+      "MP_BK_FR_04"
+    ],
+    "pickupPoint": "MP_BK_FR_04",
+    "finishPoint": "MP_Office_BK_01",
+    "notes": "Попутчик со стороны Фресно до Бейкерсфилда.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_ROBERT_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=call": {
+    "offerPoints": [
+      "MP_SF_01",
+      "MP_SF_SJ_02",
+      "MP_SJ_01",
+      "MP_SJ_GF_01",
+      "MP_OK_02"
+    ],
+    "finishPoint": "MP_bar_sf_sj_truckstop",
+    "notes": "Визит в бар Сан-Хосе.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ANTONIO_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=call_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_bar_sf_sj_truckstop",
+    "finishPoint": "MP_OK_04",
+    "notes": "Попутчик из Сан-Хосе в Окленд.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "Storm_Express=call",
+      "deactivateOnFailure": false
+    }
+  },
+  "Storm_Express=call_3": {
+    "offerPoints": [
+      "MP_EU_WV_01",
+      "MP_EU_LG_02"
+    ],
+    "pickupPoint": "MP_EU_03",
+    "finishPoint": "MP_EU_LG_01",
+    "notes": "Доставка прицепа из Юрики в Леггет.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ANTONIO_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=call_4": {
+    "offerPoints": [
+      "MP_SR_05",
+      "MP_CF_SR_01",
+      "MP_SR_02"
+    ],
+    "finishPoint": "MP_bar_CF_SR",
+    "notes": "Визит в бар между Колфаксом и Сакраменто",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ANTONIO_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=call_5": {
+    "offerPoints": [],
+    "pickupPoint": "MP_bar_CF_SR",
+    "finishPoint": "MP_ST_02",
+    "notes": "Доставка посылки со стороны Сакраменто в Стандиш. НУЖНА модель посылки. Сколоченный фанерный ящик с диагональными рейками размеров высота 100х40х40.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "Storm_Express=call_4",
+      "deactivateOnFailure": false
+    }
+  },
+  "Storm_Express=storm_9": {
+    "offerPoints": [
+      "MP_FR_KM_05",
+      "MP_KM_01",
+      "MP_BK_03",
+      "MP_FR_02"
+    ],
+    "finishPoint": "MP_FR_KM_03",
+    "notes": "Визит в окрестности Фресно.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JEFFREY_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=police_4": {
+    "offerPoints": [
+      "MP_EU_WV_01"
+    ],
+    "pickupPoint": "MP_EU_WV_01",
+    "finishPoint": "MP_EU_02",
+    "notes": "Попутчик со стороны Уивервилля в Юрику.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JAMES_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=passajir": {
+    "offerPoints": [
+      "MP_BI_BR_02"
+    ],
+    "pickupPoint": "MP_BI_BR_02",
+    "finishPoint": "MP_BI_03",
+    "notes": "Попутчица в Бишоп.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_SARAH_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_10": {
+    "offerPoints": [
+      "MP_BR_MW_01"
+    ],
+    "pickupPoint": "MP_BR_MW_01",
+    "finishPoint": "MP_MW_02",
+    "notes": "Попутчик со стороны Бриджпорта до Ми-Вук Виледж.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JUAN_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=helper_2": {
+    "offerPoints": [
+      "MP_PD_08"
+    ],
+    "pickupPoint": "MP_PD_06",
+    "finishPoint": "MP_PD_01",
+    "notes": "Перевозка груза внутри Палмдейла.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JUAN_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=helper_3": {
+    "offerPoints": [
+      "MP_WV_06",
+      "MP_EU_LG_04"
+    ],
+    "finishPoint": "MP_EU_WV_01",
+    "notes": "Визит в пригород Юрики.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JUAN_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=gopstop": {
+    "offerPoints": [
+      "MP_SF_AA_01",
+      "MP_OK_01",
+      "MP_SF_03"
+    ],
+    "pickupPoint": "MP_SF_02",
+    "finishPoint": "MP_GF_01",
+    "notes": "Доставка груза в Гринфилд.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BARBARA_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_info_3": {
+    "offerPoints": [
+      "MP_RE_ST_02",
+      "MP_RE_ST_01",
+      "MP_RE_01",
+      "MP_CF_RN_01",
+      "MP_RE_MD_03",
+      "MP_RE_MD_02"
+    ],
+    "notes": "третье сообщение о \"штормовиках\"",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": []
+      }
+    ]
+  },
+  "Storm_Express=storm_info_4": {
+    "offerPoints": [
+      "MP_EU_WV_01",
+      "MP_EU_01",
+      "MP_EU_LG_04",
+      "MP_LG_UK_01",
+      "MP_EU_LG_01"
+    ],
+    "notes": "четвертое сообщение о \"Штормовиках\"",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=storm_info_5": {
+    "offerPoints": [
+      "MP_OL_04",
+      "MP_RD_BN_01",
+      "MP_RD_04",
+      "MP_RD_WV_04"
+    ],
+    "notes": "пятое сообщение о \"штормовиках\".",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=alko": {
+    "offerPoints": [
+      "MP_RD_BN_01"
+    ],
+    "finishPoint": "MP_RD_05",
+    "notes": "Визит в Реддинг.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_BRUCE_3"
+        ]
+      }
+    ]
+  },
+  "Storm_Express=avaria_1": {
+    "offerPoints": [
+      "MP_KM_PT_04"
+    ],
+    "pickupPoint": "MP_KM_PT_04",
+    "finishPoint": "MP_Ktlm_Ptrs_Motel",
+    "notes": "Доставка пассажира на участке между Паттерсоном и Каттлмен сити.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_THOMAS_3"
+        ]
+      }
+    ]
+  },
+  "altman_4=casino_man": {
+    "offerPoints": [
+      "MP_RE_ST_02"
+    ],
+    "pickupPoint": "MP_RE_ST_02",
+    "finishPoint": "MP_RE_02",
+    "notes": "Начало из тройки квестов- пассажир, информация, доставка посылки. Задействоана точка между Стандишем и Рино.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MICHAEL_R_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=casino_man2": {
+    "offerPoints": [
+      "MP_bar_RE_ST"
+    ],
+    "finishPoint": "MP_RE_02",
+    "notes": "окончание квеста про попутчика до казино. квест на доставку посылки с деньгами в Минден.",
+    "bounded": false,
+    "requiresCompleted": [
+      "altman_4=casino_man"
+    ],
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_LINDA_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=car_viever": {
+    "offerPoints": [
+      "MP_SR_03"
+    ],
+    "pickupPoint": "MP_SR_03",
+    "finishPoint": "MP_bar_OL",
+    "notes": "квест о доставке пассажира. начало- точка на трассе южнее Орленда. Финальная точка - Орленд.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_CARLOS_4"
+        ]
+      }
+    ]
+  },
+  "altman_4=most": {
+    "offerPoints": [
+      "MP_SR_05"
+    ],
+    "pickupPoint": "MP_SR_05",
+    "finishPoint": "MP_RD_05",
+    "notes": "задание на доставку полуприцепа с бульдозером в Реддинг из Сакраменто",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_TIMOTHY_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=most_info": {
+    "offerPoints": [
+      "MP_bar_RD",
+      "MP_bar_scrt04",
+      "MP_bar_CF_RN",
+      "MP_bar_OL",
+      "MP_bar_CF_SR",
+      "MP_bar_RE_MD",
+      "MP_bar_RE_ST"
+    ],
+    "notes": "газетная выдача информации для квеста MOST",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=poezd_info": {
+    "offerPoints": [
+      "MP_bar_scrt04",
+      "MP_bar_OL",
+      "MP_bar_RD",
+      "MP_bar_RE_ST",
+      "MP_bar_CF_SR",
+      "MP_bar_CF_RN",
+      "MP_bar_ST_AL_01"
+    ],
+    "notes": "вводный информ квест через газету для старта квеста POEZD",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "altman_4=poezd": {
+    "offerPoints": [
+      "MP_OL_05"
+    ],
+    "pickupPoint": "MP_OL_05",
+    "finishPoint": "MP_GS_CF_02",
+    "notes": "доставка прицепа из Орленда в Колфакс",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MARY_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=musor_1": {
+    "offerPoints": [
+      "MP_bar_RD",
+      "MP_bar_WV_01",
+      "MP_bar_OL",
+      "MP_bar_CF_SR",
+      "MP_bar_eu_wv03"
+    ],
+    "pickupPoint": "MP_RD_06",
+    "finishPoint": "MP_CF_03",
+    "notes": "типовой квест про вывоз мусора, получаемый через газету. задействованы Реддинг и Колфакс. НУЖЕН прицеп для сыпучих грузов. без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=musor_2": {
+    "offerPoints": [
+      "MP_bar_RE_ST",
+      "MP_bar_BN_AL_01",
+      "MP_Room_Alturas_Bar",
+      "MP_bar_CF_RN",
+      "MP_bar_CF_SR"
+    ],
+    "pickupPoint": "MP_ST_02",
+    "finishPoint": "MP_CF_03",
+    "notes": "типовой квест про вывоз мусора, получаемый через газету. задействованы Стэндиш и Колфакс. НУЖЕН прицеп с контейнерами. без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=musor_3": {
+    "offerPoints": [
+      "MP_Room_Alturas_Bar",
+      "MP_bar_ST_AL_01",
+      "MP_bar_BN_AL_01",
+      "MP_bar_CF_RN",
+      "MP_bar_RE_ST",
+      "MP_bar_scrt04"
+    ],
+    "pickupPoint": "MP_RE_03",
+    "finishPoint": "MP_CF_03",
+    "notes": "типовой квест про вывоз мусора, получаемый через газету. задействованы Рино и Колфакс. НУЖЕН прицеп для сыпучих грузов. без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=rab": {
+    "offerPoints": [
+      "MP_PS_02"
+    ],
+    "pickupPoint": "MP_PS_02",
+    "finishPoint": "MP_bar_Ok_01",
+    "notes": "доставка пассажира из пригорода Паттерсона в Окленд.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_RONALD_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=rab_2": {
+    "offerPoints": [
+      "MP_SJ_02"
+    ],
+    "pickupPoint": "MP_SJ_02",
+    "finishPoint": "MP_KM_02",
+    "notes": "доставка пассажира из Сан-Хосе в Кетлмен-Сити",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_GREGORY_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=cor": {
+    "offerPoints": [
+      "MP_BR_MD_02"
+    ],
+    "pickupPoint": "MP_BR_MD_02",
+    "finishPoint": "MP_office_BI_01",
+    "notes": "доставка пассажира от перекрестка 108 и 395 до Бишопа",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JACK_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=bus": {
+    "offerPoints": [
+      "MP_MT_SR_02"
+    ],
+    "pickupPoint": "MP_MT_SR_02",
+    "finishPoint": "MP_MT_05",
+    "notes": "доставка пасажира со стороны Сакраменто в Мантику",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MARY_3"
+        ]
+      }
+    ]
+  },
+  "altman_4=vis_test": {
+    "offerPoints": [
+      "MP_BK_MJ_02",
+      "MP_motel_MJ_LP_01",
+      "MP_MJ_BS_02"
+    ],
+    "finishPoint": "MP_MJ_02",
+    "notes": "квест о посещении Мохаве. дается на подъездах к Мохаве&#xA;условие активации: исправить",
+    "bounded": false,
+    "requiresCompleted": [
+      "altman_4=car_viever"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_FRED_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=vis_test_2": {
+    "offerPoints": [],
+    "finishPoint": "MP_FR_02",
+    "notes": "Квест о доставке денег в Фресно",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "altman_4=vis_test",
+      "deactivateOnFailure": false
+    }
+  },
+  "altman_4=trans": {
+    "offerPoints": [
+      "MP_PL_MJ_02",
+      "MP_MJ_LP_01",
+      "MP_BK_MJ_01"
+    ],
+    "pickupPoint": "MP_MJ_03",
+    "finishPoint": "MP_repair_LA_LB",
+    "notes": "Доставка полуприцепа и Мохаве в пригород Лос-Анджелеса",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARY_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=trans_2": {
+    "offerPoints": [
+      "MP_OK_03",
+      "MP_Ok_Sr_02"
+    ],
+    "pickupPoint": "MP_OK_02",
+    "finishPoint": "MP_gs_UK_01",
+    "notes": "Доставка полуприцепа из Окленда в Юкайа. Телескоп для Международной службы движения полюсов. НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARY_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=shina": {
+    "offerPoints": [
+      "MP_bar_RE_MD",
+      "MP_bar_LP_BI_01",
+      "MP_bar_MT_MW_01"
+    ],
+    "pickupPoint": "MP_bar_BI_BR_01",
+    "finishPoint": "MP_MW_01",
+    "notes": "доставка прицепа из Бриджпорта в Ми-Вук Вилладж. НУЖЕН прицеп с контейнерами. без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=postman_3": {
+    "offerPoints": [
+      "MP_TM_01"
+    ],
+    "pickupPoint": "MP_TM_01",
+    "finishPoint": "MP_Room_SD_SC_Bar",
+    "notes": "Доставка посылки из Темекьюлы в Сан-Клементе. НУЖНО модель ящика для вина. Картонного, с надписью WINE на боку. Размеры: длина:40 см. ширина 30 см, высота 35 см.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JUAN_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=legenda": {
+    "offerPoints": [
+      "MP_SD_01"
+    ],
+    "pickupPoint": "MP_SD_01",
+    "finishPoint": "MP_LA_SC_02",
+    "notes": "Доставка пассажира из Сан-Диего в Сан-Клементе",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MICHAEL_A_4"
+        ]
+      }
+    ]
+  },
+  "altman_4=sekta": {
+    "offerPoints": [
+      "MP_SJ_03"
+    ],
+    "pickupPoint": "MP_SJ_03",
+    "finishPoint": "MP_Ok_Sr_02",
+    "notes": "Доставка пассажира из пригорода Сан-Хосе в пригород Окленда.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MARTHA_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=woter_chip": {
+    "offerPoints": [
+      "MP_PS_02",
+      "MP_MT_12",
+      "MP_OK_03"
+    ],
+    "pickupPoint": "MP_PS_MT_01",
+    "finishPoint": "MP_RD_BN_01",
+    "notes": "задание на доставку прицепа из Паттерсона в окресности Реддинга.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARTHA_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=krok": {
+    "offerPoints": [
+      "MP_OL_02",
+      "MP_RD_BN_02",
+      "MP_RD_WV_01"
+    ],
+    "finishPoint": "MP_RD_04",
+    "notes": "Визит в Реддинг.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_TIMOTHY_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=avaria": {
+    "offerPoints": [
+      "MP_OK_03",
+      "MP_gs_Ok_01"
+    ],
+    "finishPoint": "MP_OK_04",
+    "notes": "Визит в пригород Окленда.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_LARRY_4"
+        ]
+      }
+    ]
+  },
+  "altman_4=flowers": {
+    "offerPoints": [
+      "MP_LA_LB_04",
+      "MP_LA_LB_01",
+      "MP_LA_01"
+    ],
+    "pickupPoint": "MP_Motel_LA_LB_01",
+    "finishPoint": "MP_LA_02",
+    "notes": "Доставка прицепа из Лебека в Л.А.&#xA;условие активации: исправить",
+    "bounded": false,
+    "requiresCompleted": [
+      "altman_4=casino_man"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CAROL_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=poput_3": {
+    "offerPoints": [
+      "MP_bar_BN_AL_01"
+    ],
+    "pickupPoint": "MP_bar_BN_AL_01",
+    "finishPoint": "MP_AL_06",
+    "notes": "Попутчик из бара между Альтурасом и Берни. В Альтурас.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_BRUCE_4"
+        ]
+      }
+    ]
+  },
+  "altman_4=transport": {
+    "offerPoints": [
+      "MP_EU_WV_01",
+      "MP_RD_WV_02"
+    ],
+    "pickupPoint": "MP_WV_04",
+    "finishPoint": "MP_EU_LG_01",
+    "notes": "Доставка прицепа из пригорода Уивервилля в Легет.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JACK_4"
+        ]
+      }
+    ]
+  },
+  "altman_4=postman_5": {
+    "offerPoints": [
+      "MP_BN_03"
+    ],
+    "pickupPoint": "MP_BN_03",
+    "finishPoint": "MP_Room_Alturas_Bar",
+    "notes": "Доставка посылки из Берни в Альтурас. НУЖНО. коробка длина 40см, высота 10 см, ширина 30 см. такуюже я заказывал для квеста про пистолет, только здесь нужна текстура картона с мокрыми пятнами у дна.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_KENNETH_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=passenger": {
+    "offerPoints": [
+      "MP_OV_SB_03"
+    ],
+    "pickupPoint": "MP_OV_SB_03",
+    "finishPoint": "MP_Oxnard_Motel_01",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_ANGELA_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=postman_6": {
+    "offerPoints": [
+      "MP_OV_10"
+    ],
+    "pickupPoint": "MP_OV_10",
+    "finishPoint": "MP_Bar_SB_01",
+    "notes": "Доставка посылки из Окснарда в Санта-Барбару. НУЖНО. модель коробки плоской и небольшой в оберточной бумаге. Размеры: длина 30 см, высота 10 см, ширина 20 см",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_ANGELA_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=qDivorce": {
+    "offerPoints": [
+      "MP_bar_CF_RN"
+    ],
+    "pickupPoint": "MP_bar_CF_RN",
+    "finishPoint": "MP_gs_RE_01",
+    "notes": "Доставка желающей развестись в Рино",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_ANGELA_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=help_2": {
+    "offerPoints": [
+      "MP_KM_AT_02",
+      "MP_SB_AT_01"
+    ],
+    "finishPoint": "MP_SB_AT_03",
+    "notes": "Визит в пригород Атаскадеро",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOHN_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=cd_games": {
+    "offerPoints": [
+      "MP_LA_01",
+      "MP_OV_SB_02",
+      "MP_OV_LB_01",
+      "MP_LA_LB_01"
+    ],
+    "pickupPoint": "MP_OV_09",
+    "finishPoint": "MP_AT_06",
+    "notes": "Доставка груза из Окснарда в Атаскадеро",
+    "bounded": false,
+    "requiresCompleted": [
+      "altman_4=help_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOHN_1"
+        ]
+      }
+    ]
+  },
+  "altman_4=ko_ko": {
+    "offerPoints": [
+      "MP_KM_AT_02",
+      "MP_SB_AT_04",
+      "MP_GF_AT_02",
+      "MP_SF_SJ_03",
+      "MP_OK_01",
+      "MP_SF_01"
+    ],
+    "finishPoint": "MP_SJ_03",
+    "notes": "визит в Сан-Хосе. выход на квест ko_ko_2",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=ko_ko_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SJ_03",
+    "finishPoint": "MP_FR_04",
+    "notes": "Доставка полуприцепа из Сан-Хосе в пригород Фресно. НУЖНО, тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "altman_4=ko_ko",
+      "deactivateOnFailure": false
+    }
+  },
+  "altman_4=big_kit": {
+    "offerPoints": [
+      "MP_OV_SB_01",
+      "MP_OV_LB_01",
+      "MP_LA_LB_01",
+      "MP_KM_PT_04",
+      "MP_KM_AT_01",
+      "MP_GF_AT_02"
+    ],
+    "finishPoint": "MP_OV_SB_03",
+    "notes": "Визит в Санта-Барбару.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=big_kit_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_OV_SB_03",
+    "finishPoint": "MP_LB_02",
+    "notes": "Доставка груза из Санта-Барбары в Лебек.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "altman_4=big_kit",
+      "deactivateOnFailure": false
+    }
+  },
+  "altman_4=horek": {
+    "offerPoints": [
+      "MP_LA_LB_04",
+      "MP_KM_AT_01",
+      "MP_Bar_OV_SB_01",
+      "MP_LA_04"
+    ],
+    "notes": "Информация через глобальное радио на квест horek_2",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=horek_2": {
+    "offerPoints": [
+      "MP_Mc_Fr_01"
+    ],
+    "pickupPoint": "MP_Mc_Fr_01",
+    "finishPoint": "MP_SJ_01",
+    "notes": "Посылка из Мерседа в Сан-Хосе. НУЖНО, фанерный ящик сколоченный. под перевозку двух хорьков. размеры 60х40х40, с круглыми вентиляционными отверстиями в верхней части.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_ANGELA_3"
+        ]
+      }
+    ]
+  },
+  "altman_4=poligon": {
+    "offerPoints": [
+      "MP_MJ_BS_02",
+      "MP_MJ_LP_02",
+      "MP_BK_MJ_01"
+    ],
+    "finishPoint": "MP_MJ_02",
+    "notes": "Визит в пригород Мохаве.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=poligon_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_PL_MJ_01",
+    "finishPoint": "MP_Ok_Sr_02",
+    "notes": "Доставка прицепа из Мохаве в пригород Окленда. НУЖНО, прицеп для сыпучих грузов без иконки и маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "altman_4=poligon",
+      "deactivateOnFailure": false
+    }
+  },
+  "altman_4=straus": {
+    "offerPoints": [
+      "MP_FR_KM_02",
+      "MP_KM_01"
+    ],
+    "finishPoint": "MP_FR_KM_05",
+    "notes": "Визит в точку между Фресно и Кетлмен-сити.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=straus_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_FR_KM_05",
+    "finishPoint": "MP_KM_02",
+    "notes": "Попутчик в Кетлмен-сити.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "altman_4=straus",
+      "deactivateOnFailure": false
+    }
+  },
+  "altman_4=poezd_help": {
+    "offerPoints": [
+      "MP_OV_06",
+      "MP_OV_LB_01"
+    ],
+    "finishPoint": "MP_OV_SB_01",
+    "notes": "визит в точку между Окснардом и Санта-Барбарой.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=poezd_help2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_OV_SB_01",
+    "finishPoint": "MP_SB_01",
+    "notes": "Попутчик в Санта-Барбару.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "altman_4=poezd_help",
+      "deactivateOnFailure": false
+    }
+  },
+  "altman_4=cars": {
+    "offerPoints": [
+      "MP_LA_TM_01",
+      "MP_LA_TM_03",
+      "MP_BS_VV_02"
+    ],
+    "finishPoint": "MP_motel_VV_LA_01",
+    "notes": "Визит в точку между Л.А. и Викторвилем.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "altman_4=cars_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_motel_VV_LA_01",
+    "finishPoint": "MP_SD_05",
+    "notes": "Доставка прицепа в Сан-Диего.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "altman_4=cars",
+      "deactivateOnFailure": false
+    }
+  },
+  "dnm=WoodDelivery1": {
+    "offerPoints": [
+      "MP_office_BN_01",
+      "MP_office_OL_01",
+      "MP_office_scrt_05",
+      "MP_office_Ptrs_01",
+      "MP_bar_UK_01",
+      "MP_bar_sf_sj_truckstop",
+      "MP_bar_eu_wv03",
+      "MP_bar_eu_lgt_02"
+    ],
+    "finishPoint": "MP_bar_eu_lgt_02",
+    "notes": "Вывоз леса - сообщение",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "1"
+        ]
+      },
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "1"
+        ]
+      },
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_JOSE_1"
+        ]
+      }
+    ]
+  },
+  "dnm=WoodDelivery_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_LG_01",
+    "finishPoint": "MP_OK_02",
+    "notes": "Собственно вывоз леса",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "dnm=WoodDelivery1",
+      "deactivateOnFailure": false
+    }
+  },
+  "dnm=brocken_car": {
+    "offerPoints": [
+      "MP_OV_SB_02"
+    ],
+    "pickupPoint": "MP_OV_SB_02",
+    "finishPoint": "MP_repair_SB_AT",
+    "notes": "Отвезти НПС на СТО.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JESSICA_1"
+        ]
+      }
+    ]
+  },
+  "dnm=jessica_bc": {
+    "offerPoints": [
+      "MP_Room_SB_Atsc_Bar"
+    ],
+    "pickupPoint": "MP_Room_SB_Atsc_Bar",
+    "finishPoint": "MP_bar_sf_sj_truckstop",
+    "notes": "зависит от brocken_car&#xA;Один из пререквизитов для Хендельсон Катапультен&#xA;Заменить имя завершающего НПС&#xA;Провал по повреждению/отказу активирует альтернативный стартовый квест&#xA;Груз: ящик с надписями \"Do NOT open!\", \"Up\"",
+    "bounded": false,
+    "requiresCompleted": [
+      "dnm=brocken_car"
+    ],
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_JESSICA_1"
+        ]
+      }
+    ]
+  },
+  "dnm=HK0": {
+    "offerPoints": [
+      "MP_GF_04",
+      "MP_SF_SJ_03",
+      "MP_SF_SJ_04",
+      "MP_SJ_02",
+      "MP_SJ_03",
+      "MP_SJ_GF_01",
+      "MP_SJ_GF_03"
+    ],
+    "notes": "Приехать к штаб-квартире ХК",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BERTOLD_1"
+        ]
+      }
+    ]
+  },
+  "dnm=HK0-1": {
+    "offerPoints": [
+      "MP_GF_04",
+      "MP_SF_SJ_03",
+      "MP_SF_SJ_04",
+      "MP_SJ_02",
+      "MP_SJ_03",
+      "MP_SJ_GF_01",
+      "MP_SJ_GF_03"
+    ],
+    "notes": "Приехать к штаб-квартире ХК",
+    "bounded": false,
+    "requiresCompleted": [
+      "dnm=jessica_bc"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BERTOLD_1"
+        ]
+      }
+    ]
+  },
+  "dnm=HK1": {
+    "offerPoints": [
+      "MP_SJ_GF_02"
+    ],
+    "finishPoint": "MP_SF_SJ_01",
+    "notes": "ВИЗИТ в точку (Аэропорот), где уже должен стоять полуприцеп для следующего задания и НПС (служащий порта). По факту беседы с НПС начинается следующий квест. &#xA;Квест стартует, если игрок не делал или провалил квесты Джессики.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_BERTOLD_1"
+        ]
+      }
+    ]
+  },
+  "dnm=HK2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SF_SJ_01",
+    "finishPoint": "MP_SJ_GF_01",
+    "notes": "Игрок должен забрать трейлер в том же месте, где завершается предыдущее задание, сразу по его завершении.",
+    "bounded": true,
+    "channels": [],
+    "parent": {
+      "mission": "dnm=HK1",
+      "deactivateOnFailure": false
+    }
+  },
+  "dnm=HK1-1": {
+    "offerPoints": [
+      "MP_SJ_GF_02"
+    ],
+    "finishPoint": "MP_SF_SJ_01",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_BERTOLD_1"
+        ]
+      }
+    ]
+  },
+  "dnm=HK2-1": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SF_SJ_01",
+    "finishPoint": "MP_SJ_GF_01",
+    "notes": "Игрок должен забрать трейлер в том же месте, где завершается предыдущее задание, сразу по его завершении.",
+    "bounded": true,
+    "channels": [],
+    "parent": {
+      "mission": "dnm=HK1-1",
+      "deactivateOnFailure": false
+    }
+  },
+  "dnm=car_garbage": {
+    "offerPoints": [
+      "MP_MR_MT_01",
+      "MP_MT_SR_01",
+      "MP_MD_04",
+      "MP_BI_BR_02"
+    ],
+    "pickupPoint": "MP_MW_02",
+    "finishPoint": "MP_OL_05",
+    "notes": "прессованные машины со свалки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ROBERT_1"
+        ]
+      }
+    ]
+  },
+  "dnm=horsesinfo": {
+    "offerPoints": [
+      "MP_LA_SC_01",
+      "MP_SD_01"
+    ],
+    "notes": "информация о задании horses",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": []
+      }
+    ]
+  },
+  "dnm=copyofhorses": {
+    "offerPoints": [
+      "MP_Room_SD_SC_Bar"
+    ],
+    "pickupPoint": "MP_SC_01",
+    "finishPoint": "MP_SD_04",
+    "notes": "доставка лошадей из Сан-Клементе в Сан-Диего",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_CARLOS_1"
+        ]
+      }
+    ]
+  },
+  "dnm=copyofhorses_back": {
+    "offerPoints": [
+      "MP_SD_01",
+      "MP_SD_TM_01",
+      "MP_SC_01",
+      "MP_TM_01"
+    ],
+    "pickupPoint": "MP_SD_04",
+    "finishPoint": "MP_SC_01",
+    "notes": "Возврат лошадей из Сан-Диего в Сан-Клементе",
+    "bounded": false,
+    "requiresCompleted": [
+      "dnm=copyofhorses"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_GARY_1"
+        ]
+      }
+    ]
+  },
+  "dnm=Black_devil": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SC_01",
+    "finishPoint": "MP_SD_05",
+    "notes": "доставка коня-чемпиона в сан-диего, стартует при успешном завершении copyofhorses_back",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "dnm=copyofhorses_back",
+      "deactivateOnFailure": false
+    }
+  },
+  "dnm=horses_revenge1": {
+    "offerPoints": [
+      "MP_Room_sd_tem_02_bar"
+    ],
+    "finishPoint": "MP_TM_01",
+    "notes": "уехать от бандитов",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_JASON_3"
+        ]
+      }
+    ]
+  },
+  "dnm=package_tv": {
+    "offerPoints": [
+      "MP_bar_RE_MD"
+    ],
+    "pickupPoint": "MP_RE_02",
+    "finishPoint": "MP_AL_06",
+    "notes": "доставка телевизора",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_ELIZABETH_3"
+        ]
+      }
+    ]
+  },
+  "dnm=package_diesel": {
+    "offerPoints": [
+      "MP_RE_02"
+    ],
+    "pickupPoint": "MP_RE_02",
+    "finishPoint": "MP_BR_MW_03",
+    "notes": "доставить дизель-генератор на ферму&#xA;Сделать коробку с дизель-генератором",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_DANIEL_1"
+        ]
+      }
+    ]
+  },
+  "dnm=peterson_a1": {
+    "offerPoints": [
+      "MP_Oxnard_Bar_01"
+    ],
+    "pickupPoint": "MP_Oxnard_Bar_01",
+    "finishPoint": "MP_Bar_SB_01",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_AMANDA_1"
+        ]
+      }
+    ]
+  },
+  "dnm=drunk_driver": {
+    "offerPoints": [
+      "MP_Oxnard_Bar_01"
+    ],
+    "pickupPoint": "MP_Oxnard_Bar_01",
+    "finishPoint": "MP_OV_SB_01",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_FRED_3"
+        ]
+      }
+    ]
+  },
+  "dnm=qTransport3": {
+    "offerPoints": [
+      "MP_Room_SC_LA_Bar"
+    ],
+    "pickupPoint": "MP_Room_SC_LA_Bar",
+    "finishPoint": "MP_VV_02",
+    "notes": "Перевозка солнечной панели из бара около ЛА в Викторвилль.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_FRED_3"
+        ]
+      }
+    ]
+  },
+  "dnm=help": {
+    "offerPoints": [
+      "MP_GF_AT_02",
+      "MP_SJ_GF_02"
+    ],
+    "finishPoint": "MP_GF_02",
+    "notes": "\"визит\" в Гринфилд.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_FRED_3"
+        ]
+      }
+    ]
+  },
+  "dnm=buffalo_bill": {
+    "offerPoints": [
+      "MP_MJ_BS_01"
+    ],
+    "pickupPoint": "MP_MJ_BS_01",
+    "finishPoint": "MP_Bar_BK_FR_01",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_BILL_3"
+        ]
+      }
+    ]
+  },
+  "dnm=qPoputchik3": {
+    "offerPoints": [
+      "MP_RD_WV_01"
+    ],
+    "pickupPoint": "MP_RD_WV_01",
+    "finishPoint": "MP_bar_WV_01",
+    "notes": "До Уивервилля",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_DEBORAH_1"
+        ]
+      }
+    ]
+  },
+  "dnm=bulldozer": {
+    "offerPoints": [
+      "MP_VV_02",
+      "MP_MJ_02"
+    ],
+    "pickupPoint": "MP_MJ_BS_02",
+    "finishPoint": "MP_BS_02",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DEBORAH_1"
+        ]
+      }
+    ]
+  },
+  "dnm=writer": {
+    "offerPoints": [
+      "MP_RD_WV_02",
+      "MP_RD_OL_02",
+      "MP_RD_BN_02"
+    ],
+    "pickupPoint": "MP_EU_03",
+    "finishPoint": "MP_RD_03",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_3"
+        ]
+      }
+    ]
+  },
+  "dnm=hitchhicker2": {
+    "offerPoints": [
+      "MP_TM_01"
+    ],
+    "pickupPoint": "MP_TM_01",
+    "finishPoint": "MP_bar_ST_AL_01",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_SUSAN_1"
+        ]
+      }
+    ]
+  },
+  "dnm=hitchhicker4": {
+    "offerPoints": [
+      "MP_PD_02"
+    ],
+    "pickupPoint": "MP_PD_02",
+    "finishPoint": "MP_OK_02",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_ELIZABETH_1"
+        ]
+      }
+    ]
+  },
+  "dnm=hitchhicker5": {
+    "offerPoints": [
+      "MP_PS_01"
+    ],
+    "pickupPoint": "MP_PS_01",
+    "finishPoint": "MP_gs_BR_01",
+    "notes": "НЕ ГОТОВО: точки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MARTHA_4"
+        ]
+      }
+    ]
+  },
+  "dnm=mule_show": {
+    "offerPoints": [
+      "MP_bar_LP_BI_01"
+    ],
+    "pickupPoint": "MP_bar_LP_BI_01",
+    "finishPoint": "MP_BI_03",
+    "notes": "доставить пассажира в бишоп на шоу мулов&#xA;даёт информацию о квестах",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_ROBERT_4"
+        ]
+      }
+    ]
+  },
+  "o'Leary=koleso_n": {
+    "offerPoints": [
+      "MP_BK_03",
+      "MP_BK_06",
+      "MP_BK_04",
+      "MP_FR_KM_03",
+      "MP_FR_KM_05",
+      "MP_FR_05",
+      "MP_FR_02",
+      "MP_BK_MJ_01",
+      "MP_FR_01"
+    ],
+    "finishPoint": "MP_BK_FR_03",
+    "notes": "квест по смене колеса для Дороти. ВНИМАНИЕ! этот квест стартуется квестом на успешное спасение ДОРОТИ от бандитов.",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=car_helper": {
+    "offerPoints": [
+      "MP_MR_MT_01",
+      "MP_MR_01",
+      "MP_PS_01",
+      "MP_MT_MW_01",
+      "MP_MT_SR_01",
+      "MP_MT_SR_02",
+      "MP_OK_04"
+    ],
+    "finishPoint": "MP_MT_11",
+    "notes": "Визит в Мантику с целью помочь Дороти с проблемами с автовозом. ВНИМАНИЕ! этот квест стартуется квестом на успешное спасение ДОРОТИ от бандитов.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=girl_helper": {
+    "offerPoints": [
+      "MP_OV_LB_03",
+      "MP_LA_05",
+      "MP_LA_01",
+      "MP_PD_09",
+      "MP_PD_05",
+      "MP_LB_02",
+      "MP_BK_LB_03"
+    ],
+    "finishPoint": "MP_LA_LB_03",
+    "notes": "Помощь коллеге Дороти по тракерской компании",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=kofe_girl": {
+    "offerPoints": [
+      "MP_BN_AL_02",
+      "MP_BN_AL_01",
+      "MP_ST_02",
+      "MP_RE_ST_02"
+    ],
+    "finishPoint": "MP_Room_Alturas_Bar",
+    "notes": "Попить кофе с Дороти в Альтурасе.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=lunch_n": {
+    "offerPoints": [
+      "MP_LA_01",
+      "MP_LA_LB_04",
+      "MP_OV_LB_01",
+      "MP_OV_05",
+      "MP_OV_SB_02"
+    ],
+    "finishPoint": "MP_Oxnard_Bar_01",
+    "notes": "Визит в Окснард на \"обед\" с Дороти.",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=cinema": {
+    "offerPoints": [
+      "MP_OV_11",
+      "MP_LA_LB_04",
+      "MP_LA_LB_01",
+      "MP_OV_LB_03",
+      "MP_LA_LB_03"
+    ],
+    "finishPoint": "MP_LA_01",
+    "notes": "Визит в пригород Лебека.",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=cinema_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_LA_01",
+    "finishPoint": "MP_LA_02",
+    "notes": "Доставка пассажира из Лебека в Лос-Анджелес.",
+    "bounded": true,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=cinema",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=biliard": {
+    "offerPoints": [
+      "MP_KM_AT_02",
+      "MP_SB_AT_04",
+      "MP_SJ_01",
+      "MP_SJ_03",
+      "MP_SF_SJ_04"
+    ],
+    "finishPoint": "MP_GF_01",
+    "notes": "Визит в Гринфилд на партию в бильярд.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_TRIP"
+        ]
+      }
+    ]
+  },
+  "o'Leary=golden_gate": {
+    "offerPoints": [
+      "MP_SF_AA_01",
+      "MP_SF_03",
+      "MP_SF_UK_02",
+      "MP_SF_UK_01"
+    ],
+    "finishPoint": "MP_SF_UK_03",
+    "notes": "Визит в Сан-Франциско.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=big_gonki_1": {
+    "offerPoints": [
+      "MP_AL_07",
+      "MP_BN_AL_04"
+    ],
+    "finishPoint": "MP_ST_01",
+    "notes": "Визит в Стэндиш забрать Дороти",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=big_gonki2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_ST_01",
+    "finishPoint": "MP_gs_RE_01",
+    "notes": "Доставка пассажира из Стэндиша в Рино.",
+    "bounded": true,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=big_gonki_1",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=koncert_3": {
+    "offerPoints": [
+      "MP_BS_VV_01",
+      "MP_MJ_BS_01",
+      "MP_BS_VV_02"
+    ],
+    "finishPoint": "MP_BS_02",
+    "notes": "Визит в Барстоу.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=koncert_4": {
+    "offerPoints": [],
+    "pickupPoint": "MP_BS_02",
+    "finishPoint": "MP_gs_VV_02",
+    "notes": "Попутчица из Барстоу в Викторвилл.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=koncert_3",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=bowling_n": {
+    "offerPoints": [
+      "MP_BR_MW_01",
+      "MP_BR_MW_02",
+      "MP_MD_04"
+    ],
+    "finishPoint": "MP_bar_BR_MD_01",
+    "notes": "Визит в бар на Тракстопе между Минденом и Бриджопортом.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=bowling_2_n": {
+    "offerPoints": [],
+    "pickupPoint": "MP_bar_BR_MD_01",
+    "finishPoint": "MP_BR_02",
+    "notes": "Попутчица со стороны Миндена до Бриджпорта.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=bowling_n",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=truks_nn": {
+    "offerPoints": [
+      "MP_CF_RN_02",
+      "MP_RE_06"
+    ],
+    "finishPoint": "MP_CF_01",
+    "notes": "Визит в Колфакс на бейсбол.",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=truks_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_CF_01",
+    "finishPoint": "MP_office_scrt_05",
+    "notes": "Отвезти Дороти на Бейсбол в Сакраменто.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=truks_nn",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=prezent": {
+    "offerPoints": [
+      "MP_BK_MJ_01",
+      "MP_PL_MJ_01",
+      "MP_MJ_LP_01",
+      "MP_PD_08",
+      "MP_MJ_BS_02"
+    ],
+    "finishPoint": "MP_MJ_01",
+    "notes": "Визит в Мохаве за подарком для брата Дороти.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_CLUB"
+        ]
+      }
+    ]
+  },
+  "o'Leary=retro_n": {
+    "offerPoints": [
+      "MP_GF_AT_02",
+      "MP_SJ_GF_01"
+    ],
+    "finishPoint": "MP_GF_02",
+    "notes": "Визит в Гринфилд.",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_CLUB"
+        ]
+      }
+    ]
+  },
+  "o'Leary=drunk": {
+    "offerPoints": [
+      "MP_KM_LB_01",
+      "MP_BK_LB_03",
+      "MP_BK_LB_02"
+    ],
+    "finishPoint": "MP_Bar_BK_LB_01",
+    "notes": "Визит в бар между Лебеком и Бейкерсфилдом.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=beach": {
+    "offerPoints": [
+      "MP_LA_LB_04",
+      "MP_LA_LB_03",
+      "MP_LA_LB_02",
+      "MP_LA_01",
+      "MP_LA_LB_01",
+      "MP_OV_LB_03"
+    ],
+    "finishPoint": "MP_Bar_OV_SB_01",
+    "notes": "Визит в бар между Окснардом и Санта-Барбарой.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_BEACH"
+        ]
+      }
+    ]
+  },
+  "o'Leary=beach_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_Bar_OV_SB_01",
+    "finishPoint": "MP_Bar_SB_01",
+    "notes": "Отвезти дороти на пляж в Санта-Барбару.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=beach",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=real_carnival_2": {
+    "offerPoints": [
+      "MP_MT_SR_03",
+      "MP_MT_SR_01",
+      "MP_MT_MW_01",
+      "MP_MR_MT_01"
+    ],
+    "finishPoint": "MP_MT_10",
+    "notes": "Визит в Мантику на карнавал.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=rancho": {
+    "offerPoints": [
+      "MP_LP_BI_04",
+      "MP_LP_BI_01"
+    ],
+    "finishPoint": "MP_bar_LP_BI_01",
+    "notes": "Визит в бар между Бишопом и Лон-Пайном.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=hello_nick": {
+    "offerPoints": [
+      "MP_MT_SR_03",
+      "MP_MR_01",
+      "MP_OK_03",
+      "MP_SF_SJ_04"
+    ],
+    "notes": "Привет по радио от Дороти Нику.",
+    "bounded": false,
+    "requiresCompleted": [
+      "o'Leary=rancho"
+    ],
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": []
+      }
+    ]
+  },
+  "o'Leary=shar": {
+    "offerPoints": [
+      "MP_BN_03",
+      "MP_BN_AL_01"
+    ],
+    "finishPoint": "MP_BN_AL_03",
+    "notes": "Визит в точку промеж Берни и Альтурасом.",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=shar_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_BN_AL_03",
+    "finishPoint": "MP_AL_06",
+    "notes": "Попутчица со стороны Берни в Альтурас.",
+    "bounded": true,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=shar",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=koncert": {
+    "offerPoints": [
+      "MP_SD_SC_02",
+      "MP_SD_SC_01",
+      "MP_SD_TM_01",
+      "MP_TM_01"
+    ],
+    "finishPoint": "MP_SD_01",
+    "notes": "Визит в Сан-Диего.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_TRIP"
+        ]
+      }
+    ]
+  },
+  "o'Leary=koncert_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SD_01",
+    "finishPoint": "MP_SD_SC_Motel",
+    "notes": "Доставка пассажира в мотель между Сан-Диего и Сан-Клементе.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=koncert",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=chiken": {
+    "offerPoints": [
+      "MP_SF_04",
+      "MP_OK_01",
+      "MP_SJ_02"
+    ],
+    "finishPoint": "MP_bar_sf_sj_truckstop",
+    "notes": "Визит в Сан-Хосе.",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=carnival": {
+    "offerPoints": [
+      "MP_BR_MW_01",
+      "MP_BR_MW_02",
+      "MP_BR_MD_01",
+      "MP_BR_01"
+    ],
+    "finishPoint": "MP_bar_RE_MD",
+    "notes": "Визит на тракстоп между Рино и Минденом.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "o'Leary=carnival_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_bar_RE_MD",
+    "finishPoint": "MP_RE_01",
+    "notes": "Доставка пассажира со стороны Миндена в Рино.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "o'Leary=carnival",
+      "deactivateOnFailure": false
+    }
+  },
+  "o'Leary=tatoo": {
+    "offerPoints": [
+      "MP_KM_AT_02",
+      "MP_SB_AT_03"
+    ],
+    "finishPoint": "MP_AT_07",
+    "notes": "Визит в Атаскадеро.",
+    "bounded": true,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DOROTHY_2"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTrixy1": {
+    "offerPoints": [
+      "MP_OV_10"
+    ],
+    "pickupPoint": "MP_OV_10",
+    "finishPoint": "MP_Motel_OV_SB_01",
+    "notes": "Игрок знакомится с Трикси, она его зовет потом заехать в бар.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTrixy2": {
+    "offerPoints": [
+      "MP_Bar_SB_01"
+    ],
+    "pickupPoint": "MP_Bar_SB_01",
+    "finishPoint": "MP_bar_sf_sj_truckstop",
+    "notes": "Игрок приезжает в бар, встречает Трикси, она его зовет кататься в Сан-Хосе",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTrixy1"
+    ],
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTrixy2a": {
+    "offerPoints": [
+      "MP_bar_sf_sj_truckstop"
+    ],
+    "pickupPoint": "MP_bar_sf_sj_truckstop",
+    "finishPoint": "MP_CF_03",
+    "notes": "По наводке Трикси игрок получает квест доставить посылку",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTrixy2"
+    ],
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_JAMES_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qParcel1": {
+    "offerPoints": [
+      "MP_bar_MJ_BS_01"
+    ],
+    "pickupPoint": "MP_bar_MJ_BS_01",
+    "finishPoint": "MP_BS_VV_01",
+    "notes": "Доставка запаски непредусмотрительному водителю",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_DANIEL_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qLostTrailer": {
+    "offerPoints": [
+      "MP_MJ_LP_01"
+    ],
+    "pickupPoint": "MP_MJ_LP_01",
+    "finishPoint": "MP_RE_01",
+    "notes": "Доставка прицепа с молоком вместо сломанного тягача",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_TIMOTHY_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik1": {
+    "offerPoints": [
+      "MP_LA_SC_01"
+    ],
+    "pickupPoint": "MP_LA_SC_01",
+    "finishPoint": "MP_LA_02",
+    "notes": "До Лос-Анджелеса",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_GREGORY_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qUFO1": {
+    "offerPoints": [
+      "MP_PD_09"
+    ],
+    "notes": "Игрок слышит по радио сообщение об НЛО",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport1": {
+    "offerPoints": [
+      "MP_OK_01"
+    ],
+    "pickupPoint": "MP_OK_01",
+    "finishPoint": "MP_OL_05",
+    "notes": "Доставка турбины из Окленда в Орланд по наводке из газеты",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_BARBARA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransportInfo1": {
+    "offerPoints": [
+      "MP_bar_Ok_01"
+    ],
+    "notes": "Газета с сообщением о доставке турбины",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport2": {
+    "offerPoints": [
+      "MP_FR_05"
+    ],
+    "pickupPoint": "MP_FR_05",
+    "finishPoint": "MP_KM_03",
+    "notes": "Перевозка комбайна из Фресно в Кеттлмен-Сити",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DAVID_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport2bis": {
+    "offerPoints": [
+      "MP_KM_02"
+    ],
+    "pickupPoint": "MP_KM_02",
+    "finishPoint": "MP_FR_06",
+    "notes": "Перевозка комбайна обратно из Кеттлмен-Сити во Фресно",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTransport2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DAVID_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik2": {
+    "offerPoints": [
+      "MP_KM_01"
+    ],
+    "pickupPoint": "MP_KM_01",
+    "finishPoint": "MP_motel_Mr_Fr",
+    "notes": "До Фресно.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_RUTH_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=star": {
+    "offerPoints": [
+      "MP_TM_01"
+    ],
+    "pickupPoint": "MP_TM_01",
+    "finishPoint": "MP_LA_05",
+    "notes": "доставка пассажира из пригорода Темекьюлы в Л.А.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_SARAH_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=bonus": {
+    "offerPoints": [
+      "MP_ST_AL_02",
+      "MP_BN_AL_02"
+    ],
+    "finishPoint": "MP_AL_05",
+    "notes": "\"визит\" в Альтурас",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qParcel2": {
+    "offerPoints": [
+      "MP_Room_Alturas_Bar"
+    ],
+    "pickupPoint": "MP_Room_Alturas_Bar",
+    "finishPoint": "MP_bar_RE_ST",
+    "notes": "Отвезти посылку из Альтураса в бар за Стэндишем",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_MARGARET_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik4": {
+    "offerPoints": [
+      "MP_KM_PT_03"
+    ],
+    "pickupPoint": "MP_KM_PT_03",
+    "finishPoint": "MP_PS_06",
+    "notes": "До Паттерсона",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_BILL_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qParcel3": {
+    "offerPoints": [
+      "MP_Room_Ktlm_Ptrs_Bar"
+    ],
+    "pickupPoint": "MP_Room_Ktlm_Ptrs_Bar",
+    "finishPoint": "MP_Bar_Ptrs_Mn",
+    "notes": "Отвезти посылку из бара около Паттерсона в бар перед Мантикой",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_RONALD_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport4": {
+    "offerPoints": [
+      "MP_SF_UK_01"
+    ],
+    "pickupPoint": "MP_SF_UK_01",
+    "finishPoint": "MP_SJ_01",
+    "notes": "Доставка осьминога",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BRUCE_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport5": {
+    "offerPoints": [
+      "MP_SC_02"
+    ],
+    "pickupPoint": "MP_SC_02",
+    "finishPoint": "MP_BI_02",
+    "notes": "Доставка мулов в Бишоп.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_CARLOS_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik5": {
+    "offerPoints": [
+      "MP_SF_03"
+    ],
+    "pickupPoint": "MP_SF_03",
+    "finishPoint": "MP_GF_03",
+    "notes": "До Гринфилда",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_AMANDA_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransportInfo2": {
+    "offerPoints": [
+      "MP_Room_SD_SC_Bar"
+    ],
+    "notes": "Газета с сообщением об ожидающих транспортировки мулах",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport6": {
+    "offerPoints": [
+      "MP_OK_01",
+      "MP_OK_03",
+      "MP_OK_04",
+      "MP_OK_02"
+    ],
+    "pickupPoint": "MP_OK_02",
+    "finishPoint": "MP_SF_SJ_04",
+    "notes": "Срочная доставка авиазапчастей в аэропорт Сан-Хосе",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      },
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_BARBARA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik6": {
+    "offerPoints": [
+      "MP_MW_02"
+    ],
+    "pickupPoint": "MP_MW_02",
+    "finishPoint": "MP_MT_04",
+    "notes": "От Ми-Вук до Мантики",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_SUSAN_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik7": {
+    "offerPoints": [
+      "MP_SD_TM_02"
+    ],
+    "pickupPoint": "MP_SD_TM_02",
+    "finishPoint": "MP_SD_05",
+    "notes": "По Сан-Диего",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JASON_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport7": {
+    "offerPoints": [
+      "MP_LA_02"
+    ],
+    "pickupPoint": "MP_LA_02",
+    "finishPoint": "MP_PD_01",
+    "notes": "Доставка вертолётных запчастей до Палмдейла",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_GARY_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qVizit1": {
+    "offerPoints": [
+      "MP_BR_MW_01",
+      "MP_MW_01"
+    ],
+    "finishPoint": "MP_BR_MW_03",
+    "notes": "Ложный вызов",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOSE_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik8": {
+    "offerPoints": [
+      "MP_MW_01"
+    ],
+    "pickupPoint": "MP_MW_01",
+    "finishPoint": "MP_BR_04",
+    "notes": "От Ми-Вук до Бриджпорта",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_CHRISTINE_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik9": {
+    "offerPoints": [
+      "MP_OV_01"
+    ],
+    "pickupPoint": "MP_OV_01",
+    "finishPoint": "MP_LB_01",
+    "notes": "От Окснарда до Лебека",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_RONALD_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qParcel4": {
+    "offerPoints": [
+      "MP_MR_01"
+    ],
+    "pickupPoint": "MP_MR_01",
+    "finishPoint": "MP_bar_Ok_01",
+    "notes": "Отвезти посылку из Мерсед в бар Окленда",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_RUTH_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport4bis": {
+    "offerPoints": [
+      "MP_SJ_02",
+      "MP_SJ_03"
+    ],
+    "pickupPoint": "MP_SJ_02",
+    "finishPoint": "MP_KM_AT_01",
+    "notes": "Доставка осьминога культистам",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTransport4"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BRUCE_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qSquid": {
+    "offerPoints": [
+      "MP_MW_02",
+      "MP_MT_SR_02",
+      "MP_SF_SJ_02",
+      "MP_KM_PT_02",
+      "MP_MR_MT_01",
+      "MP_GF_AT_01"
+    ],
+    "notes": "Информация о зверствах осьминога в аквариуме",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTransport4"
+    ],
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik10": {
+    "offerPoints": [
+      "MP_MT_SR_02"
+    ],
+    "pickupPoint": "MP_MT_SR_02",
+    "finishPoint": "MP_CF_01",
+    "notes": "От пригорода Сакраменто до Колфакса",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MARY_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport8": {
+    "offerPoints": [
+      "MP_WV_06"
+    ],
+    "pickupPoint": "MP_WV_05",
+    "finishPoint": "MP_RD_05",
+    "notes": "Доставка брёвен в Реддинг",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_TIMOTHY_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport9": {
+    "offerPoints": [
+      "MP_FR_KM_05"
+    ],
+    "pickupPoint": "MP_FR_KM_05",
+    "finishPoint": "MP_Motel_lb",
+    "notes": "Доставка тающих овощей в мотель Лебека",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JOSE_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qParcel5": {
+    "offerPoints": [
+      "MP_Room_Ktlm_Ptrs_Bar"
+    ],
+    "pickupPoint": "MP_Room_Ktlm_Ptrs_Bar",
+    "finishPoint": "MP_RE_01",
+    "notes": "Отвезти посылку брата сестре",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_GARY_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik11": {
+    "offerPoints": [
+      "MP_OL_SR_02"
+    ],
+    "pickupPoint": "MP_OL_SR_02",
+    "finishPoint": "MP_OK_02",
+    "notes": "до Окленда",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JEFFREY_4"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport10": {
+    "offerPoints": [
+      "MP_RE_05",
+      "MP_RE_MD_03"
+    ],
+    "pickupPoint": "MP_RE_02",
+    "finishPoint": "MP_RD_05",
+    "notes": "Доставка фанеры в Реддинг",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_TIMOTHY_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qParcel6": {
+    "offerPoints": [
+      "MP_SF_SJ_01"
+    ],
+    "pickupPoint": "MP_SF_SJ_01",
+    "finishPoint": "MP_LG_01",
+    "notes": "Отвезти посылку застенчивого Брауна",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MICHAEL_A_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik12": {
+    "offerPoints": [
+      "MP_RE_06"
+    ],
+    "pickupPoint": "MP_RE_06",
+    "finishPoint": "MP_SR_05",
+    "notes": "подвоз грубияна Льюиса до Сакраменто",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_CHARLES_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport11": {
+    "offerPoints": [
+      "MP_KM_02"
+    ],
+    "pickupPoint": "MP_KM_02",
+    "finishPoint": "MP_Bar_SB_01",
+    "notes": "Перевозка груза киви из Кеттлмен-Сити во Фресно",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DAVID_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTrixy3": {
+    "offerPoints": [
+      "MP_SF_UK_02",
+      "MP_SF_03"
+    ],
+    "pickupPoint": "MP_SF_UK_03",
+    "finishPoint": "MP_GF_AT_02",
+    "notes": "Трикси в своем репертуаре, просит чтобы игрок за ней заехал",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTrixy4": {
+    "offerPoints": [
+      "MP_SF_UK_02",
+      "MP_SF_04",
+      "MP_SD_06",
+      "MP_SD_TM_01",
+      "MP_SD_TM_02"
+    ],
+    "pickupPoint": "MP_SD_TM_01",
+    "finishPoint": "MP_AL_03",
+    "notes": "Перевозка нелегальных иммигрантов по наводке Трикси",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTrixy3"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTrixy5": {
+    "offerPoints": [
+      "MP_Mc_Fr_01",
+      "MP_MR_02",
+      "MP_MR_MT_01"
+    ],
+    "pickupPoint": "MP_bar_Mr_Fr",
+    "finishPoint": "MP_Bar_Atsc",
+    "notes": "Очередное бесцельное катание с Трикси",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTrixy4"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTrixy6": {
+    "offerPoints": [
+      "MP_LB_01",
+      "MP_LB_02",
+      "MP_bar_lb"
+    ],
+    "pickupPoint": "MP_bar_lb",
+    "finishPoint": "MP_RE_MD_03",
+    "notes": "// Доставка противозаконного груза от Трикси",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTrixy5"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      },
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTrixy7": {
+    "offerPoints": [
+      "MP_Bar_Ptrs_Mn",
+      "MP_PS_03",
+      "MP_MT_12",
+      "MP_OK_03",
+      "MP_KM_PT_01"
+    ],
+    "pickupPoint": "MP_Bar_Ptrs_Mn",
+    "finishPoint": "MP_RE_MD_03",
+    "notes": "// Доставка противозаконного груза от Трикси, она подставляет игрока.",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTrixy6"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      },
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_PATRICIA_1"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik13": {
+    "offerPoints": [
+      "MP_RE_ST_02"
+    ],
+    "pickupPoint": "MP_RE_ST_02",
+    "finishPoint": "MP_BN_03",
+    "notes": "Подвоз Патриции Грэй до Бёрни",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_PATRICIA_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport12": {
+    "offerPoints": [
+      "MP_EU_LG_01"
+    ],
+    "pickupPoint": "MP_EU_LG_01",
+    "finishPoint": "MP_BN_AL_03",
+    "notes": "Доставка свежей рыбы в Бёрни",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_JOSE_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport13": {
+    "offerPoints": [
+      "MP_SJ_01",
+      "MP_SJ_03",
+      "MP_SF_SJ_04"
+    ],
+    "pickupPoint": "MP_SJ_03",
+    "finishPoint": "MP_RE_02",
+    "notes": "Доставка хрупких аксессуаров в Рино",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_LAURA_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport14": {
+    "offerPoints": [
+      "MP_RD_WV_03",
+      "MP_WV_06"
+    ],
+    "pickupPoint": "MP_WV_03",
+    "finishPoint": "MP_RE_02",
+    "notes": "Вторая доставка аксессуаров в Рино",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTransport13"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_LAURA_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport15": {
+    "offerPoints": [
+      "MP_KM_03",
+      "MP_KM_01"
+    ],
+    "pickupPoint": "MP_KM_02",
+    "finishPoint": "MP_RE_02",
+    "notes": "Третья доставка аксессуаров в Рино",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTransport14"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_LAURA_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport16": {
+    "offerPoints": [
+      "MP_LA_02",
+      "MP_LA_06",
+      "MP_LA_05",
+      "MP_LA_SC_02"
+    ],
+    "pickupPoint": "MP_LA_02",
+    "finishPoint": "MP_SD_05",
+    "notes": "Доставка косметики в Рино",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTransport14"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_LAURA_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport17": {
+    "offerPoints": [
+      "MP_OK_02"
+    ],
+    "pickupPoint": "MP_OK_02",
+    "finishPoint": "MP_WV_01",
+    "notes": "Доставка \"американских\" китайских сувениров из Окленда",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_RUTH_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qTransport18": {
+    "offerPoints": [
+      "MP_MJ_01",
+      "MP_MJ_03"
+    ],
+    "pickupPoint": "MP_MJ_02",
+    "finishPoint": "MP_RE_02",
+    "notes": "Доставка соли для ванн для бутика",
+    "bounded": false,
+    "requiresCompleted": [
+      "qDineev=qTransport16"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_LAURA_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik14": {
+    "offerPoints": [
+      "MP_RD_WV_01"
+    ],
+    "pickupPoint": "MP_RD_WV_01",
+    "finishPoint": "MP_WV_01",
+    "notes": "Подвоз до Уивервилля",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_RUTH_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qPoputchik15": {
+    "offerPoints": [
+      "MP_ST_01"
+    ],
+    "pickupPoint": "MP_ST_01",
+    "finishPoint": "MP_RD_BN_01",
+    "notes": "Подвоз туриста до смотровой площадки",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MICHAEL_A_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qParcel7": {
+    "offerPoints": [
+      "MP_bar_OkSc"
+    ],
+    "pickupPoint": "MP_bar_OkSc",
+    "finishPoint": "MP_bar_sf_sj_truckstop",
+    "notes": "Доставка посылки из бара Окленда в бар Сан-Хозе",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "InBarTalkChannel",
+        "npcs": [
+          "ID_JOSE_3"
+        ]
+      }
+    ]
+  },
+  "qDineev=qVizit2": {
+    "offerPoints": [
+      "MP_Room_Alturas_Bar",
+      "MP_bar_ST_AL_01",
+      "MP_bar_BN_AL_01",
+      "MP_bar_RD",
+      "MP_bar_RE_ST",
+      "MP_bar_WV_01"
+    ],
+    "finishPoint": "MP_RD_BN_01",
+    "notes": "Визит на смотровую площадку",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "15"
+        ]
+      }
+    ]
+  },
+  "qDineev=qVizit3": {
+    "offerPoints": [
+      "MP_Room_SD_SC_Bar",
+      "MP_Room_sd_tem_02_bar",
+      "MP_Room_SC_LA_Bar",
+      "MP_bar_VV_LA_01",
+      "MP_bar_LA_TM_01"
+    ],
+    "finishPoint": "MP_SD_02",
+    "notes": "Визит - посмотреть на парусник",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "15"
+        ]
+      }
+    ]
+  },
+  "short_1=frukt_info_1": {
+    "offerPoints": [
+      "MP_bar_Ok_01",
+      "MP_bar_OkSc",
+      "MP_Bar_manteca",
+      "MP_bar_MT_MW_01",
+      "MP_Bar_Ptrs_Mn_02",
+      "MP_Room_Alturas_Bar",
+      "MP_bar_BN_AL_01",
+      "MP_bar_ST_AL_01",
+      "MP_bar_RE_ST",
+      "MP_bar_CF_RN",
+      "MP_bar_RD",
+      "MP_bar_RE_MD",
+      "MP_bar_CF_SR",
+      "MP_bar_scrt04",
+      "MP_bar_OL",
+      "MP_bar_WV_01",
+      "MP_bar_eu_wv03",
+      "MP_bar_BR_MD_01",
+      "MP_bar_BI_BR_01",
+      "MP_bar_LP_BI_01",
+      "MP_bar_MJ_LP_01",
+      "MP_Room_Bakersfield_Bar02",
+      "MP_Room_Bakersfield_Bar",
+      "MP_bar_Mr_Fr",
+      "MP_Room_Ktlm_Ptrs_Bar",
+      "MP_Bar_BK_LB_01",
+      "MP_bar_MJ_BS_01",
+      "MP_Bar_LA_LB_01",
+      "MP_bar_VV_LA_01",
+      "MP_Oxnard_Bar_01",
+      "MP_Bar_OV_SB_01",
+      "MP_Room_sd_tem_02_bar",
+      "MP_Room_SD_SC_Bar",
+      "MP_Room_SC_LA_Bar",
+      "MP_Bar_SB_01",
+      "MP_Room_SB_Atsc_Bar",
+      "MP_Room_Ktlm_Atsc_Bar",
+      "MP_Bar_Atsc",
+      "MP_bar_sj_gf_01",
+      "MP_bar_sf_sj_truckstop",
+      "MP_bar_UK_01",
+      "MP_bar_eu_lgt_02"
+    ],
+    "notes": "информ квест через газету выводящий на квест frukt_vstrecha и стартующий линейку про Фермера.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "short_1=frukt": {
+    "offerPoints": [
+      "MP_PS_02",
+      "MP_PS_MT_02",
+      "MP_PS_04",
+      "MP_KM_PT_01"
+    ],
+    "finishPoint": "MP_PS_01",
+    "notes": "Выход на квест frukt.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_1=frukt_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_PS_01",
+    "finishPoint": "MP_motel_Ok_01",
+    "notes": "Квест на доставку фруктов из Паттерсона в Окленд.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_1=frukt",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_1=appricot_1": {
+    "offerPoints": [
+      "MP_MT_SR_01",
+      "MP_MT_SR_03",
+      "MP_MT_02",
+      "MP_MR_MT_01",
+      "MP_MT_07",
+      "MP_MR_01"
+    ],
+    "pickupPoint": "MP_PS_01",
+    "finishPoint": "MP_SJ_01",
+    "notes": "квест на доставку абрикосов из Паттерсона в Сан Хосе",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_1=frukt_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_1=navoz_1": {
+    "offerPoints": [
+      "MP_SD_TM_01",
+      "MP_KM_AT_01",
+      "MP_FR_02",
+      "MP_BK_FR_04",
+      "MP_FR_KM_01",
+      "MP_FR_KM_02",
+      "MP_KM_03",
+      "MP_KM_01",
+      "MP_KM_LB_01",
+      "MP_KM_PT_04"
+    ],
+    "pickupPoint": "MP_FR_KM_04",
+    "finishPoint": "MP_PS_01",
+    "notes": "доставка полуприцепа в Паттерсон со стороны Кеттелмен-Сити. НУЖНО, прицеп для сыпучих грузов без иконки и маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_1=frukt_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_1=appls_1": {
+    "offerPoints": [
+      "MP_RE_MD_04",
+      "MP_RE_MD_01",
+      "MP_RE_04",
+      "MP_CF_RN_01",
+      "MP_RE_02",
+      "MP_MD_01",
+      "MP_BR_MD_01",
+      "MP_RE_ST_01"
+    ],
+    "pickupPoint": "MP_RE_MD_02",
+    "finishPoint": "MP_MD_03",
+    "notes": "задание на доставку груза яблок в Минден.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_1=navoz_1",
+      "short_1=appricot_1"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_1=himia": {
+    "offerPoints": [
+      "MP_SD_05",
+      "MP_SD_04",
+      "MP_SD_07",
+      "MP_SD_TM_01",
+      "MP_SD_TM_02",
+      "MP_SD_SC_01",
+      "MP_SD_SC_02",
+      "MP_SC_02"
+    ],
+    "pickupPoint": "MP_SD_01",
+    "finishPoint": "MP_PS_01",
+    "notes": "Прицеп с химикатами из Сан-Диего в Паттерсон. НУЖНО- контейнеровоз без маркировок.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_1=appls_1",
+      "short_1=navoz_1"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_1=many": {
+    "offerPoints": [
+      "MP_KM_PT_03",
+      "MP_PS_MT_01",
+      "MP_PS_01",
+      "MP_KM_PT_02",
+      "MP_KM_PT_04"
+    ],
+    "finishPoint": "MP_Bar_Ptrs_Mn_02",
+    "notes": "информ квест на many_2",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_1=himia",
+      "short_1=appls_1"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_1=many_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_PS_01",
+    "finishPoint": "MP_MR_01",
+    "notes": "\"визит\" из Паттерсона в Мерсед.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_1=many",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_1=wine_info": {
+    "offerPoints": [
+      "MP_SF_04",
+      "MP_OK_02",
+      "MP_OK_03",
+      "MP_SF_SJ_02",
+      "MP_SF_SJ_01",
+      "MP_SF_02",
+      "MP_MT_SR_01",
+      "MP_Ok_Sr_01",
+      "MP_MT_SR_02"
+    ],
+    "finishPoint": "MP_Bar_Ptrs_Mn_02",
+    "notes": "информ квест через СВ-Радио на wine_3",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_1=himia",
+      "short_1=many_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_1=copy_wine_3": {
+    "offerPoints": [],
+    "pickupPoint": "MP_PS_01",
+    "finishPoint": "MP_MT_10",
+    "notes": "Прицеп из Паттерсона в Мантику.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_1=wine_info",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_1=wine_4": {
+    "offerPoints": [
+      "MP_MR_01",
+      "MP_Mc_Fr_01",
+      "MP_FR_03",
+      "MP_FR_KM_01",
+      "MP_FR_KM_02",
+      "MP_BK_FR_01",
+      "MP_KM_LB_02",
+      "MP_BK_MJ_02",
+      "MP_KM_AT_01",
+      "MP_MJ_LP_03"
+    ],
+    "pickupPoint": "MP_MT_10",
+    "finishPoint": "MP_PS_01",
+    "notes": "ЗДЕСЬ КАРТИНКА. Прицеп с готовым вином из Мантеки в Паттерсон. НУЖЕН тентованый прицеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_1=copy_wine_3"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_1=wine_5": {
+    "offerPoints": [
+      "MP_OK_03",
+      "MP_MT_SR_01",
+      "MP_MT_01",
+      "MP_MR_MT_01",
+      "MP_KM_PT_02"
+    ],
+    "pickupPoint": "MP_PS_01",
+    "finishPoint": "MP_MT_10",
+    "notes": "Повторяющийся квест на доставку плодового сырья для вина из Паттерсона в Мантику. НУЖЕН тентованый прицеп без маркировки или с маркировкой компании \"Mitchell's Apple\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_1=wine_4"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_KEVIN_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=nm": {
+    "offerPoints": [
+      "MP_LA_01"
+    ],
+    "pickupPoint": "MP_LA_01",
+    "finishPoint": "MP_Motel_pl",
+    "notes": "доставить музыканта в пальмдейл",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "LiveDialogChannel",
+        "npcs": [
+          "ID_MICHAEL_R_4"
+        ]
+      }
+    ]
+  },
+  "short_2_1=pigs": {
+    "offerPoints": [
+      "MP_RD_OL_01",
+      "MP_RD_BN_02",
+      "MP_RD_BN_01",
+      "MP_RD_WV_02",
+      "MP_SR_01",
+      "MP_OL_SR_01",
+      "MP_SR_03",
+      "MP_OL_SR_03",
+      "MP_Ok_Sr_02"
+    ],
+    "pickupPoint": "MP_motel_RD_01",
+    "finishPoint": "MP_office_BN_01",
+    "notes": "Старт квестовой линейки за промо директоров. Задействованы города: Рединг и Берни.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=wine": {
+    "offerPoints": [
+      "MP_TM_01",
+      "MP_LA_TM_03",
+      "MP_SD_TM_02",
+      "MP_LA_TM_01",
+      "MP_VV_LA_04",
+      "MP_SD_TM_01",
+      "MP_LA_03"
+    ],
+    "pickupPoint": "MP_TM_02",
+    "finishPoint": "MP_LA_02",
+    "notes": "квест на доставку вина из Темекьюлы в Лос-Анджелес",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BILL_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=promo_mat": {
+    "offerPoints": [
+      "MP_RE_03",
+      "MP_RE_MD_03",
+      "MP_RE_04",
+      "MP_RE_ST_02",
+      "MP_BN_AL_04",
+      "MP_AL_06",
+      "MP_RE_MD_02",
+      "MP_CF_RN_01",
+      "MP_ST_AL_01"
+    ],
+    "pickupPoint": "MP_ST_02",
+    "finishPoint": "MP_RE_02",
+    "notes": "доставка промоматериалов из Стендиша в Рино. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Shasta Festival\".",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BILL_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=horses": {
+    "offerPoints": [
+      "MP_PS_MT_01",
+      "MP_MT_MW_01",
+      "MP_MR_01",
+      "MP_MT_SR_01",
+      "MP_MT_SR_03",
+      "MP_MT_SR_02",
+      "MP_MT_01",
+      "MP_MT_07",
+      "MP_PS_03",
+      "MP_OK_03"
+    ],
+    "pickupPoint": "MP_MW_02",
+    "finishPoint": "MP_BR_04",
+    "notes": "Доставка лошадей из Ми-Вук Вилледж в Бриджпорт.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=promo_mat",
+      "short_2_1=wine"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BILL_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=gun": {
+    "offerPoints": [
+      "MP_BN_AL_04",
+      "MP_AL_01",
+      "MP_ST_AL_01"
+    ],
+    "finishPoint": "MP_Room_Alturas_Bar",
+    "notes": "Вторая часть квеста. Информация о посылке.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=horses"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_BILL_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=gun_finish": {
+    "offerPoints": [],
+    "pickupPoint": "MP_Room_Alturas_Bar",
+    "finishPoint": "MP_RE_01",
+    "notes": "окончание квеста про доставку пистолета из Альтураса в Рино.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_2_1=gun",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_2_1=beer": {
+    "offerPoints": [
+      "MP_RD_04",
+      "MP_RD_01",
+      "MP_RD_OL_01",
+      "MP_RD_WV_01",
+      "MP_WV_06",
+      "MP_EU_WV_01",
+      "MP_RD_WV_04",
+      "MP_RD_OL_02"
+    ],
+    "pickupPoint": "MP_WV_03",
+    "finishPoint": "MP_RD_06",
+    "notes": "Прицеп из Уивервилля в Реддинг.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=cards": {
+    "offerPoints": [
+      "MP_motel_scrt04"
+    ],
+    "pickupPoint": "MP_OK_01",
+    "finishPoint": "MP_MT_09",
+    "notes": "квест на доставку полуприцепа из Окленда в Мантику. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Rainbow LTD\".",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=postman_1": {
+    "offerPoints": [
+      "MP_SR_03",
+      "MP_CF_SR_01",
+      "MP_MT_SR_02",
+      "MP_Ok_Sr_01",
+      "MP_OL_SR_01"
+    ],
+    "finishPoint": "MP_bar_scrt04",
+    "notes": "вводный информ. квест на доставку посылки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=cards",
+      "short_2_1=beer"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=postman_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_bar_scrt04",
+    "finishPoint": "MP_RE_01",
+    "notes": "окончания квеста про доставку посылки. задействован бар в Сакраменто и Рино.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_2_1=postman_1",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_2_1=raduga_1": {
+    "offerPoints": [
+      "MP_MR_MT_01",
+      "MP_Mc_Fr_01",
+      "MP_FR_01",
+      "MP_MT_12"
+    ],
+    "pickupPoint": "MP_MR_01",
+    "finishPoint": "MP_BK_02",
+    "notes": "Доставка груза из Мерседа в Бейкерсфилд.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=raduga_2": {
+    "offerPoints": [
+      "MP_SF_SJ_04",
+      "MP_SF_SJ_03",
+      "MP_GF_AT_02"
+    ],
+    "pickupPoint": "MP_GF_03",
+    "finishPoint": "MP_AT_01",
+    "notes": "Доставка груза из Грифилда в Атаскадеро. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентства \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=postman_2",
+      "short_2_1=raduga_1"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=raduga_3": {
+    "offerPoints": [
+      "MP_Ok_Sr_01",
+      "MP_OK_03",
+      "MP_SF_01",
+      "MP_SF_SJ_02"
+    ],
+    "pickupPoint": "MP_OK_01",
+    "finishPoint": "MP_CF_01",
+    "notes": "Доставка груза из Окленда в Колфакс. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентства \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=rock"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=zaglushka": {
+    "offerPoints": [
+      "MP_BK_LB_04",
+      "MP_LB_02",
+      "MP_LA_LB_03",
+      "MP_PD_05",
+      "MP_LA_LB_02",
+      "MP_LA_01",
+      "MP_LA_LB_01",
+      "MP_OV_LB_02",
+      "MP_LA_05",
+      "MP_OV_LB_01"
+    ],
+    "pickupPoint": "MP_SJ_GF_01",
+    "finishPoint": "MP_OV_03",
+    "notes": "прицеп из Лебека в Окснард. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Rainbow LTD\". ТАК ЖЕ. пререквизитом для выполнения этого квеста может являться один из квестов Мальцева, на его выбор о Hendelson Katapulten.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=postman_2",
+      "short_2_1=cards",
+      "short_2_1=beer"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=zaglushka_2": {
+    "offerPoints": [
+      "MP_LB_01",
+      "MP_SB_02",
+      "MP_LA_LB_02",
+      "MP_LA_05"
+    ],
+    "pickupPoint": "MP_OV_03",
+    "finishPoint": "MP_SJ_GF_01",
+    "notes": "Доставка прицепа из Окснарда в Лебек. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=zaglushka"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=suvenir": {
+    "offerPoints": [
+      "MP_SC_02",
+      "MP_SD_04",
+      "MP_LA_SC_01",
+      "MP_SD_03"
+    ],
+    "pickupPoint": "MP_SD_SC_Motel",
+    "finishPoint": "MP_PD_01",
+    "notes": "прицеп со стороны Сан-Диего в Палмдейл. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=postman_2",
+      "short_2_1=cards",
+      "short_2_1=zaglushka"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=svord_info_1": {
+    "offerPoints": [
+      "MP_ST_AL_01",
+      "MP_RE_04",
+      "MP_ST_01",
+      "MP_RE_03",
+      "MP_RE_MD_03",
+      "MP_RE_MD_02",
+      "MP_RE_MD_01",
+      "MP_CF_RN_01",
+      "MP_MD_01"
+    ],
+    "finishPoint": "MP_bar_RE_ST",
+    "notes": "вводный информ квест для квеста SVORD",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=suvenir",
+      "short_2_1=zaglushka"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=sword": {
+    "offerPoints": [],
+    "pickupPoint": "MP_bar_RE_ST",
+    "finishPoint": "MP_bar_scrt04",
+    "notes": "квест о доставке посылки. из бара между Рино и Стендишем в Сакарменто. НУЖНО длинная картонная коробка, с текстурой от коробки для перевозки цветов. Размеры: длинна: 110см, высота 10 см, ширина 30 см.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_2_1=svord_info_1",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_2_1=rock": {
+    "offerPoints": [
+      "MP_KM_AT_01",
+      "MP_KM_AT_02",
+      "MP_SB_AT_04",
+      "MP_SB_AT_01",
+      "MP_SB_02",
+      "MP_GF_AT_02",
+      "MP_GF_04",
+      "MP_GF_01"
+    ],
+    "pickupPoint": "MP_AT_02",
+    "finishPoint": "MP_SF_02",
+    "notes": "Прицеп из Атаскадеро в Сан-Франциско. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=sword"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=rock_2": {
+    "offerPoints": [
+      "MP_SF_AA_01",
+      "MP_SF_UK_03",
+      "MP_OK_01",
+      "MP_SF_SJ_03",
+      "MP_SF_SJ_04",
+      "MP_OK_04"
+    ],
+    "pickupPoint": "MP_SF_02",
+    "finishPoint": "MP_office_scrt_05",
+    "notes": "Прицеп с концертным оборудованием из Сан-Франциско > Сакраменто",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=rock"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=rock_3": {
+    "offerPoints": [
+      "MP_CF_03",
+      "MP_OL_SR_01",
+      "MP_OL_01",
+      "MP_Ok_Sr_01",
+      "MP_MT_SR_01",
+      "MP_MT_SR_03"
+    ],
+    "pickupPoint": "MP_office_scrt_05",
+    "finishPoint": "MP_MT_05",
+    "notes": "Прицеп с концертным оборудованием из Сакраменто > Мантика. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=rock_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=rock_4": {
+    "offerPoints": [
+      "MP_MT_SR_02",
+      "MP_MW_01",
+      "MP_OK_04",
+      "MP_OK_03",
+      "MP_PS_06",
+      "MP_MR_02"
+    ],
+    "pickupPoint": "MP_MT_05",
+    "finishPoint": "MP_Office_FR_01",
+    "notes": "Прицеп с концертным оборудованием из Мантика > Фресно. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентства \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=rock_3"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=rock_5": {
+    "offerPoints": [
+      "MP_Office_FR_01",
+      "MP_Mc_Fr_01",
+      "MP_FR_04",
+      "MP_FR_KM_01",
+      "MP_FR_KM_02",
+      "MP_BK_FR_02"
+    ],
+    "pickupPoint": "MP_Office_FR_01",
+    "finishPoint": "MP_Office_BK_01",
+    "notes": "Прицеп с концертным оборудованием из Фресно > Бейкерсфилд. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=rock_4"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=rock_6": {
+    "offerPoints": [
+      "MP_BK_FR_01",
+      "MP_BK_MJ_01",
+      "MP_BK_LB_04",
+      "MP_KM_LB_01"
+    ],
+    "pickupPoint": "MP_Office_BK_01",
+    "finishPoint": "MP_PD_08",
+    "notes": "Прицеп с концертным оборудованием из Бейкерсфилд > Палмдейл. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентства \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=rock_5"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_2_1=rock_7": {
+    "offerPoints": [
+      "MP_MJ_BS_02",
+      "MP_MJ_04",
+      "MP_LA_LB_03",
+      "MP_LA_LB_02"
+    ],
+    "pickupPoint": "MP_PD_08",
+    "finishPoint": "MP_LA_06",
+    "notes": "Прицеп с концертным оборудованием из Палмдейл > Л.А. НУЖЕН. тентованый полуприцеп без маркировки или, по возможности с маркировкой придуманого промоагентсва \"Rainbow LTD\".",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_2_1=rock_6"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_VICTOR_1"
+        ]
+      }
+    ]
+  },
+  "short_aeroport=aero_start": {
+    "offerPoints": [
+      "MP_KM_AT_02",
+      "MP_SB_AT_04",
+      "MP_KM_PT_04",
+      "MP_KM_02",
+      "MP_SJ_01",
+      "MP_SJ_03"
+    ],
+    "pickupPoint": "MP_GF_02",
+    "finishPoint": "MP_SF_SJ_01",
+    "notes": "Старт линейки, груз из Гринфилда в Сан-Франциско.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DEBORAH_3"
+        ]
+      }
+    ]
+  },
+  "short_aeroport=aero_beisbol": {
+    "offerPoints": [
+      "MP_OK_03",
+      "MP_MT_01",
+      "MP_KM_PT_02",
+      "MP_MR_MT_01"
+    ],
+    "pickupPoint": "MP_PS_MT_02",
+    "finishPoint": "MP_SF_SJ_01",
+    "notes": "груз из Паттеросна в Сан-Франциско. НУЖЕН тентованый прицеп без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DEBORAH_3"
+        ]
+      }
+    ]
+  },
+  "short_aeroport=aero_meteo": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SF_SJ_01",
+    "finishPoint": "MP_CF_01",
+    "notes": "груз из Сан-Франциско в Колфакс. НУЖЕН тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_aeroport=aero_beisbol",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_aeroport=aero_meat": {
+    "offerPoints": [
+      "MP_PS_01",
+      "MP_MT_MW_01",
+      "MP_MT_02",
+      "MP_MT_SR_01",
+      "MP_FR_05",
+      "MP_OK_03",
+      "MP_BK_FR_02",
+      "MP_FR_KM_01"
+    ],
+    "pickupPoint": "MP_Mc_Fr_02",
+    "finishPoint": "MP_SF_SJ_01",
+    "notes": "груз из Мерседа в Сан-Франциско.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_aeroport=aero_beisbol"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DEBORAH_3"
+        ]
+      }
+    ]
+  },
+  "short_aeroport=aero_radio": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SF_SJ_01",
+    "finishPoint": "MP_OK_02",
+    "notes": "груз из сан-Франциско в Окленд. НУЖЕН тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_aeroport=aero_meat",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_aeroport=aero_stanok": {
+    "offerPoints": [
+      "MP_OK_03",
+      "MP_MT_SR_01",
+      "MP_MT_01",
+      "MP_Ok_Sr_02",
+      "MP_MT_SR_02",
+      "MP_OL_SR_03"
+    ],
+    "pickupPoint": "MP_OK_02",
+    "finishPoint": "MP_SF_SJ_01",
+    "notes": "груз из Окленда в Сан-Франциско. НУЖЕН фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_aeroport=aero_meteo",
+      "short_aeroport=aero_radio"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DEBORAH_3"
+        ]
+      }
+    ]
+  },
+  "short_aeroport=aero_util": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SF_SJ_01",
+    "finishPoint": "MP_MT_11",
+    "notes": "Груз из Сан-Франциско в Мантику. НУЖЕН фургон без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_aeroport=aero_stanok",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_aeroport=aero_scaner": {
+    "offerPoints": [
+      "MP_ST_AL_01",
+      "MP_RE_ST_02",
+      "MP_RE_06",
+      "MP_CF_SR_02",
+      "MP_BR_MW_01",
+      "MP_BR_MW_02",
+      "MP_BR_01"
+    ],
+    "pickupPoint": "MP_MD_03",
+    "finishPoint": "MP_SF_SJ_01",
+    "notes": "груз из Миндена в Сан-Франциско. НУЖЕН фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_aeroport=aero_stanok"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DEBORAH_3"
+        ]
+      }
+    ]
+  },
+  "short_aeroport=aero_bagaj": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SF_SJ_01",
+    "finishPoint": "MP_SR_01",
+    "notes": "груз из Сан-Франциско в Сакраменто. НУЖЕН. Тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_aeroport=aero_scaner",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_aeroport=aero_fuel": {
+    "offerPoints": [
+      "MP_BK_MJ_02",
+      "MP_BK_06",
+      "MP_BK_03",
+      "MP_MJ_LP_03",
+      "MP_MJ_BS_02",
+      "MP_PD_09",
+      "MP_LA_LB_02",
+      "MP_BK_LB_03",
+      "MP_LA_LB_04"
+    ],
+    "pickupPoint": "MP_MJ_02",
+    "finishPoint": "MP_SF_SJ_01",
+    "notes": "груз из Мохаве в Сан-Франциско.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_aeroport=aero_scaner"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_DEBORAH_3"
+        ]
+      }
+    ]
+  },
+  "short_army=army_start": {
+    "offerPoints": [
+      "MP_KM_PT_03",
+      "MP_KM_PT_04",
+      "MP_FR_KM_05",
+      "MP_BK_LB_01",
+      "MP_BK_LB_03",
+      "MP_KM_AT_01",
+      "MP_KM_AT_02"
+    ],
+    "finishPoint": "MP_KM_02",
+    "notes": "Визит в Кеттлмен-сити. ВНИМАНИЕ! здесь и далее для \"полковника\" используется рабочая модель от другого персонажа. После появления модели \"полковник\" ее нужно будет заменить во всей ветке.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_dizel": {
+    "offerPoints": [],
+    "pickupPoint": "MP_KM_02",
+    "finishPoint": "MP_KM_AT_02",
+    "notes": "Доставка груза из Кеттлмен-сити в направлении Атаскадеро.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_army=army_start",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_army=army_mans": {
+    "offerPoints": [
+      "MP_FR_05",
+      "MP_BK_FR_04",
+      "MP_FR_01",
+      "MP_BK_FR_02",
+      "MP_BK_03",
+      "MP_Mc_Fr_01"
+    ],
+    "pickupPoint": "MP_FR_KM_04",
+    "finishPoint": "MP_MJ_03",
+    "notes": "Доставка груза. НУЖЕН: Контейнеровоз без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_draiver": {
+    "offerPoints": [
+      "MP_GF_AT_02",
+      "MP_OV_SB_03",
+      "MP_OV_SB_02"
+    ],
+    "finishPoint": "MP_SB_AT_02",
+    "notes": "За полковником в Атаскадеро.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_army=army_mans",
+      "short_army=army_dizel"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_draiver_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SB_AT_02",
+    "finishPoint": "MP_OV_SB_03",
+    "notes": "Доставить полковника в Санта-Барбару.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_army=army_draiver",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_army=army_beton": {
+    "offerPoints": [
+      "MP_LA_LB_04",
+      "MP_LA_LB_03",
+      "MP_LA_01",
+      "MP_LA_LB_01"
+    ],
+    "pickupPoint": "MP_PD_01",
+    "finishPoint": "MP_PL_MJ_01",
+    "notes": "Доставка груза из Палмдейла в Мохаве.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_army=army_draiver_2",
+      "short_army=army_mans"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_cel": {
+    "offerPoints": [
+      "MP_KM_AT_01",
+      "MP_KM_LB_02",
+      "MP_FR_KM_05",
+      "MP_FR_KM_01",
+      "MP_KM_PT_03",
+      "MP_KM_AT_02"
+    ],
+    "finishPoint": "MP_KM_02",
+    "notes": "Забрать прибор из Кеттлмен-Сити.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_army=army_beton",
+      "short_army=army_draiver_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_cel_1": {
+    "offerPoints": [],
+    "finishPoint": "MP_Office_FR_01",
+    "notes": "Визит в Фресно.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_army=army_cel",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_army=army_cel_2": {
+    "offerPoints": [],
+    "finishPoint": "MP_MR_02",
+    "notes": "Визит в Мерсед.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_army=army_cel_1",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_army=army_cel_3": {
+    "offerPoints": [],
+    "finishPoint": "MP_MT_02",
+    "notes": "Визит в Мантику.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_army=army_cel_2",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_army=army_med": {
+    "offerPoints": [
+      "MP_SJ_GF_01",
+      "MP_SJ_02",
+      "MP_KM_AT_02",
+      "MP_SB_AT_04",
+      "MP_GF_AT_02"
+    ],
+    "pickupPoint": "MP_GF_01",
+    "finishPoint": "MP_KM_01",
+    "notes": "Груз медикаментов из Гринфилда в Кеттлмен-Сити.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_army=army_cel_3"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_dress": {
+    "offerPoints": [
+      "MP_SB_01",
+      "MP_OV_SB_03",
+      "MP_LA_LB_01",
+      "MP_LA_01",
+      "MP_LB_01",
+      "MP_LA_LB_03"
+    ],
+    "pickupPoint": "MP_OV_03",
+    "finishPoint": "MP_KM_01",
+    "notes": "Груз из Окснарда в Кеттелман-Сити. НУЖЕН тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_army=army_cel_3"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_mex": {
+    "offerPoints": [
+      "MP_LA_SC_01",
+      "MP_SC_02",
+      "MP_SD_04"
+    ],
+    "pickupPoint": "MP_SD_03",
+    "finishPoint": "MP_SD_Tem_Motel01",
+    "notes": "Доставка груза в пределах Сан-Диего. НУЖЕН тентованый прицеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_army=army_dress",
+      "short_army=army_med"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_food": {
+    "offerPoints": [
+      "MP_MJ_BS_01",
+      "MP_VV_LA_01",
+      "MP_VV_LA_04"
+    ],
+    "pickupPoint": "MP_BS_01",
+    "finishPoint": "MP_VV_01",
+    "notes": "Груз из Барстоу в Викторвиль. НУЖЕН тентованый прицеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_army=army_med",
+      "short_army=army_dress"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_army=army_dizel_2": {
+    "offerPoints": [
+      "MP_KM_AT_01",
+      "MP_KM_AT_02",
+      "MP_KM_PT_03",
+      "MP_KM_PT_04",
+      "MP_FR_KM_05",
+      "MP_KM_LB_02"
+    ],
+    "pickupPoint": "MP_KM_02",
+    "finishPoint": "MP_BI_04",
+    "notes": "Груз из Кеттлмен-Сити в Бишоп.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_army=army_food",
+      "short_army=army_mex"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_ALAN_1"
+        ]
+      }
+    ]
+  },
+  "short_avtoservis=avto_shina": {
+    "offerPoints": [
+      "MP_RE_ST_02",
+      "MP_RE_ST_01",
+      "MP_RE_MD_01",
+      "MP_MD_01",
+      "MP_SR_01",
+      "MP_SR_05",
+      "MP_SR_03"
+    ],
+    "pickupPoint": "MP_CF_01",
+    "finishPoint": "MP_MT_05",
+    "notes": "Старт линейки, груз из Колфакса в Мантику. НУЖЕН: тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHARLES_3"
+        ]
+      }
+    ]
+  },
+  "short_avtoservis=avto_lift": {
+    "offerPoints": [
+      "MP_SF_UK_03",
+      "MP_SF_UK_02",
+      "MP_OK_01",
+      "MP_OK_04",
+      "MP_SF_SJ_04",
+      "MP_SF_SJ_03",
+      "MP_OK_03"
+    ],
+    "pickupPoint": "MP_SF_04",
+    "finishPoint": "MP_MT_05",
+    "notes": "Груз из Сан-Франциско в Мантику. НУЖЕН: тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_avtoservis=avto_shina"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHARLES_3"
+        ]
+      }
+    ]
+  },
+  "short_avtoservis=avto_vint": {
+    "offerPoints": [
+      "MP_Ok_Sr_02",
+      "MP_SF_AA_01",
+      "MP_SF_UK_03",
+      "MP_SF_SJ_02",
+      "MP_SF_SJ_01",
+      "MP_OK_03"
+    ],
+    "pickupPoint": "MP_OK_02",
+    "finishPoint": "MP_MT_05",
+    "notes": "Груз из Окленда в Мантику. НУЖЕН. Тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_avtoservis=avto_lift"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHARLES_3"
+        ]
+      }
+    ]
+  },
+  "short_avtoservis=avto_uaguar": {
+    "offerPoints": [],
+    "pickupPoint": "MP_MT_05",
+    "finishPoint": "MP_office_RE_01",
+    "notes": "Груз из Мантики в Рино. НУЖЕН: фургон без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_avtoservis=avto_vint",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_avtoservis=avto_jeep": {
+    "offerPoints": [
+      "MP_LA_01",
+      "MP_OV_SB_03",
+      "MP_OV_SB_02",
+      "MP_LA_LB_02",
+      "MP_LB_01",
+      "MP_LA_LB_01",
+      "MP_LA_05",
+      "MP_BK_LB_03"
+    ],
+    "pickupPoint": "MP_OV_07",
+    "finishPoint": "MP_MT_05",
+    "notes": "Груз из Окснарда в Мантику. НУЖЕН фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_avtoservis=avto_lift",
+      "short_avtoservis=avto_vint"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHARLES_3"
+        ]
+      }
+    ]
+  },
+  "short_avtoservis=avto_baggy": {
+    "offerPoints": [
+      "MP_RE_MD_01",
+      "MP_RE_MD_02",
+      "MP_RE_ST_02",
+      "MP_RE_ST_01",
+      "MP_CF_SR_01"
+    ],
+    "pickupPoint": "MP_RE_06",
+    "finishPoint": "MP_MT_05",
+    "notes": "груз из Колфакса в Мантику. НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_avtoservis=avto_uaguar",
+      "short_avtoservis=avto_jeep"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHARLES_3"
+        ]
+      }
+    ]
+  },
+  "short_avtoservis=avto_retro": {
+    "offerPoints": [],
+    "pickupPoint": "MP_MT_05",
+    "finishPoint": "MP_OV_SB_03",
+    "notes": "Груз из Мантики в Санта-Барбару. НУЖЕН. Фургон без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_avtoservis=avto_baggy",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_avtoservis=avto_bolid": {
+    "offerPoints": [
+      "MP_BK_FR_02",
+      "MP_BK_MJ_02",
+      "MP_MJ_03",
+      "MP_BK_LB_04",
+      "MP_FR_KM_05",
+      "MP_KM_02",
+      "MP_KM_LB_01"
+    ],
+    "pickupPoint": "MP_BK_02",
+    "finishPoint": "MP_MT_05",
+    "notes": "Доставка груза из Бейкерсфилда в Мантику. НУЖЕН. Фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_avtoservis=avto_retro",
+      "short_avtoservis=avto_jeep"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHARLES_3"
+        ]
+      }
+    ]
+  },
+  "short_avtoservis=avto_plazma": {
+    "offerPoints": [
+      "MP_KM_AT_01",
+      "MP_KM_AT_02",
+      "MP_GF_AT_02",
+      "MP_SB_AT_01",
+      "MP_GF_04"
+    ],
+    "pickupPoint": "MP_AT_01",
+    "finishPoint": "MP_MT_05",
+    "notes": "Доставка груза из Атаскадеро в Мантику. НУЖЕН. Фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_avtoservis=avto_bolid",
+      "short_avtoservis=avto_baggy"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHARLES_3"
+        ]
+      }
+    ]
+  },
+  "short_avtoservis=avto_bmp": {
+    "offerPoints": [
+      "MP_KM_LB_02",
+      "MP_FR_KM_01",
+      "MP_FR_KM_02",
+      "MP_BK_05",
+      "MP_FR_02",
+      "MP_BK_06",
+      "MP_BK_MJ_01"
+    ],
+    "pickupPoint": "MP_KM_02",
+    "finishPoint": "MP_MT_05",
+    "notes": "Груз из Кеттелмен сити в Мантику. НУЖЕН тентованный полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_avtoservis=avto_plazma"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHARLES_3"
+        ]
+      }
+    ]
+  },
+  "short_casino=casino_bandit": {
+    "offerPoints": [
+      "MP_SD_06",
+      "MP_SD_TM_01",
+      "MP_LA_02",
+      "MP_LA_03",
+      "MP_LA_SC_02"
+    ],
+    "pickupPoint": "MP_SC_02",
+    "finishPoint": "MP_SD_05",
+    "notes": "Старт линейки, груз из Сан-Клементе в Сан-Диего. НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_SUSAN_3"
+        ]
+      }
+    ]
+  },
+  "short_casino=casino_box": {
+    "offerPoints": [
+      "MP_LA_03",
+      "MP_LA_01",
+      "MP_OV_11",
+      "MP_LA_TM_01",
+      "MP_LA_SC_02"
+    ],
+    "pickupPoint": "MP_LA_05",
+    "finishPoint": "MP_SD_05",
+    "notes": "Груз из Л.А. в Сан-Диего. НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_casino=casino_bandit"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_SUSAN_3"
+        ]
+      }
+    ]
+  },
+  "short_casino=casino_ruletka": {
+    "offerPoints": [
+      "MP_OV_11",
+      "MP_LA_LB_01",
+      "MP_LB_01",
+      "MP_LA_01",
+      "MP_SB_02"
+    ],
+    "pickupPoint": "MP_OV_05",
+    "finishPoint": "MP_SD_03",
+    "notes": "Груз из Окснарда в Сан-Диего. НУЖЕН фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_casino=casino_box"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_SUSAN_3"
+        ]
+      }
+    ]
+  },
+  "short_casino=casino_ruletka_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SD_03",
+    "finishPoint": "MP_TM_02",
+    "notes": "Груз из Сан-Диего в Темекьюлу. НУЖЕН фургон без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_casino=casino_ruletka",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_casino=casino_bar": {
+    "offerPoints": [
+      "MP_VV_LA_01",
+      "MP_LA_04",
+      "MP_LA_SC_02",
+      "MP_VV_LA_03",
+      "MP_LA_SC_01"
+    ],
+    "pickupPoint": "MP_TM_01",
+    "finishPoint": "MP_SD_05",
+    "notes": "груз из Темекьюлы в Сан-Диего.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_casino=casino_box",
+      "short_casino=casino_ruletka"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_SUSAN_3"
+        ]
+      }
+    ]
+  },
+  "short_casino=casino_hotel": {
+    "offerPoints": [
+      "MP_MJ_BS_02",
+      "MP_LA_LB_04",
+      "MP_LB_01",
+      "MP_LA_LB_01",
+      "MP_MJ_02",
+      "MP_OV_LB_03"
+    ],
+    "pickupPoint": "MP_PD_02",
+    "finishPoint": "MP_SD_05",
+    "notes": "НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_casino=casino_bar",
+      "short_casino=casino_ruletka_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_SUSAN_3"
+        ]
+      }
+    ]
+  },
+  "short_casino=casino_ohrana": {
+    "offerPoints": [
+      "MP_KM_LB_01",
+      "MP_BK_LB_01",
+      "MP_OV_LB_01",
+      "MP_LA_LB_02",
+      "MP_LA_05",
+      "MP_PD_02",
+      "MP_OV_11"
+    ],
+    "pickupPoint": "MP_LB_02",
+    "finishPoint": "MP_SD_05",
+    "notes": "Доставка груза из Лебека в Сан-Диего. НУЖНО. фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_casino=casino_hotel",
+      "short_casino=casino_bar"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_SUSAN_3"
+        ]
+      }
+    ]
+  },
+  "short_casino=casino_vip": {
+    "offerPoints": [],
+    "pickupPoint": "MP_SD_03",
+    "finishPoint": "MP_SD_TM_01",
+    "notes": "Груз со стороны Сан-Диего в направлении Темекьюлы. НУЖЕН тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_casino=casino_ohrana",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_casino=casino_generator": {
+    "offerPoints": [
+      "MP_BS_VV_01",
+      "MP_BS_VV_02",
+      "MP_LA_03",
+      "MP_LA_05",
+      "MP_TM_02",
+      "MP_TM_01"
+    ],
+    "pickupPoint": "MP_VV_LA_03",
+    "finishPoint": "MP_SD_05",
+    "notes": "Груз из Викторвиля в Сан-Диего. НУЖЕН. фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_casino=casino_vip",
+      "short_casino=casino_hotel"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_SUSAN_3"
+        ]
+      }
+    ]
+  },
+  "short_casino=casino_seif": {
+    "offerPoints": [
+      "MP_MJ_BS_02",
+      "MP_PD_09",
+      "MP_PD_05",
+      "MP_BK_07",
+      "MP_MJ_LP_04"
+    ],
+    "pickupPoint": "MP_MJ_01",
+    "finishPoint": "MP_SD_05",
+    "notes": "Груз из Мохаве в Сан-Диего. НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_casino=casino_generator"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_SUSAN_3"
+        ]
+      }
+    ]
+  },
+  "short_market=market_start": {
+    "offerPoints": [
+      "MP_RE_ST_02",
+      "MP_RE_ST_01",
+      "MP_RE_MD_01",
+      "MP_MD_01",
+      "MP_SR_05",
+      "MP_SR_01",
+      "MP_OL_SR_03",
+      "MP_MT_SR_02",
+      "MP_MT_SR_03",
+      "MP_Ok_Sr_01"
+    ],
+    "pickupPoint": "MP_CF_04",
+    "finishPoint": "MP_RE_02",
+    "notes": "Груз из Колфакса в Рино. Старт линейки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOSEPH_3"
+        ]
+      }
+    ]
+  },
+  "short_market=market_holod": {
+    "offerPoints": [
+      "MP_MD_04",
+      "MP_BR_MW_03",
+      "MP_BI_BR_01"
+    ],
+    "pickupPoint": "MP_BR_03",
+    "finishPoint": "MP_RE_02",
+    "notes": "груз из Бриджпорта в Рино.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_market=market_start"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOSEPH_3"
+        ]
+      }
+    ]
+  },
+  "short_market=market_slots": {
+    "offerPoints": [
+      "MP_MT_MW_02",
+      "MP_MT_SR_02",
+      "MP_MT_SR_03",
+      "MP_MR_MT_01",
+      "MP_MR_02",
+      "MP_PS_01",
+      "MP_OK_03"
+    ],
+    "pickupPoint": "MP_MT_07",
+    "finishPoint": "MP_RE_02",
+    "notes": "груз из Мантики в Рино. НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_market=market_start"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOSEPH_3"
+        ]
+      }
+    ]
+  },
+  "short_market=market_TV": {
+    "offerPoints": [
+      "MP_Ok_Sr_02",
+      "MP_OK_03",
+      "MP_OK_04",
+      "MP_SF_SJ_02",
+      "MP_SF_SJ_01",
+      "MP_SF_AA_01",
+      "MP_SF_03"
+    ],
+    "pickupPoint": "MP_OK_01",
+    "finishPoint": "MP_RE_02",
+    "notes": "Груз из Окленда в Рино",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_market=market_holod",
+      "short_market=market_slots"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOSEPH_3"
+        ]
+      }
+    ]
+  },
+  "short_market=market_brak": {
+    "offerPoints": [],
+    "pickupPoint": "MP_RE_02",
+    "finishPoint": "MP_BN_03",
+    "notes": "Груз из Рино в Берни. НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_market=market_TV",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_market=market_mobila": {
+    "offerPoints": [
+      "MP_BR_MW_03",
+      "MP_MT_MW_01",
+      "MP_BI_BR_01",
+      "MP_BI_01",
+      "MP_RE_MD_03",
+      "MP_RE_05",
+      "MP_RE_06"
+    ],
+    "pickupPoint": "MP_MD_03",
+    "finishPoint": "MP_RE_02",
+    "notes": "Груз из Миндена в Рино.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_market=market_TV"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOSEPH_3"
+        ]
+      }
+    ]
+  },
+  "short_market=market_food": {
+    "offerPoints": [],
+    "pickupPoint": "MP_RE_02",
+    "finishPoint": "MP_BI_01",
+    "notes": "Груз из Рино в Бишоп. НУЖЕН. контейнеровоз без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_market=market_mobila",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_market=market_cd": {
+    "offerPoints": [
+      "MP_RD_BN_01",
+      "MP_RD_WV_02",
+      "MP_OL_SR_02",
+      "MP_OL_04"
+    ],
+    "pickupPoint": "MP_RD_05",
+    "finishPoint": "MP_RE_02",
+    "notes": "груз из Реддинга в Рино.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_market=market_brak",
+      "short_market=market_mobila"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOSEPH_3"
+        ]
+      }
+    ]
+  },
+  "short_market=market_plazma": {
+    "offerPoints": [
+      "MP_LA_LB_02",
+      "MP_LA_LB_04",
+      "MP_MJ_BS_02",
+      "MP_MJ_LP_01",
+      "MP_MJ_04",
+      "MP_BK_MJ_01",
+      "MP_LB_01",
+      "MP_LA_05",
+      "MP_OV_LB_03"
+    ],
+    "pickupPoint": "MP_PD_03",
+    "finishPoint": "MP_RE_02",
+    "notes": "груз из Мохаве в Рино.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_market=market_cd"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JOSEPH_3"
+        ]
+      }
+    ]
+  },
+  "short_market=market_vip": {
+    "offerPoints": [],
+    "pickupPoint": "MP_RE_02",
+    "finishPoint": "MP_BR_03",
+    "notes": "груз из Рино в Бриджпорт. НУЖЕН. Фургон без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_market=market_plazma",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_port=musor_4": {
+    "offerPoints": [
+      "MP_bar_Ok_01",
+      "MP_Bar_Gf_Atsc",
+      "MP_bar_sf_sj_truckstop",
+      "MP_Bar_SF_UK_01",
+      "MP_bar_UK_01",
+      "MP_Room_Alturas_Bar",
+      "MP_bar_ST_AL_01",
+      "MP_bar_RE_ST",
+      "MP_bar_BN_AL_01",
+      "MP_bar_CF_SR",
+      "MP_bar_RD",
+      "MP_bar_RE_MD",
+      "MP_bar_scrt04",
+      "MP_bar_OL",
+      "MP_bar_BR_MD_01",
+      "MP_bar_MT_MW_01",
+      "MP_bar_OkSc",
+      "MP_bar_BI_BR_01",
+      "MP_bar_WV_01",
+      "MP_bar_eu_wv03",
+      "MP_bar_eu_lgt_02",
+      "MP_bar_Mr_Fr",
+      "MP_Room_Bakersfield_Bar",
+      "MP_bar_LP_BI_01",
+      "MP_bar_MJ_LP_01",
+      "MP_bar_MJ_01",
+      "MP_bar_MJ_BS_01",
+      "MP_bar_BS_01",
+      "MP_bar_VV_LA_01",
+      "MP_bar_LA_TM_01",
+      "MP_Room_sd_tem_02_bar",
+      "MP_Room_SD_SC_Bar",
+      "MP_Bar_LA_LB_01",
+      "MP_Bar_pl",
+      "MP_Oxnard_Bar_01",
+      "MP_Bar_OV_SB_01",
+      "MP_Room_Bakersfield_Bar02",
+      "MP_Bar_BK_LB_01",
+      "MP_Bar_SB_01",
+      "MP_Room_SB_Atsc_Bar",
+      "MP_Room_Ktlm_Atsc_Bar",
+      "MP_Bar_Atsc",
+      "MP_Bar_Ptrs_Mn_02",
+      "MP_bar_sj_gf_01"
+    ],
+    "pickupPoint": "MP_SF_SJ_03",
+    "finishPoint": "MP_OK_02",
+    "notes": "Доставка прицепа из Сан_Хосе в Окленд.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "NewspaperChannel",
+        "npcs": [],
+        "appearTimes": [
+          "60"
+        ]
+      }
+    ]
+  },
+  "short_port=musor_5": {
+    "offerPoints": [
+      "MP_MT_SR_02",
+      "MP_MT_MW_02",
+      "MP_MR_MT_01",
+      "MP_MR_02",
+      "MP_MT_SR_01",
+      "MP_OK_03",
+      "MP_PS_02"
+    ],
+    "pickupPoint": "MP_MT_11",
+    "finishPoint": "MP_OK_02",
+    "notes": "Доствка прицепа из Мантики в Окленд. НУЖЕН самосвал для сыпучих грузов без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_port=musor_4"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JEFFREY_1"
+        ]
+      }
+    ]
+  },
+  "short_port=wine_2": {
+    "offerPoints": [
+      "MP_SD_TM_02",
+      "MP_LA_TM_03",
+      "MP_VV_LA_05",
+      "MP_LA_TM_01",
+      "MP_SD_TM_01"
+    ],
+    "pickupPoint": "MP_TM_01",
+    "finishPoint": "MP_OK_02",
+    "notes": "Доставка прицепа из Темекьюлы в Орленд.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_port=musor_4"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JUAN_1"
+        ]
+      }
+    ]
+  },
+  "short_port=port_oil": {
+    "offerPoints": [],
+    "pickupPoint": "MP_OK_02",
+    "finishPoint": "MP_gas_sj_02",
+    "notes": "Доставка нефти из Окленда в Сан-Хосе.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_port=wine_2",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_port=truba": {
+    "offerPoints": [
+      "MP_RE_ST_02",
+      "MP_ST_02",
+      "MP_CF_RN_01",
+      "MP_RE_MD_02",
+      "MP_RE_MD_01"
+    ],
+    "finishPoint": "MP_RE_02",
+    "notes": "Визит в Рино. Выход на квест truba_2",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_port=port_oil",
+      "short_port=musor_5"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JEFFREY_1"
+        ]
+      }
+    ]
+  },
+  "short_port=truba_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_RE_02",
+    "finishPoint": "MP_OK_01",
+    "notes": "Доставка полуприцепа из Рино в Окленд.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_port=truba",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_port=port_coal": {
+    "offerPoints": [],
+    "pickupPoint": "MP_OK_01",
+    "finishPoint": "MP_MT_11",
+    "notes": "Уголь из Окленда в Мантику. НУЖЕН самосвал для сыпучих грузов без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_port=truba_2",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_port=port_motor": {
+    "offerPoints": [
+      "MP_CF_SR_02",
+      "MP_OL_SR_02",
+      "MP_OL_SR_01",
+      "MP_MT_SR_02",
+      "MP_MT_SR_03"
+    ],
+    "pickupPoint": "MP_SR_02",
+    "finishPoint": "MP_OK_01",
+    "notes": "Доставка мотора из Сакраменто в порт Окленда. НУЖЕН тентованый прицеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_port=port_oil",
+      "short_port=port_coal"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JEFFREY_1"
+        ]
+      }
+    ]
+  },
+  "short_port=port_uran": {
+    "offerPoints": [
+      "MP_RD_WV_04",
+      "MP_RD_BN_01",
+      "MP_OL_04",
+      "MP_BN_01"
+    ],
+    "pickupPoint": "MP_RD_06",
+    "finishPoint": "MP_OK_01",
+    "notes": "Доставка радиоактивных отходов из Реддинга в Окленд. НУЖНО: контейнеровоз без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_port=port_coal",
+      "short_port=port_motor"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JEFFREY_1"
+        ]
+      }
+    ]
+  },
+  "short_port=port_comp": {
+    "offerPoints": [],
+    "pickupPoint": "MP_OK_01",
+    "finishPoint": "MP_SF_02",
+    "notes": "Доставка компов из Окленда в Фриско.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_port=port_uran",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_port=avto": {
+    "offerPoints": [
+      "MP_SF_03",
+      "MP_OK_04",
+      "MP_OK_03",
+      "MP_Ok_Sr_02",
+      "MP_MT_SR_02",
+      "MP_PS_02",
+      "MP_MT_07"
+    ],
+    "finishPoint": "MP_OK_01",
+    "notes": "Визит в Сан-Диего.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_port=port_comp"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JEFFREY_1"
+        ]
+      }
+    ]
+  },
+  "short_port=avto_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_OK_01",
+    "finishPoint": "MP_gs_LA_01",
+    "notes": "Доставка прицепа из Сан-Диего в Л.А.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_port=avto",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_ufo=ufo_lift": {
+    "offerPoints": [
+      "MP_SF_SJ_03",
+      "MP_PS_01",
+      "MP_SF_AA_01",
+      "MP_SF_UK_02",
+      "MP_Ok_Sr_02",
+      "MP_OL_SR_02",
+      "MP_MT_01",
+      "MP_CF_SR_02",
+      "MP_SJ_GF_01",
+      "MP_OK_03"
+    ],
+    "finishPoint": "MP_OK_01",
+    "notes": "Визит в Окленд. Старт линейки. НУЖЕН. Тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_JEFFREY_1"
+        ]
+      }
+    ]
+  },
+  "short_ufo=ufo_lift_2": {
+    "offerPoints": [],
+    "pickupPoint": "MP_OK_01",
+    "finishPoint": "MP_MT_06",
+    "notes": "Доставка лифта из Окленда в Мантику. НУЖЕН. Тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_ufo=ufo_lift",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_ufo=ufo_animal": {
+    "offerPoints": [
+      "MP_FR_KM_01",
+      "MP_BK_FR_02",
+      "MP_FR_01",
+      "MP_MT_MW_01",
+      "MP_MT_12",
+      "MP_FR_KM_02"
+    ],
+    "pickupPoint": "MP_Mc_Fr_02",
+    "finishPoint": "MP_MT_06",
+    "notes": "Ягнята из Мерседа в Мантику.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_ufo=ufo_lift_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHRISTOPHER_1"
+        ]
+      }
+    ]
+  },
+  "short_ufo=ufo_rosuel": {
+    "offerPoints": [
+      "MP_CF_RN_01",
+      "MP_MD_04",
+      "MP_ST_AL_02",
+      "MP_RE_MD_01",
+      "MP_RE_ST_02"
+    ],
+    "pickupPoint": "MP_RE_MD_01",
+    "finishPoint": "MP_MT_06",
+    "notes": "Груз из Миндена в Мантику. НУЖЕН. Контейнеровоз без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_ufo=ufo_lift_2"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHRISTOPHER_1"
+        ]
+      }
+    ]
+  },
+  "short_ufo=ufo_eqip": {
+    "offerPoints": [
+      "MP_SF_SJ_03",
+      "MP_SF_SJ_01",
+      "MP_GF_04",
+      "MP_GF_AT_02",
+      "MP_KM_AT_02"
+    ],
+    "pickupPoint": "MP_SJ_02",
+    "finishPoint": "MP_MT_06",
+    "notes": "Оборудование из Сан-Хосе в Мантику. НУЖЕН. Тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_ufo=ufo_animal",
+      "short_ufo=ufo_rosuel"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHRISTOPHER_1"
+        ]
+      }
+    ]
+  },
+  "short_ufo=ufo_disk": {
+    "offerPoints": [
+      "MP_PD_09",
+      "MP_MJ_BS_02",
+      "MP_MJ_LP_04",
+      "MP_BK_07",
+      "MP_LA_LB_02"
+    ],
+    "pickupPoint": "MP_MJ_02",
+    "finishPoint": "MP_MT_06",
+    "notes": "Груз из Мохаве в Мантику. НУЖЕН. Тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_ufo=ufo_eqip",
+      "short_ufo=ufo_rosuel"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHRISTOPHER_1"
+        ]
+      }
+    ]
+  },
+  "short_ufo=ufo_lab": {
+    "offerPoints": [],
+    "pickupPoint": "MP_MT_06",
+    "finishPoint": "MP_RD_BN_02",
+    "notes": "Груз из Мантики в Реддинг. НУЖЕН: фургон без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_ufo=ufo_disk",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_ufo=ufo_art": {
+    "offerPoints": [
+      "MP_ST_AL_01",
+      "MP_BN_AL_02",
+      "MP_BN_AL_04",
+      "MP_ST_01",
+      "MP_RE_ST_01",
+      "MP_BN_AL_01"
+    ],
+    "pickupPoint": "MP_AL_07",
+    "finishPoint": "MP_MT_06",
+    "notes": "Груз из Альтураса в Мантику. НУЖЕН: фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_ufo=ufo_eqip",
+      "short_ufo=ufo_disk"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHRISTOPHER_1"
+        ]
+      }
+    ]
+  },
+  "short_ufo=ufo_shar": {
+    "offerPoints": [],
+    "pickupPoint": "MP_MT_06",
+    "finishPoint": "MP_BR_MW_01",
+    "notes": "Груз из Мантики в Ми-Вук-Виледж. Тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_ufo=ufo_art",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_ufo=ufo_list": {
+    "offerPoints": [
+      "MP_BK_07",
+      "MP_BK_MJ_01",
+      "MP_KM_02",
+      "MP_Mc_Fr_01",
+      "MP_MR_02",
+      "MP_BK_LB_02"
+    ],
+    "pickupPoint": "MP_FR_03",
+    "finishPoint": "MP_MT_06",
+    "notes": "Груз из Фресно в Мантику. НУЖЕН: фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_ufo=ufo_lab",
+      "short_ufo=ufo_art"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHRISTOPHER_1"
+        ]
+      }
+    ]
+  },
+  "short_ufo=ufo_grunt": {
+    "offerPoints": [
+      "MP_OK_04",
+      "MP_MR_MT_01",
+      "MP_FR_01",
+      "MP_KM_AT_01",
+      "MP_FR_KM_05",
+      "MP_BK_MJ_01",
+      "MP_Ok_Sr_01",
+      "MP_OK_01",
+      "MP_KM_AT_02"
+    ],
+    "pickupPoint": "MP_PS_04",
+    "finishPoint": "MP_MT_06",
+    "notes": "Груз из Паттерсона в Мантику. НУЖЕН самосвал без маркировок.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_ufo=ufo_list"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_CHRISTOPHER_1"
+        ]
+      }
+    ]
+  },
+  "short_ufo=ufo_ot\"ezd": {
+    "offerPoints": [],
+    "pickupPoint": "MP_MT_06",
+    "finishPoint": "MP_BS_01",
+    "notes": "Груз из Мантики в Барстоу. НУЖЕН Фургон без маркировок.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_ufo=ufo_grunt",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_ufo=ufo_info": {
+    "offerPoints": [
+      "MP_OV_LB_01"
+    ],
+    "notes": "Завершающий информ квест линейки.",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "RadioChannel",
+        "npcs": []
+      }
+    ]
+  },
+  "short_video=video_start": {
+    "offerPoints": [
+      "MP_RD_WV_04",
+      "MP_EU_WV_01",
+      "MP_Ok_Sr_01",
+      "MP_OK_01",
+      "MP_CF_SR_02",
+      "MP_OL_SR_01",
+      "MP_RD_BN_01",
+      "MP_BN_AL_01",
+      "MP_MT_SR_02"
+    ],
+    "finishPoint": "MP_RD_05",
+    "notes": "старт линейки, визит в «CA daylight».",
+    "bounded": false,
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARTHA_3"
+        ]
+      }
+    ]
+  },
+  "short_video=video_dolina": {
+    "offerPoints": [],
+    "pickupPoint": "MP_RD_05",
+    "finishPoint": "MP_BI_04",
+    "notes": "груз из Реддинга в Бишоп. НУЖЕН. фургон с маркировкой придуманной телекомпании компании «CA daylight», или без маркировки вообще.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_video=video_start",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_video=video_dekor": {
+    "offerPoints": [
+      "MP_EU_WV_01",
+      "MP_RD_WV_03",
+      "MP_LG_UK_01",
+      "MP_LG_02",
+      "MP_UK_04"
+    ],
+    "pickupPoint": "MP_EU_03",
+    "finishPoint": "MP_RD_05",
+    "notes": "груз из Юрики в Реддинг. НУЖЕН. тентованый полуприцеп без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_video=video_star"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARTHA_3"
+        ]
+      }
+    ]
+  },
+  "short_video=video_reklama": {
+    "offerPoints": [
+      "MP_MT_MW_01",
+      "MP_FR_02",
+      "MP_BK_FR_02",
+      "MP_FR_KM_01",
+      "MP_BR_MW_03",
+      "MP_MT_SR_02",
+      "MP_OK_03",
+      "MP_PS_02",
+      "MP_OK_04"
+    ],
+    "pickupPoint": "MP_MR_01",
+    "finishPoint": "MP_RD_05",
+    "notes": "груз из Мерседа в Реддинг. НУЖЕН фургон без маркировки.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_video=video_dolina"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARTHA_3"
+        ]
+      }
+    ]
+  },
+  "short_video=video_zavod": {
+    "offerPoints": [],
+    "pickupPoint": "MP_RD_05",
+    "finishPoint": "MP_OK_01",
+    "notes": "груз из Реддинга в Окленд. НУЖЕН. фургон с маркировкой придуманной телекомпании компании «CA daylight», или без маркировки вообще.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_video=video_reklama",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_video=video_retrans": {
+    "offerPoints": [
+      "MP_MT_SR_02",
+      "MP_MT_SR_03",
+      "MP_MW_01",
+      "MP_BR_MW_03",
+      "MP_OK_04",
+      "MP_OK_03",
+      "MP_PS_01",
+      "MP_Mc_Fr_01",
+      "MP_MR_MT_01",
+      "MP_KM_PT_01",
+      "MP_Ok_Sr_02"
+    ],
+    "pickupPoint": "MP_MT_07",
+    "finishPoint": "MP_BS_02",
+    "notes": "Из Мантики в Барстоу. НУЖЕН фургон без маркировки",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_video=video_dekor",
+      "short_video=video_reklama"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARTHA_3"
+        ]
+      }
+    ]
+  },
+  "short_video=video_clip": {
+    "offerPoints": [
+      "MP_SB_AT_03",
+      "MP_KM_AT_02",
+      "MP_OV_LB_01",
+      "MP_LB_01",
+      "MP_OV_11",
+      "MP_LA_01",
+      "MP_OV_SB_02"
+    ],
+    "pickupPoint": "MP_OV_SB_03",
+    "finishPoint": "MP_RD_05",
+    "notes": "груз из Санта-Барбары в Реддинг. НУЖЕН. фургон с маркировкой придуманной телекомпании компании «CA daylight», или без маркировки вообще.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_video=video_zavod",
+      "short_video=video_retrans"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARTHA_3"
+        ]
+      }
+    ]
+  },
+  "short_video=video_terror": {
+    "offerPoints": [],
+    "pickupPoint": "MP_RD_05",
+    "finishPoint": "MP_BN_01",
+    "notes": "груз из Реддинга в Берни. НУЖЕН. фургон с маркировкой придуманной телекомпании компании «CA daylight», или без маркировки вообще.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_video=video_clip",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_video=video_comp": {
+    "offerPoints": [
+      "MP_SF_02",
+      "MP_SF_03",
+      "MP_OK_01",
+      "MP_OK_04",
+      "MP_SJ_GF_01",
+      "MP_SJ_02",
+      "MP_SF_AA_01"
+    ],
+    "pickupPoint": "MP_SF_SJ_04",
+    "finishPoint": "MP_RD_05",
+    "notes": "груз из Сан-Хосе в Реддинг.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_video=video_clip",
+      "short_video=video_retrans"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARTHA_3"
+        ]
+      }
+    ]
+  },
+  "short_video=video_beisboll": {
+    "offerPoints": [],
+    "pickupPoint": "MP_RD_05",
+    "finishPoint": "MP_FR_01",
+    "notes": "груз из Реддинга в Фресно. НУЖЕН. фургон с маркировкой придуманной телекомпании компании «CA daylight», или без маркировки вообще.",
+    "bounded": false,
+    "channels": [],
+    "parent": {
+      "mission": "short_video=video_comp",
+      "deactivateOnFailure": false
+    }
+  },
+  "short_video=video_star": {
+    "offerPoints": [
+      "MP_KM_PT_04",
+      "MP_KM_AT_01",
+      "MP_KM_LB_02",
+      "MP_GF_AT_02",
+      "MP_SB_01",
+      "MP_KM_02",
+      "MP_BK_LB_03"
+    ],
+    "pickupPoint": "MP_AT_02",
+    "finishPoint": "MP_BK_MJ_01",
+    "notes": "груз из Атаскадеро в Бейкерсфилд. НУЖЕН. фургон с маркировкой придуманной телекомпании компании «CA daylight», или без маркировки вообще.",
+    "bounded": false,
+    "requiresCompleted": [
+      "short_video=video_terror",
+      "short_video=video_beisboll"
+    ],
+    "channels": [
+      {
+        "type": "CbvChannel",
+        "npcs": [
+          "ID_MARTHA_3"
+        ]
+      }
+    ]
+  }
+}

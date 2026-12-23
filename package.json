@@ -32,6 +32,8 @@
     "@total-typescript/ts-reset": "^0.6.1",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
+    "fast-xml-parser": "^5.12.2",
+    "fast-xml-validator": "^1.4.4",
     "named-port": "^4.0.1",
     "postcss-html": "^2.0.1",
     "stylelint": "^18.3.0",
