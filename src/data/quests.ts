@@ -318,12 +318,13 @@ const quests: Quest[] = [
     acquisition: "newspaper",
     locations: {
       acquisition: [
-        { description: `Бар около Колфакса: "Вывоз бытового мусора"`, mapPoint: locations.Colfax },
-        { description: `Бар около Стэндиша: "Вывоз бытового мусора"`, mapPoint: locations.Standish }
+        { description: "Бар около Колфакса", mapPoint: locations.Colfax },
+        { description: "Бар около Стэндиша", mapPoint: locations.Standish }
       ],
       start: [{ description: "Стэндиш, напротив заправки", mapPoint: locations.Standish }],
       finish: [{ description: "Колфакс, около выезда с базы", mapPoint: locations.Colfax }]
-    }
+    },
+    notes: `Необходимо прочитать объявление "Вывоз бытового мусора".`
   },
   {
     id: "altman_4=casino_man",
@@ -649,7 +650,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Смотровая площадка Берни", mapPoint: locations.BurneyViewpoint }]
     },
-    notes: `Чтобы посмотреть, берем "О вреде алкоголя".`,
+    notes: `Необходимо прочитать объявление "О вреде алкоголя".`,
     walkthrough: "https://www.youtube.com/watch?v=9OoWfUFFCuI"
   },
   {
@@ -897,7 +898,7 @@ const quests: Quest[] = [
       start: [],
       finish: [{ description: "Набережная Сан-Диего", mapPoint: { x: 1623, y: 2788 } }]
     },
-    notes: `Необходимо прочитать в баре объявление "Звезда Индии" и после этого принять задание в журнале.`,
+    notes: `Необходимо прочитать объявление "Звезда Индии" и принять задание в журнале.`,
     walkthrough: "https://www.youtube.com/watch?v=5AHALREDnyY"
   },
   {
@@ -1376,7 +1377,7 @@ const quests: Quest[] = [
       start: [missionPoints.OrlandWarehouse],
       finish: [{ description: "Колфакс, заправка напротив базы", mapPoint: locations.Colfax }]
     },
-    notes: `Объявление в баре называется "Надёжный человек для хорошей работы".`
+    notes: `Необходимо прочитать объявление "Надёжный человек для хорошей работы".`
   },
   {
     id: "qDineev=qTransportInfo1",
@@ -3209,7 +3210,7 @@ const quests: Quest[] = [
     },
     groupId: "trixy",
     blockers: ["qDineev=qTrixy3"],
-    notes: "Крайне выгодное задание. После сдачи появляются: газета в нескольких барах и сообщение по СВ-радио, которых так и не удалось обнаружить."
+    notes: "Крайне выгодное задание. После сдачи появляются: газета в нескольких барах и сообщение по СВ-радио."
   },
   {
     id: "qDineev=qTrixy5",
@@ -3971,7 +3972,7 @@ const quests: Quest[] = [
     },
     groupId: "mitchells-apple",
     blockers: ["dnm=hitchhicker5"],
-    notes: `С самого начала игры во всех барах есть объявление "Mitchel's Apple ищет водителя", которое следует прочитать.`
+    notes: `Необходимо прочитать объявление "Mitchel's Apple ищет водителя".`
   },
   {
     id: "short_1=frukt_2",
