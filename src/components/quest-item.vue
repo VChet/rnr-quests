@@ -101,7 +101,6 @@
           <ul>
             <li v-for="(acquisition, index) in quest.locations.acquisition" :key="`${quest.id}-acquisition-${index}`">
               {{ acquisition.description }}
-              <icon-zoom-question v-if="isMap && !acquisition.mapPoint" title="Отсутствует точка на карте" />
             </li>
           </ul>
         </div>

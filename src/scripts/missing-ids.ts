@@ -8,8 +8,8 @@ for (const quest of quests) {
     for (const location of locations) {
       totalLocations++;
 
-      const { description, mapPoint } = location;
-      if (description && description !== "В любой точке карты" && description !== "В любом баре" && !mapPoint) {
+      const { description, id } = location;
+      if (description && description !== "В любой точке карты" && description !== "В любом баре" && !id) {
         missingLocations.push({ type: pointType, title: quest.title, description });
       }
     }
@@ -19,7 +19,7 @@ for (const quest of quests) {
 if (missingLocations.length) {
   console.table(missingLocations);
   const markedLocations = totalLocations - missingLocations.length;
-  console.info(`Локации: ${totalLocations}. Не отмечено: ${missingLocations.length}. Отмечено: ${markedLocations}`);
+  console.info(`Локации: ${totalLocations}. Нет игровых данных: ${missingLocations.length}. Есть данные: ${markedLocations}`);
 } else {
-  console.info(`Все локации (${totalLocations}) отмечены на карте`);
+  console.info(`Всем локациям (${totalLocations}) присвоен id`);
 }
