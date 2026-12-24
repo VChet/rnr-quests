@@ -227,6 +227,11 @@ export const missionPoints = {
     description: "На разъезде Сан-Клементе-Темекьюла-ЛА",
     mapPoint: { x: 1417, y: 2409 }
   },
+  LebecPalmdale: {
+    id: "MP_LA_LB_03",
+    description: "Недалеко от Лебека в сторону Палмдейла",
+    mapPoint: { x: 1372, y: 2195 }
+  },
   LosAngelesSanClemente: {
     id: "MP_LA_SC_02",
     description: "Лос-Анджелес - Сан-Клементе, с другой стороны от тракстопа",

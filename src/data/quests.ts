@@ -2606,8 +2606,17 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Около Лебека", mapPoint: locations.Lebec },
-        missionPoints.SanClementeTemeculaLosAngelesJunction
+        // "MP_BK_LB_04",
+        // "MP_LB_02",
+        missionPoints.LebecPalmdale,
+        // "MP_PD_05",
+        // "MP_LA_LB_02",
+        // "MP_LA_01",
+        // "MP_LA_LB_01",
+        // "MP_OV_LB_02",
+        missionPoints.SanClementeTemeculaLosAngelesJunction,
+        // "MP_OV_LB_01"
+        { description: "Около Лебека", mapPoint: locations.Lebec }
       ],
       pickup: [missionPoints.SanJoseGreenfieldPowerPlant],
       finish: [{ description: "Окснард, северное ответвление, недалеко от ж/д путей", mapPoint: locations.OxnardPacificHwy }]
@@ -2915,6 +2924,10 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
+        // "MP_MJ_BS_02",
+        // "MP_MJ_04",
+        missionPoints.LebecPalmdale,
+        // "MP_LA_LB_02"
         { description: "На подъезде к Мохаве из Барстоу", mapPoint: locations.Mojave },
         { description: "Из Барстоу в Мохаве", mapPoint: { x: 1570, y: 2021 } }
       ],
@@ -4781,7 +4794,13 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
-      offer: [{ description: "У поворота на Лебек со стороны ЛА", mapPoint: locations.LebecOxnardLA }],
+      offer: [
+        // "MP_LA_LB_04",
+        missionPoints.LebecPalmdale,
+        // "MP_LA_01",
+        // "MP_LA_LB_01"
+        { description: "У поворота на Лебек со стороны ЛА", mapPoint: locations.LebecOxnardLA }
+      ],
       pickup: [missionPoints.PalmdaleWarehouse],
       finish: [missionPoints.MojaveRangeEntrance]
     },
@@ -4883,8 +4902,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Палмдейлом и Лебеком", mapPoint: { x: 1369, y: 2184 } },
-        missionPoints.LebecNorthTruckStopExit
+        // "MP_SB_01",
+        // "MP_OV_SB_03",
+        // "MP_LA_LB_01",
+        // "MP_LA_01",
+        missionPoints.LebecNorthTruckStopExit,
+        missionPoints.LebecPalmdale
       ],
       pickup: [{ description: "Окснард, северное ответвление, около ж/д путей", mapPoint: locations.OxnardPacificHwy }],
       finish: [missionPoints.KettlemanEast]
@@ -4979,11 +5002,18 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
+        // "MP_OV_LB_03",
         missionPoints.SanClementeTemeculaLosAngelesJunction,
-        { description: "Около Лебека", mapPoint: locations.Lebec }
+        missionPoints.LosAngelesLebecTunnelExit,
+        // "MP_PD_09",
+        // "MP_PD_05",
+        // "MP_LB_02",
+        missionPoints.LebecOutskirts,
+        // "MP_BK_LB_03"
+        { description: "Около Палмдейла", mapPoint: locations.Palmdale }
       ],
       pickup: [],
-      finish: [{ description: "Недалеко от Лебека в сторону Палмдейла", mapPoint: { x: 1369, y: 2184 } }]
+      finish: [missionPoints.LebecPalmdale]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=car_helper"],
@@ -5030,6 +5060,10 @@ const quests: Quest[] = [
     locations: {
       offer: [
         missionPoints.Oxnard,
+        // "MP_LA_LB_04",
+        // "MP_LA_LB_01",
+        // "MP_OV_LB_03",
+        missionPoints.LebecPalmdale,
         { description: "Около Лебека", mapPoint: locations.Lebec }
       ],
       pickup: [],
@@ -5256,7 +5290,15 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
+      offer: [
+        // "MP_LA_LB_04",
+        missionPoints.LebecPalmdale,
+        // "MP_LA_LB_02",
+        // "MP_LA_01",
+        // "MP_LA_LB_01",
+        // "MP_OV_LB_03"
+        { description: "Около Окснарда", mapPoint: locations.Oxnard }
+      ],
       pickup: [],
       finish: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.OxnardNorthTruckStop }]
     },
