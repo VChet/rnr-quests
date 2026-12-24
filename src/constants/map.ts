@@ -92,6 +92,11 @@ const mapPoints = {
 } as const satisfies Record<string, Coordinates>;
 
 export const missionPoints = {
+  AlturasCenter: {
+    id: "MP_AL_06",
+    description: "Альтурас, центр города",
+    mapPoint: cities.Alturas
+  },
   LebecNorthTruckStopBar: {
     id: "MP_bar_lb",
     description: "Бар на тракстопе около Лебека",
@@ -127,6 +132,21 @@ export const missionPoints = {
     description: "Бар тракстопа севернее Сан-Хосе",
     mapPoint: mapPoints.SanJoseTruckStop
   },
+  BishopSouth: {
+    id: "MP_BI_01",
+    description: "Бишоп, южный въезд в город (у автобусной остановки)",
+    mapPoint: { x: 1387, y: 1350 }
+  },
+  BishopCity: {
+    id: "MP_BI_02",
+    description: "Бишоп, центр города, около гостиницы",
+    mapPoint: mapPoints.BishopCity
+  },
+  BishopCafe: {
+    id: "MP_BI_03",
+    description: "Бишоп, центр города, напротив кафе",
+    mapPoint: mapPoints.BishopCity
+  },
   BurneyTruckStop: {
     id: "MP_BN_AL_03",
     description: "Поворот на тракстоп между Берни и Альтурасом",
@@ -142,25 +162,60 @@ export const missionPoints = {
     description: "Восточнее Ми-Вук-Виллидж",
     mapPoint: { x: 1083, y: 1086 }
   },
+  BarstowWarehouse: {
+    id: "MP_BS_01",
+    description: "У самого въезда на базу Барстоу",
+    mapPoint: cities.Barstow
+  },
+  EurekaTurn: {
+    id: "MP_EU_02",
+    description: "Юрика, центр города, после поворота",
+    mapPoint: cities.Eureka
+  },
+  EurekaCenter: {
+    id: "MP_EU_03",
+    description: "Юрика, центр города",
+    mapPoint: cities.Eureka
+  },
   LeggettBear: {
     id: "MP_EU_LG_01",
     description: "Не доезжая Легетта, площадка с медведем перед кемпингом",
     mapPoint: mapPoints.LeggettTruckStop
-  },
-  EurekaCity: {
-    id: "MP_EU_02",
-    description: "Юрика, центр города, после поворота",
-    mapPoint: cities.Eureka
   },
   EurekaTruckStop: {
     id: "MP_EU_WV_01",
     description: "Пригород Юрики, в сторону Уивервилля",
     mapPoint: { x: 263, y: 352 }
   },
+  FresnoKettlemanConstruction: {
+    id: "MP_FR_KM_04",
+    description: "Фресно - Кетлмен-Сити, у закрытой части строящейся дороги",
+    mapPoint: { x: 1114, y: 1623 }
+  },
   FresnoKettleman: {
     id: "MP_FR_KM_05",
     description: "Фресно - Кетлмен-Сити, после СТО",
     mapPoint: { x: 1047, y: 1742 }
+  },
+  VictorvilleGasStation: {
+    id: "MP_gs_VV_02",
+    description: "Викторвилл, заправка напротив базы",
+    mapPoint: cities.Victorville
+  },
+  KettlemanEast: {
+    id: "MP_KM_01",
+    description: "Чуть восточнее выезда с базы Кетлмен-Сити",
+    mapPoint: cities.KettlemanCity
+  },
+  KettlemanAtascadero: {
+    id: "MP_KM_AT_02",
+    description: "Кетлмен-Сити - Атаскадеро",
+    mapPoint: { x: 867, y: 1905 }
+  },
+  LosAngelesLebecTunnelExit: {
+    id: "MP_LA_01",
+    description: "Выезд из тоннеля при повороте на Лебек со стороны ЛА",
+    mapPoint: mapPoints.LebecOxnardLA
   },
   LosAngelesWarehouse: {
     id: "MP_LA_02",
@@ -170,14 +225,34 @@ export const missionPoints = {
   SanClementeTemeculaLosAngelesJunction: {
     id: "MP_LA_05",
     description: "На разъезде Сан-Клементе-Темекьюла-ЛА",
-    mapPoint: { x: 1475, y: 2410 }
+    mapPoint: { x: 1417, y: 2409 }
+  },
+  LosAngelesSanClemente: {
+    id: "MP_LA_SC_02",
+    description: "Лос-Анджелес - Сан-Клементе, с другой стороны от тракстопа",
+    mapPoint: { x: 1525, y: 2539 }
+  },
+  LebecNorthTruckStopExit: {
+    id: "MP_LB_01",
+    description: "Лебек, небольшой домик между тракстопом и базой",
+    mapPoint: cities.Lebec
   },
   LebecOutskirts: {
     id: "MP_LB_02",
     description: "Лебек, за тракстопом, в глубине за деревьями и складом",
     mapPoint: { x: 1238, y: 2048 }
   },
+  MindenSouth: {
+    id: "MP_MD_03",
+    description: "Минден, у южного выезда из города",
+    mapPoint: { x: 1211, y: 860 }
+  },
   MojaveWarehouse: {
+    id: "MP_MJ_01",
+    description: "Мохаве, между въездом и выездом с базы",
+    mapPoint: cities.Mojave
+  },
+  MojaveWarehouseEntry: {
     id: "MP_MJ_02",
     description: "Мохаве, напротив въезда на базу",
     mapPoint: cities.Mojave
@@ -187,34 +262,134 @@ export const missionPoints = {
     description: "Мохаве, тракстоп",
     mapPoint: mapPoints.MojaveTruckStop
   },
+  VictorvilleTruckStopMotel: {
+    id: "MP_motel_VV_LA_01",
+    description: "Тракстоп около Викторвилла, мотель",
+    mapPoint: mapPoints.VictorvilleTruckStop
+  },
+  MantecaAutoService: {
+    id: "MP_MT_05",
+    description: "Мантика, двор автосервиса напротив въезда на базу",
+    mapPoint: cities.Manteca
+  },
+  MantecaMansion: {
+    id: "MP_MT_06",
+    description: "Мантика, двор особняка напротив базы",
+    mapPoint: cities.Manteca
+  },
+  MantecaRailwayWarehouse: {
+    id: "MP_MT_07",
+    description: "Мантика, склад около ж/д путей",
+    mapPoint: cities.Manteca
+  },
+  MantecaWarehouse: {
+    id: "MP_MT_11",
+    description: "Мантика, склад за базой",
+    mapPoint: cities.Manteca
+  },
+  MiWukVillageWarehouse: {
+    id: "MP_MW_01",
+    description: "У въезда на базу Ми-Вук-Виллидж",
+    mapPoint: cities.MiWukVillage
+  },
+  BishopOffice: {
+    id: "MP_office_BI_01",
+    description: "Бишоп, у офиса",
+    mapPoint: cities.Bishop
+  },
+  FresnoOffice: {
+    id: "MP_Office_FR_01",
+    description: "Фресно, у офиса",
+    mapPoint: cities.Fresno
+  },
   OaklandPort: {
     id: "MP_OK_01",
     description: "Окленд, стоянка порта, въезд с моста Bay Bridge",
     mapPoint: mapPoints.OaklandPort
+  },
+  OaklandRoundaboutEntrance: {
+    id: "MP_OK_04",
+    description: "У въезда на разворот-развязку со стороны Окленда",
+    mapPoint: { x: 557, y: 1212 }
+  },
+  OaklandSacramentoEastTruckStop: {
+    id: "MP_Ok_Sr_02",
+    description: "Между Оклендом и Сакраменто, чуть восточнее тракстопа",
+    mapPoint: { x: 605, y: 961 }
   },
   OrlandWarehouse: {
     id: "MP_OL_05",
     description: "Орленд, напротив базы",
     mapPoint: cities.Orland
   },
+  OxnardGasStation: {
+    id: "MP_OV_01",
+    description: "Окснард, северное ответвление, около АЗС",
+    mapPoint: mapPoints.OxnardPacificHwy
+  },
+  Oxnard: {
+    id: "MP_OV_11",
+    description: "Около Окснарда",
+    mapPoint: cities.Oxnard
+  },
   OxnardNorthExit: {
     id: "MP_OV_SB_01",
     description: "Окснард, северный выезд, у поворота на Лебек, под рекламным щитом",
     mapPoint: mapPoints.OxnardNorthExit
+  },
+  SantaBarbaraBoatStation: {
+    id: "MP_OV_SB_03",
+    description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)",
+    mapPoint: mapPoints.SantaBarbaraBoatStation
   },
   OxnardBar: {
     id: "MP_Oxnard_Bar_01",
     description: "Бар на тракстопе в Окснарде",
     mapPoint: cities.Oxnard
   },
+  PalmdaleWarehouse: {
+    id: "MP_PD_01",
+    description: "Площадка перед въездом в базу Палмдейл",
+    mapPoint: cities.Palmdale
+  },
   PalmdaleOffice: {
     id: "MP_PD_08",
     description: "Севернее Палмдейла, у разворота где офис",
     mapPoint: { x: 1428, y: 2106 }
   },
+  MojaveRangeEntrance: {
+    id: "MP_PL_MJ_01",
+    description: "Южнее Мохаве, недалеко от отдельно стоящего мотеля, у закрытого въезда на полигон",
+    mapPoint: cities.Mojave
+  },
+  PattersonTruckStopWarehouse: {
+    id: "MP_PS_MT_01",
+    description: "Склад напротив тракстопа Паттерсона",
+    mapPoint: cities.Patterson
+  },
+  ReddingCenter: {
+    id: "MP_RD_05",
+    description: "Реддинг, центр города",
+    mapPoint: cities.Redding
+  },
+  BurneyViewpoint: {
+    id: "MP_RD_BN_01",
+    description: "Смотровая площадка Берни",
+    mapPoint: mapPoints.BurneyViewpoint
+  },
+  ReddingWeaverville: {
+    id: "MP_RD_WV_01",
+    description: "Между Уивервиллом и Реддингом",
+    mapPoint: mapPoints.WeavervilleRedding
+  },
   RenoGasStation: {
     id: "MP_RE_01",
     description: "Рино, у заправки",
+    mapPoint: cities.Reno
+  },
+  RenoWarehouse: {
+    id: "MP_RE_02",
+    description: "Рино, за базой",
     mapPoint: cities.Reno
   },
   RenoColfax: {
@@ -227,20 +402,45 @@ export const missionPoints = {
     description: "Между Рино и Минденом, смотровая площадка",
     mapPoint: mapPoints.RenoMinden
   },
+  RenoSouthExit: {
+    id: "MP_RE_MD_03",
+    description: "Рино, южный выезд",
+    mapPoint: cities.Reno
+  },
+  StandishReno: {
+    id: "MP_RE_ST_02",
+    description: "На полпути от Стэндиша к Рино, не доезжая до тракстопа",
+    mapPoint: { x: 1122, y: 421 }
+  },
   AlturasTruckStopBar: {
     id: "MP_Room_Alturas_Bar",
     description: "Бар около Альтураса",
     mapPoint: { x: 1172, y: 124 }
   },
+  KettlemanPattersonTruckStopBar: {
+    id: "MP_Room_Ktlm_Ptrs_Bar",
+    description: "Бар на тракстопе между Кетлмен-Сити и Паттерсоном",
+    mapPoint: mapPoints.PattersonSouthTruckStop
+  },
   SanClementeNorthTruckStopBar: {
     id: "MP_Room_SC_LA_Bar",
-    description: "Бар на тракстопе между ЛА и Сан-Клементе",
+    description: "Бар на тракстопе между Лос-Анджелес и Сан-Клементе",
     mapPoint: mapPoints.SanClementeNorthTruckStop
   },
   SanClementeSouthTruckStopBar: {
     id: "MP_Room_SD_SC_Bar",
     description: "Бар на тракстопе между Сан-Клементе и Сан-Диего",
     mapPoint: mapPoints.SanClementeSouthTruckStop
+  },
+  SanClementeWarehouse: {
+    id: "MP_SC_02",
+    description: "Около въезда на базу Сан-Клементе",
+    mapPoint: cities.SanClemente
+  },
+  SanDiegoNorth: {
+    id: "MP_SD_01",
+    description: "Около выезда из Сан-Диего в сторону Лос-Анджелеса",
+    mapPoint: { x: 1627, y: 2784 }
   },
   SanDiegoWaterfront: {
     id: "MP_SD_03",
@@ -252,6 +452,11 @@ export const missionPoints = {
     description: "Сан-Диего, около поворота с набережной",
     mapPoint: { x: 1633, y: 2828 }
   },
+  SanClementeSanDiego: {
+    id: "MP_SD_SC_02",
+    description: "Между Сан-Клементе и Сан-Диего",
+    mapPoint: { x: 1579, y: 2713 }
+  },
   SanClementeSanDiegoMotel: {
     id: "MP_SD_SC_Motel",
     description: "Мотель на тракстопе между Сан-Клементе и Сан-Диего",
@@ -262,10 +467,20 @@ export const missionPoints = {
     description: "Сан-Диего - Темекьюла в начале развязки, напротив площадки со стоянкой",
     mapPoint: { x: 1702, y: 2742 }
   },
+  SanFranciscoOaklandEntry: {
+    id: "MP_SF_02",
+    description: "Сан-Франциско, при въезде в город из Окленда",
+    mapPoint: cities.SanFrancisco
+  },
   SanJoseOaklandTurn: {
     id: "MP_SF_SJ_01",
     description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд",
     mapPoint: mapPoints.OaklandSanJose
+  },
+  GoldenGateNorthViewpoint: {
+    id: "MP_SF_UK_03",
+    description: `Смотровая площадка у северного въезда на мост "Золотые ворота"`,
+    mapPoint: { x: 194, y: 1030 }
   },
   SanJoseNorthGasStation: {
     id: "MP_SJ_03",
@@ -292,10 +507,15 @@ export const missionPoints = {
     description: "Сан-Симион - Санта-Круз",
     mapPoint: { x: 409, y: 1694 }
   },
-  TemeculaWarehouse: {
+  TemeculaFromSanDiego: {
     id: "MP_TM_01",
-    description: "Недалеко от базы Темекьюла (со стороны Сан-Диего)",
-    mapPoint: { x: 1681, y: 2566 }
+    description: "Южнее базы Темекьюла (со стороны Сан-Диего)",
+    mapPoint: { x: 1692, y: 2583 }
+  },
+  TemeculaToSanDiego: {
+    id: "MP_TM_02",
+    description: "Темекьюла, в сторону Сан-Диего, небольшая стоянка в стороне от дороги",
+    mapPoint: cities.Temecula
   }
 } as const satisfies Record<string, QuestLocation>;
 

@@ -18,7 +18,7 @@ const questGroups: QuestGroup[] = [
   { id: "mitchells-apple", title: `"Mitchell's Apple" · Кевин Митчел` },
   { id: "oakland-port", title: "Морской порт Окленда" },
   { id: "reddings-builders", title: `"Redding's Builders" · Строители из Реддинга` },
-  { id: "mantica-auto-repair", title: "Автосервис в Мантике · Ловкий Чарли" },
+  { id: "manteca-auto-repair", title: "Автосервис в Мантике · Ловкий Чарли" },
   { id: "colonel-alan-bennet", title: "Полковник Алан Беннет" },
   { id: "dorothy-oleary", title: "Дороти О'Лири" }
 ];
