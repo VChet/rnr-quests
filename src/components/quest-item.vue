@@ -113,7 +113,6 @@
           <ul>
             <li v-for="(start, index) in quest.locations.start" :key="`${quest.id}-start-${index}`">
               {{ start.description }}
-              <icon-zoom-question v-if="isMap && !start.mapPoint" title="Отсутствует точка на карте" />
             </li>
           </ul>
         </div>
@@ -126,7 +125,6 @@
           <ul>
             <li v-for="(finish, index) in quest.locations.finish" :key="`${quest.id}-finish-${index}`">
               {{ finish.description }}
-              <icon-zoom-question v-if="isMap && !finish.mapPoint" title="Отсутствует точка на карте" />
             </li>
           </ul>
         </div>
@@ -162,8 +160,7 @@ import {
   IconTir,
   IconToolsKitchen2,
   IconUser,
-  IconZoomPan,
-  IconZoomQuestion
+  IconZoomPan
 } from "@tabler/icons-vue";
 import { confirmKey } from "@/helpers/confirm";
 import { getBlockerGroups, getQuestChildren, hasQuestChildren } from "@/helpers/quests";
