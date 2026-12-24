@@ -20,7 +20,7 @@
         :selected="marker.id === selectedPointId"
         @select="selectPoint"
       />
-      <map-routes v-if="selectedQuest && selectedMarker" :quest="selectedQuest" :acquisition="selectedMarker.coords" />
+      <map-routes v-if="selectedQuest && selectedMarker" :quest="selectedQuest" :offer="selectedMarker.coords" />
       <g
         v-if="temporaryPoint"
         :transform="`translate(${temporaryPoint.x} ${temporaryPoint.y})`"
@@ -33,10 +33,10 @@
       <foreignObject class="map-legend" x="32" y="32" width="420" height="290" pointer-events="none">
         <div xmlns="http://www.w3.org/1999/xhtml">
           <ul>
-            <li><span class="marker acquisition" />Получение задания</li>
-            <li><span class="marker start" />Получение груза</li>
+            <li><span class="marker offer" />Получение задания</li>
+            <li><span class="marker pickup" />Получение груза</li>
             <li><span class="marker finish" />Завершение задания</li>
-            <li><span class="marker union" />Несколько заданий</li>
+            <li><span class="marker multiple" />Несколько заданий</li>
           </ul>
         </div>
       </foreignObject>
@@ -215,7 +215,7 @@ const allMarkers = computed<Map<string, MapMarker>>(() => {
     const hideBlocked = !settings.value.showBlocked && isQuestBlocked(quest);
     const hideCompleted = !settings.value.showCompleted && isQuestCompleted(quest.id);
     if (hideBGPlus || hideMonsterCup || hideBlocked || hideCompleted) continue;
-    for (const location of quest.locations.acquisition) {
+    for (const location of quest.locations.offer) {
       if (!location.mapPoint) continue;
 
       const { mapPoint } = location;
@@ -226,13 +226,13 @@ const allMarkers = computed<Map<string, MapMarker>>(() => {
       if (marker) {
         if (!marker.quests.some((entry) => entry.id === quest.id)) {
           marker.quests.push(quest);
-          marker.type = "union";
+          marker.type = "multiple";
         }
         marker.description += `; ${description}`;
         continue;
       }
 
-      markers.set(id, { id, quests: [quest], type: "acquisition", description, coords: mapPoint });
+      markers.set(id, { id, quests: [quest], type: "offer", description, coords: mapPoint });
     }
   }
 
@@ -374,19 +374,19 @@ function clearTemporaryPoint(): void {
             height: 1.5rem;
             background: currentcolor;
             border: 0.125rem solid var(--white);
-            &.acquisition {
-              color: var(--acquisition);
+            &.offer {
+              color: var(--offer);
               border-radius: 50%;
             }
-            &.start {
-              color: var(--start);
+            &.pickup {
+              color: var(--pickup);
             }
             &.finish {
               color: var(--finish);
               border-radius: 50%;
             }
-            &.union {
-              color: var(--union);
+            &.multiple {
+              color: var(--multiple);
               border-radius: 50%;
             }
           }

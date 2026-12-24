@@ -8,7 +8,7 @@ export interface QuestLocation {
 }
 
 type QuestType = "passenger" | "parcel" | "trailer" | "other";
-type QuestAcquisitionMethod = "radio" | "news" | "roadside" | "bar" | "newspaper" | "other";
+type QuestOfferMethod = "radio" | "news" | "roadside" | "bar" | "newspaper" | "other";
 export type QuestBlocker = Quest["id"] | Quest["id"][];
 
 export interface QuestGroup {
@@ -22,10 +22,10 @@ export interface Quest {
   title: string
   type: QuestType
   giver: string
-  acquisition: QuestAcquisitionMethod
+  offer: QuestOfferMethod
   locations: {
-    acquisition: QuestLocation[]
-    start: [] | [QuestLocation]
+    offer: QuestLocation[]
+    pickup: [] | [QuestLocation]
     finish: [QuestLocation]
   }
   groupId?: QuestGroup["id"]
@@ -33,7 +33,7 @@ export interface Quest {
   parentFor?: Quest["id"]
   blockers?: QuestBlocker[]
   flags?: {
-    shortAcquisitionTimer?: true
+    shortOfferTimer?: true
     shortDeliveryTimer?: true
     persistentObject?: true
     requiresMonsterCup?: true

@@ -1,9 +1,9 @@
 <template>
   <g class="shape" :class="type">
-    <rect v-if="type === 'start'" :x="-size / 2" :y="-size / 2" :width="size" :height="size" rx="1" />
+    <rect v-if="type === 'pickup'" :x="-size / 2" :y="-size / 2" :width="size" :height="size" rx="1" />
     <circle v-else :r="size / 2" />
     <text
-      v-if="type === 'union'"
+      v-if="type === 'multiple'"
       class="quest-count"
       :class="{ compact: !isCityPoint(props.coords) }"
       x="0"
@@ -41,17 +41,17 @@ const size = computed(() => isCityPoint(props.coords) ? MARKER_SIZE : MARKER_SIZ
   &.selected {
     transform: scale(1.25);
   }
-  &.acquisition {
-    fill: var(--acquisition);
+  &.offer {
+    fill: var(--offer);
   }
-  &.start {
-    fill: var(--start);
+  &.pickup {
+    fill: var(--pickup);
   }
   &.finish {
     fill: var(--finish);
   }
-  &.union {
-    fill: var(--union);
+  &.multiple {
+    fill: var(--multiple);
   }
   &.selected {
     fill: var(--accent);

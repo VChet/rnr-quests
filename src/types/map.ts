@@ -10,14 +10,14 @@ export interface Coordinates {
 export interface MapMarker {
   id: string
   quests: Quest[]
-  type: LocationType | "union"
+  type: LocationType | "multiple"
   description: string
   coords: Coordinates
 }
 
 export interface MapRoute {
   id: string
-  target: Exclude<LocationType, "acquisition">
+  target: Exclude<LocationType, "offer">
   from: Coordinates
   to: Coordinates
 }

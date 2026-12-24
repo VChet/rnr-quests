@@ -42,8 +42,8 @@
 
       <div class="inline giver">
         <badge type="info">
-          <component :is="acquisitionData.icon" />
-          {{ acquisitionData.text }}
+          <component :is="offerData.icon" />
+          {{ offerData.text }}
         </badge>
         <b>{{ quest.giver }}</b>
       </div>
@@ -55,7 +55,7 @@
         <badge v-if="quest.flags?.requiresMonsterCup" type="warning">
           <icon-tir title="Требуется дополнение Большие гонки" /> Большие гонки
         </badge>
-        <badge v-if="quest.flags?.shortAcquisitionTimer" type="danger">
+        <badge v-if="quest.flags?.shortOfferTimer" type="danger">
           <icon-clock title="Мало времени на получение задания" /> Мало времени на получение
         </badge>
         <badge v-if="quest.flags?.shortDeliveryTimer" type="danger">
@@ -93,26 +93,26 @@
       </section>
 
       <section v-show="!isCompleted" class="locations">
-        <div v-if="quest.locations.acquisition.length" class="card acquisition">
+        <div v-if="quest.locations.offer.length" class="card offer">
           <h4 class="inline">
             <icon-circle-dot />
             Получение
           </h4>
           <ul>
-            <li v-for="(acquisition, index) in quest.locations.acquisition" :key="`${quest.id}-acquisition-${index}`">
-              {{ acquisition.description }}
+            <li v-for="(offer, index) in quest.locations.offer" :key="offer.id ?? `${quest.id}-offer-${index}`">
+              {{ offer.description }}
             </li>
           </ul>
         </div>
 
-        <div v-if="quest.locations.start.length" class="card start">
+        <div v-if="quest.locations.pickup.length" class="card pickup">
           <h4 class="inline">
             <icon-map-pin />
             Начало
           </h4>
           <ul>
-            <li v-for="(start, index) in quest.locations.start" :key="`${quest.id}-start-${index}`">
-              {{ start.description }}
+            <li v-for="(pickup, index) in quest.locations.pickup" :key="pickup.id ?? ` ${quest.id}-pickup-${index}`">
+              {{ pickup.description }}
             </li>
           </ul>
         </div>
@@ -123,7 +123,7 @@
             Завершение
           </h4>
           <ul>
-            <li v-for="(finish, index) in quest.locations.finish" :key="`${quest.id}-finish-${index}`">
+            <li v-for="(finish, index) in quest.locations.finish" :key="finish.id ?? `${quest.id}-finish-${index}`">
               {{ finish.description }}
             </li>
           </ul>
@@ -217,8 +217,8 @@ const typeData = (() => {
   }
 })();
 
-const acquisitionData = (() => {
-  switch (props.quest.acquisition) {
+const offerData = (() => {
+  switch (props.quest.offer) {
     case "radio": return { text: "СВ-радио", icon: IconPhoneIncoming };
     case "news": return { text: "Срочные новости", icon: IconRadio };
     case "roadside": return { text: "У дороги", icon: IconRoad };
@@ -286,11 +286,11 @@ const { copy } = useClipboard();
       li > .tabler-icon-zoom-question {
         color: var(--red);
       }
-      &.acquisition {
-        --icon-color: var(--acquisition);
+      &.offer {
+        --icon-color: var(--offer);
       }
-      &.start {
-        --icon-color: var(--start);
+      &.pickup {
+        --icon-color: var(--pickup);
       }
       &.finish {
         --icon-color: var(--finish);

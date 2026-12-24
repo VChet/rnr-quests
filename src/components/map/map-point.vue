@@ -29,10 +29,10 @@ interface Props {
 const props = defineProps<Props>();
 
 const typeLabels: Record<MapMarker["type"], string> = {
-  acquisition: "Получение",
-  start: "Начало",
+  offer: "Получение",
+  pickup: "Начало",
   finish: "Завершение",
-  union: "Несколько"
+  multiple: "Несколько"
 };
 </script>
 <style>

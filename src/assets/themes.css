@@ -17,10 +17,10 @@
   --orange: #c96520;
   --blue: #326da8;
   /* Aliases */
-  --acquisition: var(--orange);
-  --start: var(--cyan);
+  --offer: var(--orange);
+  --pickup: var(--cyan);
   --finish: var(--green);
-  --union: var(--purple);
+  --multiple: var(--purple);
   &[data-theme="dark"] {
     color-scheme: dark;
     --bg: #0e1920;

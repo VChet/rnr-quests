@@ -31,17 +31,17 @@ describe("quest data", () => {
     }
   });
 
-  it("checks whether every quest has acquisition and finish locations", () => {
+  it("checks whether every quest has offer and finish locations", () => {
     for (const { id, locations } of quests) {
-      expect(locations.acquisition.length, `Quest "${id}" has no acquisition location`).toBeGreaterThan(0);
+      expect(locations.offer.length, `Quest "${id}" has no offer location`).toBeGreaterThan(0);
       expect(locations.finish.length, `Quest "${id}" has no finish location`).toBeGreaterThan(0);
     }
   });
 
-  it("checks whether every quest has unique acquisition map points", () => {
+  it("checks whether every quest has unique offer map points", () => {
     for (const { id, locations } of quests) {
-      const mapPoints = locations.acquisition.flatMap(({ mapPoint }) => mapPoint ? [`${mapPoint.x},${mapPoint.y}`] : []);
-      expect(new Set(mapPoints).size, `Quest "${id}" contains duplicate acquisition map points`).toBe(mapPoints.length);
+      const mapPoints = locations.offer.flatMap(({ mapPoint }) => mapPoint ? [`${mapPoint.x},${mapPoint.y}`] : []);
+      expect(new Set(mapPoints).size, `Quest "${id}" contains duplicate offer map points`).toBe(mapPoints.length);
     }
   });
 

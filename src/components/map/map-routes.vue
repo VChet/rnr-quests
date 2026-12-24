@@ -22,7 +22,7 @@ import MapPointShape from "./map-point-shape.vue";
 
 interface Props {
   quest: Quest
-  acquisition: Coordinates
+  offer: Coordinates
 }
 const props = defineProps<Props>();
 
@@ -33,16 +33,16 @@ function isSamePoint(a: Coordinates, b: Coordinates): boolean {
 const routes = computed<MapRoute[]>(() => {
   const { id, locations } = props.quest;
 
-  const start = locations.start.find(({ mapPoint }) => mapPoint)?.mapPoint;
+  const pickup = locations.pickup.find(({ mapPoint }) => mapPoint)?.mapPoint;
   const finish = locations.finish.find(({ mapPoint }) => mapPoint)?.mapPoint;
   if (!finish) return [];
 
-  const candidates: MapRoute[] = start ?
+  const candidates: MapRoute[] = pickup ?
     [
-      { id: `${id}-acquisition-start`, target: "start", from: props.acquisition, to: start },
-      { id: `${id}-start-finish`, target: "finish", from: start, to: finish }
+      { id: `${id}-offer-pickup`, target: "pickup", from: props.offer, to: pickup },
+      { id: `${id}-pickup-finish`, target: "finish", from: pickup, to: finish }
     ] :
-    [{ id: `${id}-acquisition-finish`, target: "finish", from: props.acquisition, to: finish }];
+    [{ id: `${id}-offer-finish`, target: "finish", from: props.offer, to: finish }];
 
   return candidates.filter(({ from, to }) => !isSamePoint(from, to));
 });
