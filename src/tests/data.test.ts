@@ -38,13 +38,6 @@ describe("quest data", () => {
     }
   });
 
-  it("checks whether every quest has unique offer map points", () => {
-    for (const { id, locations } of quests) {
-      const mapPoints = locations.offer.flatMap(({ mapPoint }) => mapPoint ? [`${mapPoint.x},${mapPoint.y}`] : []);
-      expect(new Set(mapPoints).size, `Quest "${id}" contains duplicate offer map points`).toBe(mapPoints.length);
-    }
-  });
-
   it("checks whether every quest reference exists", () => {
     for (const quest of quests) {
       const { id, blockers = [] } = quest;

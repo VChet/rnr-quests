@@ -2,9 +2,9 @@ import type { Coordinates } from "./map";
 
 export interface QuestLocation {
   description: string
+  mapPoint: Coordinates
   /** In-game id */
   id?: string
-  mapPoint?: Coordinates
 }
 
 type QuestType = "passenger" | "parcel" | "trailer" | "other";

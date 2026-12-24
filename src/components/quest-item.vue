@@ -99,7 +99,7 @@
             Получение
           </h4>
           <ul>
-            <li v-for="(offer, index) in quest.locations.offer" :key="offer.id ?? `${quest.id}-offer-${index}`">
+            <li v-for="(offer, index) in uniqueLocations(quest.locations.offer)" :key="offer.id ?? `${quest.id}-offer-${index}`">
               {{ offer.description }}
             </li>
           </ul>
@@ -111,7 +111,7 @@
             Начало
           </h4>
           <ul>
-            <li v-for="(pickup, index) in quest.locations.pickup" :key="pickup.id ?? ` ${quest.id}-pickup-${index}`">
+            <li v-for="(pickup, index) in uniqueLocations(quest.locations.pickup)" :key="pickup.id ?? ` ${quest.id}-pickup-${index}`">
               {{ pickup.description }}
             </li>
           </ul>
@@ -123,7 +123,7 @@
             Завершение
           </h4>
           <ul>
-            <li v-for="(finish, index) in quest.locations.finish" :key="finish.id ?? `${quest.id}-finish-${index}`">
+            <li v-for="(finish, index) in uniqueLocations(quest.locations.finish)" :key="finish.id ?? `${quest.id}-finish-${index}`">
               {{ finish.description }}
             </li>
           </ul>
@@ -165,7 +165,7 @@ import {
 import { confirmKey } from "@/helpers/confirm";
 import { getBlockerGroups, getQuestChildren, hasQuestChildren } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
-import type { Quest } from "@/types";
+import type { Quest, QuestLocation } from "@/types";
 import Badge from "./badge.vue";
 import QuestLink from "./quest-link.vue";
 
@@ -178,6 +178,16 @@ interface Emits {
 }
 const props = withDefaults(defineProps<Props>(), { isMap: false });
 const emit = defineEmits<Emits>();
+
+function uniqueLocations(locations: QuestLocation[]): QuestLocation[] {
+  const seen = new Set<string>();
+  return locations.filter(({ description, mapPoint }) => {
+    const key = JSON.stringify([description, mapPoint.x, mapPoint.y]);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
 
 const { completedQuests, isQuestCompleted, isQuestBlocked } = usePlayerStore();
 
@@ -279,7 +289,9 @@ const { copy } = useClipboard();
       margin-block: 0.5rem;
     }
     .card {
+      max-height: 11.25rem;
       padding: 0.25rem 0.5rem;
+      overflow-y: auto;
       background: var(--surface-raised);
       border: 1px solid var(--border);
       border-radius: var(--radius);

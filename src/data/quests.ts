@@ -10,9 +10,9 @@ const quests: Quest[] = [
     giver: "Мэтью Тирсон",
     offer: "radio",
     locations: {
-      offer: [{ description: "Окснард, южный въезд в город", mapPoint: locations.Oxnard }],
-      pickup: [missionPoints.OxnardBar],
-      finish: [{ description: "В любой точке карты" }]
+      offer: [{ description: "Окснард, южный въезд в город", mapPoint: { x: 1257, y: 2306 } }],
+      pickup: [missionPoints.MP_Oxnard_Bar_01],
+      finish: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }]
     },
     groupId: "main-story",
     flags: {
@@ -29,7 +29,7 @@ const quests: Quest[] = [
     locations: {
       offer: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
       pickup: [],
-      finish: [{ description: "Окснард, северное ответвление, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
+      finish: [{ description: "Окснард, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
     },
     groupId: "main-story",
     notes: "Первое посещение полицейского участка в сюжетной линии. Отказ от сотрудничества останавливает развитие сюжета."
@@ -41,9 +41,9 @@ const quests: Quest[] = [
     giver: "Джон До",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты" }],
+      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
       pickup: [],
-      finish: [missionPoints.OxnardBar]
+      finish: [missionPoints.MP_Oxnard_Bar_01]
     },
     groupId: "main-story",
     blockers: ["to-police"],
@@ -57,7 +57,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [{ description: "Окснард, северный въезд в город, бар", mapPoint: locations.OxnardNorthTruckStop }],
-      pickup: [{ description: "Санта-Барбара, бар в городе", mapPoint: locations.SantaBarbara }],
+      pickup: [missionPoints.MP_Bar_SB_01],
       finish: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }]
     },
     groupId: "main-story",
@@ -73,8 +73,7 @@ const quests: Quest[] = [
     locations: {
       offer: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }],
       pickup: [],
-      finish: [{ description: "Окснард, офис компании Flat Sole", mapPoint: locations.Oxnard }
-      ]
+      finish: [{ description: "Окснард, офис компании Flat Sole", mapPoint: locations.Oxnard }]
     },
     groupId: "main-story",
     blockers: ["meet-piter-pen"]
@@ -87,7 +86,7 @@ const quests: Quest[] = [
     offer: "other",
     locations: {
       offer: [{ description: "Окснард, офис компании Flat Sole", mapPoint: locations.Oxnard }],
-      pickup: [{ description: "Окснард, полуприцеп перед офисом Flat Sole", mapPoint: locations.Oxnard }],
+      pickup: [],
       finish: [{ description: "Палмдейл, шоссе 14, возле припаркованного чёрного грузовика", mapPoint: { x: 1369, y: 2184 } }]
     },
     groupId: "main-story",
@@ -104,7 +103,7 @@ const quests: Quest[] = [
     giver: "Марк Мецгер",
     offer: "other",
     locations: {
-      offer: [{ description: "Окснард, офис Nick Trucking", mapPoint: locations.Oxnard }],
+      offer: [missionPoints.MP_office_OV_01],
       pickup: [],
       finish: [{ description: "Окснард, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
     },
@@ -120,7 +119,7 @@ const quests: Quest[] = [
     locations: {
       offer: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
       pickup: [],
-      finish: [{ description: "Окснард, офис Nick Trucking", mapPoint: locations.Oxnard }]
+      finish: [missionPoints.MP_office_OV_01]
     },
     groupId: "main-story",
     blockers: ["to-police-2"]
@@ -134,7 +133,7 @@ const quests: Quest[] = [
     locations: {
       offer: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
       pickup: [],
-      finish: [{ description: "Окснард, офис Nick Trucking", mapPoint: locations.Oxnard }]
+      finish: [missionPoints.MP_office_OV_01]
     },
     groupId: "main-story",
     blockers: ["to-office"]
@@ -146,7 +145,7 @@ const quests: Quest[] = [
     giver: "Мэтью Тирсон",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты" }],
+      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
       pickup: [],
       finish: [{ description: "Red Rock Canyon, шоссе 14 между Мохаве и Лон-Пайн", mapPoint: locations.RedRockCanyon }]
     },
@@ -161,9 +160,9 @@ const quests: Quest[] = [
     giver: "Фрэнк Дакота",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты" }],
+      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
       pickup: [],
-      finish: [{ description: "Тракстоп севернее Бриджпорта, возле пересечения шоссе 395 и дороги 108 в сторону Миндена", mapPoint: locations.BridgeportTruckStop }]
+      finish: [missionPoints.MP_bar_BR_MD_01]
     },
     groupId: "main-story",
     blockers: ["meet-matt"],
@@ -179,16 +178,16 @@ const quests: Quest[] = [
     giver: "Фрэнк Дакота",
     offer: "other",
     locations: {
-      offer: [{ description: "Тракстоп севернее Бриджпорта", mapPoint: locations.BridgeportTruckStop }],
-      pickup: [{ description: "База в горах возле Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage }],
-      finish: [{ description: "Окснард, офис Nick Trucking", mapPoint: locations.Oxnard }]
+      offer: [missionPoints.MP_bar_BR_MD_01],
+      pickup: [],
+      finish: [{ description: "База в горах возле Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage }]
     },
     groupId: "main-story",
     blockers: ["dakota-call"],
     flags: {
       shortDeliveryTimer: true
     },
-    notes: "Финальное сюжетное задание. Сохранение недоступно."
+    notes: "Финальное сюжетное задание. Сохранение недоступно. После завершения перемещение в офис Окснарда."
   },
   {
     id: "altman_4=poezd_help",
@@ -198,9 +197,12 @@ const quests: Quest[] = [
     giver: "Грегори Ривера",
     offer: "news",
     locations: {
-      offer: [{ description: "Окснард, на выезде из города в сторону Санта-Барбары", mapPoint: locations.Oxnard }],
+      offer: [
+        missionPoints.MP_OV_06,
+        missionPoints.MP_OV_LB_01
+      ],
       pickup: [],
-      finish: [missionPoints.OxnardNorthExit]
+      finish: [missionPoints.MP_OV_SB_01]
     }
   },
   {
@@ -210,9 +212,9 @@ const quests: Quest[] = [
     giver: "Грегори Ривера",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.OxnardNorthExit],
-      pickup: [],
-      finish: [{ description: "Севернее Санта-Барбары, выезд с ближайшего разворота в сторону Окснарда", mapPoint: locations.SantaBarbara }]
+      offer: [missionPoints.MP_OV_SB_01],
+      pickup: [missionPoints.MP_OV_SB_01],
+      finish: [missionPoints.MP_SB_01]
     },
     blockers: ["altman_4=poezd_help"]
   },
@@ -223,9 +225,9 @@ const quests: Quest[] = [
     giver: "Аманда Петерсон",
     offer: "bar",
     locations: {
-      offer: [missionPoints.OxnardBar],
-      pickup: [],
-      finish: [{ description: "Санта-Барбара, бар в городе", mapPoint: locations.SantaBarbara }]
+      offer: [missionPoints.MP_Oxnard_Bar_01],
+      pickup: [missionPoints.MP_Oxnard_Bar_01],
+      finish: [missionPoints.MP_Bar_SB_01]
     }
   },
   {
@@ -235,9 +237,12 @@ const quests: Quest[] = [
     giver: "Джон Ли",
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Санта-Барбарой и Атаскадеро", mapPoint: { x: 840, y: 2143 } }],
+      offer: [
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_SB_AT_01
+      ],
       pickup: [],
-      finish: [{ description: "Южнее Атаскадеро у закрытого поворота (в сторону Санта-Барбары)", mapPoint: { x: 796, y: 2063 } }]
+      finish: [missionPoints.MP_SB_AT_03]
     },
     notes: "По прибытии помощь уже не понадобится и задание успешно завершится."
   },
@@ -248,9 +253,9 @@ const quests: Quest[] = [
     giver: "Рональд Финли",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.OxnardGasStation],
-      pickup: [],
-      finish: [missionPoints.LebecNorthTruckStopExit]
+      offer: [missionPoints.MP_OV_01],
+      pickup: [missionPoints.MP_OV_01],
+      finish: [missionPoints.MP_LB_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=R7KRSAPWhEg"
   },
@@ -261,9 +266,12 @@ const quests: Quest[] = [
     giver: "Хосе Рамирез",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage }],
+      offer: [
+        missionPoints.MP_BR_MW_01,
+        missionPoints.MP_MW_01
+      ],
       pickup: [],
-      finish: [missionPoints.MiWukVillageEast]
+      finish: [missionPoints.MP_BR_MW_03]
     },
     notes: "По прибытии помощь уже не понадобится и задание успешно завершится."
   },
@@ -274,9 +282,9 @@ const quests: Quest[] = [
     giver: "Джек Ален",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.BridgeportNorth],
-      pickup: [],
-      finish: [missionPoints.BishopOffice]
+      offer: [missionPoints.MP_BR_MD_02],
+      pickup: [missionPoints.MP_BR_MD_02],
+      finish: [missionPoints.MP_office_BI_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=bmQ-le4-ryk"
   },
@@ -287,9 +295,9 @@ const quests: Quest[] = [
     giver: "Чарльз Лэвис",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.RenoColfax],
-      pickup: [],
-      finish: [missionPoints.Sacramento]
+      offer: [missionPoints.MP_RE_06],
+      pickup: [missionPoints.MP_RE_06],
+      finish: [missionPoints.MP_SR_05]
     },
     walkthrough: "https://www.youtube.com/watch?v=a5-vMPBnOHo"
   },
@@ -300,9 +308,9 @@ const quests: Quest[] = [
     giver: `"Очень специальная доставка"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Между Рино и Колфаксом, при подъезде к Колфаксу", mapPoint: locations.RenoColfax }],
+      offer: [missionPoints.MP_CF_RN_02],
       pickup: [],
-      finish: [{ description: "Колфакс, ближе к выезду с базы, у церкви", mapPoint: locations.Colfax }]
+      finish: [missionPoints.MP_CF_02]
     },
     flags: {
       shortDeliveryTimer: true
@@ -318,11 +326,14 @@ const quests: Quest[] = [
     offer: "newspaper",
     locations: {
       offer: [
-        { description: "Бар около Колфакса", mapPoint: locations.Colfax },
-        { description: "Бар около Стэндиша", mapPoint: locations.Standish }
+        missionPoints.MP_bar_RE_ST,
+        missionPoints.MP_bar_BN_AL_01,
+        missionPoints.MP_Room_Alturas_Bar,
+        missionPoints.MP_bar_CF_RN,
+        missionPoints.MP_bar_CF_SR
       ],
-      pickup: [{ description: "Стэндиш, напротив заправки", mapPoint: locations.Standish }],
-      finish: [{ description: "Колфакс, около выезда с базы", mapPoint: locations.Colfax }]
+      pickup: [missionPoints.MP_ST_02],
+      finish: [missionPoints.MP_CF_03]
     },
     notes: `Необходимо прочитать объявление "Вывоз бытового мусора".`
   },
@@ -333,9 +344,9 @@ const quests: Quest[] = [
     giver: "Майкл Миллер",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.StandishReno],
-      pickup: [],
-      finish: [missionPoints.RenoWarehouse]
+      offer: [missionPoints.MP_RE_ST_02],
+      pickup: [missionPoints.MP_RE_ST_02],
+      finish: [missionPoints.MP_RE_02]
     },
     walkthrough: "https://www.youtube.com/watch?v=cPo8TdgrzOw"
   },
@@ -347,11 +358,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Сразу после базы Альтурас (из Стэндиша)", mapPoint: locations.Alturas },
-        { description: "Около Берни", mapPoint: locations.Burney }
+        missionPoints.MP_AL_02,
+        missionPoints.MP_AL_07,
+        missionPoints.MP_BN_AL_01,
+        missionPoints.MP_BN_03
       ],
       pickup: [],
-      finish: [{ description: "Между Альтурасом и Берни, между тракстопами, у горы", mapPoint: { x: 1079, y: 165 } }]
+      finish: [missionPoints.MP_BN_AL_04]
     },
     flags: {
       shortDeliveryTimer: true
@@ -367,11 +380,11 @@ const quests: Quest[] = [
     offer: "news",
     locations: {
       offer: [
-        { description: "При подъезде к базе Альтурас (из Стэндиша)", mapPoint: locations.Alturas },
-        { description: "При подъезде к Берни (из Реддинга)", mapPoint: locations.Burney }
+        missionPoints.MP_ST_AL_02,
+        missionPoints.MP_BN_AL_02
       ],
       pickup: [],
-      finish: [{ description: "Со стороны базы Альтурас, ближе к городу", mapPoint: locations.Alturas }]
+      finish: [missionPoints.MP_AL_05]
     },
     flags: {
       shortOfferTimer: true
@@ -385,9 +398,9 @@ const quests: Quest[] = [
     giver: "Николас Перепелов",
     offer: "news",
     locations: {
-      offer: [{ description: "Между Мохаве и Палмдейлом", mapPoint: { x: 1435, y: 2120 } }],
+      offer: [missionPoints.MP_PD_09],
       pickup: [],
-      finish: [{ description: "Южнее Палмдейла", mapPoint: locations.Palmdale }]
+      finish: [missionPoints.MP_PD_09]
     }
   },
   {
@@ -397,9 +410,11 @@ const quests: Quest[] = [
     giver: "Брюс Лэнгли",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар, около Берни, между Берни и Альтурасом", mapPoint: locations.BurneyTruckStop }],
+      offer: [
+        missionPoints.MP_bar_BN_AL_01
+      ],
       pickup: [],
-      finish: [missionPoints.AlturasCenter]
+      finish: [missionPoints.MP_AL_06]
     },
     walkthrough: "https://www.youtube.com/watch?v=QBTqStF7NLM"
   },
@@ -412,15 +427,17 @@ const quests: Quest[] = [
     offer: "news",
     locations: {
       offer: [
-        { description: "Напротив базы Сакраменто на пути от Колфакса", mapPoint: locations.Sacramento },
-        { description: "Паттерсон, при движении от базы к офису", mapPoint: locations.Patterson },
-        { description: "Тракстоп у Орленда при выезде с него", mapPoint: locations.Orland },
-        { description: "Около базы Берни", mapPoint: locations.Burney },
-        { description: "Тракстоп у Сан-Хосе при заезде на него", mapPoint: locations.SanJose },
-        { description: "Тракстоп Юкайи при заезде", mapPoint: locations.Ukiah }
+        missionPoints.MP_office_BN_01,
+        missionPoints.MP_office_OL_01,
+        missionPoints.MP_office_scrt_05,
+        missionPoints.MP_office_Ptrs_01,
+        missionPoints.MP_bar_UK_01,
+        missionPoints.MP_bar_sf_sj_truckstop,
+        missionPoints.MP_bar_eu_wv03,
+        missionPoints.MP_bar_eu_lgt_02
       ],
       pickup: [],
-      finish: [{ description: "Бар тракстопа между Юрикой и Легеттом", mapPoint: locations.LeggettTruckStop }]
+      finish: [missionPoints.MP_bar_eu_lgt_02]
     },
     flags: {
       shortOfferTimer: true
@@ -434,9 +451,9 @@ const quests: Quest[] = [
     giver: "Антонио Мартинез",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар тракстопа между Юрикой и Легеттом", mapPoint: locations.LeggettTruckStop }],
-      pickup: [{ description: "Напротив базы Легетт", mapPoint: locations.Leggett }],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
+      offer: [missionPoints.MP_bar_eu_lgt_02],
+      pickup: [missionPoints.MP_LG_01],
+      finish: [missionPoints.MP_OK_02]
     },
     blockers: ["dnm=WoodDelivery1"]
   },
@@ -448,11 +465,15 @@ const quests: Quest[] = [
     offer: "newspaper",
     locations: {
       offer: [
-        { description: "Бар, около Колфакса", mapPoint: locations.Colfax },
-        { description: "Бар, около Стэндиша", mapPoint: locations.Standish }
+        missionPoints.MP_Room_Alturas_Bar,
+        missionPoints.MP_bar_ST_AL_01,
+        missionPoints.MP_bar_BN_AL_01,
+        missionPoints.MP_bar_CF_RN,
+        missionPoints.MP_bar_RE_ST,
+        missionPoints.MP_bar_scrt04
       ],
-      pickup: [{ description: "На разъезде у базы Рино, при подъезде со стороны Колфакса", mapPoint: locations.Reno }],
-      finish: [{ description: "Колфакс, около выезда с базы", mapPoint: locations.Colfax }]
+      pickup: [missionPoints.MP_RE_03],
+      finish: [missionPoints.MP_CF_03]
     },
     walkthrough: "https://www.youtube.com/watch?v=fAtyONU9kfE"
   },
@@ -463,9 +484,13 @@ const quests: Quest[] = [
     giver: "CWA",
     offer: "radio",
     locations: {
-      offer: [{ description: "Окленд, на стоянке порта", mapPoint: locations.OaklandPort }],
-      pickup: [missionPoints.SanFranciscoOaklandEntry],
-      finish: [{ description: "Гринфилд, не доезжая до базы с севера, по правой стороне, за домами", mapPoint: locations.Greenfield }]
+      offer: [
+        missionPoints.MP_SF_AA_01,
+        missionPoints.MP_OK_01,
+        missionPoints.MP_SF_03
+      ],
+      pickup: [missionPoints.MP_SF_02],
+      finish: [missionPoints.MP_GF_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=EFbdnC24V2g"
   },
@@ -477,11 +502,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Кетлмен-Сити, на выезде с базы", mapPoint: locations.KettlemanCity },
-        { description: "Около Фресно", mapPoint: { x: 1114, y: 1623 } }
+        missionPoints.MP_FR_KM_05,
+        missionPoints.MP_KM_01,
+        missionPoints.MP_BK_03,
+        missionPoints.MP_FR_02
       ],
       pickup: [],
-      finish: [{ description: "На строящейся дороге между Кетлмен-Сити и Фресно, у развязки", mapPoint: { x: 1078, y: 1727 } }]
+      finish: [missionPoints.MP_FR_KM_03]
     },
     notes: "По прибытии помощь уже не понадобится и задание успешно завершится.",
     walkthrough: "https://www.youtube.com/watch?v=j6iGrVEdAjM"
@@ -495,11 +522,15 @@ const quests: Quest[] = [
     offer: "news",
     locations: {
       offer: [
-        { description: "Если отъехать от порта Окленда в сторону Сакраменто", mapPoint: { x: 565, y: 1010 } },
-        { description: "Если отъехать от порта Окленда в сторону Мантики", mapPoint: locations.OaklandTruckStop }
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_SB_AT_04,
+        missionPoints.MP_GF_AT_02,
+        missionPoints.MP_SF_SJ_03,
+        missionPoints.MP_OK_01,
+        missionPoints.MP_SF_01
       ],
       pickup: [],
-      finish: [missionPoints.SanJoseNorthGasStation]
+      finish: [missionPoints.MP_SJ_03]
     },
     blockers: ["short_aeroport=aero_start"],
     flags: {
@@ -514,9 +545,9 @@ const quests: Quest[] = [
     giver: "Полицейский департамент Сан-Хосе",
     offer: "radio",
     locations: {
-      offer: [{ description: "Севернее Сан-Хосе, напротив АЗС", mapPoint: locations.SanJose }],
-      pickup: [],
-      finish: [{ description: "Южнее Фресно, у тракстопа напротив строящийся дороги", mapPoint: locations.Fresno }]
+      offer: [missionPoints.MP_SJ_03],
+      pickup: [missionPoints.MP_SJ_03],
+      finish: [missionPoints.MP_FR_04]
     },
     blockers: ["altman_4=ko_ko"]
   },
@@ -527,9 +558,11 @@ const quests: Quest[] = [
     giver: "Дэвид Перез",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около поворота от Фресно к Кетлмен-Сити", mapPoint: { x: 1114, y: 1623 } }],
-      pickup: [{ description: "На повороте от Фресно к Кетлмен-Сити, около АЗС", mapPoint: { x: 1114, y: 1623 } }],
-      finish: [{ description: "Кетлмен-Сити, напротив заправки", mapPoint: locations.KettlemanCity }]
+      offer: [
+        missionPoints.MP_FR_05
+      ],
+      pickup: [missionPoints.MP_FR_05],
+      finish: [missionPoints.MP_KM_03]
     },
     notes: "Место подбора груза не указано на карте, сразу даётся конечная точка. Комбайн обнаруживаем чисто визуально.",
     walkthrough: "https://www.youtube.com/watch?v=FuapAljF3vg"
@@ -541,9 +574,9 @@ const quests: Quest[] = [
     giver: "Дэвид Перез",
     offer: "radio",
     locations: {
-      offer: [{ description: "У заправки в Кетлмен-Сити", mapPoint: { x: 996, y: 1835 } }],
-      pickup: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
-      finish: [{ description: "У поворота на Фресно за заправкой", mapPoint: locations.Fresno }]
+      offer: [missionPoints.MP_KM_02],
+      pickup: [],
+      finish: [missionPoints.MP_FR_06]
     },
     blockers: ["qDineev=qTransport2"]
   },
@@ -555,11 +588,11 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "На развороте-развязке при подъезде к Окленду южнее тракстопа (со стороны Мантики)", mapPoint: { x: 587, y: 1226 } },
-        { description: "Напротив тракстопа (со стороны Окленда к Мантике)", mapPoint: locations.OaklandTruckStop }
+        missionPoints.MP_OK_03,
+        missionPoints.MP_gs_Ok_01
       ],
       pickup: [],
-      finish: [missionPoints.OaklandRoundaboutEntrance]
+      finish: [missionPoints.MP_OK_04]
     },
     notes: "Удобнее выполнять при движении от Окленда к Мантике. По прибытии помощь уже не понадобится и задание успешно завершится.",
     walkthrough: "https://www.youtube.com/watch?v=E0REC7xLmB4"
@@ -571,9 +604,9 @@ const quests: Quest[] = [
     giver: "Рут Батлер",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.KettlemanEast],
-      pickup: [],
-      finish: [{ description: "Мотель на тракстопе у Мерседа", mapPoint: locations.Merced }]
+      offer: [missionPoints.MP_KM_01],
+      pickup: [missionPoints.MP_KM_01],
+      finish: [missionPoints.MP_motel_Mr_Fr]
     },
     walkthrough: "https://www.youtube.com/watch?v=VSxv7DUTpmg"
   },
@@ -585,11 +618,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "При въезде на тракстоп Мантики", mapPoint: locations.Manteca },
-        { description: "При движении от Мантики к Паттерсону", mapPoint: locations.Patterson }
+        missionPoints.MP_PS_02,
+        missionPoints.MP_MT_12,
+        missionPoints.MP_OK_03
       ],
-      pickup: [missionPoints.PattersonTruckStopWarehouse],
-      finish: [missionPoints.BurneyViewpoint]
+      pickup: [missionPoints.MP_PS_MT_01],
+      finish: [missionPoints.MP_RD_BN_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=ogvofGjGh8I"
   },
@@ -601,11 +635,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Чуть севернее Орленда", mapPoint: locations.Orland },
-        { description: "При подъезде к Реддингу со стороны Уивервилла", mapPoint: locations.Redding }
+        missionPoints.MP_RD_WV_02,
+        missionPoints.MP_RD_OL_02,
+        missionPoints.MP_RD_BN_02
       ],
-      pickup: [missionPoints.EurekaCenter],
-      finish: [{ description: "Около Реддинга, немного в сторону Берни", mapPoint: locations.Redding }]
+      pickup: [missionPoints.MP_EU_03],
+      finish: [missionPoints.MP_RD_03]
     },
     blockers: ["Storm_Express=call_3"],
     flags: {
@@ -620,9 +655,9 @@ const quests: Quest[] = [
     giver: `"Paloma Post"`,
     offer: "roadside",
     locations: {
-      offer: [missionPoints.ReddingWeaverville],
-      pickup: [],
-      finish: [{ description: "Бар в Уивервилле", mapPoint: locations.Weaverville }]
+      offer: [missionPoints.MP_RD_WV_01],
+      pickup: [missionPoints.MP_RD_WV_01],
+      finish: [missionPoints.MP_bar_WV_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=7kcZd3yNwbY"
   },
@@ -633,9 +668,9 @@ const quests: Quest[] = [
     giver: "Кеннет Робинсон",
     offer: "roadside",
     locations: {
-      offer: [{ description: "У базы Берни между въездом и выездом", mapPoint: locations.Burney }],
+      offer: [missionPoints.MP_BN_03],
       pickup: [],
-      finish: [missionPoints.AlturasTruckStopBar]
+      finish: [missionPoints.MP_Room_Alturas_Bar]
     },
     walkthrough: "https://www.youtube.com/watch?v=-Cty6m8fBFs"
   },
@@ -646,9 +681,16 @@ const quests: Quest[] = [
     giver: "Николас Перепелов",
     offer: "newspaper",
     locations: {
-      offer: [{ description: "Бары в окрестностях Берни", mapPoint: locations.Burney }],
+      offer: [
+        missionPoints.MP_Room_Alturas_Bar,
+        missionPoints.MP_bar_ST_AL_01,
+        missionPoints.MP_bar_BN_AL_01,
+        missionPoints.MP_bar_RD,
+        missionPoints.MP_bar_RE_ST,
+        missionPoints.MP_bar_WV_01
+      ],
       pickup: [],
-      finish: [missionPoints.BurneyViewpoint]
+      finish: [missionPoints.MP_RD_BN_01]
     },
     notes: `Необходимо прочитать объявление "О вреде алкоголя".`,
     walkthrough: "https://www.youtube.com/watch?v=9OoWfUFFCuI"
@@ -660,9 +702,9 @@ const quests: Quest[] = [
     giver: "Джеффри Гилмор",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Между Орлендом и поворотом на Сакраменто", mapPoint: { x: 663, y: 706 } }],
+      offer: [missionPoints.MP_OL_SR_02],
       pickup: [],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
+      finish: [missionPoints.MP_OK_02]
     },
     walkthrough: "https://www.youtube.com/watch?v=FX6zmQgBrRY"
   },
@@ -673,9 +715,12 @@ const quests: Quest[] = [
     giver: `"Caltrak"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Оклендом и Сакраменто, чуть восточнее тракстопа", mapPoint: { x: 605, y: 961 } }],
-      pickup: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
-      finish: [{ description: "Юкайя, заправка на тракстопе", mapPoint: locations.Ukiah }]
+      offer: [
+        missionPoints.MP_OK_03,
+        missionPoints.MP_Ok_Sr_02
+      ],
+      pickup: [missionPoints.MP_OK_02],
+      finish: [missionPoints.MP_gs_UK_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=qGVDxrKJYFs"
   },
@@ -686,9 +731,9 @@ const quests: Quest[] = [
     giver: "Рут Рассел",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.ReddingWeaverville],
-      pickup: [],
-      finish: [{ description: "На въезде в Уивервилл", mapPoint: locations.Weaverville }]
+      offer: [missionPoints.MP_RD_WV_01],
+      pickup: [missionPoints.MP_RD_WV_01],
+      finish: [missionPoints.MP_WV_01]
     },
     blockers: ["Storm_Express=storm_4"]
   },
@@ -700,11 +745,11 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "На полпути между Реддингом и Уивервиллем", mapPoint: locations.Redding },
-        { description: "Около Юрики со стороны Уивервилла", mapPoint: locations.Eureka }
+        missionPoints.MP_EU_WV_01,
+        missionPoints.MP_RD_WV_02
       ],
-      pickup: [{ description: "Уивервилл, центр города", mapPoint: locations.Weaverville }],
-      finish: [missionPoints.LeggettBear]
+      pickup: [missionPoints.MP_WV_04],
+      finish: [missionPoints.MP_EU_LG_01]
     },
     flags: {
       shortOfferTimer: true
@@ -718,9 +763,14 @@ const quests: Quest[] = [
     giver: `"Caltrak"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к Мохаве", mapPoint: { x: 1392, y: 1999 } }],
-      pickup: [missionPoints.MojaveTruckStop],
-      finish: [{ description: "Тракстоп между Лебеком и Лос-Анджелес, у СТО", mapPoint: locations.LebecSouthTruckStop }]
+      offer: [
+        missionPoints.MP_PL_MJ_02,
+        missionPoints.MP_MJ_LP_01,
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_PL_MJ_02
+      ],
+      pickup: [missionPoints.MP_MJ_03],
+      finish: [missionPoints.MP_repair_LA_LB]
     }
   },
   {
@@ -730,9 +780,9 @@ const quests: Quest[] = [
     giver: "Хуан Лонг",
     offer: "radio",
     locations: {
-      offer: [missionPoints.PalmdaleOffice],
-      pickup: [{ description: "Склад напротив тракстопа в Палмдейле", mapPoint: { x: 1439, y: 2154 } }],
-      finish: [missionPoints.PalmdaleWarehouse]
+      offer: [missionPoints.MP_PD_08],
+      pickup: [missionPoints.MP_PD_06],
+      finish: [missionPoints.MP_PD_01]
     },
     notes: "При движении к Мохаве следует притормозить у разворота чтобы воспользоваться им, дабы не уехать достаточно далеко пока идёт диалог.",
     walkthrough: "https://www.youtube.com/watch?v=JjdZ_d3lk4U"
@@ -745,9 +795,13 @@ const quests: Quest[] = [
     giver: `"Bred Motors Bild"`,
     offer: "news",
     locations: {
-      offer: [{ description: "Севернее Мохаве", mapPoint: locations.RedRockCanyon }],
+      offer: [
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_MJ_LP_02,
+        missionPoints.MP_BK_MJ_01
+      ],
       pickup: [],
-      finish: [missionPoints.MojaveWarehouseEntry]
+      finish: [missionPoints.MP_MJ_02]
     },
     flags: {
       shortOfferTimer: true
@@ -761,9 +815,9 @@ const quests: Quest[] = [
     giver: `"Bred Motors Bild"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Мохаве, напротив въезда на базу", mapPoint: locations.Mojave }],
-      pickup: [missionPoints.MojaveRangeEntrance],
-      finish: [missionPoints.OaklandSacramentoEastTruckStop]
+      offer: [missionPoints.MP_MJ_02],
+      pickup: [missionPoints.MP_PL_MJ_01],
+      finish: [missionPoints.MP_Ok_Sr_02]
     },
     blockers: ["altman_4=poligon"]
   },
@@ -774,9 +828,9 @@ const quests: Quest[] = [
     giver: "Элизабет Паркер",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Напротив заправки у базы Палмдейл", mapPoint: locations.Palmdale }],
+      offer: [missionPoints.MP_PD_02],
       pickup: [],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
+      finish: [missionPoints.MP_OK_02]
     },
     notes: "Чтобы взять пассажирку, следует немного завернуть на площадку перед домиком, где она стоит.",
     walkthrough: "https://www.youtube.com/watch?v=SeVuSt-_YmI"
@@ -788,9 +842,9 @@ const quests: Quest[] = [
     giver: "Грегори Ривера",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Не доезжая базы Мерсед из Фресно", mapPoint: { x: 1000, y: 1461 } }],
+      offer: [missionPoints.MP_Mc_Fr_01],
       pickup: [],
-      finish: [{ description: "Сан-Хосе, около заправки рядом с базой", mapPoint: locations.SanJose }]
+      finish: [missionPoints.MP_SJ_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=fdcNqhM-GF8"
   },
@@ -801,9 +855,14 @@ const quests: Quest[] = [
     giver: "Джон Ли",
     offer: "radio",
     locations: {
-      offer: [{ description: "Недалеко от пересечения Окснард - Санта-Барбара - Лебек", mapPoint: { x: 1099, y: 2265 } }],
-      pickup: [{ description: "Окснард, рядом с базой, напротив офиса", mapPoint: locations.Oxnard }],
-      finish: [{ description: "Атаскадеро, площадка справа при подъезде к тракстопу", mapPoint: locations.Atascadero }]
+      offer: [
+        missionPoints.MP_LA_01,
+        missionPoints.MP_OV_SB_02,
+        missionPoints.MP_OV_LB_01,
+        missionPoints.MP_LA_LB_01
+      ],
+      pickup: [missionPoints.MP_OV_09],
+      finish: [missionPoints.MP_AT_06]
     },
     blockers: ["altman_4=help_2"],
     walkthrough: "https://www.youtube.com/watch?v=EaChT8veT6A"
@@ -815,9 +874,9 @@ const quests: Quest[] = [
     giver: `"Очень специальная доставка"`,
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SanJoseNorthGasStation],
-      pickup: [],
-      finish: [missionPoints.OaklandSacramentoEastTruckStop]
+      offer: [missionPoints.MP_SJ_03],
+      pickup: [missionPoints.MP_SJ_03],
+      finish: [missionPoints.MP_Ok_Sr_02]
     }
   },
   {
@@ -827,9 +886,9 @@ const quests: Quest[] = [
     giver: "Хуан Лонг",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Небольшая площадка между Бриджпортом и Ми-Вук-Виллидж около посёлка в горах", mapPoint: { x: 1127, y: 1064 } }],
+      offer: [missionPoints.MP_BR_MW_01],
       pickup: [],
-      finish: [{ description: "Ми-Вук-Виллидж, напротив базы", mapPoint: locations.MiWukVillage }]
+      finish: [missionPoints.MP_MW_02]
     },
     flags: {
       shortDeliveryTimer: true
@@ -842,9 +901,9 @@ const quests: Quest[] = [
     giver: "Рональд Кембл",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Паттерсон, под мостом на дополнительной дороге между базой и офисом", mapPoint: locations.Patterson }],
+      offer: [missionPoints.MP_PS_02],
       pickup: [],
-      finish: [missionPoints.OaklandTruckStopBar]
+      finish: [missionPoints.MP_bar_Ok_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=d5JBhh79QIM"
   },
@@ -855,9 +914,9 @@ const quests: Quest[] = [
     giver: "Сара Барнес",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Между Бриджпортом и Бишопом", mapPoint: { x: 1322, y: 1202 } }],
+      offer: [missionPoints.MP_BI_BR_02],
       pickup: [],
-      finish: [missionPoints.BishopCafe]
+      finish: [missionPoints.MP_BI_03]
     },
     walkthrough: "https://www.youtube.com/watch?v=004b3EKB6dQ"
   },
@@ -868,9 +927,9 @@ const quests: Quest[] = [
     giver: "Тимоти Стаут",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Не доезжая тракстопа из Мохаве в Лон-Пайн (Red Rock Canyon)", mapPoint: locations.RedRockCanyon }],
+      offer: [missionPoints.MP_MJ_LP_01],
       pickup: [],
-      finish: [missionPoints.RenoGasStation]
+      finish: [missionPoints.MP_RE_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=u3t6cdXa3eM"
   },
@@ -881,9 +940,9 @@ const quests: Quest[] = [
     giver: "Майкл Долтон",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SanDiegoNorth],
-      pickup: [],
-      finish: [missionPoints.LosAngelesSanClemente]
+      offer: [missionPoints.MP_SD_01],
+      pickup: [missionPoints.MP_SD_01],
+      finish: [missionPoints.MP_LA_SC_02]
     },
     walkthrough: "https://www.youtube.com/watch?v=pykdIzRvegw"
   },
@@ -895,14 +954,14 @@ const quests: Quest[] = [
     offer: "newspaper",
     locations: {
       offer: [
-        missionPoints.SanClementeSouthTruckStopBar
-        // "MP_Room_sd_tem_02_bar",
-        // "MP_Room_SC_LA_Bar",
-        // "MP_bar_VV_LA_01",
-        // "MP_bar_LA_TM_01"
+        missionPoints.MP_Room_SD_SC_Bar,
+        missionPoints.MP_Room_sd_tem_02_bar,
+        missionPoints.MP_Room_SC_LA_Bar,
+        missionPoints.MP_bar_VV_LA_01,
+        missionPoints.MP_bar_LA_TM_01
       ],
       pickup: [],
-      finish: [{ description: "Набережная Сан-Диего", mapPoint: { x: 1623, y: 2788 } }]
+      finish: [missionPoints.MP_SD_02]
     },
     notes: `Необходимо прочитать объявление "Звезда Индии" и принять задание в журнале.`,
     walkthrough: "https://www.youtube.com/watch?v=5AHALREDnyY"
@@ -914,9 +973,9 @@ const quests: Quest[] = [
     giver: "Джозеф Васкез",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.TemeculaFromSanDiego],
-      pickup: [],
-      finish: [missionPoints.SanClementeSouthTruckStopBar]
+      offer: [missionPoints.MP_TM_01],
+      pickup: [missionPoints.MP_TM_01],
+      finish: [missionPoints.MP_Room_SD_SC_Bar]
     },
     walkthrough: "https://www.youtube.com/watch?v=8H0b1H0llxI"
   },
@@ -929,11 +988,12 @@ const quests: Quest[] = [
     offer: "news",
     locations: {
       offer: [
-        { description: "Барстоу - Викторвилл", mapPoint: { x: 1653, y: 2175 } },
-        { description: "Около тракстопа Темекьюлы", mapPoint: locations.Temecula }
+        missionPoints.MP_LA_TM_01,
+        missionPoints.MP_LA_TM_03,
+        missionPoints.MP_BS_VV_02
       ],
       pickup: [],
-      finish: [missionPoints.VictorvilleTruckStopMotel]
+      finish: [missionPoints.MP_motel_VV_LA_01]
     }
   },
   {
@@ -943,9 +1003,9 @@ const quests: Quest[] = [
     giver: `"Capital Motors"`,
     offer: "radio",
     locations: {
-      offer: [missionPoints.VictorvilleTruckStopMotel],
-      pickup: [{ description: "Стоянка на тракстопе Викторвилла", mapPoint: locations.VictorvilleTruckStop }],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      offer: [missionPoints.MP_motel_VV_LA_01],
+      pickup: [missionPoints.MP_motel_VV_LA_01],
+      finish: [missionPoints.MP_SD_05]
     },
     blockers: ["altman_4=cars"]
   },
@@ -957,11 +1017,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Мохаве и Барстоу", mapPoint: locations.MojaveBarstow },
-        { description: "Около Викторвилла", mapPoint: locations.Victorville }
+        missionPoints.MP_MJ_BS_01,
+        missionPoints.MP_BS_VV_02,
+        missionPoints.MP_VV_LA_01,
+        missionPoints.MP_MJ_BS_01
       ],
-      pickup: [missionPoints.BarstowWarehouse],
-      finish: [missionPoints.VictorvilleGasStation]
+      pickup: [missionPoints.MP_BS_01],
+      finish: [missionPoints.MP_gs_VV_02]
     }
   },
   {
@@ -971,9 +1033,9 @@ const quests: Quest[] = [
     giver: "Билл Рассел",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Между Мохаве и Барстоу", mapPoint: locations.MojaveBarstow }],
+      offer: [missionPoints.MP_MJ_BS_01],
       pickup: [],
-      finish: [{ description: "Тракстоп чуть южнее Фресно, бар", mapPoint: { x: 1178, y: 1639 } }]
+      finish: [missionPoints.MP_Bar_BK_FR_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=KHN1yzvjw0I"
   },
@@ -984,9 +1046,11 @@ const quests: Quest[] = [
     giver: "Роберт Сойер",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар на тракстопе между Бишопом и Лон-Пайн", mapPoint: locations.LonePineTruckStop }],
+      offer: [
+        missionPoints.MP_bar_LP_BI_01
+      ],
       pickup: [],
-      finish: [missionPoints.BishopCafe]
+      finish: [missionPoints.MP_BI_03]
     },
     blockers: ["qDineev=qTransport5"],
     walkthrough: "https://www.youtube.com/watch?v=TjqztGir350"
@@ -998,9 +1062,9 @@ const quests: Quest[] = [
     giver: "Кристин Стэнтон",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.MiWukVillageWarehouse],
-      pickup: [],
-      finish: [{ description: "Бриджпорт, в городе, около выезда с базы", mapPoint: locations.Bridgeport }]
+      offer: [missionPoints.MP_MW_01],
+      pickup: [missionPoints.MP_MW_01],
+      finish: [missionPoints.MP_BR_04]
     }
   },
   {
@@ -1011,11 +1075,12 @@ const quests: Quest[] = [
     offer: "newspaper",
     locations: {
       offer: [
-        { description: "Бар около Бишопа", mapPoint: locations.Bishop },
-        { description: "Бар около Бриджпорта", mapPoint: locations.Bridgeport }
+        missionPoints.MP_bar_RE_MD,
+        missionPoints.MP_bar_LP_BI_01,
+        missionPoints.MP_bar_MT_MW_01
       ],
-      pickup: [{ description: "Тракстоп между Бишопом и Бриджпортом", mapPoint: { x: 1301, y: 1147 } }],
-      finish: [missionPoints.MiWukVillageWarehouse]
+      pickup: [missionPoints.MP_bar_BI_BR_01],
+      finish: [missionPoints.MP_MW_01]
     },
     notes: `Если не получается сдать груз, берем попутчика по заданию "Кристина".`
   },
@@ -1026,9 +1091,14 @@ const quests: Quest[] = [
     giver: "Аэропорт Сан-Хосе",
     offer: "news",
     locations: {
-      offer: [{ description: "Окленд, при проезде мимо стоянки порта", mapPoint: locations.OaklandPort }],
-      pickup: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
-      finish: [{ description: "Сан-Хосе, севернее базы, не доезжая тракстопа, рядом со зданием аэропорта", mapPoint: locations.SanJose }]
+      offer: [
+        missionPoints.MP_OK_01,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_OK_04,
+        missionPoints.MP_OK_02
+      ],
+      pickup: [missionPoints.MP_OK_02],
+      finish: [missionPoints.MP_SF_SJ_04]
     },
     blockers: ["short_port=musor_5"]
   },
@@ -1039,9 +1109,9 @@ const quests: Quest[] = [
     giver: "Томас Батлер",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Между Кетлмен-Сити и Паттерсоном", mapPoint: { x: 941, y: 1803 } }],
+      offer: [missionPoints.MP_KM_PT_04],
       pickup: [],
-      finish: [{ description: "Тракстоп южнее Паттерсона, мотель", mapPoint: locations.PattersonSouthTruckStop }]
+      finish: [missionPoints.MP_Ktlm_Ptrs_Motel]
     },
     flags: {
       shortDeliveryTimer: true
@@ -1056,9 +1126,9 @@ const quests: Quest[] = [
     giver: "Билл МакКензи",
     offer: "roadside",
     locations: {
-      offer: [{ description: "У южного въезда на тракстоп между Кетлмен-Сити и Паттерсоном", mapPoint: { x: 933, y: 1704 } }],
+      offer: [missionPoints.MP_KM_PT_03],
       pickup: [],
-      finish: [{ description: "Паттерсон, напротив базы, под мостом", mapPoint: locations.Patterson }]
+      finish: [missionPoints.MP_PS_06]
     },
     walkthrough: "https://www.youtube.com/watch?v=e0MNaaSz2xc"
   },
@@ -1069,9 +1139,11 @@ const quests: Quest[] = [
     giver: "Мэри Рамирез",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Недалеко от Мантики в сторону Сакраменто, чуть в стороне от трассы", mapPoint: locations.SacramentoManteca }],
+      offer: [
+        missionPoints.MP_MT_SR_02
+      ],
       pickup: [],
-      finish: [missionPoints.MantecaAutoService]
+      finish: [missionPoints.MP_MT_05]
     },
     notes: "Это задание активирует цепочку заданий от Ловкого Чарли.",
     walkthrough: "https://www.youtube.com/watch?v=HNoS7fx_hb4"
@@ -1083,9 +1155,9 @@ const quests: Quest[] = [
     giver: "Дебора Хьюз",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.ReddingWeaverville],
-      pickup: [],
-      finish: [{ description: "Бар в городе Уивервилл", mapPoint: locations.Weaverville }]
+      offer: [missionPoints.MP_RD_WV_01],
+      pickup: [missionPoints.MP_RD_WV_01],
+      finish: [missionPoints.MP_bar_WV_01]
     },
     blockers: ["qDineev=qPoputchik14"]
   },
@@ -1096,9 +1168,11 @@ const quests: Quest[] = [
     giver: "Роберт Симонс",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Под мостом на разъезде Фресно-тракстоп-ремонтируемая дорога", mapPoint: { x: 1146, y: 1664 } }],
+      offer: [
+        missionPoints.MP_BK_FR_04
+      ],
       pickup: [],
-      finish: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }]
+      finish: [missionPoints.MP_Office_BK_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=lXy-uuB7qE8"
   },
@@ -1109,9 +1183,9 @@ const quests: Quest[] = [
     giver: "Майкл Фостер",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.LosAngelesWarehouse],
-      pickup: [],
-      finish: [missionPoints.SanClementeNorthTruckStopBar]
+      offer: [missionPoints.MP_LA_02],
+      pickup: [missionPoints.MP_LA_02],
+      finish: [missionPoints.MP_Room_SC_LA_Bar]
     },
     flags: {
       shortDeliveryTimer: true
@@ -1125,9 +1199,9 @@ const quests: Quest[] = [
     giver: "Рут Рассел",
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к стоянке порта Окленда", mapPoint: locations.OaklandPort }],
-      pickup: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
-      finish: [{ description: "Уивервилл, у въезда в город (со стороны Реддинга)", mapPoint: locations.Weaverville }]
+      offer: [missionPoints.MP_OK_02],
+      pickup: [missionPoints.MP_OK_02],
+      finish: [missionPoints.MP_WV_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=llLyW71vDjc"
   },
@@ -1138,9 +1212,9 @@ const quests: Quest[] = [
     giver: "Карлос Веласкез",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Недалеко от поворота от Сакраменто (в сторону Орленда)", mapPoint: locations.Sacramento }],
+      offer: [missionPoints.MP_SR_03],
       pickup: [],
-      finish: [{ description: "Бар на тракстопе Орленда", mapPoint: locations.Orland }]
+      finish: [missionPoints.MP_bar_OL]
     }
   },
   {
@@ -1150,9 +1224,9 @@ const quests: Quest[] = [
     giver: "Брюс Симонс",
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к мосту около Юкайи", mapPoint: { x: 167, y: 889 } }],
-      pickup: [{ description: "У моста на выезде из Юкайи", mapPoint: { x: 167, y: 889 } }],
-      finish: [{ description: "Сан-Хосе, около заправки рядом с базой", mapPoint: locations.SanJose }]
+      offer: [missionPoints.MP_SF_UK_01],
+      pickup: [missionPoints.MP_SF_UK_01],
+      finish: [missionPoints.MP_SJ_01]
     },
     notes: "Через некоторое время после доставки появляются новости о безобразиях осьминога в бассейне. Точка взятия груза не указана, прицеп ищем сами.",
     walkthrough: "https://www.youtube.com/watch?v=vfMMhqtI2mk"
@@ -1164,9 +1238,9 @@ const quests: Quest[] = [
     giver: "Хосе Рамирез",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.FresnoKettleman],
-      pickup: [],
-      finish: [{ description: "Лебек, в середине тракстопа, около мотеля", mapPoint: locations.LebecNorthTruckStop }]
+      offer: [missionPoints.MP_FR_KM_05],
+      pickup: [missionPoints.MP_FR_KM_05],
+      finish: [missionPoints.MP_Motel_lb]
     },
     notes: "Возможно несанкционированное перемещение прицепа с начальной точки.",
     walkthrough: "https://www.youtube.com/watch?v=XlE_uB8jtwY"
@@ -1178,9 +1252,9 @@ const quests: Quest[] = [
     giver: "Анжела Рассел",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SantaBarbaraBoatStation],
-      pickup: [],
-      finish: [{ description: "Мотель на тракстопе Окснарда", mapPoint: locations.Oxnard }]
+      offer: [missionPoints.MP_OV_SB_03],
+      pickup: [missionPoints.MP_OV_SB_03],
+      finish: [missionPoints.MP_Oxnard_Motel_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=Emxzaq4jFaI"
   },
@@ -1193,11 +1267,15 @@ const quests: Quest[] = [
     offer: "news",
     locations: {
       offer: [
-        { description: "По дороге к Санта-Барбаре", mapPoint: locations.SantaBarbaraBoatStation },
-        { description: "У базы Лебека", mapPoint: locations.Lebec }
+        missionPoints.MP_OV_SB_01,
+        missionPoints.MP_OV_LB_01,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_KM_PT_04,
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_GF_AT_02
       ],
       pickup: [],
-      finish: [missionPoints.SantaBarbaraBoatStation]
+      finish: [missionPoints.MP_OV_SB_03]
     },
     blockers: ["altman_4=passenger"],
     flags: {
@@ -1213,9 +1291,9 @@ const quests: Quest[] = [
     giver: "Джанет Гриффин",
     offer: "radio",
     locations: {
-      offer: [{ description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)", mapPoint: locations.SantaBarbaraBoatStation }],
-      pickup: [],
-      finish: [missionPoints.LebecOutskirts]
+      offer: [missionPoints.MP_OV_SB_03],
+      pickup: [missionPoints.MP_OV_SB_03],
+      finish: [missionPoints.MP_LB_02]
     },
     blockers: ["altman_4=big_kit"]
   },
@@ -1227,9 +1305,14 @@ const quests: Quest[] = [
     giver: "Фред Батлер",
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Бейкерсфилдом и Мохаве, район ветряков", mapPoint: locations.MojaveWindmills }],
+      offer: [
+        missionPoints.MP_BK_MJ_02,
+        missionPoints.MP_motel_MJ_LP_01,
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_BK_MJ_01
+      ],
       pickup: [],
-      finish: [missionPoints.MojaveWarehouseEntry]
+      finish: [missionPoints.MP_MJ_02]
     },
     blockers: ["altman_4=car_viever"],
     walkthrough: "https://www.youtube.com/watch?v=UN8h-Isymk0"
@@ -1241,9 +1324,9 @@ const quests: Quest[] = [
     giver: "Чарльз Лэвис",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Мохаве, напротив въезда на базу", mapPoint: locations.Mojave }],
+      offer: [missionPoints.MP_MJ_02],
       pickup: [],
-      finish: [{ description: "Фресно, не доезжая базы, на разделительной полосе около поворота на Кетлмен-Сити", mapPoint: locations.Fresno }]
+      finish: [missionPoints.MP_FR_02]
     },
     blockers: ["altman_4=vis_test"]
   },
@@ -1255,13 +1338,16 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [
-        { description: "Между Бейкерсфилдом и Мохаве, район ветряков", mapPoint: locations.MojaveWindmills },
-        { description: "Между Мохаве и Лон-Пайн", mapPoint: locations.RedRockCanyon },
-        { description: "Между Палмдейлом и Мохаве (на разделительной)", mapPoint: { x: 1392, y: 1999 } },
-        { description: "Напротив поворота к базе Палмдейла", mapPoint: locations.Palmdale }
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_MJ_LP_02,
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_PD_09,
+        missionPoints.MP_PD_05,
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_PL_MJ_02
       ],
       pickup: [],
-      finish: [{ description: "Тракстоп в Мохаве, в баре", mapPoint: locations.MojaveTruckStop }]
+      finish: [missionPoints.MP_bar_MJ_01]
     },
     blockers: ["Storm_Express=bad_boy"]
   },
@@ -1272,9 +1358,9 @@ const quests: Quest[] = [
     giver: "Тимоти Беннет",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SanClementeSanDiego],
-      pickup: [],
-      finish: [missionPoints.SanDiegoWaterfront]
+      offer: [missionPoints.MP_SD_SC_02],
+      pickup: [missionPoints.MP_SD_SC_02],
+      finish: [missionPoints.MP_SD_03]
     },
     notes: "До выполнения этого задания цепочка от казино продолжаться не будет.",
     walkthrough: "https://www.youtube.com/watch?v=kuXLqrb_x-I"
@@ -1286,9 +1372,11 @@ const quests: Quest[] = [
     giver: "Сьюзан Хьюитт",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Ми-Вук-Виллидж, напротив заправки", mapPoint: locations.MiWukVillage }],
+      offer: [
+        missionPoints.MP_MW_02
+      ],
       pickup: [],
-      finish: [{ description: "Мантика, перед заправкой, не доезжая базы", mapPoint: locations.Manteca }]
+      finish: [missionPoints.MP_MT_04]
     },
     walkthrough: "https://www.youtube.com/watch?v=MFOAcDLaBdQ"
   },
@@ -1299,9 +1387,11 @@ const quests: Quest[] = [
     giver: "Марта Брайт",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
+      offer: [
+        missionPoints.MP_PS_01
+      ],
       pickup: [],
-      finish: [{ description: "Бриджпорт, заправка у базы", mapPoint: locations.Bridgeport }]
+      finish: [missionPoints.MP_gs_BR_01]
     },
     notes: "Открывает цепочку заданий от Mitchel Apple."
   },
@@ -1312,9 +1402,11 @@ const quests: Quest[] = [
     giver: "Джейсон Нэш",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Между Темекьюлой и Сан-Диего", mapPoint: { x: 1680, y: 2660 } }],
+      offer: [
+        missionPoints.MP_SD_TM_02
+      ],
       pickup: [],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      finish: [missionPoints.MP_SD_05]
     },
     walkthrough: "https://www.youtube.com/watch?v=JL89I84oBBI"
   },
@@ -1325,9 +1417,9 @@ const quests: Quest[] = [
     giver: "Сара Вуд",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.TemeculaFromSanDiego],
-      pickup: [],
-      finish: [missionPoints.SanClementeTemeculaLosAngelesJunction]
+      offer: [missionPoints.MP_TM_01],
+      pickup: [missionPoints.MP_TM_01],
+      finish: [missionPoints.MP_LA_05]
     }
   },
   {
@@ -1337,9 +1429,9 @@ const quests: Quest[] = [
     giver: "Карлос Торрез",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SanClementeWarehouse],
-      pickup: [],
-      finish: [missionPoints.BishopCity]
+      offer: [missionPoints.MP_SC_02],
+      pickup: [missionPoints.MP_SC_02],
+      finish: [missionPoints.MP_BI_02]
     },
     walkthrough: "https://www.youtube.com/watch?v=T_qcselQCHY"
   },
@@ -1350,9 +1442,9 @@ const quests: Quest[] = [
     giver: "Сьюзан Хилл",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.TemeculaFromSanDiego],
-      pickup: [],
-      finish: [{ description: "Бар между Стэндишем и Альтурасом", mapPoint: locations.StandishNorthTruckStop }]
+      offer: [missionPoints.MP_TM_01],
+      pickup: [missionPoints.MP_TM_01],
+      finish: [missionPoints.MP_bar_ST_AL_01]
     },
     blockers: ["qDineev=star"],
     walkthrough: "https://www.youtube.com/watch?v=z7KHESMHAak"
@@ -1364,9 +1456,9 @@ const quests: Quest[] = [
     giver: "Маргарет Брукс",
     offer: "bar",
     locations: {
-      offer: [missionPoints.AlturasTruckStopBar],
-      pickup: [],
-      finish: [missionPoints.StandishSouthTruckStopBar]
+      offer: [missionPoints.MP_Room_Alturas_Bar],
+      pickup: [missionPoints.MP_Room_Alturas_Bar],
+      finish: [missionPoints.MP_bar_RE_ST]
     },
     blockers: ["qDineev=star"]
   },
@@ -1378,11 +1470,10 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [
-        { description: "Бары около Колфакса", mapPoint: locations.Colfax },
-        { description: "Бары около Стэндиша", mapPoint: locations.Standish }
+        missionPoints.MP_OL_05
       ],
-      pickup: [missionPoints.OrlandWarehouse],
-      finish: [{ description: "Колфакс, заправка напротив базы", mapPoint: locations.Colfax }]
+      pickup: [missionPoints.MP_OL_05],
+      finish: [missionPoints.MP_GS_CF_02]
     },
     notes: `Необходимо прочитать объявление "Надёжный человек для хорошей работы".`
   },
@@ -1393,12 +1484,9 @@ const quests: Quest[] = [
     giver: "Барбара Кларк",
     offer: "newspaper",
     locations: {
-      offer: [
-        { description: "Бары в окрестностях Орленда", mapPoint: locations.Orland },
-        missionPoints.OaklandTruckStopBar
-      ],
-      pickup: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
-      finish: [{ description: "Орленд, напротив базы", mapPoint: locations.Orland }]
+      offer: [missionPoints.MP_bar_Ok_01],
+      pickup: [missionPoints.MP_OK_01],
+      finish: [missionPoints.MP_OL_05]
     },
     blockers: ["altman_4=poezd"],
     notes: "$100 000 за доставку. Неустойка более $5 млн."
@@ -1410,9 +1498,11 @@ const quests: Quest[] = [
     giver: "Аманда Хейз",
     offer: "roadside",
     locations: {
-      offer: [{ description: `Сан-Франциско, недалеко от въезда в город со стороны моста "Золотые ворота"`, mapPoint: locations.SanFrancisco }],
+      offer: [
+        missionPoints.MP_SF_03
+      ],
       pickup: [],
-      finish: [{ description: "Гринфилд, у домов напротив базы", mapPoint: locations.Greenfield }]
+      finish: [missionPoints.MP_GF_03]
     },
     walkthrough: "https://www.youtube.com/watch?v=XL5hdwIxcng"
   },
@@ -1424,11 +1514,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Около Лебека", mapPoint: locations.Lebec },
-        { description: "Поворот от ЛА на Лебек из Окснарда", mapPoint: locations.LebecOxnardLA }
+        missionPoints.MP_LA_LB_04,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_LA_01
       ],
-      pickup: [{ description: "Тракстоп между Лебеком и ЛА (у мотеля)", mapPoint: locations.LebecSouthTruckStop }],
-      finish: [missionPoints.LosAngelesWarehouse]
+      pickup: [missionPoints.MP_Motel_LA_LB_01],
+      finish: [missionPoints.MP_LA_02]
     },
     blockers: ["altman_4=casino_man"]
   },
@@ -1439,9 +1530,9 @@ const quests: Quest[] = [
     giver: "Гарри Бреннан",
     offer: "radio",
     locations: {
-      offer: [missionPoints.LosAngelesWarehouse],
-      pickup: [missionPoints.LosAngelesWarehouse],
-      finish: [missionPoints.PalmdaleWarehouse]
+      offer: [missionPoints.MP_LA_02],
+      pickup: [missionPoints.MP_LA_02],
+      finish: [missionPoints.MP_PD_01]
     },
     blockers: ["qDineev=qPoputchik1"],
     notes: "Место подбора груза не указано на карте, сразу даётся конечная точка. Груз берём около базы ЛА."
@@ -1453,9 +1544,11 @@ const quests: Quest[] = [
     giver: "Дэвид Хоган",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Напротив тракстопа в Окснарде", mapPoint: locations.Oxnard }],
+      offer: [
+        missionPoints.MP_OV_10
+      ],
       pickup: [],
-      finish: [{ description: "Санта-Барбара, бар в городе", mapPoint: locations.SantaBarbara }]
+      finish: [missionPoints.MP_Bar_SB_01]
     },
     blockers: ["qDineev=qTrixy1", "altman_4=passenger"]
   },
@@ -1466,9 +1559,11 @@ const quests: Quest[] = [
     giver: "Грегори Ривера",
     offer: "roadside",
     locations: {
-      offer: [{ description: "У въезда на базу Сан-Хосе", mapPoint: locations.SanJose }],
+      offer: [
+        missionPoints.MP_SJ_02
+      ],
       pickup: [],
-      finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
+      finish: [missionPoints.MP_KM_02]
     },
     walkthrough: "https://www.youtube.com/watch?v=tFizmd0CO1U"
   },
@@ -1479,9 +1574,9 @@ const quests: Quest[] = [
     giver: "Джейсон Харрис",
     offer: "news",
     locations: {
-      offer: [{ description: "Около базы Кетлмен-Сити", mapPoint: locations.KettlemanCity }],
-      pickup: [missionPoints.FresnoKettleman],
-      finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
+      offer: [missionPoints.MP_FR_KM_05],
+      pickup: [],
+      finish: [missionPoints.MP_KM_02]
     },
     blockers: ["short_army=army_dress"]
   },
@@ -1492,9 +1587,11 @@ const quests: Quest[] = [
     giver: "Рут Батлер",
     offer: "roadside",
     locations: {
-      offer: [{ description: "У самого въезда на базу Мерсед", mapPoint: locations.Merced }],
+      offer: [
+        missionPoints.MP_MR_01
+      ],
       pickup: [],
-      finish: [missionPoints.OaklandTruckStopBar]
+      finish: [missionPoints.MP_bar_Ok_01]
     },
     blockers: ["qDineev=qPoputchik2"],
     walkthrough: "https://www.youtube.com/watch?v=cvJdY-abUhM"
@@ -1506,9 +1603,11 @@ const quests: Quest[] = [
     giver: "Мэри Мелендез",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Между Мантикой и Сакраменто", mapPoint: locations.SacramentoManteca }],
+      offer: [
+        missionPoints.MP_MT_SR_02
+      ],
       pickup: [],
-      finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со стороны Сакраменто", mapPoint: locations.Colfax }]
+      finish: [missionPoints.MP_CF_01]
     },
     blockers: ["altman_4=bus"],
     walkthrough: "https://www.youtube.com/watch?v=WLN1h3hgC4E"
@@ -1520,9 +1619,9 @@ const quests: Quest[] = [
     giver: "Майкл Браун",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SanJoseOaklandTurn],
-      pickup: [],
-      finish: [{ description: "Легетт, напротив базы", mapPoint: locations.Leggett }]
+      offer: [missionPoints.MP_SF_SJ_01],
+      pickup: [missionPoints.MP_SF_SJ_01],
+      finish: [missionPoints.MP_LG_01]
     }
   },
   {
@@ -1532,9 +1631,12 @@ const quests: Quest[] = [
     giver: "Брюс Симонс",
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к Сан-Хосе", mapPoint: locations.SanJose }],
-      pickup: [{ description: "У поворота к базе Сан-Хосе (в сторону Гринфилда)", mapPoint: locations.SanJose }],
-      finish: [{ description: "Между Атаскадеро и Кетлмен-Сити (не доезжая тракстопа)", mapPoint: { x: 936, y: 1923 } }]
+      offer: [
+        missionPoints.MP_SJ_02,
+        missionPoints.MP_SJ_03
+      ],
+      pickup: [missionPoints.MP_SJ_02],
+      finish: [missionPoints.MP_KM_AT_01]
     },
     blockers: ["qDineev=qTransport4"]
   },
@@ -1545,9 +1647,13 @@ const quests: Quest[] = [
     giver: "Дэвид Перез, Trans Tijuana",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около кафе в Кетлмен-Сити", mapPoint: locations.KettlemanCity }],
-      pickup: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
-      finish: [{ description: "Санта-Барбара, бар в городе", mapPoint: locations.SantaBarbara }]
+      offer: [
+        missionPoints.MP_KM_02
+      ],
+      pickup: [
+        missionPoints.MP_KM_02
+      ],
+      finish: [missionPoints.MP_Bar_SB_01]
     },
     blockers: ["altman_4=rab_2"]
   },
@@ -1558,9 +1664,9 @@ const quests: Quest[] = [
     giver: "Хосе Паттерсон",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.KettlemanAtascadero],
-      pickup: [],
-      finish: [{ description: "За заправкой у шоссе в Атаскадеро", mapPoint: locations.Atascadero }]
+      offer: [missionPoints.MP_KM_AT_02],
+      pickup: [missionPoints.MP_KM_AT_02],
+      finish: [missionPoints.MP_AT_04]
     },
     notes: "Во время выполнения первых заданий от Полковника, персонаж исчезает. Позже снова появляется."
   },
@@ -1571,9 +1677,9 @@ const quests: Quest[] = [
     giver: "Элизабет Беннет",
     offer: "bar",
     locations: {
-      offer: [missionPoints.MindenBar],
-      pickup: [missionPoints.RenoWarehouse],
-      finish: [missionPoints.AlturasCenter]
+      offer: [missionPoints.MP_bar_RE_MD],
+      pickup: [missionPoints.MP_RE_02],
+      finish: [missionPoints.MP_AL_06]
     },
     flags: {
       persistentObject: true
@@ -1588,9 +1694,9 @@ const quests: Quest[] = [
     giver: "Линда Уильямс",
     offer: "bar",
     locations: {
-      offer: [missionPoints.StandishSouthTruckStopBar],
+      offer: [missionPoints.MP_bar_RE_ST],
       pickup: [],
-      finish: [missionPoints.RenoWarehouse]
+      finish: [missionPoints.MP_RE_02]
     },
     blockers: ["qDineev=qParcel5", "altman_4=casino_man"]
   },
@@ -1601,9 +1707,9 @@ const quests: Quest[] = [
     giver: "Дэниэл Роуз",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.RenoWarehouse],
-      pickup: [],
-      finish: [missionPoints.MiWukVillageEast]
+      offer: [missionPoints.MP_RE_02],
+      pickup: [missionPoints.MP_RE_02],
+      finish: [missionPoints.MP_BR_MW_03]
     },
     flags: {
       persistentObject: true
@@ -1616,9 +1722,11 @@ const quests: Quest[] = [
     giver: "Николас Перепелов",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар на тракстопе около Сан-Диего (в сторону Темекьюлы)", mapPoint: locations.SanDiego }],
+      offer: [
+        missionPoints.MP_Room_sd_tem_02_bar
+      ],
       pickup: [],
-      finish: [missionPoints.TemeculaFromSanDiego]
+      finish: [missionPoints.MP_TM_01]
     },
     blockers: [["dnm=copyofhorses", "dnm=copyofhorses_back", "dnm=Black_devil"]],
     notes: `Задание появится только если уничтожить груз заданий "Скачки в Сан-Диего", "Возвращение лошадей", "Продажа "Черного Дьявола"".`,
@@ -1631,9 +1739,9 @@ const quests: Quest[] = [
     giver: "Рональд Кембл",
     offer: "bar",
     locations: {
-      offer: [missionPoints.KettlemanPattersonTruckStopBar],
-      pickup: [],
-      finish: [missionPoints.PattersonNorthTruckStopBar]
+      offer: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
+      pickup: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
+      finish: [missionPoints.MP_Bar_Ptrs_Mn]
     },
     flags: {
       requiresBgPlus: true
@@ -1648,11 +1756,11 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Викторвилл, возле железнодорожных путей", mapPoint: locations.Victorville },
-        { description: "Мохаве у домиков", mapPoint: locations.Mojave }
+        missionPoints.MP_MJ_02,
+        missionPoints.MP_VV_02
       ],
-      pickup: [{ description: "На обочине по дороге из Мохаве в Барстоу перед 2-мя мостами", mapPoint: { x: 1508, y: 2003 } }],
-      finish: [{ description: "Барстоу, у въезда на тракстоп", mapPoint: locations.Barstow }]
+      pickup: [missionPoints.MP_MJ_BS_02],
+      finish: [missionPoints.MP_BS_02]
     },
     blockers: ["dnm=qPoputchik3"],
     flags: {
@@ -1667,13 +1775,9 @@ const quests: Quest[] = [
     giver: "Бертольд Шварц",
     offer: "radio",
     locations: {
-      offer: [
-        { description: "Сан-Франциско", mapPoint: locations.SanFrancisco },
-        { description: "Сан-Хосе", mapPoint: locations.SanJose },
-        { description: "Между Сан-Франциско и Сан-Хосе", mapPoint: locations.OaklandSanJose }
-      ],
-      pickup: [{ description: "Бар на тракстопе в Сан-Хосе", mapPoint: locations.SanJose }],
-      finish: [missionPoints.SanJoseOaklandTurn]
+      offer: [missionPoints.MP_SJ_GF_02],
+      pickup: [],
+      finish: [missionPoints.MP_SF_SJ_01]
     },
     blockers: ["dnm=jessica_bc"],
     flags: {
@@ -1688,9 +1792,9 @@ const quests: Quest[] = [
     giver: "Hendelson Katapulten, GmbH",
     offer: "roadside",
     locations: {
-      offer: [{ description: "По дороге из Сан-Хосе в Сан-Франциско за аэропортом", mapPoint: locations.OaklandSanJose }],
+      offer: [missionPoints.MP_SF_SJ_01],
       pickup: [],
-      finish: [missionPoints.SanJoseGreenfieldPowerPlant]
+      finish: [missionPoints.MP_SJ_GF_01]
     },
     blockers: ["dnm=HK1"],
     flags: {
@@ -1705,11 +1809,10 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [
-        missionPoints.LeggettBear,
-        { description: "Леггет, поворот к базе", mapPoint: locations.Leggett }
+        missionPoints.MP_EU_LG_01
       ],
-      pickup: [],
-      finish: [missionPoints.BurneyTruckStop]
+      pickup: [missionPoints.MP_EU_LG_01],
+      finish: [missionPoints.MP_BN_AL_03]
     },
     blockers: ["qDineev=qPoputchik13"],
     flags: {
@@ -1723,9 +1826,11 @@ const quests: Quest[] = [
     giver: "Хосе Паттерсон",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар между Оклендом и развязкой на Сакраменто", mapPoint: { x: 591, y: 1003 } }],
+      offer: [
+        missionPoints.MP_bar_OkSc
+      ],
       pickup: [],
-      finish: [missionPoints.SanJoseNorthTruckStopBar]
+      finish: [missionPoints.MP_bar_sf_sj_truckstop]
     },
     blockers: ["qDineev=qTransport12"],
     flags: {
@@ -1740,9 +1845,11 @@ const quests: Quest[] = [
     giver: "Анжела Рассел",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар в Колфаксе", mapPoint: locations.Colfax }],
+      offer: [
+        missionPoints.MP_bar_CF_RN
+      ],
       pickup: [],
-      finish: [{ description: "Рино, у заправки", mapPoint: locations.Reno }]
+      finish: [missionPoints.MP_gs_RE_01]
     },
     blockers: ["altman_4=postman_6"],
     flags: {
@@ -1756,9 +1863,11 @@ const quests: Quest[] = [
     giver: "Джессика Мерфи",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Немного севернее Окснарда, около качалки", mapPoint: locations.Oxnard }],
+      offer: [
+        missionPoints.MP_OV_SB_02
+      ],
       pickup: [],
-      finish: [{ description: "СТО на тракстопе между Санта-Барбарой и Атаскадеро", mapPoint: locations.SantaBarbaraTruckStop }]
+      finish: [missionPoints.MP_repair_SB_AT]
     },
     flags: {
       requiresBgPlus: true
@@ -1771,9 +1880,9 @@ const quests: Quest[] = [
     giver: `Ипподром "Счастливая кобыла"`,
     offer: "bar",
     locations: {
-      offer: [missionPoints.SanClementeSouthTruckStopBar],
-      pickup: [{ description: "У южного выезда из Сан-Клементе, небольшая площадка у закрытого поворота", mapPoint: locations.SanClemente }],
-      finish: [{ description: `Сан-Диего, центр города, около "Convention Center"`, mapPoint: locations.SanDiego }]
+      offer: [missionPoints.MP_Room_SD_SC_Bar],
+      pickup: [missionPoints.MP_SC_01],
+      finish: [missionPoints.MP_SD_04]
     },
     flags: {
       requiresBgPlus: true
@@ -1789,12 +1898,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.SanDiegoNorth,
-        missionPoints.TemeculaFromSanDiego,
-        { description: "Сан-Диего - Темекьюла в начале развязки, напротив площадки со стоянкой", mapPoint: { x: 1702, y: 2742 } }
+        missionPoints.MP_SD_01,
+        missionPoints.MP_SD_TM_01,
+        missionPoints.MP_SC_01,
+        missionPoints.MP_TM_01
       ],
-      pickup: [{ description: "В Сан-Диего, южное направление, за Convention Center", mapPoint: locations.SanDiego }],
-      finish: [{ description: "Сан-Клементе, южное направление 5, около двух перекрытых съездов", mapPoint: locations.SanClemente }]
+      pickup: [missionPoints.MP_SD_04],
+      finish: [missionPoints.MP_SC_01]
     },
     blockers: ["dnm=copyofhorses"],
     flags: {
@@ -1808,9 +1918,9 @@ const quests: Quest[] = [
     giver: `Ипподром "Счастливая кобыла"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Сан-Клементе, южное направление 5, около двух перекрытых съездов", mapPoint: locations.SanClemente }],
+      offer: [missionPoints.MP_SC_01],
       pickup: [],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      finish: [missionPoints.MP_SD_05]
     },
     blockers: ["dnm=copyofhorses_back"],
     flags: {
@@ -1824,9 +1934,9 @@ const quests: Quest[] = [
     giver: "Брюс Грей",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.BurneyViewpoint],
+      offer: [missionPoints.MP_RD_BN_01],
       pickup: [],
-      finish: [missionPoints.ReddingCenter]
+      finish: [missionPoints.MP_RD_05]
     },
     flags: {
       requiresBgPlus: true
@@ -1841,9 +1951,11 @@ const quests: Quest[] = [
     giver: "Джессика Мерфи",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар на тракстопе между Санта-Барбарой и Атаскадеро", mapPoint: locations.SantaBarbaraTruckStop }],
+      offer: [
+        missionPoints.MP_Room_SB_Atsc_Bar
+      ],
       pickup: [],
-      finish: [missionPoints.SanJoseNorthTruckStopBar]
+      finish: [missionPoints.MP_bar_sf_sj_truckstop]
     },
     blockers: ["dnm=brocken_car"],
     flags: {
@@ -1857,9 +1969,9 @@ const quests: Quest[] = [
     giver: "Патриция Грей",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.StandishReno],
-      pickup: [],
-      finish: [{ description: "Берни, напротив базы", mapPoint: locations.Burney }]
+      offer: [missionPoints.MP_RE_ST_02],
+      pickup: [missionPoints.MP_RE_ST_02],
+      finish: [missionPoints.MP_BN_03]
     },
     flags: {
       requiresBgPlus: true
@@ -1872,9 +1984,14 @@ const quests: Quest[] = [
     giver: "Роберт Джонсон",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Мантики", mapPoint: locations.Manteca }],
-      pickup: [{ description: "Ми-Вук-Виллидж, напротив базы", mapPoint: locations.MiWukVillage }],
-      finish: [missionPoints.OrlandWarehouse]
+      offer: [
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_MD_04,
+        missionPoints.MP_BI_BR_02
+      ],
+      pickup: [missionPoints.MP_MW_02],
+      finish: [missionPoints.MP_OL_05]
     },
     blockers: ["qDineev=qPoputchik6"],
     flags: {
@@ -1888,9 +2005,11 @@ const quests: Quest[] = [
     giver: "Дэниэл Хейз",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар между Мохаве и Барстоу", mapPoint: { x: 1598, y: 2011 } }],
+      offer: [
+        missionPoints.MP_bar_MJ_BS_01
+      ],
       pickup: [],
-      finish: [{ description: "Немного севернее Викторвилла", mapPoint: locations.Victorville }]
+      finish: [missionPoints.MP_BS_VV_01]
     },
     flags: {
       requiresBgPlus: true
@@ -1903,9 +2022,12 @@ const quests: Quest[] = [
     giver: "Хуан Лонг",
     offer: "radio",
     locations: {
-      offer: [{ description: "В Уивервилле", mapPoint: locations.Weaverville }],
+      offer: [
+        missionPoints.MP_WV_06,
+        missionPoints.MP_EU_LG_04
+      ],
       pickup: [],
-      finish: [missionPoints.EurekaTruckStop]
+      finish: [missionPoints.MP_EU_WV_01]
     },
     flags: {
       requiresBgPlus: true
@@ -1918,9 +2040,9 @@ const quests: Quest[] = [
     giver: "Роналд Росс",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.RenoMindenViewpoint],
-      pickup: [],
-      finish: [{ description: "Рино, за базой", mapPoint: locations.Reno }]
+      offer: [missionPoints.MP_RE_MD_02],
+      pickup: [missionPoints.MP_RE_MD_02],
+      finish: [missionPoints.MP_office_RE_01]
     },
     flags: {
       requiresBgPlus: true
@@ -1933,9 +2055,11 @@ const quests: Quest[] = [
     giver: "Грегори Вилкокс",
     offer: "roadside",
     locations: {
-      offer: [{ description: "У въезда на базу Сан-Клементе", mapPoint: locations.SanClemente }],
+      offer: [
+        missionPoints.MP_LA_SC_01
+      ],
       pickup: [],
-      finish: [missionPoints.LosAngelesWarehouse]
+      finish: [missionPoints.MP_LA_02]
     },
     flags: {
       requiresBgPlus: true
@@ -1948,9 +2072,9 @@ const quests: Quest[] = [
     giver: "Фред Брукс",
     offer: "bar",
     locations: {
-      offer: [missionPoints.OxnardBar],
-      pickup: [],
-      finish: [missionPoints.OxnardNorthExit]
+      offer: [missionPoints.MP_Oxnard_Bar_01],
+      pickup: [missionPoints.MP_Oxnard_Bar_01],
+      finish: [missionPoints.MP_OV_SB_01]
     },
     blockers: ["dnm=hitchhicker4"],
     flags: {
@@ -1965,9 +2089,12 @@ const quests: Quest[] = [
     giver: "Фред Фукс",
     offer: "radio",
     locations: {
-      offer: [{ description: "Между мостом Bay Bridge и Сан-Хосе", mapPoint: locations.OaklandSanJose }],
+      offer: [
+        missionPoints.MP_GF_AT_02,
+        missionPoints.MP_SJ_GF_02
+      ],
       pickup: [],
-      finish: [{ description: "Гринфилд, в западной части города", mapPoint: locations.Greenfield }]
+      finish: [missionPoints.MP_GF_02]
     },
     blockers: ["dnm=qTransport3"],
     flags: {
@@ -1983,9 +2110,9 @@ const quests: Quest[] = [
     giver: "Ф.Б.Р.К.",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.EurekaTruckStop],
-      pickup: [],
-      finish: [missionPoints.EurekaTurn]
+      offer: [missionPoints.MP_EU_WV_01],
+      pickup: [missionPoints.MP_EU_WV_01],
+      finish: [missionPoints.MP_EU_02]
     },
     flags: {
       requiresBgPlus: true
@@ -1999,9 +2126,9 @@ const quests: Quest[] = [
     giver: "Гэри Вуд",
     offer: "bar",
     locations: {
-      offer: [missionPoints.KettlemanPattersonTruckStopBar],
-      pickup: [],
-      finish: [missionPoints.RenoGasStation]
+      offer: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
+      pickup: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
+      finish: [missionPoints.MP_RE_01]
     },
     blockers: ["qDineev=qLostTrailer"],
     flags: {
@@ -2015,9 +2142,9 @@ const quests: Quest[] = [
     giver: "Михаэль Хагиес",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.StandishWarehouse],
-      pickup: [],
-      finish: [missionPoints.BurneyViewpoint]
+      offer: [missionPoints.MP_ST_01],
+      pickup: [missionPoints.MP_ST_01],
+      finish: [missionPoints.MP_RD_BN_01]
     },
     flags: {
       requiresBgPlus: true
@@ -2031,9 +2158,9 @@ const quests: Quest[] = [
     giver: "Фред Брукс",
     offer: "bar",
     locations: {
-      offer: [missionPoints.SanClementeNorthTruckStopBar],
-      pickup: [],
-      finish: [{ description: "I15 север, выезд из Викторвилла", mapPoint: locations.Victorville }]
+      offer: [missionPoints.MP_Room_SC_LA_Bar],
+      pickup: [missionPoints.MP_Room_SC_LA_Bar],
+      finish: [missionPoints.MP_VV_02]
     },
     blockers: ["qDineev=qParcel1", "dnm=drunk_driver"],
     flags: {
@@ -2047,9 +2174,9 @@ const quests: Quest[] = [
     giver: "Ларри Бейкер",
     offer: "bar",
     locations: {
-      offer: [missionPoints.SanClementeSouthTruckStopBar],
-      pickup: [],
-      finish: [missionPoints.SanFranciscoBar]
+      offer: [missionPoints.MP_Room_SD_SC_Bar],
+      pickup: [missionPoints.MP_Room_SD_SC_Bar],
+      finish: [missionPoints.MP_bar_SF_01]
     },
     groupId: "monster-cup",
     flags: {
@@ -2065,11 +2192,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Тракстоп южнее Гринфилда", mapPoint: locations.Greenfield },
-        { description: "Около Атаскадеро", mapPoint: locations.Atascadero }
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_GF_AT_02,
+        missionPoints.MP_Oxnard_Bar_01
       ],
-      pickup: [{ description: "Атаскадеро", mapPoint: locations.Atascadero }],
-      finish: [missionPoints.SanSimeonSantaCruz]
+      pickup: [missionPoints.MP_SB_AT_04],
+      finish: [missionPoints.MP_SZ_SS_08]
     },
     groupId: "monster-cup",
     blockers: ["BRM=WorldChampion"],
@@ -2085,11 +2213,11 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Оклендом и Мантикой", mapPoint: { x: 587, y: 1226 } },
-        { description: "В Сакраменто", mapPoint: locations.Sacramento }
+        missionPoints.MP_OK_04,
+        missionPoints.MP_SR_03
       ],
-      pickup: [{ description: "Тракстоп между Оклендом и развязкой Реддинг - Мантика", mapPoint: { x: 591, y: 1003 } }],
-      finish: [{ description: "Пасифика, в центре напротив АЗС", mapPoint: locations.Pacifica }]
+      pickup: [missionPoints.MP_bar_OkSc],
+      finish: [missionPoints.MP_SF_SZ_09]
     },
     groupId: "monster-cup",
     blockers: ["BRM=BrokenPhone"],
@@ -2106,11 +2234,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Недалеко от тракстопа между Минденом и Бриджпортом", mapPoint: locations.BridgeportTruckStop },
-        { description: "В Мантике на дороге к складам", mapPoint: locations.Manteca }
+        missionPoints.MP_BI_BR_01,
+        missionPoints.MP_MD_02,
+        missionPoints.MP_MT_11
       ],
-      pickup: [{ description: "Бриджпорт, напротив базы", mapPoint: locations.Bridgeport }],
-      finish: [missionPoints.MantecaAutoService]
+      pickup: [missionPoints.MP_BR_03],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "monster-cup",
     blockers: ["BRM=ForfeitCargo"],
@@ -2125,9 +2254,12 @@ const quests: Quest[] = [
     giver: "Томас Старк",
     offer: "radio",
     locations: {
-      offer: [{ description: "Кетлмен-Сити", mapPoint: locations.KettlemanCity }],
-      pickup: [{ description: "Рино, у развязки со стороны Колфакса", mapPoint: locations.Reno }],
-      finish: [{ description: "Сан-Франциско, в черте города", mapPoint: locations.SanFrancisco }]
+      offer: [
+        missionPoints.MP_SZ_SS_09,
+        missionPoints.MP_KM_03
+      ],
+      pickup: [missionPoints.MP_SZ_02],
+      finish: [missionPoints.MP_SF_01]
     },
     groupId: "monster-cup",
     blockers: ["BRM=HCompetitor"],
@@ -2143,9 +2275,12 @@ const quests: Quest[] = [
     giver: "Джейсон Харрис",
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Сан-Франциско и Сан-Хосе или Оклендом", mapPoint: { x: 336, y: 1260 } }],
-      pickup: [{ description: "Бар между Сан-Симион и Санта-Круз", mapPoint: locations.SantaCruzBar }],
-      finish: [{ description: "Легетт, перекрёсток напротив базы", mapPoint: locations.Leggett }]
+      offer: [
+        missionPoints.MP_SS_02,
+        missionPoints.MP_MJ_04
+      ],
+      pickup: [missionPoints.MP_bar_SZ_SS],
+      finish: [missionPoints.MP_LG_UK_01]
     },
     groupId: "monster-cup",
     blockers: ["BRM=NewEngine"],
@@ -2160,9 +2295,9 @@ const quests: Quest[] = [
     giver: "Джейсон Харрис",
     offer: "radio",
     locations: {
-      offer: [missionPoints.SanSimeonSantaCruz],
-      pickup: [{ description: "Кетлмен-Сити, напротив кафе", mapPoint: locations.KettlemanCity }],
-      finish: [{ description: "Окснард, за базой", mapPoint: locations.Oxnard }]
+      offer: [missionPoints.MP_SZ_SS_08],
+      pickup: [missionPoints.MP_KM_02],
+      finish: [missionPoints.MP_OV_09]
     },
     groupId: "monster-cup",
     blockers: ["BRM=LostJudge"],
@@ -2177,9 +2312,13 @@ const quests: Quest[] = [
     giver: "Джейсон Харрис",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар в Уивервилле", mapPoint: locations.Weaverville }],
-      pickup: [{ description: "Уивервилл, центр города", mapPoint: locations.Weaverville }],
-      finish: [missionPoints.OaklandPort]
+      offer: [
+        missionPoints.MP_bar_RD,
+        missionPoints.MP_bar_eu_lgt_02,
+        missionPoints.MP_bar_WV_01
+      ],
+      pickup: [missionPoints.MP_WV_02],
+      finish: [missionPoints.MP_OK_01]
     },
     groupId: "monster-cup",
     blockers: ["BRM=Promo"],
@@ -2195,9 +2334,11 @@ const quests: Quest[] = [
     giver: "Аманда Хейз",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Рино, под мостом поворота на Колфакс", mapPoint: locations.Reno }],
+      offer: [
+        missionPoints.MP_RE_05
+      ],
       pickup: [],
-      finish: [missionPoints.MindenSouth]
+      finish: [missionPoints.MP_MD_03]
     },
     groupId: "monster-cup",
     flags: {
@@ -2212,9 +2353,11 @@ const quests: Quest[] = [
     giver: "Джон Гонзалес",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар между Сан-Симион и Санта-Круз", mapPoint: locations.SantaCruzBar }],
+      offer: [
+        missionPoints.MP_bar_SZ_SS
+      ],
       pickup: [],
-      finish: [{ description: "Тракстоп между Кетлмен-Сити и Паттерсоном", mapPoint: locations.PattersonSouthTruckStop }]
+      finish: [missionPoints.MP_KM_PT_01]
     },
     groupId: "monster-cup",
     flags: {
@@ -2230,11 +2373,11 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Минденом и Рино", mapPoint: locations.RenoMinden },
-        { description: "Около Бриджпорта", mapPoint: { x: 1144, y: 1047 } }
+        missionPoints.MP_RE_MD_02,
+        missionPoints.MP_BR_MW_01
       ],
-      pickup: [missionPoints.BridgeportNorth],
-      finish: [{ description: `Бишоп, около кафе "Ok Food Service"`, mapPoint: locations.BishopCity }]
+      pickup: [missionPoints.MP_BR_MD_02],
+      finish: [missionPoints.MP_BI_04]
     },
     groupId: "monster-cup",
     flags: {
@@ -2249,9 +2392,11 @@ const quests: Quest[] = [
     giver: "Аманда Лонг",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Колфакс, напротив базы у заправки", mapPoint: locations.Colfax }],
+      offer: [
+        missionPoints.MP_CF_01
+      ],
       pickup: [],
-      finish: [{ description: "Орленд, у развязки (в сторону Сакраменто)", mapPoint: locations.Orland }]
+      finish: [missionPoints.MP_OL_04]
     },
     groupId: "monster-cup",
     flags: {
@@ -2266,9 +2411,12 @@ const quests: Quest[] = [
     giver: "Рональд Роуз",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты" }],
-      pickup: [{ description: "Атаскадеро, около тракстопа", mapPoint: locations.Atascadero }],
-      finish: [{ description: "Между Гринфилдом и Сан-Хосе", mapPoint: { x: 677, y: 1601 } }]
+      offer: [
+        missionPoints.MP_OV_SB_03,
+        missionPoints.MP_KM_LB_02
+      ],
+      pickup: [missionPoints.MP_AT_07],
+      finish: [missionPoints.MP_SJ_GF_03]
     },
     groupId: "monster-cup",
     blockers: ["BRM=WorldTour"],
@@ -2284,9 +2432,11 @@ const quests: Quest[] = [
     giver: "Кевин Фрост",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Окснард, недалеко от офиса Топокинаки", mapPoint: locations.Oxnard }],
+      offer: [
+        missionPoints.MP_OV_08
+      ],
       pickup: [],
-      finish: [{ description: "Бейкерсфилд, севернее офиса у съезда с базы", mapPoint: locations.Bakersfield }]
+      finish: [missionPoints.MP_BK_02]
     },
     groupId: "monster-cup",
     flags: {
@@ -2300,9 +2450,9 @@ const quests: Quest[] = [
     giver: "Антонио Маркез",
     offer: "radio",
     locations: {
-      offer: [missionPoints.EurekaCenter],
-      pickup: [{ description: "Между Бишопом и Бриджпортом", mapPoint: { x: 1322, y: 1202 } }],
-      finish: [{ description: "Юрика, центр города, после поворота", mapPoint: locations.Eureka }]
+      offer: [missionPoints.MP_EU_03],
+      pickup: [missionPoints.MP_BI_BR_01],
+      finish: [missionPoints.MP_BK_MJ_02]
     },
     groupId: "monster-cup",
     blockers: ["Storm_Express=call_3"],
@@ -2317,9 +2467,9 @@ const quests: Quest[] = [
     giver: "Рональд Райт",
     offer: "bar",
     locations: {
-      offer: [missionPoints.SanFranciscoBar],
-      pickup: [],
-      finish: [{ description: "Бар между Сан-Франциско и Санта-Круз", mapPoint: { x: 155, y: 1371 } }]
+      offer: [missionPoints.MP_bar_SF_01],
+      pickup: [missionPoints.MP_bar_SF_01],
+      finish: [missionPoints.MP_Bar_SF_SZ_01]
     },
     groupId: "monster-cup",
     flags: {
@@ -2334,12 +2484,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.SanClementeTemeculaLosAngelesJunction,
-        // "MP_PD_01"
-        missionPoints.LebecNorthTruckStopExit
+        missionPoints.MP_LA_05,
+        missionPoints.MP_PD_01,
+        missionPoints.MP_LB_01
       ],
-      pickup: [{ description: "Сан-Диего, напротив набережной", mapPoint: locations.SanDiego }],
-      finish: [{ description: "Рино, у заправки", mapPoint: locations.Reno }]
+      pickup: [missionPoints.MP_SD_04],
+      finish: [missionPoints.MP_RE_05]
     },
     groupId: "monster-cup",
     flags: {
@@ -2354,9 +2504,13 @@ const quests: Quest[] = [
     giver: "Майкл Дэвенпорт",
     offer: "radio",
     locations: {
-      offer: [{ description: "Район Атаскадеро и ближайшие города", mapPoint: locations.Atascadero }],
-      pickup: [{ description: "Атаскадеро, под мостом", mapPoint: locations.Atascadero }],
-      finish: [{ description: "Пасифика, центр города у жилых домов", mapPoint: locations.Pacifica }]
+      offer: [
+        missionPoints.MP_SB_AT_01,
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_GF_AT_02
+      ],
+      pickup: [missionPoints.MP_SS_AT_02],
+      finish: [missionPoints.MP_SF_SZ_08]
     },
     groupId: "monster-cup",
     blockers: ["BRM=Singer"],
@@ -2373,9 +2527,12 @@ const quests: Quest[] = [
     giver: "Майкл Дэвенпорт",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Сан-Франциско", mapPoint: locations.SanFrancisco }],
-      pickup: [{ description: "Между Сан-Франциско и Санта-Круз", mapPoint: locations.SanFrancisco }],
-      finish: [{ description: "Бар в Сан-Симионе", mapPoint: locations.SanSimeon }]
+      offer: [
+        missionPoints.MP_SF_AA_01,
+        missionPoints.MP_SF_SJ_02
+      ],
+      pickup: [missionPoints.MP_SF_SZ_11],
+      finish: [missionPoints.MP_Bar_SS]
     },
     groupId: "monster-cup",
     blockers: ["BRM=ConcertOrganization"],
@@ -2394,12 +2551,15 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Окленд, стоянка порта, выезд", mapPoint: locations.OaklandPort },
-        { description: "Между Гринфилдом и Сан-Хосе", mapPoint: { x: 674, y: 1588 } },
-        { description: "При выезде из Сан-Франциско", mapPoint: locations.SanFrancisco }
+        missionPoints.MP_SF_01,
+        missionPoints.MP_SF_SJ_02,
+        missionPoints.MP_SJ_01,
+        missionPoints.MP_SJ_GF_01,
+        missionPoints.MP_OK_02,
+        missionPoints.MP_SJ_GF_03
       ],
       pickup: [],
-      finish: [missionPoints.SanJoseNorthTruckStopBar]
+      finish: [missionPoints.MP_bar_sf_sj_truckstop]
     },
     groupId: "trans-tijuana",
     walkthrough: "https://www.youtube.com/watch?v=IXl-yIjaDdU"
@@ -2411,9 +2571,9 @@ const quests: Quest[] = [
     giver: `"Trans Tijuana"`,
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар тракстопа севернее Сан-Хосе", mapPoint: locations.SanJoseTruckStop }],
-      pickup: [],
-      finish: [missionPoints.OaklandRoundaboutEntrance]
+      offer: [missionPoints.MP_bar_sf_sj_truckstop],
+      pickup: [missionPoints.MP_bar_sf_sj_truckstop],
+      finish: [missionPoints.MP_OK_04]
     },
     groupId: "trans-tijuana",
     blockers: ["Storm_Express=call"]
@@ -2425,9 +2585,12 @@ const quests: Quest[] = [
     giver: `"Trans Tijuana"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "У тракстопа севернее Легетта", mapPoint: locations.LeggettTruckStop }],
-      pickup: [missionPoints.EurekaCenter],
-      finish: [missionPoints.LeggettBear]
+      offer: [
+        missionPoints.MP_EU_WV_01,
+        missionPoints.MP_EU_LG_02
+      ],
+      pickup: [missionPoints.MP_EU_03],
+      finish: [missionPoints.MP_EU_LG_01]
     },
     groupId: "trans-tijuana"
   },
@@ -2440,11 +2603,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Напротив тракстопа западнее Сакраменто (из Окленда)", mapPoint: { x: 565, y: 1010 } },
-        { description: "Около Колфакса (из Рино)", mapPoint: locations.Colfax }
+        missionPoints.MP_SR_05,
+        missionPoints.MP_CF_SR_01,
+        missionPoints.MP_SR_02
       ],
       pickup: [],
-      finish: [{ description: "Бар на тракстопе между Колфаксом и Сакраменто", mapPoint: { x: 899, y: 716 } }]
+      finish: [missionPoints.MP_bar_CF_SR]
     },
     groupId: "trans-tijuana",
     blockers: ["altman_4=musor_2", "Storm_Express=call", "Storm_Express=call_2", "Storm_Express=call_3"]
@@ -2456,9 +2620,9 @@ const quests: Quest[] = [
     giver: `"Trans Tijuana"`,
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар на тракстопе между Колфаксом и Сакраменто", mapPoint: { x: 897, y: 716 } }],
+      offer: [missionPoints.MP_bar_CF_SR],
       pickup: [],
-      finish: [{ description: "Стэндиш, напортив заправки", mapPoint: locations.Standish }]
+      finish: [missionPoints.MP_ST_02]
     },
     groupId: "trans-tijuana",
     blockers: ["Storm_Express=call_4"]
@@ -2470,9 +2634,9 @@ const quests: Quest[] = [
     giver: `Дэвид Гриффин, "Trans Tijuana"`,
     offer: "roadside",
     locations: {
-      offer: [missionPoints.PattersonTruckStopWarehouse],
-      pickup: [],
-      finish: [{ description: "Мантика, немного в сторону Ми-Вук-Виллидж, у рыбного магазина с плакатом рекламы кваса", mapPoint: locations.Manteca }]
+      offer: [missionPoints.MP_PS_MT_01],
+      pickup: [missionPoints.MP_PS_MT_01],
+      finish: [missionPoints.MP_MT_03]
     },
     groupId: "trans-tijuana"
   },
@@ -2483,9 +2647,12 @@ const quests: Quest[] = [
     giver: `"Trans Tijuana"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Сан-Хосе и Гринфилдом недалеко от тракстопа", mapPoint: { x: 674, y: 1588 } }],
-      pickup: [{ description: "Гринфилд, не доезжая базы с севера по правой стороне за домами", mapPoint: locations.Greenfield }],
-      finish: [{ description: "Атаскадеро, площадка при выезде с дальней стоянки, около тракстопа", mapPoint: locations.Atascadero }]
+      offer: [
+        missionPoints.MP_SJ_GF_01,
+        missionPoints.MP_GF_AT_02
+      ],
+      pickup: [missionPoints.MP_GF_01],
+      finish: [missionPoints.MP_AT_07]
     },
     groupId: "trans-tijuana",
     blockers: ["Storm_Express=armatura"]
@@ -2497,9 +2664,9 @@ const quests: Quest[] = [
     giver: `"Trans Tijuana"`,
     offer: "bar",
     locations: {
-      offer: [missionPoints.LebecNorthTruckStopBar],
-      pickup: [missionPoints.LebecNorthTruckStopBar],
-      finish: [{ description: "Окснард, северное ответвление, около АЗС", mapPoint: locations.OxnardPacificHwy }]
+      offer: [missionPoints.MP_bar_lb],
+      pickup: [missionPoints.MP_bar_lb],
+      finish: [missionPoints.MP_OV_01]
     },
     groupId: "trans-tijuana",
     walkthrough: "https://www.youtube.com/watch?v=9NS5oc16BUA"
@@ -2511,9 +2678,11 @@ const quests: Quest[] = [
     giver: `"Trans Tijuana"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "При подъезде из Лебека к развилке Бейкерсфилда", mapPoint: locations.BakersfieldJunction }],
+      offer: [
+        missionPoints.MP_BK_LB_04
+      ],
       pickup: [],
-      finish: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }]
+      finish: [missionPoints.MP_BK_02]
     },
     groupId: "trans-tijuana",
     blockers: ["Storm_Express=storm_1"]
@@ -2526,11 +2695,18 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Берни и смотровой площадкой", mapPoint: { x: 890, y: 267 } },
-        { description: "У разъезда Сакраменто", mapPoint: locations.Sacramento }
+        missionPoints.MP_RD_OL_01,
+        missionPoints.MP_RD_BN_02,
+        missionPoints.MP_RD_BN_01,
+        missionPoints.MP_RD_WV_02,
+        missionPoints.MP_SR_01,
+        missionPoints.MP_OL_SR_01,
+        missionPoints.MP_SR_03,
+        missionPoints.MP_OL_SR_03,
+        missionPoints.MP_Ok_Sr_02
       ],
-      pickup: [{ description: "Тракстоп в Реддинге, у мотеля", mapPoint: locations.Redding }],
-      finish: [{ description: "Берни, у офиса", mapPoint: locations.Burney }]
+      pickup: [missionPoints.MP_motel_RD_01],
+      finish: [missionPoints.MP_office_BN_01]
     },
     groupId: "rainbow-ltd",
     notes: "Открывает цепочку от Колмена."
@@ -2542,9 +2718,18 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Реддинга (из Берни)", mapPoint: locations.Redding }],
-      pickup: [{ description: "Напротив выезда с базы Уивервилла", mapPoint: locations.Weaverville }],
-      finish: [{ description: "Реддинг, у заправки на въезде со стороны Уивервилла", mapPoint: locations.Redding }]
+      offer: [
+        missionPoints.MP_RD_04,
+        missionPoints.MP_RD_01,
+        missionPoints.MP_RD_OL_01,
+        missionPoints.MP_RD_WV_01,
+        missionPoints.MP_WV_06,
+        missionPoints.MP_EU_WV_01,
+        missionPoints.MP_RD_WV_04,
+        missionPoints.MP_RD_OL_02
+      ],
+      pickup: [missionPoints.MP_WV_03],
+      finish: [missionPoints.MP_RD_06]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=pigs"]
@@ -2557,11 +2742,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.TemeculaFromSanDiego,
-        { description: "Около тракстопа Викторвилл", mapPoint: locations.VictorvilleTruckStop }
+        missionPoints.MP_TM_01,
+        missionPoints.MP_LA_TM_03,
+        missionPoints.MP_SD_TM_02,
+        missionPoints.MP_LA_TM_01,
+        missionPoints.MP_VV_LA_04,
+        missionPoints.MP_SD_TM_01,
+        missionPoints.MP_LA_03
       ],
-      pickup: [missionPoints.TemeculaToSanDiego],
-      finish: [missionPoints.LosAngelesWarehouse]
+      pickup: [missionPoints.MP_TM_02],
+      finish: [missionPoints.MP_LA_02]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=pigs"]
@@ -2574,11 +2764,18 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Около Рино", mapPoint: locations.Reno },
-        missionPoints.StandishReno
+        missionPoints.MP_RE_03,
+        missionPoints.MP_RE_MD_03,
+        missionPoints.MP_RE_04,
+        missionPoints.MP_RE_ST_02,
+        missionPoints.MP_BN_AL_04,
+        missionPoints.MP_AL_06,
+        missionPoints.MP_RE_MD_02,
+        missionPoints.MP_CF_RN_01,
+        missionPoints.MP_ST_AL_01
       ],
-      pickup: [{ description: "Стэндиш, напротив заправки", mapPoint: locations.Standish }],
-      finish: [missionPoints.RenoWarehouse]
+      pickup: [missionPoints.MP_ST_02],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=wine", "short_2_1=pigs"]
@@ -2590,9 +2787,20 @@ const quests: Quest[] = [
     giver: `"Shasta Festival"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Мантики", mapPoint: locations.Manteca }],
-      pickup: [{ description: "Ми-Вук-Виллидж, напротив базы", mapPoint: locations.MiWukVillage }],
-      finish: [{ description: "Бриджпорт, напротив выезда с базы", mapPoint: locations.Bridgeport }]
+      offer: [
+        missionPoints.MP_PS_MT_01,
+        missionPoints.MP_MT_MW_01,
+        missionPoints.MP_MR_01,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_MT_SR_03,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_MT_01,
+        missionPoints.MP_MT_07,
+        missionPoints.MP_PS_03,
+        missionPoints.MP_OK_03
+      ],
+      pickup: [missionPoints.MP_MW_02],
+      finish: [missionPoints.MP_BR_04]
     },
     groupId: "rainbow-ltd",
     blockers: ["qDineev=qPoputchik6", ["short_2_1=promo_mat", "short_2_1=wine"]],
@@ -2606,20 +2814,19 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        // "MP_BK_LB_04",
-        // "MP_LB_02",
-        missionPoints.LebecPalmdale,
-        // "MP_PD_05",
-        // "MP_LA_LB_02",
-        // "MP_LA_01",
-        // "MP_LA_LB_01",
-        // "MP_OV_LB_02",
-        missionPoints.SanClementeTemeculaLosAngelesJunction,
-        // "MP_OV_LB_01"
-        { description: "Около Лебека", mapPoint: locations.Lebec }
+        missionPoints.MP_BK_LB_04,
+        missionPoints.MP_LB_02,
+        missionPoints.MP_LA_LB_03,
+        missionPoints.MP_PD_05,
+        missionPoints.MP_LA_LB_02,
+        missionPoints.MP_LA_01,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_OV_LB_02,
+        missionPoints.MP_LA_05,
+        missionPoints.MP_OV_LB_01
       ],
-      pickup: [missionPoints.SanJoseGreenfieldPowerPlant],
-      finish: [{ description: "Окснард, северное ответвление, недалеко от ж/д путей", mapPoint: locations.OxnardPacificHwy }]
+      pickup: [missionPoints.MP_SJ_GF_01],
+      finish: [missionPoints.MP_OV_03]
     },
     groupId: "rainbow-ltd",
     blockers: [["short_2_1=postman_2", "short_2_1=cards", "short_2_1=beer"]]
@@ -2632,9 +2839,19 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "При движении от Колфакса к Рино, у турникетов", mapPoint: locations.RenoColfax }],
+      offer: [
+        missionPoints.MP_ST_AL_01,
+        missionPoints.MP_RE_04,
+        missionPoints.MP_ST_01,
+        missionPoints.MP_RE_03,
+        missionPoints.MP_RE_MD_03,
+        missionPoints.MP_RE_MD_02,
+        missionPoints.MP_RE_MD_01,
+        missionPoints.MP_CF_RN_01,
+        missionPoints.MP_MD_01
+      ],
       pickup: [],
-      finish: [missionPoints.StandishSouthTruckStopBar]
+      finish: [missionPoints.MP_bar_RE_ST]
     },
     groupId: "rainbow-ltd",
     blockers: [["short_2_1=suvenir", "short_2_1=zaglushka"]]
@@ -2646,9 +2863,9 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар на тракстопе между Стэндишем и Рино", mapPoint: locations.StandishSouthTruckStop }],
-      pickup: [],
-      finish: [{ description: "Бар на тракстопе западнее Сакраменто", mapPoint: locations.SacramentoTruckStop }]
+      offer: [missionPoints.MP_bar_RE_ST],
+      pickup: [missionPoints.MP_bar_RE_ST],
+      finish: [missionPoints.MP_bar_scrt04]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=svord_info_1"]
@@ -2660,9 +2877,14 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Мантики", mapPoint: locations.Manteca }],
-      pickup: [{ description: "Около въезда на базу Мерседа", mapPoint: locations.Merced }],
-      finish: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }]
+      offer: [
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_Mc_Fr_01,
+        missionPoints.MP_FR_01,
+        missionPoints.MP_MT_12
+      ],
+      pickup: [missionPoints.MP_MR_01],
+      finish: [missionPoints.MP_BK_02]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=beer", "short_2_1=postman_2"]
@@ -2675,11 +2897,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.SanClementeWarehouse,
-        missionPoints.SanDiegoWaterfront
+        missionPoints.MP_SC_02,
+        missionPoints.MP_SD_04,
+        missionPoints.MP_LA_SC_01,
+        missionPoints.MP_SD_03
       ],
-      pickup: [missionPoints.SanClementeSanDiegoMotel],
-      finish: [missionPoints.PalmdaleWarehouse]
+      pickup: [missionPoints.MP_SD_SC_Motel],
+      finish: [missionPoints.MP_PD_01]
     },
     groupId: "rainbow-ltd",
     blockers: [["short_2_1=postman_2", "short_2_1=cards", "short_2_1=zaglushka"]]
@@ -2692,9 +2916,13 @@ const quests: Quest[] = [
     giver: "Тоширо Кабояши",
     offer: "radio",
     locations: {
-      offer: [{ description: "Район Альтураса", mapPoint: locations.Alturas }],
+      offer: [
+        missionPoints.MP_BN_AL_04,
+        missionPoints.MP_AL_01,
+        missionPoints.MP_ST_AL_01
+      ],
       pickup: [],
-      finish: [missionPoints.AlturasTruckStopBar]
+      finish: [missionPoints.MP_Room_Alturas_Bar]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=horses"],
@@ -2709,9 +2937,9 @@ const quests: Quest[] = [
     giver: "Тоширо Кабояши",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар в Альтурасе", mapPoint: locations.Alturas }],
-      pickup: [],
-      finish: [missionPoints.RenoGasStation]
+      offer: [missionPoints.MP_Room_Alturas_Bar],
+      pickup: [missionPoints.MP_Room_Alturas_Bar],
+      finish: [missionPoints.MP_RE_01]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=gun"],
@@ -2727,9 +2955,15 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Сакраменто", mapPoint: locations.Sacramento }],
+      offer: [
+        missionPoints.MP_SR_03,
+        missionPoints.MP_CF_SR_01,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_Ok_Sr_01,
+        missionPoints.MP_OL_SR_01
+      ],
       pickup: [],
-      finish: [{ description: "Бар на тракстопе в Сакраменто", mapPoint: locations.SacramentoTruckStop }]
+      finish: [missionPoints.MP_bar_scrt04]
     },
     groupId: "rainbow-ltd",
     blockers: [["short_2_1=cards", "short_2_1=beer"]],
@@ -2744,9 +2978,9 @@ const quests: Quest[] = [
     giver: "Билл Уолкер",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар на тракстопе в Сакраменто", mapPoint: locations.SacramentoTruckStop }],
+      offer: [missionPoints.MP_bar_scrt04],
       pickup: [],
-      finish: [missionPoints.RenoGasStation]
+      finish: [missionPoints.MP_RE_01]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=postman_1"],
@@ -2761,9 +2995,13 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Тракстоп южнее Гринфилда", mapPoint: locations.Greenfield }],
-      pickup: [{ description: "Гринфилд, центр города, напротив базы", mapPoint: locations.Greenfield }],
-      finish: [{ description: "Атаскадеро, площадка справа при подъезде к тракстопу", mapPoint: locations.Atascadero }]
+      offer: [
+        missionPoints.MP_SF_SJ_04,
+        missionPoints.MP_SF_SJ_03,
+        missionPoints.MP_GF_AT_02
+      ],
+      pickup: [missionPoints.MP_GF_03],
+      finish: [missionPoints.MP_AT_01]
     },
     groupId: "rainbow-ltd",
     blockers: [["short_2_1=postman_2", "short_2_1=raduga_1"]]
@@ -2776,13 +3014,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.LebecNorthTruckStopExit,
-        // "MP_SB_02",
-        // "MP_LA_LB_02"
-        missionPoints.SanClementeTemeculaLosAngelesJunction
+        missionPoints.MP_LB_01,
+        missionPoints.MP_SB_02,
+        missionPoints.MP_LA_LB_02,
+        missionPoints.MP_LA_05
       ],
-      pickup: [{ description: "Окснард, северное ответвление, недалеко от ж/д путей", mapPoint: locations.OxnardPacificHwy }],
-      finish: [missionPoints.SanJoseGreenfieldPowerPlant]
+      pickup: [missionPoints.MP_OV_03],
+      finish: [missionPoints.MP_SJ_GF_01]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=zaglushka"]
@@ -2794,9 +3032,11 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Колфаксом и Рино у турникетов (в сторону Рино)", mapPoint: locations.RenoColfax }],
-      pickup: [missionPoints.OaklandPort],
-      finish: [{ description: "Мантика, у шоссе напротив базы", mapPoint: locations.Manteca }]
+      offer: [
+        missionPoints.MP_motel_scrt04
+      ],
+      pickup: [missionPoints.MP_OK_01],
+      finish: [missionPoints.MP_MT_09]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=pigs"]
@@ -2808,9 +3048,9 @@ const quests: Quest[] = [
     giver: "Майкл Дэвенпорт",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.LosAngelesLebecTunnelExit],
-      pickup: [],
-      finish: [{ description: "Мотель на тракстопе у Палмдейла", mapPoint: locations.Palmdale }]
+      offer: [missionPoints.MP_LA_01],
+      pickup: [missionPoints.MP_LA_01],
+      finish: [missionPoints.MP_Motel_pl]
     },
     groupId: "rainbow-ltd"
   },
@@ -2821,9 +3061,19 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Гринфилда", mapPoint: locations.Greenfield }],
-      pickup: [{ description: "Атаскадеро, стоянка в глубине, за домами", mapPoint: locations.Atascadero }],
-      finish: [missionPoints.SanFranciscoOaklandEntry]
+      offer: [
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_SB_AT_04,
+        missionPoints.MP_SB_AT_01,
+        missionPoints.MP_SB_02,
+        missionPoints.MP_GF_AT_02,
+        missionPoints.MP_GF_04,
+        missionPoints.MP_GF_01,
+        missionPoints.MP_GF_AT_02
+      ],
+      pickup: [missionPoints.MP_AT_02],
+      finish: [missionPoints.MP_SF_02]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=sword", "short_2_1=nm"]
@@ -2835,9 +3085,14 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"."Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "В Сан-Франциско, в черте города", mapPoint: locations.SanFrancisco }],
-      pickup: [missionPoints.OaklandPort],
-      finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со стороны Сакраменто", mapPoint: locations.Colfax }]
+      offer: [
+        missionPoints.MP_Ok_Sr_01,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_SF_01,
+        missionPoints.MP_SF_SJ_02
+      ],
+      pickup: [missionPoints.MP_OK_01],
+      finish: [missionPoints.MP_CF_01]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=rock"]
@@ -2849,9 +3104,16 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к стоянке порта Окленда", mapPoint: locations.OaklandPort }],
-      pickup: [missionPoints.SanFranciscoOaklandEntry],
-      finish: [{ description: "Сакраменто, у офиса (стоянка за офисом)", mapPoint: locations.Sacramento }]
+      offer: [
+        missionPoints.MP_SF_AA_01,
+        missionPoints.MP_SF_UK_03,
+        missionPoints.MP_OK_01,
+        missionPoints.MP_SF_SJ_03,
+        missionPoints.MP_SF_SJ_04,
+        missionPoints.MP_OK_04
+      ],
+      pickup: [missionPoints.MP_SF_02],
+      finish: [missionPoints.MP_office_scrt_05]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=rock"]
@@ -2863,9 +3125,16 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "По выезде из Мантики в сторону Сакраменто", mapPoint: locations.Manteca }],
-      pickup: [{ description: "Сакраменто, у офиса (стоянка за офисом)", mapPoint: locations.Sacramento }],
-      finish: [missionPoints.MantecaAutoService]
+      offer: [
+        missionPoints.MP_CF_03,
+        missionPoints.MP_OL_SR_01,
+        missionPoints.MP_OL_01,
+        missionPoints.MP_Ok_Sr_01,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_MT_SR_03
+      ],
+      pickup: [missionPoints.MP_office_scrt_05],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=rock_2"]
@@ -2878,11 +3147,15 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Если немного отъехать от Мантики в сторону развилки на Сакраменто", mapPoint: locations.Sacramento },
-        { description: "При сворачивании с трассы на базу Паттерсона со стороны Мантики", mapPoint: locations.Patterson }
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_MW_01,
+        missionPoints.MP_OK_04,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_PS_06,
+        missionPoints.MP_MR_02
       ],
-      pickup: [missionPoints.MantecaAutoService],
-      finish: [missionPoints.FresnoOffice]
+      pickup: [missionPoints.MP_MT_05],
+      finish: [missionPoints.MP_Office_FR_01]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=rock_3"],
@@ -2895,9 +3168,16 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Если отъехать от Фресно", mapPoint: locations.Fresno }],
-      pickup: [missionPoints.FresnoOffice],
-      finish: [{ description: "Бейкерсфилд, у офиса", mapPoint: locations.Bakersfield }]
+      offer: [
+        missionPoints.MP_Office_FR_01,
+        missionPoints.MP_Mc_Fr_01,
+        missionPoints.MP_FR_04,
+        missionPoints.MP_FR_KM_01,
+        missionPoints.MP_FR_KM_02,
+        missionPoints.MP_BK_FR_02
+      ],
+      pickup: [missionPoints.MP_Office_FR_01],
+      finish: [missionPoints.MP_Office_BK_01]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=rock_4"]
@@ -2909,9 +3189,15 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Бейкерсфилдом и Мохаве, район ветряков", mapPoint: locations.MojaveWindmills }],
-      pickup: [{ description: "Бейкерсфилд, у офиса", mapPoint: locations.Bakersfield }],
-      finish: [missionPoints.PalmdaleOffice]
+      offer: [
+        missionPoints.MP_BK_FR_01,
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_BK_LB_04,
+        missionPoints.MP_KM_LB_01,
+        missionPoints.MP_BK_MJ_01
+      ],
+      pickup: [missionPoints.MP_Office_BK_01],
+      finish: [missionPoints.MP_PD_08]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=rock_5"]
@@ -2924,15 +3210,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        // "MP_MJ_BS_02",
-        // "MP_MJ_04",
-        missionPoints.LebecPalmdale,
-        // "MP_LA_LB_02"
-        { description: "На подъезде к Мохаве из Барстоу", mapPoint: locations.Mojave },
-        { description: "Из Барстоу в Мохаве", mapPoint: { x: 1570, y: 2021 } }
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_MJ_04,
+        missionPoints.MP_LA_LB_03,
+        missionPoints.MP_LA_LB_02
       ],
-      pickup: [missionPoints.PalmdaleOffice],
-      finish: [{ description: "Лос-Анджелес, на повороте: база ЛА - Кетлмен-Сити (пересечение I10 и I110)", mapPoint: { x: 1403, y: 2388 } }]
+      pickup: [missionPoints.MP_PD_08],
+      finish: [missionPoints.MP_LA_06]
     },
     groupId: "rainbow-ltd",
     blockers: ["short_2_1=rock_6"]
@@ -2945,12 +3229,19 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.StandishReno,
-        { description: "Около базы Минден в стороны Рино", mapPoint: locations.RenoMinden },
-        { description: "На разъезде Сакраменто", mapPoint: locations.Sacramento }
+        missionPoints.MP_RE_ST_02,
+        missionPoints.MP_RE_ST_01,
+        missionPoints.MP_RE_MD_01,
+        missionPoints.MP_MD_01,
+        missionPoints.MP_SR_05,
+        missionPoints.MP_SR_01,
+        missionPoints.MP_OL_SR_03,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_MT_SR_03,
+        missionPoints.MP_Ok_Sr_01
       ],
-      pickup: [{ description: "Колфакс, у заправки напортив базы", mapPoint: locations.Colfax }],
-      finish: [missionPoints.RenoWarehouse]
+      pickup: [missionPoints.MP_CF_04],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "reno-electronics",
     notes: "Открывает цепочку от Фернандеза."
@@ -2962,9 +3253,13 @@ const quests: Quest[] = [
     giver: "Джозеф Фернандез",
     offer: "radio",
     locations: {
-      offer: [{ description: "Недалеко от базы Минден (в сторону Бриджпорта)", mapPoint: locations.Minden }],
-      pickup: [{ description: "Бриджпорт, напротив базы", mapPoint: locations.Bridgeport }],
-      finish: [missionPoints.RenoWarehouse]
+      offer: [
+        missionPoints.MP_MD_04,
+        missionPoints.MP_BR_MW_03,
+        missionPoints.MP_BI_BR_01
+      ],
+      pickup: [missionPoints.MP_BR_03],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "reno-electronics",
     blockers: ["short_market=market_start"]
@@ -2976,9 +3271,17 @@ const quests: Quest[] = [
     giver: "Джозеф Фернандез",
     offer: "radio",
     locations: {
-      offer: [{ description: "У базы Мерседа при движении к Мантике", mapPoint: locations.Merced }],
-      pickup: [missionPoints.MantecaRailwayWarehouse],
-      finish: [missionPoints.RenoWarehouse]
+      offer: [
+        missionPoints.MP_MT_MW_02,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_MT_SR_03,
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_MR_02,
+        missionPoints.MP_PS_01,
+        missionPoints.MP_OK_03
+      ],
+      pickup: [missionPoints.MP_MT_07],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "reno-electronics",
     blockers: ["short_market=market_start"]
@@ -2991,9 +3294,17 @@ const quests: Quest[] = [
     giver: "Джозеф Фернандез",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Окленда", mapPoint: locations.Oakland }],
-      pickup: [missionPoints.OaklandPort],
-      finish: [missionPoints.RenoWarehouse]
+      offer: [
+        missionPoints.MP_Ok_Sr_02,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_OK_04,
+        missionPoints.MP_SF_SJ_02,
+        missionPoints.MP_SF_SJ_01,
+        missionPoints.MP_SF_AA_01,
+        missionPoints.MP_SF_03
+      ],
+      pickup: [missionPoints.MP_OK_01],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "reno-electronics",
     blockers: [["short_market=market_holod", "short_market=market_slots"]],
@@ -3006,9 +3317,9 @@ const quests: Quest[] = [
     giver: "Джозеф Фернандез",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.RenoWarehouse],
-      pickup: [],
-      finish: [{ description: "У базы Берни между въездом и выездом", mapPoint: locations.Burney }]
+      offer: [missionPoints.MP_RE_02],
+      pickup: [missionPoints.MP_RE_02],
+      finish: [missionPoints.MP_BN_03]
     },
     groupId: "reno-electronics",
     blockers: ["short_market=market_TV"],
@@ -3023,11 +3334,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.BishopSouth,
-        { description: "При приближении к Рино из Колфакса (за турникетами)", mapPoint: locations.Reno }
+        missionPoints.MP_BR_MW_03,
+        missionPoints.MP_MT_MW_01,
+        missionPoints.MP_BI_BR_01,
+        missionPoints.MP_BI_01,
+        missionPoints.MP_RE_MD_03,
+        missionPoints.MP_RE_05,
+        missionPoints.MP_RE_06
       ],
-      pickup: [missionPoints.MindenSouth],
-      finish: [missionPoints.RenoWarehouse]
+      pickup: [missionPoints.MP_MD_03],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "reno-electronics",
     blockers: ["short_market=market_TV"]
@@ -3039,9 +3355,9 @@ const quests: Quest[] = [
     giver: "Джозеф Фернандез",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.RenoWarehouse],
-      pickup: [],
-      finish: [missionPoints.BishopSouth]
+      offer: [missionPoints.MP_RE_02],
+      pickup: [missionPoints.MP_RE_02],
+      finish: [missionPoints.MP_BI_01]
     },
     groupId: "reno-electronics",
     blockers: ["short_market=market_mobila"],
@@ -3055,11 +3371,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Напротив смотровой площадки Берни", mapPoint: locations.Burney },
-        { description: "Между Уивервиллом и Реддингом", mapPoint: locations.WeavervilleRedding }
+        missionPoints.MP_RD_BN_01,
+        missionPoints.MP_RD_WV_02,
+        missionPoints.MP_OL_SR_02,
+        missionPoints.MP_OL_04,
+        missionPoints.MP_RD_WV_01
       ],
-      pickup: [missionPoints.ReddingCenter],
-      finish: [missionPoints.RenoWarehouse]
+      pickup: [missionPoints.MP_RD_05],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "reno-electronics",
     blockers: [["short_market=market_brak", "short_market=market_mobila"]],
@@ -3073,9 +3392,20 @@ const quests: Quest[] = [
     giver: "Джозеф Фернандез",
     offer: "radio",
     locations: {
-      offer: [{ description: "При приближении к Мохаве со стороны Лон-Пайн", mapPoint: locations.RedRockCanyon }],
-      pickup: [{ description: "Палмдейл, площадка около шоссе у поворота к тракстопу", mapPoint: locations.Palmdale }],
-      finish: [missionPoints.RenoWarehouse]
+      offer: [
+        missionPoints.MP_LA_LB_02,
+        missionPoints.MP_LA_LB_04,
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_MJ_LP_01,
+        missionPoints.MP_MJ_04,
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_LB_01,
+        missionPoints.MP_LA_05,
+        missionPoints.MP_OV_LB_03,
+        missionPoints.MP_SB_AT_01
+      ],
+      pickup: [missionPoints.MP_PD_03],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "reno-electronics",
     blockers: ["short_market=market_cd"],
@@ -3088,9 +3418,9 @@ const quests: Quest[] = [
     giver: "Джозеф Фернандез",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.RenoWarehouse],
-      pickup: [],
-      finish: [{ description: "Бриджпорт, площадка напротив выезда с базы", mapPoint: locations.Bridgeport }]
+      offer: [missionPoints.MP_RE_02],
+      pickup: [missionPoints.MP_RE_02],
+      finish: [missionPoints.MP_BR_03]
     },
     groupId: "reno-electronics",
     blockers: ["short_market=market_plazma"],
@@ -3104,11 +3434,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Недалеко от Сан-Хосе", mapPoint: locations.SanJose },
-        { description: "Между Рино и Колфаксом у турникетов", mapPoint: locations.RenoColfax }
+        missionPoints.MP_SJ_01,
+        missionPoints.MP_SJ_03,
+        missionPoints.MP_SF_SJ_04
       ],
-      pickup: [missionPoints.SanJoseNorthGasStation],
-      finish: [missionPoints.RenoWarehouse]
+      pickup: [missionPoints.MP_SJ_03],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "glamour-boutiques",
     notes: "Первое задание для Бутиков Гламур."
@@ -3120,9 +3451,13 @@ const quests: Quest[] = [
     giver: "Лаура Роуз, Бутики Гламур",
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Уивервиллом и Реддингом", mapPoint: locations.WeavervilleRedding }],
-      pickup: [{ description: "Уивервилл, центр города, напротив выезда с базы", mapPoint: locations.Weaverville }],
-      finish: [missionPoints.RenoWarehouse]
+      offer: [
+        missionPoints.MP_RD_WV_03,
+        missionPoints.MP_WV_06,
+        missionPoints.MP_RD_WV_01
+      ],
+      pickup: [missionPoints.MP_WV_03],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "glamour-boutiques",
     blockers: ["qDineev=qTransport13"]
@@ -3135,13 +3470,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "При подъезде к базе ЛА", mapPoint: locations.LosAngeles },
-        missionPoints.SanClementeTemeculaLosAngelesJunction,
-        missionPoints.LosAngelesSanClemente
-
+        missionPoints.MP_LA_02,
+        missionPoints.MP_LA_05,
+        missionPoints.MP_LA_SC_02,
+        missionPoints.MP_LA_06
       ],
-      pickup: [missionPoints.LosAngelesWarehouse],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      pickup: [missionPoints.MP_LA_02],
+      finish: [missionPoints.MP_SD_05]
     },
     groupId: "glamour-boutiques",
     blockers: ["qDineev=qTransport14"]
@@ -3153,9 +3488,12 @@ const quests: Quest[] = [
     giver: "Лаура Роуз, Бутики Гламур",
     offer: "radio",
     locations: {
-      offer: [{ description: "Кетлмен-Сити, у заправки", mapPoint: locations.KettlemanCity }],
-      pickup: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
-      finish: [missionPoints.RenoWarehouse]
+      offer: [
+        missionPoints.MP_KM_03,
+        missionPoints.MP_KM_01
+      ],
+      pickup: [missionPoints.MP_KM_02],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "glamour-boutiques",
     blockers: ["qDineev=qTransport14"]
@@ -3167,9 +3505,12 @@ const quests: Quest[] = [
     giver: "Лаура Роуз, Бутики Гламур",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Мохаве", mapPoint: locations.Mojave }],
-      pickup: [missionPoints.MojaveWarehouseEntry],
-      finish: [missionPoints.RenoWarehouse]
+      offer: [
+        missionPoints.MP_MJ_01,
+        missionPoints.MP_MJ_03
+      ],
+      pickup: [missionPoints.MP_MJ_02],
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "glamour-boutiques",
     blockers: ["qDineev=qTransport16"],
@@ -3183,9 +3524,11 @@ const quests: Quest[] = [
     giver: "Трикси",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Окснард, напротив тракстопа", mapPoint: locations.Oxnard }],
+      offer: [
+        missionPoints.MP_OV_10
+      ],
       pickup: [],
-      finish: [{ description: "Бар на тракстопе между Окснардом и Санта-Барбарой", mapPoint: locations.OxnardNorthTruckStop }]
+      finish: [missionPoints.MP_Motel_OV_SB_01]
     },
     groupId: "trixy",
     notes: "Открывает цепочку заданий от Трикси."
@@ -3197,9 +3540,9 @@ const quests: Quest[] = [
     giver: "Трикси",
     offer: "bar",
     locations: {
-      offer: [{ description: "Санта-Барбара, бар в центре города", mapPoint: locations.SantaBarbara }],
+      offer: [missionPoints.MP_Bar_SB_01],
       pickup: [],
-      finish: [missionPoints.SanJoseNorthTruckStopBar]
+      finish: [missionPoints.MP_bar_sf_sj_truckstop]
     },
     groupId: "trixy",
     blockers: ["qDineev=qTrixy1"]
@@ -3211,9 +3554,9 @@ const quests: Quest[] = [
     giver: "Джеймс Райт",
     offer: "bar",
     locations: {
-      offer: [missionPoints.SanJoseNorthTruckStopBar],
-      pickup: [],
-      finish: [{ description: "Колфакс, у выезда с базы", mapPoint: locations.Colfax }]
+      offer: [missionPoints.MP_bar_sf_sj_truckstop],
+      pickup: [missionPoints.MP_bar_sf_sj_truckstop],
+      finish: [missionPoints.MP_CF_03]
     },
     groupId: "trixy",
     blockers: ["qDineev=qTrixy2"]
@@ -3225,9 +3568,12 @@ const quests: Quest[] = [
     giver: "Трикси",
     offer: "radio",
     locations: {
-      offer: [{ description: `При подъезде к мосту "Золотые ворота"`, mapPoint: locations.SanFranciscoGoldenGate }],
-      pickup: [missionPoints.GoldenGateNorthViewpoint],
-      finish: [{ description: "Гринфилд, чуть южнее тракстопа со стороны Атаскадеро", mapPoint: { x: 735, y: 1733 } }]
+      offer: [
+        missionPoints.MP_SF_UK_02,
+        missionPoints.MP_SF_03
+      ],
+      pickup: [missionPoints.MP_SF_UK_03],
+      finish: [missionPoints.MP_GF_AT_02]
     },
     groupId: "trixy",
     blockers: ["qDineev=qTrixy2"],
@@ -3244,11 +3590,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Сан-Диего", mapPoint: locations.SanDiego },
-        { description: "Сан-Франциско", mapPoint: locations.SanFrancisco }
+        missionPoints.MP_SF_UK_02,
+        missionPoints.MP_SF_04,
+        missionPoints.MP_SD_06,
+        missionPoints.MP_SD_TM_01,
+        missionPoints.MP_SD_TM_02
       ],
-      pickup: [missionPoints.SanDiegoTemeculaJunction],
-      finish: [{ description: "Альтурас, на углу", mapPoint: locations.Alturas }]
+      pickup: [missionPoints.MP_SD_TM_01],
+      finish: [missionPoints.MP_AL_03]
     },
     groupId: "trixy",
     blockers: ["qDineev=qTrixy3"],
@@ -3261,9 +3610,13 @@ const quests: Quest[] = [
     giver: "Трикси",
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Мантикой и Мерседом", mapPoint: { x: 865, y: 1326 } }],
-      pickup: [{ description: "Бар на тракстопе у Мерседа", mapPoint: locations.Merced }],
-      finish: [{ description: "Бар на тракстопе в Атаскадеро", mapPoint: locations.Atascadero }]
+      offer: [
+        missionPoints.MP_Mc_Fr_01,
+        missionPoints.MP_MR_02,
+        missionPoints.MP_MR_MT_01
+      ],
+      pickup: [missionPoints.MP_bar_Mr_Fr],
+      finish: [missionPoints.MP_Bar_Atsc]
     },
     groupId: "trixy",
     blockers: ["qDineev=qTrixy4"]
@@ -3275,9 +3628,13 @@ const quests: Quest[] = [
     giver: "Трикси",
     offer: "radio",
     locations: {
-      offer: [missionPoints.LebecNorthTruckStopExit],
-      pickup: [missionPoints.LebecNorthTruckStopBar],
-      finish: [missionPoints.RenoSouthExit]
+      offer: [
+        missionPoints.MP_LB_01,
+        missionPoints.MP_LB_02,
+        missionPoints.MP_bar_lb
+      ],
+      pickup: [missionPoints.MP_bar_lb],
+      finish: [missionPoints.MP_RE_MD_03]
     },
     groupId: "trixy",
     blockers: ["qDineev=qTrixy5"],
@@ -3294,11 +3651,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Около Паттерсона", mapPoint: locations.Patterson },
-        { description: "Около Мантики", mapPoint: locations.Manteca }
+        missionPoints.MP_Bar_Ptrs_Mn,
+        missionPoints.MP_PS_03,
+        missionPoints.MP_MT_12,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_KM_PT_01
       ],
-      pickup: [missionPoints.PattersonNorthTruckStopBar],
-      finish: [missionPoints.RenoSouthExit]
+      pickup: [missionPoints.MP_Bar_Ptrs_Mn],
+      finish: [missionPoints.MP_RE_MD_03]
     },
     groupId: "trixy",
     blockers: ["qDineev=qTrixy6"],
@@ -3316,11 +3676,15 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "При выезде из Атаскадеро в любую сторону", mapPoint: locations.Atascadero },
-        { description: "Севернее Сан-Хосе", mapPoint: locations.OaklandSanJose }
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_SB_AT_04,
+        missionPoints.MP_KM_PT_04,
+        missionPoints.MP_KM_02,
+        missionPoints.MP_SJ_01,
+        missionPoints.MP_SJ_03
       ],
-      pickup: [{ description: "Гринфилд, в дальней, западной, части города между домами", mapPoint: locations.Greenfield }],
-      finish: [missionPoints.SanJoseOaklandTurn]
+      pickup: [missionPoints.MP_GF_02],
+      finish: [missionPoints.MP_SF_SJ_01]
     },
     groupId: "south-sf-airport",
     notes: "Открывает цепочку заданий от Южного аэропорта Сан-Франциско."
@@ -3334,12 +3698,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Недалеко от Мантики (в сторону Ми-Вук-Виллидж)", mapPoint: locations.Manteca },
-        { description: "Не доезжая Мерседа", mapPoint: locations.Merced },
-        { description: "Около Паттерсона", mapPoint: locations.Patterson }
+        missionPoints.MP_OK_03,
+        missionPoints.MP_MT_01,
+        missionPoints.MP_KM_PT_02,
+        missionPoints.MP_MR_MT_01
       ],
-      pickup: [{ description: "Паттерсон, у заправки с противоположной стороне от тракстопа", mapPoint: locations.PattersonNorthTruckStop }],
-      finish: [missionPoints.SanJoseOaklandTurn]
+      pickup: [missionPoints.MP_PS_MT_02],
+      finish: [missionPoints.MP_SF_SJ_01]
     },
     groupId: "south-sf-airport",
     walkthrough: "https://www.youtube.com/watch?v=ONIHWzTV7eM"
@@ -3351,9 +3716,9 @@ const quests: Quest[] = [
     giver: `"SF South Airport"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.OaklandSanJose }],
-      pickup: [],
-      finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со стороны Сакраменто", mapPoint: locations.Colfax }]
+      offer: [missionPoints.MP_SF_SJ_01],
+      pickup: [missionPoints.MP_SF_SJ_01],
+      finish: [missionPoints.MP_CF_01]
     },
     groupId: "south-sf-airport",
     blockers: ["short_aeroport=aero_beisbol"]
@@ -3367,12 +3732,18 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Не доезжая Мерседа со стороны Фресно", mapPoint: { x: 979, y: 1409 } },
-        { description: "Между Мантикой и Сакраменто", mapPoint: locations.SacramentoManteca },
-        { description: "От Мантики в сторону Ми-Вук-Виллидж", mapPoint: locations.Manteca }
+        missionPoints.MP_PS_01,
+        missionPoints.MP_MT_MW_01,
+        missionPoints.MP_MT_02,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_FR_05,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_BK_FR_02,
+        missionPoints.MP_FR_KM_01,
+        missionPoints.MP_MT_SR_02
       ],
-      pickup: [{ description: "Мерсед, у выезда с тракстопа", mapPoint: locations.Merced }],
-      finish: [missionPoints.SanJoseOaklandTurn]
+      pickup: [missionPoints.MP_Mc_Fr_02],
+      finish: [missionPoints.MP_SF_SJ_01]
     },
     groupId: "south-sf-airport",
     blockers: ["short_aeroport=aero_beisbol"]
@@ -3384,9 +3755,9 @@ const quests: Quest[] = [
     giver: `"SF South Airport"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.OaklandSanJose }],
-      pickup: [],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
+      offer: [missionPoints.MP_SF_SJ_01],
+      pickup: [missionPoints.MP_SF_SJ_01],
+      finish: [missionPoints.MP_OK_02]
     },
     groupId: "south-sf-airport",
     blockers: ["short_aeroport=aero_meat"]
@@ -3399,9 +3770,16 @@ const quests: Quest[] = [
     giver: `"SF South Airport"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к Мантике", mapPoint: locations.Manteca }],
-      pickup: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
-      finish: [missionPoints.SanJoseOaklandTurn]
+      offer: [
+        missionPoints.MP_OK_03,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_MT_01,
+        missionPoints.MP_Ok_Sr_02,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_OL_SR_03
+      ],
+      pickup: [missionPoints.MP_OK_02],
+      finish: [missionPoints.MP_SF_SJ_01]
     },
     groupId: "south-sf-airport",
     blockers: ["short_port=musor_4", ["short_aeroport=aero_meteo", "short_aeroport=aero_radio"]]
@@ -3413,9 +3791,9 @@ const quests: Quest[] = [
     giver: `"SF South Airport"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.OaklandSanJose }],
-      pickup: [],
-      finish: [missionPoints.MantecaWarehouse]
+      offer: [missionPoints.MP_SF_SJ_01],
+      pickup: [missionPoints.MP_SF_SJ_01],
+      finish: [missionPoints.MP_MT_11]
     },
     groupId: "south-sf-airport",
     blockers: ["short_aeroport=aero_stanok"]
@@ -3429,11 +3807,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.StandishReno,
-        { description: "Между Сакраменто и Колфаксом", mapPoint: { x: 890, y: 772 } }
+        missionPoints.MP_ST_AL_01,
+        missionPoints.MP_RE_ST_02,
+        missionPoints.MP_RE_06,
+        missionPoints.MP_CF_SR_02,
+        missionPoints.MP_BR_MW_01,
+        missionPoints.MP_BR_MW_02,
+        missionPoints.MP_BR_01
       ],
-      pickup: [missionPoints.MindenSouth],
-      finish: [missionPoints.SanJoseOaklandTurn]
+      pickup: [missionPoints.MP_MD_03],
+      finish: [missionPoints.MP_SF_SJ_01]
     },
     groupId: "south-sf-airport",
     blockers: ["short_aeroport=aero_stanok"]
@@ -3445,9 +3828,9 @@ const quests: Quest[] = [
     giver: `"SF South Airport"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд", mapPoint: locations.OaklandSanJose }],
-      pickup: [],
-      finish: [{ description: "Недалеко от Сакраменто, сразу за развязкой", mapPoint: locations.Sacramento }]
+      offer: [missionPoints.MP_SF_SJ_01],
+      pickup: [missionPoints.MP_SF_SJ_01],
+      finish: [missionPoints.MP_SR_01]
     },
     groupId: "south-sf-airport",
     blockers: ["short_aeroport=aero_scaner"]
@@ -3459,9 +3842,19 @@ const quests: Quest[] = [
     giver: `"SF South Airport"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "На повороте от Бейкерсфилда к Мохаве", mapPoint: locations.Bakersfield }],
-      pickup: [missionPoints.MojaveWarehouseEntry],
-      finish: [missionPoints.SanJoseOaklandTurn]
+      offer: [
+        missionPoints.MP_BK_MJ_02,
+        missionPoints.MP_BK_06,
+        missionPoints.MP_BK_03,
+        missionPoints.MP_MJ_LP_03,
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_PD_09,
+        missionPoints.MP_LA_LB_02,
+        missionPoints.MP_BK_LB_03,
+        missionPoints.MP_LA_LB_04
+      ],
+      pickup: [missionPoints.MP_MJ_02],
+      finish: [missionPoints.MP_SF_SJ_01]
     },
     groupId: "south-sf-airport",
     blockers: ["short_aeroport=aero_scaner"],
@@ -3475,9 +3868,20 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Не доезжая базы Сан-Хосе с юга", mapPoint: locations.SanJose }],
+      offer: [
+        missionPoints.MP_SF_SJ_03,
+        missionPoints.MP_PS_01,
+        missionPoints.MP_SF_AA_01,
+        missionPoints.MP_SF_UK_02,
+        missionPoints.MP_Ok_Sr_02,
+        missionPoints.MP_OL_SR_02,
+        missionPoints.MP_MT_01,
+        missionPoints.MP_CF_SR_02,
+        missionPoints.MP_SJ_GF_01,
+        missionPoints.MP_OK_03
+      ],
       pickup: [],
-      finish: [missionPoints.OaklandPort]
+      finish: [missionPoints.MP_OK_01]
     },
     groupId: "majestic-13",
     notes: "Открывает цепочку заданий от Маджестик-13.",
@@ -3490,9 +3894,9 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
+      offer: [missionPoints.MP_OK_01],
       pickup: [],
-      finish: [missionPoints.MantecaMansion]
+      finish: [missionPoints.MP_MT_06]
     },
     groupId: "majestic-13",
     blockers: ["short_ufo=ufo_lift"]
@@ -3505,11 +3909,15 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Около Мантики", mapPoint: locations.Manteca },
-        { description: "Около Фресно", mapPoint: locations.Fresno }
+        missionPoints.MP_FR_KM_01,
+        missionPoints.MP_BK_FR_02,
+        missionPoints.MP_FR_01,
+        missionPoints.MP_MT_MW_01,
+        missionPoints.MP_MT_12,
+        missionPoints.MP_FR_KM_02
       ],
-      pickup: [{ description: "Чуть севернее выезда с тракстопа Мерседа", mapPoint: locations.Merced }],
-      finish: [missionPoints.MantecaMansion]
+      pickup: [missionPoints.MP_Mc_Fr_02],
+      finish: [missionPoints.MP_MT_06]
     },
     groupId: "majestic-13",
     blockers: ["short_ufo=ufo_lift_2"],
@@ -3523,11 +3931,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.StandishReno,
-        { description: "В окрестностях Рино", mapPoint: locations.Reno }
+        missionPoints.MP_CF_RN_01,
+        missionPoints.MP_MD_04,
+        missionPoints.MP_ST_AL_02,
+        missionPoints.MP_RE_MD_01,
+        missionPoints.MP_RE_ST_02
       ],
-      pickup: [{ description: "Между Рино и Минденом", mapPoint: locations.RenoMinden }],
-      finish: [missionPoints.MantecaMansion]
+      pickup: [missionPoints.MP_RE_MD_01],
+      finish: [missionPoints.MP_MT_06]
     },
     groupId: "majestic-13",
     blockers: ["short_ufo=ufo_lift_2"]
@@ -3540,9 +3951,15 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "При движении в различных направлениях от и к Мохаве", mapPoint: locations.Mojave }],
-      pickup: [missionPoints.MojaveWarehouseEntry],
-      finish: [missionPoints.MantecaMansion]
+      offer: [
+        missionPoints.MP_PD_09,
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_MJ_LP_04,
+        missionPoints.MP_BK_07,
+        missionPoints.MP_LA_LB_02
+      ],
+      pickup: [missionPoints.MP_MJ_02],
+      finish: [missionPoints.MP_MT_06]
     },
     groupId: "majestic-13",
     blockers: [["short_ufo=ufo_eqip", "short_ufo=ufo_rosuel"]]
@@ -3554,9 +3971,9 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }],
-      pickup: [],
-      finish: [{ description: "Около Реддинга, немного в сторону Берни", mapPoint: locations.Redding }]
+      offer: [missionPoints.MP_MT_06],
+      pickup: [missionPoints.MP_MT_06],
+      finish: [missionPoints.MP_RD_BN_02]
     },
     groupId: "majestic-13",
     blockers: ["short_ufo=ufo_disk"],
@@ -3569,9 +3986,15 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "По дороге от тракстопа Сан-Хосе к повороту на Окленд", mapPoint: locations.OaklandSanJose }],
-      pickup: [{ description: "У поворота к базе Сан-Хосе (в сторону Гринфилда)", mapPoint: locations.SanJose }],
-      finish: [missionPoints.MantecaMansion]
+      offer: [
+        missionPoints.MP_SF_SJ_03,
+        missionPoints.MP_SF_SJ_01,
+        missionPoints.MP_GF_04,
+        missionPoints.MP_GF_AT_02,
+        missionPoints.MP_KM_AT_02
+      ],
+      pickup: [missionPoints.MP_SJ_02],
+      finish: [missionPoints.MP_MT_06]
     },
     groupId: "majestic-13",
     blockers: ["altman_4=rab_2", ["short_ufo=ufo_animal", "short_ufo=ufo_rosuel"]]
@@ -3584,9 +4007,16 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "В районе Альтураса и Стэндиша", mapPoint: locations.Alturas }],
-      pickup: [{ description: "Альтурас, около южного выезда из города", mapPoint: locations.Alturas }],
-      finish: [missionPoints.MantecaMansion]
+      offer: [
+        missionPoints.MP_ST_AL_01,
+        missionPoints.MP_BN_AL_02,
+        missionPoints.MP_BN_AL_04,
+        missionPoints.MP_ST_01,
+        missionPoints.MP_RE_ST_01,
+        missionPoints.MP_BN_AL_01
+      ],
+      pickup: [missionPoints.MP_AL_07],
+      finish: [missionPoints.MP_MT_06]
     },
     groupId: "majestic-13",
     blockers: [["short_ufo=ufo_eqip", "short_ufo=ufo_disk"]]
@@ -3598,9 +4028,9 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }],
-      pickup: [],
-      finish: [{ description: "Небольшая площадка между Бриджпортом и Ми-Вук-Виллидж напротив посёлка в горах", mapPoint: { x: 1127, y: 1064 } }]
+      offer: [missionPoints.MP_MT_06],
+      pickup: [missionPoints.MP_MT_06],
+      finish: [missionPoints.MP_BR_MW_01]
     },
     groupId: "majestic-13",
     blockers: ["short_ufo=ufo_art"]
@@ -3612,9 +4042,16 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Около тракстопа Мерседа (при движении к Фресно)", mapPoint: { x: 978, y: 1458 } }],
-      pickup: [{ description: "Недалеко от Фресно, у поворота на Кетлмен-Сити", mapPoint: locations.Fresno }],
-      finish: [missionPoints.MantecaMansion]
+      offer: [
+        missionPoints.MP_BK_07,
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_KM_02,
+        missionPoints.MP_Mc_Fr_01,
+        missionPoints.MP_MR_02,
+        missionPoints.MP_BK_LB_02
+      ],
+      pickup: [missionPoints.MP_FR_03],
+      finish: [missionPoints.MP_MT_06]
     },
     groupId: "majestic-13",
     blockers: [["short_ufo=ufo_lab", "short_ufo=ufo_art"]],
@@ -3628,9 +4065,19 @@ const quests: Quest[] = [
     giver: `"Маджестик-13"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Мантикой и Мерседом", mapPoint: { x: 865, y: 1326 } }],
-      pickup: [{ description: "Паттерсон, дополнительная дорога со стороны офиса, на углу, у выезда с базы (около южного переезда через водный канал)", mapPoint: locations.Patterson }],
-      finish: [missionPoints.MantecaMansion]
+      offer: [
+        missionPoints.MP_OK_04,
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_FR_01,
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_FR_KM_05,
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_Ok_Sr_01,
+        missionPoints.MP_OK_01,
+        missionPoints.MP_KM_AT_02
+      ],
+      pickup: [missionPoints.MP_PS_04],
+      finish: [missionPoints.MP_MT_06]
     },
     groupId: "majestic-13",
     blockers: ["short_ufo=ufo_list"]
@@ -3642,9 +4089,9 @@ const quests: Quest[] = [
     giver: "Маджестик-13",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Мантика, двор особняка напротив базы", mapPoint: locations.Manteca }],
-      pickup: [],
-      finish: [missionPoints.BarstowWarehouse]
+      offer: [missionPoints.MP_MT_06],
+      pickup: [missionPoints.MP_MT_06],
+      finish: [missionPoints.MP_BS_01]
     },
     groupId: "majestic-13",
     blockers: ["short_ufo=ufo_grunt"],
@@ -3659,11 +4106,18 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Уивервиллом и Реддингом, ближе к Уивервиллу", mapPoint: locations.WeavervilleRedding },
-        { description: "Южнее Орленда", mapPoint: locations.Orland }
+        missionPoints.MP_RD_WV_04,
+        missionPoints.MP_EU_WV_01,
+        missionPoints.MP_Ok_Sr_01,
+        missionPoints.MP_OK_01,
+        missionPoints.MP_CF_SR_02,
+        missionPoints.MP_OL_SR_01,
+        missionPoints.MP_RD_BN_01,
+        missionPoints.MP_BN_AL_01,
+        missionPoints.MP_MT_SR_02
       ],
       pickup: [],
-      finish: [missionPoints.ReddingCenter]
+      finish: [missionPoints.MP_RD_05]
     },
     groupId: "ca-daylight",
     blockers: ["qDineev=qTransport8"],
@@ -3676,9 +4130,9 @@ const quests: Quest[] = [
     giver: `"CA daylight"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
-      pickup: [],
-      finish: [{ description: "Бишоп, у заправки на повороте в центре города, напротив стадиона", mapPoint: locations.BishopCity }]
+      offer: [missionPoints.MP_RD_05],
+      pickup: [missionPoints.MP_RD_05],
+      finish: [missionPoints.MP_BI_04]
     },
     groupId: "ca-daylight",
     blockers: ["short_video=video_start"]
@@ -3692,11 +4146,18 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Около Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage },
-        { description: "Около Паттерсона", mapPoint: locations.Patterson }
+        missionPoints.MP_MT_MW_01,
+        missionPoints.MP_FR_02,
+        missionPoints.MP_BK_FR_02,
+        missionPoints.MP_FR_KM_01,
+        missionPoints.MP_BR_MW_03,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_PS_02,
+        missionPoints.MP_OK_04
       ],
-      pickup: [{ description: "Около въезда на базу Мерседа", mapPoint: locations.Merced }],
-      finish: [missionPoints.ReddingCenter]
+      pickup: [missionPoints.MP_MR_01],
+      finish: [missionPoints.MP_RD_05]
     },
     groupId: "ca-daylight",
     blockers: ["short_video=video_dolina"],
@@ -3709,9 +4170,9 @@ const quests: Quest[] = [
     giver: `"CA daylight"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
-      pickup: [],
-      finish: [missionPoints.OaklandPort]
+      offer: [missionPoints.MP_RD_05],
+      pickup: [missionPoints.MP_RD_05],
+      finish: [missionPoints.MP_OK_01]
     },
     groupId: "ca-daylight",
     blockers: ["short_video=video_reklama"],
@@ -3725,12 +4186,21 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Мерсед, около тракстопа", mapPoint: locations.Merced },
-        { description: "Между Мантикой и Сакраменто", mapPoint: locations.SacramentoManteca },
-        { description: "Около Окленда", mapPoint: locations.Oakland }
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_MT_SR_03,
+        missionPoints.MP_MW_01,
+        missionPoints.MP_BR_MW_03,
+        missionPoints.MP_OK_04,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_PS_01,
+        missionPoints.MP_Mc_Fr_01,
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_KM_PT_01,
+        missionPoints.MP_Ok_Sr_02,
+        missionPoints.MP_MT_SR_02
       ],
-      pickup: [missionPoints.MantecaRailwayWarehouse],
-      finish: [{ description: "Барстоу, у въезда на тракстоп", mapPoint: locations.Barstow }]
+      pickup: [missionPoints.MP_MT_07],
+      finish: [missionPoints.MP_BS_02]
     },
     groupId: "ca-daylight",
     blockers: [["short_video=video_dekor", "short_video=video_reklama"]],
@@ -3744,9 +4214,17 @@ const quests: Quest[] = [
     giver: `"CA daylight"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Недалеко от Сан-Хосе", mapPoint: locations.SanJose }],
-      pickup: [{ description: "Сан-Хосе, за базой в сторону Окленда", mapPoint: locations.SanJose }],
-      finish: [missionPoints.ReddingCenter]
+      offer: [
+        missionPoints.MP_SF_02,
+        missionPoints.MP_SF_03,
+        missionPoints.MP_OK_01,
+        missionPoints.MP_OK_04,
+        missionPoints.MP_SJ_GF_01,
+        missionPoints.MP_SJ_02,
+        missionPoints.MP_SF_AA_01
+      ],
+      pickup: [missionPoints.MP_SF_SJ_04],
+      finish: [missionPoints.MP_RD_05]
     },
     groupId: "ca-daylight",
     blockers: [["short_video=video_clip", "short_video=video_retrans"]]
@@ -3758,9 +4236,9 @@ const quests: Quest[] = [
     giver: `"CA daylight"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
-      pickup: [],
-      finish: [{ description: "Фресно, у съезда от базы в сторону Мерседа", mapPoint: locations.Fresno }]
+      offer: [missionPoints.MP_RD_05],
+      pickup: [missionPoints.MP_RD_05],
+      finish: [missionPoints.MP_FR_01]
     },
     groupId: "ca-daylight",
     blockers: ["short_video=video_comp"],
@@ -3774,11 +4252,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Около Атаскадеро", mapPoint: locations.Atascadero },
-        { description: "Южнее развязки Бейкерсфилд - Лебек - Кетлмен-Сити", mapPoint: locations.BakersfieldJunction }
+        missionPoints.MP_KM_PT_04,
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_KM_LB_02,
+        missionPoints.MP_GF_AT_02,
+        missionPoints.MP_SB_01,
+        missionPoints.MP_KM_02,
+        missionPoints.MP_BK_LB_03
       ],
-      pickup: [{ description: "Атаскадеро, площадка справа при подъезде к тракстопу, ближе к повороту с трассы", mapPoint: locations.Atascadero }],
-      finish: [{ description: "Между Бейкерсфилдом и Мохаве, район ветряков", mapPoint: locations.MojaveWindmills }]
+      pickup: [missionPoints.MP_AT_02],
+      finish: [missionPoints.MP_BK_MJ_01]
     },
     groupId: "ca-daylight",
     blockers: [["short_video=video_terror", "short_video=video_beisboll"]],
@@ -3791,9 +4274,15 @@ const quests: Quest[] = [
     giver: `"CA daylight"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Юкайи", mapPoint: locations.Ukiah }],
-      pickup: [missionPoints.EurekaCenter],
-      finish: [missionPoints.ReddingCenter]
+      offer: [
+        missionPoints.MP_EU_WV_01,
+        missionPoints.MP_RD_WV_03,
+        missionPoints.MP_LG_UK_01,
+        missionPoints.MP_LG_02,
+        missionPoints.MP_UK_04
+      ],
+      pickup: [missionPoints.MP_EU_03],
+      finish: [missionPoints.MP_RD_05]
     },
     groupId: "ca-daylight",
     blockers: ["short_video=video_star"],
@@ -3808,11 +4297,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.LebecNorthTruckStopExit,
-        missionPoints.Oxnard
+        missionPoints.MP_SB_AT_03,
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_OV_LB_01,
+        missionPoints.MP_LB_01,
+        missionPoints.MP_OV_11,
+        missionPoints.MP_LA_01,
+        missionPoints.MP_OV_SB_02
       ],
-      pickup: [missionPoints.SantaBarbaraBoatStation],
-      finish: [missionPoints.ReddingCenter]
+      pickup: [missionPoints.MP_OV_SB_03],
+      finish: [missionPoints.MP_RD_05]
     },
     groupId: "ca-daylight",
     blockers: ["altman_4=passenger", ["short_video=video_zavod", "short_video=video_retrans"]],
@@ -3825,9 +4319,9 @@ const quests: Quest[] = [
     giver: `"CA daylight"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Реддинг, центр города", mapPoint: locations.Redding }],
-      pickup: [],
-      finish: [{ description: "Берни, у западного выезда из города", mapPoint: locations.Burney }]
+      offer: [missionPoints.MP_RD_05],
+      pickup: [missionPoints.MP_RD_05],
+      finish: [missionPoints.MP_BN_01]
     },
     groupId: "ca-daylight",
     blockers: ["short_video=video_clip"]
@@ -3840,12 +4334,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "В ЛА", mapPoint: locations.LosAngeles },
-        { description: "В Сан-Клементе", mapPoint: locations.SanClemente },
-        missionPoints.LosAngelesSanClemente
+        missionPoints.MP_SD_06,
+        missionPoints.MP_SD_TM_01,
+        missionPoints.MP_LA_02,
+        missionPoints.MP_LA_03,
+        missionPoints.MP_LA_SC_02
       ],
-      pickup: [missionPoints.SanClementeWarehouse],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      pickup: [missionPoints.MP_SC_02],
+      finish: [missionPoints.MP_SD_05]
     },
     groupId: "new-el-rancho",
     notes: "Открывает цепочку заданий от Казино.",
@@ -3859,12 +4355,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Около ЛА", mapPoint: locations.LosAngeles },
-        missionPoints.Oxnard,
-        missionPoints.LosAngelesSanClemente
+        missionPoints.MP_LA_03,
+        missionPoints.MP_LA_01,
+        missionPoints.MP_OV_11,
+        missionPoints.MP_LA_TM_01,
+        missionPoints.MP_LA_SC_02
       ],
-      pickup: [missionPoints.SanClementeTemeculaLosAngelesJunction],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      pickup: [missionPoints.MP_LA_05],
+      finish: [missionPoints.MP_SD_05]
     },
     groupId: "new-el-rancho",
     blockers: ["short_casino=casino_bandit"],
@@ -3879,11 +4377,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.Oxnard,
-        missionPoints.LebecNorthTruckStopExit
+        missionPoints.MP_OV_11,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_LB_01,
+        missionPoints.MP_LA_01,
+        missionPoints.MP_SB_02
       ],
-      pickup: [{ description: "Окснард, северное ответвление, около ж/д путей", mapPoint: locations.OxnardPacificHwy }],
-      finish: [missionPoints.SanDiegoWaterfront]
+      pickup: [missionPoints.MP_OV_05],
+      finish: [missionPoints.MP_SD_03]
     },
     groupId: "new-el-rancho",
     blockers: ["BRM=WorldChampion", "Storm_Express=black_1", "short_casino=casino_box"],
@@ -3896,9 +4397,9 @@ const quests: Quest[] = [
     giver: `"New El Rancho"`,
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SanDiegoWaterfront],
-      pickup: [],
-      finish: [missionPoints.TemeculaToSanDiego]
+      offer: [missionPoints.MP_SD_03],
+      pickup: [missionPoints.MP_SD_03],
+      finish: [missionPoints.MP_TM_02]
     },
     groupId: "new-el-rancho",
     blockers: ["short_casino=casino_ruletka"],
@@ -3912,12 +4413,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "На подъезде к Мохаве из Палмдейла", mapPoint: locations.Mojave },
-        { description: "Между Мохаве и Барстоу", mapPoint: locations.MojaveBarstow },
-        missionPoints.LebecNorthTruckStopExit
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_LA_LB_04,
+        missionPoints.MP_LB_01,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_MJ_02,
+        missionPoints.MP_OV_LB_03,
+        missionPoints.MP_MJ_BS_01
       ],
-      pickup: [{ description: "Палмдейл, напротив заправки перед базой (площадка у домика)", mapPoint: locations.Palmdale }],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      pickup: [missionPoints.MP_PD_02],
+      finish: [missionPoints.MP_SD_05]
     },
     groupId: "new-el-rancho",
     blockers: [["short_casino=casino_bar", "short_casino=casino_ruletka_2"]]
@@ -3930,15 +4435,15 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        // "MP_BS_VV_01",
-        // "MP_BS_VV_02",
-        // "MP_LA_03",
-        missionPoints.SanClementeTemeculaLosAngelesJunction,
-        missionPoints.TemeculaToSanDiego,
-        missionPoints.TemeculaFromSanDiego
+        missionPoints.MP_BS_VV_01,
+        missionPoints.MP_BS_VV_02,
+        missionPoints.MP_LA_03,
+        missionPoints.MP_LA_05,
+        missionPoints.MP_TM_02,
+        missionPoints.MP_TM_01
       ],
-      pickup: [{ description: "Викторвилл, около тракстопа", mapPoint: locations.VictorvilleTruckStop }],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      pickup: [missionPoints.MP_VV_LA_03],
+      finish: [missionPoints.MP_SD_05]
     },
     groupId: "new-el-rancho",
     blockers: [["short_casino=casino_vip", "short_casino=casino_hotel"]]
@@ -3951,11 +4456,15 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Не доезжая тракстопа из Бейкерсфилда в Мохаве", mapPoint: locations.MojaveWindmills },
-        { description: "Между Мохаве и Барстоу", mapPoint: locations.MojaveBarstow }
+        missionPoints.MP_MJ_BS_02,
+        missionPoints.MP_PD_09,
+        missionPoints.MP_PD_05,
+        missionPoints.MP_BK_07,
+        missionPoints.MP_MJ_LP_04,
+        missionPoints.MP_MJ_BS_01
       ],
-      pickup: [missionPoints.MojaveWarehouse],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      pickup: [missionPoints.MP_MJ_01],
+      finish: [missionPoints.MP_SD_05]
     },
     groupId: "new-el-rancho",
     blockers: ["short_casino=casino_generator"]
@@ -3968,11 +4477,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "У тракстопа Викторвилла", mapPoint: locations.VictorvilleTruckStop },
-        missionPoints.LosAngelesSanClemente
+        missionPoints.MP_VV_LA_01,
+        missionPoints.MP_LA_04,
+        missionPoints.MP_LA_SC_02,
+        missionPoints.MP_VV_LA_03,
+        missionPoints.MP_LA_SC_01
       ],
-      pickup: [missionPoints.TemeculaFromSanDiego],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      pickup: [missionPoints.MP_TM_01],
+      finish: [missionPoints.MP_SD_05]
     },
     groupId: "new-el-rancho",
     blockers: [["short_casino=casino_box", "short_casino=casino_ruletka"]]
@@ -3986,14 +4498,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Район Лебек - Лос-Анджелес", mapPoint: locations.LebecOxnardLA },
-        { description: "Кетлмен-Сити", mapPoint: locations.KettlemanCity },
-        { description: "Лос-Анджелес, при выезде к Окснарду", mapPoint: locations.LosAngeles },
-        missionPoints.SanClementeTemeculaLosAngelesJunction,
-        missionPoints.Oxnard
+        missionPoints.MP_KM_LB_01,
+        missionPoints.MP_BK_LB_01,
+        missionPoints.MP_OV_LB_01,
+        missionPoints.MP_LA_LB_02,
+        missionPoints.MP_LA_05,
+        missionPoints.MP_PD_02,
+        missionPoints.MP_OV_11
       ],
-      pickup: [missionPoints.LebecOutskirts],
-      finish: [missionPoints.SanDiegoWaterfrontTurn]
+      pickup: [missionPoints.MP_LB_02],
+      finish: [missionPoints.MP_SD_05]
     },
     groupId: "new-el-rancho",
     blockers: [["short_casino=casino_hotel", "short_casino=casino_bar"]],
@@ -4008,9 +4522,9 @@ const quests: Quest[] = [
     giver: `"New El Rancho"`,
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SanDiegoWaterfront],
-      pickup: [],
-      finish: [missionPoints.SanDiegoTemeculaJunction]
+      offer: [missionPoints.MP_SD_03],
+      pickup: [missionPoints.MP_SD_03],
+      finish: [missionPoints.MP_SD_TM_01]
     },
     groupId: "new-el-rancho",
     blockers: ["short_casino=casino_ohrana"],
@@ -4027,11 +4541,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "При подъезде к Паттерсону, около тракстопа с севера", mapPoint: locations.Patterson },
-        { description: "Паттерсон, около базы с юга", mapPoint: locations.PattersonNorthTruckStop }
+        missionPoints.MP_PS_02,
+        missionPoints.MP_PS_MT_02,
+        missionPoints.MP_PS_04,
+        missionPoints.MP_KM_PT_01
       ],
       pickup: [],
-      finish: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }]
+      finish: [missionPoints.MP_PS_01]
     },
     groupId: "mitchells-apple",
     blockers: ["dnm=hitchhicker5"],
@@ -4044,9 +4560,9 @@ const quests: Quest[] = [
     giver: `"Mitchell's Apple"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
+      offer: [missionPoints.MP_PS_01],
       pickup: [],
-      finish: [{ description: "Тракстоп в Окленде (в сторону Мантики), мотель", mapPoint: locations.Oakland }]
+      finish: [missionPoints.MP_motel_Ok_01]
     },
     groupId: "mitchells-apple",
     blockers: ["short_1=frukt"]
@@ -4058,9 +4574,16 @@ const quests: Quest[] = [
     giver: `"Mitchell's Apple"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Сакраменто и Мантикой", mapPoint: locations.SacramentoManteca }],
-      pickup: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
-      finish: [{ description: "Сан-Хосе, чуть севернее базы, за АЗС", mapPoint: locations.SanJose }]
+      offer: [
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_MT_SR_03,
+        missionPoints.MP_MT_02,
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_MT_07,
+        missionPoints.MP_MR_01
+      ],
+      pickup: [missionPoints.MP_PS_01],
+      finish: [missionPoints.MP_SJ_01]
     },
     groupId: "mitchells-apple",
     blockers: ["short_1=frukt_2"]
@@ -4073,11 +4596,20 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Недалеко от Фресно, у поворота на Кетлмен-Сити", mapPoint: locations.Fresno },
-        { description: "У поворота на Кетлмен-Сити с юга", mapPoint: locations.KettlemanCity }
+        missionPoints.MP_SD_TM_01,
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_FR_02,
+        missionPoints.MP_BK_FR_04,
+        missionPoints.MP_FR_KM_01,
+        missionPoints.MP_FR_KM_02,
+        missionPoints.MP_KM_03,
+        missionPoints.MP_KM_01,
+        missionPoints.MP_KM_LB_01,
+        missionPoints.MP_KM_PT_04,
+        missionPoints.MP_FR_03
       ],
-      pickup: [missionPoints.FresnoKettlemanConstruction],
-      finish: [{ description: "Напротив офиса в Паттерсоне (у северного переезда через водный канал)", mapPoint: locations.Patterson }]
+      pickup: [missionPoints.MP_FR_KM_04],
+      finish: [missionPoints.MP_PS_01]
     },
     groupId: "mitchells-apple",
     blockers: ["short_1=frukt_2"]
@@ -4090,11 +4622,17 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Колфаксом и Рино, у турникетов", mapPoint: locations.RenoColfax },
-        missionPoints.RenoWarehouse
+        missionPoints.MP_RE_MD_04,
+        missionPoints.MP_RE_MD_01,
+        missionPoints.MP_RE_04,
+        missionPoints.MP_CF_RN_01,
+        missionPoints.MP_RE_02,
+        missionPoints.MP_MD_01,
+        missionPoints.MP_BR_MD_01,
+        missionPoints.MP_RE_ST_01
       ],
-      pickup: [missionPoints.RenoMindenViewpoint],
-      finish: [missionPoints.MindenSouth]
+      pickup: [missionPoints.MP_RE_MD_02],
+      finish: [missionPoints.MP_MD_03]
     },
     groupId: "mitchells-apple",
     blockers: [["short_1=navoz_1", "short_1=appricot_1"]],
@@ -4110,13 +4648,17 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.SanDiegoWaterfrontTurn,
-        { description: "Около Сан-Диего", mapPoint: locations.SanDiego },
-        missionPoints.SanClementeSanDiego,
-        missionPoints.SanClementeWarehouse
+        missionPoints.MP_SD_05,
+        missionPoints.MP_SD_04,
+        missionPoints.MP_SD_07,
+        missionPoints.MP_SD_TM_01,
+        missionPoints.MP_SD_TM_02,
+        missionPoints.MP_SD_SC_01,
+        missionPoints.MP_SD_SC_02,
+        missionPoints.MP_SC_02
       ],
-      pickup: [missionPoints.SanDiegoNorth],
-      finish: [{ description: "Паттерсон, напротив базы, под мостом", mapPoint: locations.Patterson }]
+      pickup: [missionPoints.MP_SD_01],
+      finish: [missionPoints.MP_PS_01]
     },
     groupId: "mitchells-apple",
     blockers: ["altman_4=legenda", ["short_1=appls_1", "short_1=navoz_1"]],
@@ -4133,9 +4675,15 @@ const quests: Quest[] = [
     giver: `"Mitchell's Apple"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "Паттерсон - Кетлмен-Сити", mapPoint: { x: 869, y: 1643 } }],
-      pickup: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
-      finish: [{ description: "Бар между Мантикой и Паттерсоном", mapPoint: locations.PattersonNorthTruckStop }]
+      offer: [
+        missionPoints.MP_KM_PT_03,
+        missionPoints.MP_PS_MT_01,
+        missionPoints.MP_PS_01,
+        missionPoints.MP_KM_PT_02,
+        missionPoints.MP_KM_PT_04
+      ],
+      pickup: [missionPoints.MP_PS_01],
+      finish: [missionPoints.MP_Bar_Ptrs_Mn_02]
     },
     groupId: "mitchells-apple",
     blockers: [["short_1=himia", "short_1=appls_1"]],
@@ -4150,9 +4698,9 @@ const quests: Quest[] = [
     giver: `"Mitchell's Apple"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
+      offer: [missionPoints.MP_PS_01],
       pickup: [],
-      finish: [{ description: "Перед въездом на базу Мерседа", mapPoint: locations.Merced }]
+      finish: [missionPoints.MP_MR_01]
     },
     groupId: "mitchells-apple",
     blockers: ["short_1=many"],
@@ -4169,12 +4717,18 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Сан-Хосе и Сан-Франциско", mapPoint: locations.OaklandSanJose },
-        { description: "Между Сакраменто и Оклендом", mapPoint: { x: 587, y: 1226 } },
-        { description: "В Окленде перед турникетами Bay Bridge", mapPoint: locations.Oakland }
+        missionPoints.MP_SF_04,
+        missionPoints.MP_OK_02,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_SF_SJ_02,
+        missionPoints.MP_SF_SJ_01,
+        missionPoints.MP_SF_02,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_Ok_Sr_01,
+        missionPoints.MP_MT_SR_02
       ],
       pickup: [],
-      finish: [{ description: "Бар между Мантикой и Паттерсоном", mapPoint: locations.PattersonNorthTruckStop }]
+      finish: [missionPoints.MP_Bar_Ptrs_Mn_02]
     },
     groupId: "mitchells-apple",
     blockers: [["short_1=himia", "short_1=many_2"]],
@@ -4189,9 +4743,9 @@ const quests: Quest[] = [
     giver: `"Mitchell's Apple"`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
+      offer: [missionPoints.MP_PS_01],
       pickup: [],
-      finish: [{ description: "Мантика, между южной развязкой 5 и 120 маршрутов и базой", mapPoint: locations.Manteca }]
+      finish: [missionPoints.MP_MT_10]
     },
     groupId: "mitchells-apple",
     blockers: ["short_1=wine_info"],
@@ -4207,11 +4761,19 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Мантикой и Фресно", mapPoint: locations.Merced },
-        { description: "Между Кетлмен-Сити и Фресно", mapPoint: { x: 1114, y: 1623 } }
+        missionPoints.MP_MR_01,
+        missionPoints.MP_Mc_Fr_01,
+        missionPoints.MP_FR_03,
+        missionPoints.MP_FR_KM_01,
+        missionPoints.MP_FR_KM_02,
+        missionPoints.MP_BK_FR_01,
+        missionPoints.MP_KM_LB_02,
+        missionPoints.MP_BK_MJ_02,
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_MJ_LP_03
       ],
-      pickup: [{ description: "Мантика, между южной развязкой 5 и 120 маршрутов и базой", mapPoint: locations.Manteca }],
-      finish: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }]
+      pickup: [missionPoints.MP_MT_10],
+      finish: [missionPoints.MP_PS_01]
     },
     groupId: "mitchells-apple",
     blockers: ["short_1=copy_wine_3"],
@@ -4226,9 +4788,15 @@ const quests: Quest[] = [
     giver: `"Mitchell's Apple"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "При выезде из Мантики", mapPoint: locations.Manteca }],
-      pickup: [{ description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал", mapPoint: locations.Patterson }],
-      finish: [{ description: "Мантика, между южной развязкой 5 и 120 маршрутов и базой", mapPoint: locations.Manteca }]
+      offer: [
+        missionPoints.MP_OK_03,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_MT_01,
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_KM_PT_02
+      ],
+      pickup: [missionPoints.MP_PS_01],
+      finish: [missionPoints.MP_MT_10]
     },
     groupId: "mitchells-apple",
     blockers: ["short_1=wine_4"],
@@ -4245,55 +4813,53 @@ const quests: Quest[] = [
     offer: "newspaper",
     locations: {
       offer: [
-        { description: "В любом баре" },
-        // "MP_bar_Ok_01",
-        // "MP_Bar_Gf_Atsc",
-        // "MP_bar_sf_sj_truckstop",
-        // "MP_Bar_SF_UK_01",
-        // "MP_bar_UK_01",
-        // "MP_Room_Alturas_Bar",
-        // "MP_bar_ST_AL_01",
-        // "MP_bar_RE_ST",
-        // "MP_bar_BN_AL_01",
-        // "MP_bar_CF_SR",
-        // "MP_bar_RD",
-        // "MP_bar_RE_MD",
-        // "MP_bar_scrt04",
-        // "MP_bar_OL",
-        // "MP_bar_BR_MD_01",
-        // "MP_bar_MT_MW_01",
-        // "MP_bar_OkSc",
-        // "MP_bar_BI_BR_01",
-        // "MP_bar_WV_01",
-        // "MP_bar_eu_wv03",
-        // "MP_bar_eu_lgt_02",
-        // "MP_bar_Mr_Fr",
-        // "MP_Room_Bakersfield_Bar",
-        // "MP_bar_LP_BI_01",
-        // "MP_bar_MJ_LP_01",
-        // "MP_bar_MJ_01",
-        // "MP_bar_MJ_BS_01",
-        // "MP_bar_BS_01",
-        // "MP_bar_VV_LA_01",
-        // "MP_bar_LA_TM_01",
-        // "MP_Room_sd_tem_02_bar",
-        missionPoints.SanClementeSouthTruckStopBar
-        // "MP_Bar_LA_LB_01",
-        // "MP_Bar_pl",
-        // "MP_Oxnard_Bar_01",
-        // "MP_Bar_OV_SB_01",
-        // "MP_Room_Bakersfield_Bar02",
-        // "MP_Bar_BK_LB_01",
-        // "MP_Bar_SB_01",
-        // "MP_Room_SB_Atsc_Bar",
-        // "MP_Room_Ktlm_Atsc_Bar",
-        // "MP_Bar_Atsc",
-        // "MP_Bar_Ptrs_Mn_02",
-        // "MP_bar_sj_gf_01"
-
+        missionPoints.MP_bar_Ok_01,
+        missionPoints.MP_Bar_Gf_Atsc,
+        missionPoints.MP_bar_sf_sj_truckstop,
+        missionPoints.MP_Bar_SF_UK_01,
+        missionPoints.MP_bar_UK_01,
+        missionPoints.MP_Room_Alturas_Bar,
+        missionPoints.MP_bar_ST_AL_01,
+        missionPoints.MP_bar_RE_ST,
+        missionPoints.MP_bar_BN_AL_01,
+        missionPoints.MP_bar_CF_SR,
+        missionPoints.MP_bar_RD,
+        missionPoints.MP_bar_RE_MD,
+        missionPoints.MP_bar_scrt04,
+        missionPoints.MP_bar_OL,
+        missionPoints.MP_bar_BR_MD_01,
+        missionPoints.MP_bar_MT_MW_01,
+        missionPoints.MP_bar_OkSc,
+        missionPoints.MP_bar_BI_BR_01,
+        missionPoints.MP_bar_WV_01,
+        missionPoints.MP_bar_eu_wv03,
+        missionPoints.MP_bar_eu_lgt_02,
+        missionPoints.MP_bar_Mr_Fr,
+        missionPoints.MP_Room_Bakersfield_Bar,
+        missionPoints.MP_bar_LP_BI_01,
+        missionPoints.MP_bar_MJ_LP_01,
+        missionPoints.MP_bar_MJ_01,
+        missionPoints.MP_bar_MJ_BS_01,
+        missionPoints.MP_bar_BS_01,
+        missionPoints.MP_bar_VV_LA_01,
+        missionPoints.MP_bar_LA_TM_01,
+        missionPoints.MP_Room_sd_tem_02_bar,
+        missionPoints.MP_Room_SD_SC_Bar,
+        missionPoints.MP_Bar_LA_LB_01,
+        missionPoints.MP_Bar_pl,
+        missionPoints.MP_Oxnard_Bar_01,
+        missionPoints.MP_Bar_OV_SB_01,
+        missionPoints.MP_Room_Bakersfield_Bar02,
+        missionPoints.MP_Bar_BK_LB_01,
+        missionPoints.MP_Bar_SB_01,
+        missionPoints.MP_Room_SB_Atsc_Bar,
+        missionPoints.MP_Room_Ktlm_Atsc_Bar,
+        missionPoints.MP_Bar_Atsc,
+        missionPoints.MP_Bar_Ptrs_Mn_02,
+        missionPoints.MP_bar_sj_gf_01
       ],
-      pickup: [{ description: "Севернее Сан-Хосе, недалеко от поворота на тракстоп со стороны Окленда", mapPoint: locations.OaklandSanJose }],
-      finish: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }]
+      pickup: [missionPoints.MP_SF_SJ_03],
+      finish: [missionPoints.MP_OK_02]
     },
     groupId: "oakland-port",
     blockers: ["altman_4=ko_ko"]
@@ -4305,9 +4871,17 @@ const quests: Quest[] = [
     giver: `"Poseidon oil inc"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "При приближении к Мантике", mapPoint: locations.Manteca }],
-      pickup: [missionPoints.MantecaWarehouse],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
+      offer: [
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_MT_MW_02,
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_MR_02,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_PS_02
+      ],
+      pickup: [missionPoints.MP_MT_11],
+      finish: [missionPoints.MP_OK_02]
     },
     groupId: "oakland-port",
     blockers: ["short_port=musor_4"],
@@ -4322,11 +4896,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "На подъезде к Темекьюле", mapPoint: locations.Temecula },
-        { description: "У тракстопа Уивервилла", mapPoint: locations.Weaverville }
+        missionPoints.MP_SD_TM_02,
+        missionPoints.MP_LA_TM_03,
+        missionPoints.MP_VV_LA_05,
+        missionPoints.MP_LA_TM_01,
+        missionPoints.MP_SD_TM_01
       ],
-      pickup: [missionPoints.TemeculaFromSanDiego],
-      finish: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }]
+      pickup: [missionPoints.MP_TM_01],
+      finish: [missionPoints.MP_OK_02]
     },
     groupId: "oakland-port",
     blockers: ["short_port=musor_4"]
@@ -4338,9 +4915,9 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
+      offer: [missionPoints.MP_OK_02],
       pickup: [],
-      finish: [{ description: "Сан-Хосе, около заправки рядом с базой", mapPoint: locations.SanJose }]
+      finish: [missionPoints.MP_gas_sj_02]
     },
     groupId: "oakland-port",
     blockers: ["short_port=wine_2"]
@@ -4352,9 +4929,16 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     offer: "radio",
     locations: {
-      offer: [{ description: "Между Мантикой и Сакраменто", mapPoint: locations.SacramentoManteca }],
-      pickup: [{ description: "Сакраменто, у выезда с тракстопа", mapPoint: locations.SacramentoTruckStop }],
-      finish: [missionPoints.OaklandPort]
+      offer: [
+        missionPoints.MP_CF_SR_02,
+        missionPoints.MP_OL_SR_02,
+        missionPoints.MP_OL_SR_01,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_MT_SR_03,
+        missionPoints.MP_MT_SR_02
+      ],
+      pickup: [missionPoints.MP_SR_02],
+      finish: [missionPoints.MP_OK_01]
     },
     groupId: "oakland-port",
     blockers: [["short_port=port_oil", "short_port=port_coal"]]
@@ -4367,9 +4951,14 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около смотровой площадки между Реддингом и Берни", mapPoint: locations.BurneyViewpoint }],
-      pickup: [{ description: "Реддинг, в дальней части города между заправками", mapPoint: locations.Redding }],
-      finish: [missionPoints.OaklandPort]
+      offer: [
+        missionPoints.MP_RD_WV_04,
+        missionPoints.MP_RD_BN_01,
+        missionPoints.MP_OL_04,
+        missionPoints.MP_BN_01
+      ],
+      pickup: [missionPoints.MP_RD_06],
+      finish: [missionPoints.MP_OK_01]
     },
     groupId: "oakland-port",
     blockers: [["short_port=port_coal", "short_port=port_motor"]]
@@ -4381,9 +4970,9 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
+      offer: [missionPoints.MP_OK_01],
       pickup: [],
-      finish: [missionPoints.SanFranciscoOaklandEntry]
+      finish: [missionPoints.MP_SF_02]
     },
     groupId: "oakland-port",
     blockers: ["short_port=port_uran"]
@@ -4396,9 +4985,17 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Окленда", mapPoint: locations.Oakland }],
+      offer: [
+        missionPoints.MP_SF_03,
+        missionPoints.MP_OK_04,
+        missionPoints.MP_OK_03,
+        missionPoints.MP_Ok_Sr_02,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_PS_02,
+        missionPoints.MP_MT_07
+      ],
       pickup: [],
-      finish: [missionPoints.OaklandPort]
+      finish: [missionPoints.MP_OK_01]
     },
     groupId: "oakland-port",
     blockers: ["short_port=port_comp"]
@@ -4410,9 +5007,9 @@ const quests: Quest[] = [
     giver: `"Nippon Hydro Ltd."`,
     offer: "roadside",
     locations: {
-      offer: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
+      offer: [missionPoints.MP_OK_01],
       pickup: [],
-      finish: [{ description: "Лос-Анджелес, заправка у выезда с базы", mapPoint: locations.LosAngeles }]
+      finish: [missionPoints.MP_gs_LA_01]
     },
     groupId: "oakland-port",
     blockers: ["short_port=avto"]
@@ -4426,12 +5023,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.StandishReno,
-        { description: "Между Рино и Колфаксом (у турникетов)", mapPoint: locations.RenoColfax },
-        { description: "У смотровой площадки между Рино и Минденом", mapPoint: locations.RenoMinden }
+        missionPoints.MP_RE_ST_02,
+        missionPoints.MP_ST_02,
+        missionPoints.MP_CF_RN_01,
+        missionPoints.MP_RE_MD_02,
+        missionPoints.MP_RE_MD_01
       ],
       pickup: [],
-      finish: [missionPoints.RenoWarehouse]
+      finish: [missionPoints.MP_RE_02]
     },
     groupId: "oakland-port",
     blockers: [["short_port=port_oil", "short_port=musor_5"]]
@@ -4444,9 +5043,9 @@ const quests: Quest[] = [
     giver: "Алан Макинтайр, Порт Окленда",
     offer: "radio",
     locations: {
-      offer: [missionPoints.RenoWarehouse],
-      pickup: [],
-      finish: [missionPoints.OaklandPort]
+      offer: [missionPoints.MP_RE_02],
+      pickup: [missionPoints.MP_RE_02],
+      finish: [missionPoints.MP_OK_01]
     },
     groupId: "oakland-port",
     blockers: ["short_port=truba"]
@@ -4458,9 +5057,9 @@ const quests: Quest[] = [
     giver: "Джеффри Дэвис, Порт Окленда",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Окленд, стоянка порта, въезд с моста Bay Bridge", mapPoint: locations.OaklandPort }],
+      offer: [missionPoints.MP_OK_01],
       pickup: [],
-      finish: [missionPoints.MantecaWarehouse]
+      finish: [missionPoints.MP_MT_11]
     },
     groupId: "oakland-port",
     blockers: ["short_port=truba_2"]
@@ -4473,11 +5072,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Чуть севернее Орленда", mapPoint: locations.Orland },
-        { description: "На разъезде около Реддинга (из Берни)", mapPoint: locations.Redding }
+        missionPoints.MP_OL_02,
+        missionPoints.MP_RD_BN_02,
+        missionPoints.MP_RD_WV_01
       ],
       pickup: [],
-      finish: [{ description: "Реддинг, у поворота на Орленд", mapPoint: locations.Redding }]
+      finish: [missionPoints.MP_RD_04]
     },
     groupId: "reddings-builders",
     notes: "При получении задания в районе Орленда времени немного больше. По прибытии помощь уже не понадобится и задание успешно завершится.",
@@ -4490,9 +5090,12 @@ const quests: Quest[] = [
     giver: `"Redding's Builders"`,
     offer: "radio",
     locations: {
-      offer: [{ description: "По дороге из Рино в сторону Миндена", mapPoint: locations.RenoMinden }],
-      pickup: [missionPoints.RenoWarehouse],
-      finish: [missionPoints.ReddingCenter]
+      offer: [
+        missionPoints.MP_RE_MD_03,
+        missionPoints.MP_RE_05
+      ],
+      pickup: [missionPoints.MP_RE_02],
+      finish: [missionPoints.MP_RD_05]
     },
     groupId: "reddings-builders"
   },
@@ -4504,11 +5107,10 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Сразу при выезде с базы Уивервилла", mapPoint: locations.Weaverville },
-        { description: "На пути к Уивервиллу от Юрики", mapPoint: { x: 198, y: 339 } }
+        missionPoints.MP_WV_06
       ],
-      pickup: [{ description: "Уивервилла, центр города", mapPoint: locations.Weaverville }],
-      finish: [missionPoints.ReddingCenter]
+      pickup: [missionPoints.MP_WV_05],
+      finish: [missionPoints.MP_RD_05]
     },
     groupId: "reddings-builders",
     notes: "Исключение! При выезде с базы Уивервилла звонок приходит даже если вы с грузом."
@@ -4521,11 +5123,11 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [
-        { description: "Бар около Колфакса", mapPoint: locations.Colfax },
-        { description: "Бар около Реддинга", mapPoint: locations.Redding }
+        missionPoints.MP_SR_05,
+        missionPoints.MP_bar_RD
       ],
-      pickup: [missionPoints.Sacramento],
-      finish: [missionPoints.ReddingCenter]
+      pickup: [missionPoints.MP_SR_05],
+      finish: [missionPoints.MP_RD_05]
     },
     groupId: "reddings-builders",
     notes: "Бульдозер появляется около Сакраменто самостоятельно, когда созреют все условия.",
@@ -4539,11 +5141,15 @@ const quests: Quest[] = [
     offer: "newspaper",
     locations: {
       offer: [
-        { description: "Бар около Колфакса", mapPoint: locations.Colfax },
-        { description: "Бар около Реддинга", mapPoint: locations.Redding }
+        missionPoints.MP_bar_RD,
+        missionPoints.MP_bar_WV_01,
+        missionPoints.MP_bar_OL,
+        missionPoints.MP_bar_CF_SR,
+        missionPoints.MP_bar_eu_wv03,
+        missionPoints.MP_bar_RD
       ],
-      pickup: [{ description: "Реддинг, в дальней части города между заправками", mapPoint: locations.Redding }],
-      finish: [{ description: "Колфакс, около выезда с базы", mapPoint: locations.Colfax }]
+      pickup: [missionPoints.MP_RD_06],
+      finish: [missionPoints.MP_CF_03]
     },
     groupId: "reddings-builders"
   },
@@ -4555,11 +5161,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.StandishReno,
-        { description: "Около Сакраменто", mapPoint: locations.Sacramento }
+        missionPoints.MP_RE_ST_02,
+        missionPoints.MP_RE_ST_01,
+        missionPoints.MP_RE_MD_01,
+        missionPoints.MP_MD_01,
+        missionPoints.MP_SR_01,
+        missionPoints.MP_SR_05,
+        missionPoints.MP_SR_03
       ],
-      pickup: [{ description: "Колфакс, напротив базы", mapPoint: locations.Colfax }],
-      finish: [missionPoints.MantecaAutoService]
+      pickup: [missionPoints.MP_CF_01],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "manteca-auto-repair",
     blockers: ["altman_4=bus"],
@@ -4574,11 +5185,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "При подъезде к Сан-Франциско", mapPoint: locations.SanFrancisco },
-        { description: "По дороге из Мантики в Окленд у разворота", mapPoint: locations.Oakland }
+        missionPoints.MP_SF_UK_03,
+        missionPoints.MP_SF_UK_02,
+        missionPoints.MP_OK_01,
+        missionPoints.MP_OK_04,
+        missionPoints.MP_SF_SJ_04,
+        missionPoints.MP_SF_SJ_03,
+        missionPoints.MP_OK_03
       ],
-      pickup: [{ description: "Недалеко от северного выезда из Сан-Франциско", mapPoint: locations.SanFrancisco }],
-      finish: [missionPoints.MantecaAutoService]
+      pickup: [missionPoints.MP_SF_04],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "manteca-auto-repair",
     blockers: ["short_avtoservis=avto_shina"],
@@ -4592,12 +5208,17 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "У разъезда Окснард-ЛА-Лебек", mapPoint: locations.LebecOxnardLA },
-        missionPoints.LebecNorthTruckStopExit,
-        missionPoints.SanClementeTemeculaLosAngelesJunction
+        missionPoints.MP_LA_01,
+        missionPoints.MP_OV_SB_03,
+        missionPoints.MP_OV_SB_02,
+        missionPoints.MP_LA_LB_02,
+        missionPoints.MP_LB_01,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_LA_05,
+        missionPoints.MP_BK_LB_03
       ],
-      pickup: [{ description: "Окснард, около конторы Топокинаки (чуть севернее офиса Ника)", mapPoint: locations.Oxnard }],
-      finish: [missionPoints.MantecaAutoService]
+      pickup: [missionPoints.MP_OV_07],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "manteca-auto-repair",
     blockers: [["short_avtoservis=avto_lift", "short_avtoservis=avto_vint"]],
@@ -4612,11 +5233,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Рино и Минденом", mapPoint: locations.RenoMinden },
-        missionPoints.StandishReno
+        missionPoints.MP_RE_MD_01,
+        missionPoints.MP_RE_MD_02,
+        missionPoints.MP_RE_ST_02,
+        missionPoints.MP_RE_ST_01,
+        missionPoints.MP_CF_SR_01
       ],
-      pickup: [missionPoints.RenoColfax],
-      finish: [missionPoints.MantecaAutoService]
+      pickup: [missionPoints.MP_RE_06],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "manteca-auto-repair",
     blockers: [["short_avtoservis=avto_uaguar", "short_avtoservis=avto_jeep"]]
@@ -4628,9 +5252,9 @@ const quests: Quest[] = [
     giver: "Ловкий Чарли",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }],
-      pickup: [],
-      finish: [missionPoints.SantaBarbaraBoatStation]
+      offer: [missionPoints.MP_MT_05],
+      pickup: [missionPoints.MP_MT_05],
+      finish: [missionPoints.MP_OV_SB_03]
     },
     groupId: "manteca-auto-repair",
     blockers: ["short_avtoservis=avto_baggy"],
@@ -4644,11 +5268,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "В Мохаве", mapPoint: locations.Mojave },
-        { description: "Около Кетлмен-Сити (у поворота на доп. дорогу)", mapPoint: locations.KettlemanCity }
+        missionPoints.MP_BK_FR_02,
+        missionPoints.MP_BK_MJ_02,
+        missionPoints.MP_MJ_03,
+        missionPoints.MP_BK_LB_04,
+        missionPoints.MP_FR_KM_05,
+        missionPoints.MP_KM_02,
+        missionPoints.MP_KM_LB_01
       ],
-      pickup: [{ description: "Бейкерсфилд, у поворота к базе", mapPoint: locations.Bakersfield }],
-      finish: [missionPoints.MantecaAutoService]
+      pickup: [missionPoints.MP_BK_02],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "manteca-auto-repair",
     blockers: [["short_avtoservis=avto_retro", "short_avtoservis=avto_jeep"]],
@@ -4662,9 +5291,16 @@ const quests: Quest[] = [
     giver: "Ловкий Чарли",
     offer: "radio",
     locations: {
-      offer: [{ description: "По дороге из Мантики в Окленд, у разворота (развязки)", mapPoint: { x: 587, y: 1226 } }],
-      pickup: [{ description: "Окленд, стоянка порта, выезд на мост Bay Bridge", mapPoint: locations.OaklandPort }],
-      finish: [missionPoints.MantecaAutoService]
+      offer: [
+        missionPoints.MP_Ok_Sr_02,
+        missionPoints.MP_SF_AA_01,
+        missionPoints.MP_SF_UK_03,
+        missionPoints.MP_SF_SJ_02,
+        missionPoints.MP_SF_SJ_01,
+        missionPoints.MP_OK_03
+      ],
+      pickup: [missionPoints.MP_OK_02],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "manteca-auto-repair",
     blockers: ["short_avtoservis=avto_lift"],
@@ -4677,9 +5313,9 @@ const quests: Quest[] = [
     giver: "Ловкий Чарли",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Мантика, двор автосервиса напротив въезда на базу", mapPoint: locations.Manteca }],
-      pickup: [],
-      finish: [{ description: "Рино, у офиса", mapPoint: locations.Reno }]
+      offer: [missionPoints.MP_MT_05],
+      pickup: [missionPoints.MP_MT_05],
+      finish: [missionPoints.MP_office_RE_01]
     },
     groupId: "manteca-auto-repair",
     blockers: ["short_avtoservis=avto_vint"]
@@ -4692,12 +5328,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "При подъезде к Атаскадеро со стороны Санта-Барбары", mapPoint: locations.Atascadero },
-        missionPoints.LebecNorthTruckStopExit,
-        missionPoints.SanClementeTemeculaLosAngelesJunction
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_GF_AT_02,
+        missionPoints.MP_SB_AT_01,
+        missionPoints.MP_GF_04
       ],
-      pickup: [{ description: "Атаскадеро, площадка между базой и тракстопом, у поворота", mapPoint: locations.Atascadero }],
-      finish: [missionPoints.MantecaAutoService]
+      pickup: [missionPoints.MP_AT_01],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "manteca-auto-repair",
     blockers: [["short_avtoservis=avto_bolid", "short_avtoservis=avto_baggy"]],
@@ -4711,11 +5349,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Мохаве и Бейкерсфилдом", mapPoint: locations.MojaveWindmills },
-        { description: "У развязки Бейкерсфилд - Лебек - Кетлмен-Сити", mapPoint: locations.BakersfieldJunction }
+        missionPoints.MP_KM_LB_02,
+        missionPoints.MP_FR_KM_01,
+        missionPoints.MP_FR_KM_02,
+        missionPoints.MP_BK_05,
+        missionPoints.MP_FR_02,
+        missionPoints.MP_BK_06,
+        missionPoints.MP_BK_MJ_01
       ],
-      pickup: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
-      finish: [missionPoints.MantecaAutoService]
+      pickup: [missionPoints.MP_KM_02],
+      finish: [missionPoints.MP_MT_05]
     },
     groupId: "manteca-auto-repair",
     blockers: ["short_avtoservis=avto_plazma"]
@@ -4728,9 +5371,17 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к Кетлмен-Сити", mapPoint: locations.KettlemanCity }],
+      offer: [
+        missionPoints.MP_KM_PT_03,
+        missionPoints.MP_KM_PT_04,
+        missionPoints.MP_FR_KM_05,
+        missionPoints.MP_BK_LB_01,
+        missionPoints.MP_BK_LB_03,
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_KM_AT_02
+      ],
       pickup: [],
-      finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
+      finish: [missionPoints.MP_KM_02]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["qDineev=qTransport11"],
@@ -4743,9 +5394,9 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
+      offer: [missionPoints.MP_KM_02],
       pickup: [],
-      finish: [missionPoints.KettlemanAtascadero]
+      finish: [missionPoints.MP_KM_AT_02]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["short_army=army_start"],
@@ -4763,11 +5414,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "В районе Гринфилда при движении к Атаскадеро", mapPoint: locations.Greenfield },
-        { description: "При подъезде к Окснарду со стороны Санта-Барбары", mapPoint: locations.Oxnard }
+        missionPoints.MP_GF_AT_02,
+        missionPoints.MP_OV_SB_03,
+        missionPoints.MP_OV_SB_02
       ],
       pickup: [],
-      finish: [{ description: "Между Санта-Барбарой и Атаскадеро", mapPoint: { x: 840, y: 2143 } }]
+      finish: [missionPoints.MP_SB_AT_02]
     },
     groupId: "colonel-alan-bennet",
     blockers: [["short_army=army_mans", "short_army=army_dizel"]],
@@ -4780,9 +5432,9 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "other",
     locations: {
-      offer: [{ description: "Между Санта-Барбарой и Атаскадеро", mapPoint: { x: 840, y: 2143 } }],
+      offer: [missionPoints.MP_SB_AT_02],
       pickup: [],
-      finish: [missionPoints.SantaBarbaraBoatStation]
+      finish: [missionPoints.MP_OV_SB_03]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["short_army=army_draiver", ["short_army=army_mans", "short_army=army_dizel"]]
@@ -4795,14 +5447,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        // "MP_LA_LB_04",
-        missionPoints.LebecPalmdale,
-        // "MP_LA_01",
-        // "MP_LA_LB_01"
-        { description: "У поворота на Лебек со стороны ЛА", mapPoint: locations.LebecOxnardLA }
+        missionPoints.MP_LA_LB_04,
+        missionPoints.MP_LA_LB_03,
+        missionPoints.MP_LA_01,
+        missionPoints.MP_LA_LB_01
       ],
-      pickup: [missionPoints.PalmdaleWarehouse],
-      finish: [missionPoints.MojaveRangeEntrance]
+      pickup: [missionPoints.MP_PD_01],
+      finish: [missionPoints.MP_PL_MJ_01]
     },
     groupId: "colonel-alan-bennet",
     blockers: [["short_army=army_draiver_2", "short_army=army_mans"]]
@@ -4814,9 +5465,16 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Бейкерсфилда", mapPoint: locations.Bakersfield }],
-      pickup: [missionPoints.FresnoKettlemanConstruction],
-      finish: [missionPoints.MojaveTruckStop]
+      offer: [
+        missionPoints.MP_FR_05,
+        missionPoints.MP_BK_FR_04,
+        missionPoints.MP_FR_01,
+        missionPoints.MP_BK_FR_02,
+        missionPoints.MP_BK_03,
+        missionPoints.MP_Mc_Fr_01
+      ],
+      pickup: [missionPoints.MP_FR_KM_04],
+      finish: [missionPoints.MP_MJ_03]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["short_army=army_dizel"]
@@ -4829,9 +5487,16 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Кетлмен-Сити", mapPoint: locations.KettlemanCity }],
+      offer: [
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_KM_LB_02,
+        missionPoints.MP_FR_KM_05,
+        missionPoints.MP_FR_KM_01,
+        missionPoints.MP_KM_PT_03,
+        missionPoints.MP_KM_AT_02
+      ],
       pickup: [],
-      finish: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }]
+      finish: [missionPoints.MP_KM_02]
     },
     groupId: "colonel-alan-bennet",
     blockers: [["short_army=army_beton", "short_army=army_draiver_2"]]
@@ -4844,9 +5509,9 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
+      offer: [missionPoints.MP_KM_02],
       pickup: [],
-      finish: [missionPoints.FresnoOffice]
+      finish: [missionPoints.MP_Office_FR_01]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["short_army=army_cel"]
@@ -4859,9 +5524,9 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
-      offer: [{ description: "Фресно, у офиса", mapPoint: locations.Fresno }],
+      offer: [missionPoints.MP_Office_FR_01],
       pickup: [],
-      finish: [{ description: "Мерсед, на мосту, ведущему с базы (слева по ходу движения)", mapPoint: locations.Merced }]
+      finish: [missionPoints.MP_MR_02]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["short_army=army_cel_1"]
@@ -4873,9 +5538,9 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
-      offer: [{ description: "Мерсед, на мосту, ведущему с базы (слева по ходу движения)", mapPoint: locations.Merced }],
+      offer: [missionPoints.MP_MR_02],
       pickup: [],
-      finish: [{ description: "Около Мантики, немного в сторону Ми-Вук-Виллидж, справа, площадка у дома", mapPoint: locations.Manteca }]
+      finish: [missionPoints.MP_MT_02]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["short_army=army_cel_2"]
@@ -4887,9 +5552,15 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около базы Сан-Хосе при движении в сторону Гринфилда", mapPoint: locations.SanJose }],
-      pickup: [{ description: "Гринфилд, не доезжая базы с севера по правой стороне за домами", mapPoint: locations.Greenfield }],
-      finish: [missionPoints.KettlemanEast]
+      offer: [
+        missionPoints.MP_SJ_GF_01,
+        missionPoints.MP_SJ_02,
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_SB_AT_04,
+        missionPoints.MP_GF_AT_02
+      ],
+      pickup: [missionPoints.MP_GF_01],
+      finish: [missionPoints.MP_KM_01]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["short_army=army_cel_3"]
@@ -4902,15 +5573,15 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        // "MP_SB_01",
-        // "MP_OV_SB_03",
-        // "MP_LA_LB_01",
-        // "MP_LA_01",
-        missionPoints.LebecNorthTruckStopExit,
-        missionPoints.LebecPalmdale
+        missionPoints.MP_SB_01,
+        missionPoints.MP_OV_SB_03,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_LA_01,
+        missionPoints.MP_LB_01,
+        missionPoints.MP_LA_LB_03
       ],
-      pickup: [{ description: "Окснард, северное ответвление, около ж/д путей", mapPoint: locations.OxnardPacificHwy }],
-      finish: [missionPoints.KettlemanEast]
+      pickup: [missionPoints.MP_OV_03],
+      finish: [missionPoints.MP_KM_01]
     },
     groupId: "colonel-alan-bennet",
     blockers: ["short_army=army_cel_3"]
@@ -4923,11 +5594,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Мохаве и Барстоу", mapPoint: locations.MojaveBarstow },
-        { description: "Между Викторвиллом и тракстопом", mapPoint: { x: 1620, y: 2285 } }
+        missionPoints.MP_MJ_BS_01,
+        missionPoints.MP_VV_LA_01,
+        missionPoints.MP_VV_LA_04,
+        missionPoints.MP_MJ_BS_01
       ],
-      pickup: [missionPoints.BarstowWarehouse],
-      finish: [{ description: "Викторвилл, не доезжая базы, под рекламным щитом (на въезде в город)", mapPoint: locations.Victorville }]
+      pickup: [missionPoints.MP_BS_01],
+      finish: [missionPoints.MP_VV_01]
     },
     groupId: "colonel-alan-bennet",
     blockers: [["short_army=army_med", "short_army=army_dress"]]
@@ -4940,11 +5613,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.SanClementeWarehouse,
-        { description: "В Сан-Диего", mapPoint: locations.SanDiego }
+        missionPoints.MP_LA_SC_01,
+        missionPoints.MP_SC_02,
+        missionPoints.MP_SD_04
       ],
-      pickup: [missionPoints.SanDiegoWaterfront],
-      finish: [{ description: "Тракстоп около Сан-Диего (в сторону Темекьюлы), у мотеля", mapPoint: locations.SanDiego }]
+      pickup: [missionPoints.MP_SD_03],
+      finish: [missionPoints.MP_SD_Tem_Motel01]
     },
     groupId: "colonel-alan-bennet",
     blockers: [["short_army=army_dress", "short_army=army_med"]]
@@ -4956,9 +5630,16 @@ const quests: Quest[] = [
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
-      offer: [{ description: "На развязке Бейкерсфилд-Кетлмен-Сити", mapPoint: locations.BakersfieldJunction }],
-      pickup: [{ description: "Кетлмен-Сити, кафе рядом с базой", mapPoint: locations.KettlemanCity }],
-      finish: [{ description: "Бишоп, центр города, напротив стадиона", mapPoint: locations.BishopCity }]
+      offer: [
+        missionPoints.MP_KM_AT_01,
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_KM_PT_03,
+        missionPoints.MP_KM_PT_04,
+        missionPoints.MP_FR_KM_05,
+        missionPoints.MP_KM_LB_02
+      ],
+      pickup: [missionPoints.MP_KM_02],
+      finish: [missionPoints.MP_BI_04]
     },
     groupId: "colonel-alan-bennet",
     blockers: [["short_army=army_food", "short_army=army_mex"]],
@@ -4971,9 +5652,19 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Бейкерсфилда", mapPoint: locations.Bakersfield }],
+      offer: [
+        missionPoints.MP_BK_03,
+        missionPoints.MP_BK_06,
+        missionPoints.MP_BK_04,
+        missionPoints.MP_FR_KM_03,
+        missionPoints.MP_FR_KM_05,
+        missionPoints.MP_FR_05,
+        missionPoints.MP_FR_02,
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_FR_01
+      ],
       pickup: [],
-      finish: [{ description: "Разъезд с ремонтируемой дорогой напротив тракстопа Фресно", mapPoint: { x: 1146, y: 1664 } }]
+      finish: [missionPoints.MP_BK_FR_03]
     },
     groupId: "dorothy-oleary",
     blockers: ["rescue-dorothy", "enemy-base"],
@@ -4987,9 +5678,17 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Мерсед", mapPoint: locations.Merced }],
+      offer: [
+        missionPoints.MP_MR_MT_01,
+        missionPoints.MP_MR_01,
+        missionPoints.MP_PS_01,
+        missionPoints.MP_MT_MW_01,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_MT_SR_02,
+        missionPoints.MP_OK_04
+      ],
       pickup: [],
-      finish: [missionPoints.MantecaWarehouse]
+      finish: [missionPoints.MP_MT_11]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=koleso_n"]
@@ -5002,18 +5701,16 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        // "MP_OV_LB_03",
-        missionPoints.SanClementeTemeculaLosAngelesJunction,
-        missionPoints.LosAngelesLebecTunnelExit,
-        // "MP_PD_09",
-        // "MP_PD_05",
-        // "MP_LB_02",
-        missionPoints.LebecOutskirts,
-        // "MP_BK_LB_03"
-        { description: "Около Палмдейла", mapPoint: locations.Palmdale }
+        missionPoints.MP_OV_LB_03,
+        missionPoints.MP_LA_05,
+        missionPoints.MP_LA_01,
+        missionPoints.MP_PD_09,
+        missionPoints.MP_PD_05,
+        missionPoints.MP_LB_02,
+        missionPoints.MP_BK_LB_03
       ],
       pickup: [],
-      finish: [missionPoints.LebecPalmdale]
+      finish: [missionPoints.MP_LA_LB_03]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=car_helper"],
@@ -5027,11 +5724,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Недалеко от Альтураса", mapPoint: locations.Alturas },
-        missionPoints.StandishReno
+        missionPoints.MP_BN_AL_02,
+        missionPoints.MP_BN_AL_01,
+        missionPoints.MP_ST_02,
+        missionPoints.MP_RE_ST_02
       ],
       pickup: [],
-      finish: [missionPoints.AlturasTruckStopBar]
+      finish: [missionPoints.MP_Room_Alturas_Bar]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=girl_helper"]
@@ -5043,9 +5742,15 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
+      offer: [
+        missionPoints.MP_LA_01,
+        missionPoints.MP_LA_LB_04,
+        missionPoints.MP_OV_LB_01,
+        missionPoints.MP_OV_05,
+        missionPoints.MP_OV_SB_02
+      ],
       pickup: [],
-      finish: [missionPoints.OxnardBar]
+      finish: [missionPoints.MP_Oxnard_Bar_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=kofe_girl"]
@@ -5059,15 +5764,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.Oxnard,
-        // "MP_LA_LB_04",
-        // "MP_LA_LB_01",
-        // "MP_OV_LB_03",
-        missionPoints.LebecPalmdale,
-        { description: "Около Лебека", mapPoint: locations.Lebec }
+        missionPoints.MP_OV_11,
+        missionPoints.MP_LA_LB_04,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_OV_LB_03,
+        missionPoints.MP_LA_LB_03
       ],
       pickup: [],
-      finish: [missionPoints.LosAngelesLebecTunnelExit]
+      finish: [missionPoints.MP_LA_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=lunch_n"]
@@ -5079,9 +5783,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Выезд из тоннеля при повороте на Лебек со стороны ЛА", mapPoint: locations.LebecOxnardLA }],
+      offer: [missionPoints.MP_LA_01],
       pickup: [],
-      finish: [missionPoints.LosAngelesWarehouse]
+      finish: [missionPoints.MP_LA_02]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=cinema"]
@@ -5094,11 +5798,14 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "На подъезде к Атаскадеро (с юга)", mapPoint: locations.Atascadero },
-        { description: "Севернее Сан-Хосе", mapPoint: locations.SanJose }
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_SB_AT_04,
+        missionPoints.MP_SJ_01,
+        missionPoints.MP_SJ_03,
+        missionPoints.MP_SF_SJ_04
       ],
       pickup: [],
-      finish: [{ description: "Гринфилд, не доезжая базы с севера по правой стороне за домами", mapPoint: locations.Greenfield }]
+      finish: [missionPoints.MP_GF_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=cinema_2"]
@@ -5110,9 +5817,14 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: `При подъезде к мосту "Золотые ворота"`, mapPoint: locations.SanFranciscoGoldenGate }],
+      offer: [
+        missionPoints.MP_SF_AA_01,
+        missionPoints.MP_SF_03,
+        missionPoints.MP_SF_UK_02,
+        missionPoints.MP_SF_UK_01
+      ],
       pickup: [],
-      finish: [missionPoints.GoldenGateNorthViewpoint]
+      finish: [missionPoints.MP_SF_UK_03]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=biliard"]
@@ -5125,9 +5837,12 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Альтураса", mapPoint: locations.Alturas }],
+      offer: [
+        missionPoints.MP_AL_07,
+        missionPoints.MP_BN_AL_04
+      ],
       pickup: [],
-      finish: [missionPoints.StandishWarehouse]
+      finish: [missionPoints.MP_ST_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=golden_gate"]
@@ -5139,9 +5854,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Стэндиш, напротив выезда с базы", mapPoint: locations.Standish }],
-      pickup: [],
-      finish: [{ description: "Рино, у заправки", mapPoint: locations.Reno }]
+      offer: [missionPoints.MP_ST_01],
+      pickup: [missionPoints.MP_ST_01],
+      finish: [missionPoints.MP_gs_RE_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=big_gonki_1"]
@@ -5155,11 +5870,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Барстоу и Викторвилл", mapPoint: { x: 1653, y: 2175 } },
-        { description: "Между Мохаве и Барстоу", mapPoint: locations.MojaveBarstow }
+        missionPoints.MP_BS_VV_01,
+        missionPoints.MP_MJ_BS_01,
+        missionPoints.MP_BS_VV_02
       ],
       pickup: [],
-      finish: [{ description: "У въезда на тракстоп Барстоу", mapPoint: locations.Barstow }]
+      finish: [missionPoints.MP_BS_02]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=big_gonki2"]
@@ -5171,9 +5887,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "roadside",
     locations: {
-      offer: [{ description: "У въезда на тракстоп Барстоу", mapPoint: locations.Barstow }],
+      offer: [missionPoints.MP_BS_02],
       pickup: [],
-      finish: [missionPoints.VictorvilleGasStation]
+      finish: [missionPoints.MP_gs_VV_02]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=koncert_3"]
@@ -5187,11 +5903,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "В Миндене", mapPoint: locations.Minden },
-        { description: "Около Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage }
+        missionPoints.MP_BR_MW_01,
+        missionPoints.MP_BR_MW_02,
+        missionPoints.MP_MD_04
       ],
       pickup: [],
-      finish: [{ description: "Бар на тракстопе у Бриджпорта", mapPoint: locations.BridgeportTruckStop }]
+      finish: [missionPoints.MP_bar_BR_MD_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=koncert_4"]
@@ -5203,9 +5920,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар на тракстопе у Бриджпорта", mapPoint: locations.BridgeportTruckStop }],
+      offer: [missionPoints.MP_bar_BR_MD_01],
       pickup: [],
-      finish: [{ description: "Бриджпорт, у южного выезда из города", mapPoint: locations.Bridgeport }]
+      finish: [missionPoints.MP_BR_02]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=bowling_n"]
@@ -5218,9 +5935,12 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Недалеко от Колфакса", mapPoint: locations.Colfax }],
+      offer: [
+        missionPoints.MP_RE_06,
+        missionPoints.MP_CF_RN_02
+      ],
       pickup: [],
-      finish: [{ description: "Колфакс, напротив базы, не доезжая въезда со стороны Сакраменто", mapPoint: locations.Colfax }]
+      finish: [missionPoints.MP_CF_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=bowling_2_n"]
@@ -5232,9 +5952,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Колфакс, напротив базы, не доезжая въезда со стороны Сакраменто", mapPoint: locations.Colfax }],
+      offer: [missionPoints.MP_CF_01],
       pickup: [],
-      finish: [{ description: "Сакраменто, около офиса", mapPoint: locations.Sacramento }]
+      finish: [missionPoints.MP_office_scrt_05]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=truks_nn"]
@@ -5246,9 +5966,15 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Мохаве", mapPoint: locations.Mojave }],
+      offer: [
+        missionPoints.MP_BK_MJ_01,
+        missionPoints.MP_PL_MJ_01,
+        missionPoints.MP_MJ_LP_01,
+        missionPoints.MP_PD_08,
+        missionPoints.MP_MJ_BS_02
+      ],
       pickup: [],
-      finish: [missionPoints.MojaveWarehouse]
+      finish: [missionPoints.MP_MJ_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=truks_2"]
@@ -5260,9 +5986,12 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Гринфилда", mapPoint: locations.Greenfield }],
+      offer: [
+        missionPoints.MP_SJ_GF_01,
+        missionPoints.MP_GF_AT_02
+      ],
       pickup: [],
-      finish: [{ description: "Гринфилд, среди домов в дальней части города (западная часть)", mapPoint: locations.Greenfield }]
+      finish: [missionPoints.MP_GF_02]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=prezent"],
@@ -5275,9 +6004,13 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к развилке южнее Бейкерсфилда", mapPoint: locations.BakersfieldJunction }],
+      offer: [
+        missionPoints.MP_KM_LB_01,
+        missionPoints.MP_BK_LB_03,
+        missionPoints.MP_BK_LB_02
+      ],
       pickup: [],
-      finish: [{ description: "Бар на тракстопе между Бейкерсфилдом и Лебеком", mapPoint: locations.LebecNorthTruckStop }]
+      finish: [missionPoints.MP_Bar_BK_LB_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=retro_n"]
@@ -5291,16 +6024,15 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        // "MP_LA_LB_04",
-        missionPoints.LebecPalmdale,
-        // "MP_LA_LB_02",
-        // "MP_LA_01",
-        // "MP_LA_LB_01",
-        // "MP_OV_LB_03"
-        { description: "Около Окснарда", mapPoint: locations.Oxnard }
+        missionPoints.MP_LA_LB_04,
+        missionPoints.MP_LA_LB_03,
+        missionPoints.MP_LA_LB_02,
+        missionPoints.MP_LA_01,
+        missionPoints.MP_LA_LB_01,
+        missionPoints.MP_OV_LB_03
       ],
       pickup: [],
-      finish: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.OxnardNorthTruckStop }]
+      finish: [missionPoints.MP_Bar_OV_SB_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=drunk"]
@@ -5312,9 +6044,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "bar",
     locations: {
-      offer: [{ description: "Бар на тракстопе чуть севернее Окснарда", mapPoint: locations.OxnardNorthTruckStop }],
+      offer: [missionPoints.MP_Bar_OV_SB_01],
       pickup: [],
-      finish: [{ description: "Санта-Барбара, бар в городе", mapPoint: locations.SantaBarbara }]
+      finish: [missionPoints.MP_Bar_SB_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=beach"]
@@ -5326,9 +6058,14 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "При подъезде к Мантике", mapPoint: locations.Manteca }],
+      offer: [
+        missionPoints.MP_MT_SR_03,
+        missionPoints.MP_MT_SR_01,
+        missionPoints.MP_MT_MW_01,
+        missionPoints.MP_MR_MT_01
+      ],
       pickup: [],
-      finish: [{ description: "Мантика, склад налево от въезда на базу", mapPoint: locations.Manteca }]
+      finish: [missionPoints.MP_MT_10]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=beach_2"]
@@ -5340,9 +6077,12 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "При движении на юг от Бишопа", mapPoint: locations.Bishop }],
+      offer: [
+        missionPoints.MP_LP_BI_04,
+        missionPoints.MP_LP_BI_01
+      ],
       pickup: [],
-      finish: [{ description: "Тракстоп между Бишопом и Лон-Пайн, бар", mapPoint: locations.LonePineTruckStop }]
+      finish: [missionPoints.MP_bar_LP_BI_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=real_carnival_2"],
@@ -5357,11 +6097,11 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Недалеко от Берни (при движении со стороны Альтураса)", mapPoint: locations.BurneyTruckStop },
-        { description: "В самом Берни", mapPoint: locations.Burney }
+        missionPoints.MP_BN_03,
+        missionPoints.MP_BN_AL_01
       ],
       pickup: [],
-      finish: [missionPoints.BurneyTruckStop]
+      finish: [missionPoints.MP_BN_AL_03]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=rancho"]
@@ -5373,9 +6113,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Напротив поворота к тракстопу около Берни", mapPoint: locations.Burney }],
+      offer: [missionPoints.MP_BN_AL_03],
       pickup: [],
-      finish: [missionPoints.AlturasCenter]
+      finish: [missionPoints.MP_AL_06]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=shar"]
@@ -5389,14 +6129,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        missionPoints.SanClementeSanDiego,
-        { description: "Между Сан-Диего и Сан-Клементе", mapPoint: { x: 1614, y: 2761 } },
-        { description: `В Темекьюле, на север, напротив вывески "Crown Motel"`, mapPoint: locations.Temecula },
-        { description: "Сан-Диего - Темекьюла в начале развязки, напротив площадки со стоянкой", mapPoint: { x: 1702, y: 2742 } },
-        missionPoints.TemeculaFromSanDiego
+        missionPoints.MP_SD_SC_02,
+        missionPoints.MP_SD_SC_01,
+        missionPoints.MP_SD_TM_01,
+        missionPoints.MP_TM_01
       ],
       pickup: [],
-      finish: [missionPoints.SanDiegoNorth]
+      finish: [missionPoints.MP_SD_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=shar_2"],
@@ -5411,9 +6150,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.SanDiegoNorth],
-      pickup: [],
-      finish: [missionPoints.SanClementeSanDiegoMotel]
+      offer: [missionPoints.MP_SD_01],
+      pickup: [missionPoints.MP_SD_01],
+      finish: [missionPoints.MP_SD_SC_Motel]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=koncert"],
@@ -5429,12 +6168,12 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Перекресток Richardson с Backer по направлению к Золотые ворота с VanNess", mapPoint: locations.SanFrancisco },
-        { description: "Выезд с Bay Bridge на Окленд", mapPoint: locations.Oakland },
-        { description: "В Сан-Хосе, на юг, после съезда на базу в Гринфилде", mapPoint: { x: 686, y: 1622 } }
+        missionPoints.MP_SF_04,
+        missionPoints.MP_OK_01,
+        missionPoints.MP_SJ_02
       ],
       pickup: [],
-      finish: [missionPoints.SanJoseNorthTruckStopBar]
+      finish: [missionPoints.MP_bar_sf_sj_truckstop]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=koncert_2"],
@@ -5451,12 +6190,13 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [
-        { description: "Между Бриджпортом и Ми-Вук-Виллидж", mapPoint: { x: 1127, y: 1064 } },
-        { description: "Между Бриджпортом и Минденом на обочине около тракстопа", mapPoint: locations.BridgeportTruckStop },
-        { description: "В Бриджпорте у поворота на озеро", mapPoint: locations.Bridgeport }
+        missionPoints.MP_BR_MW_01,
+        missionPoints.MP_BR_MW_02,
+        missionPoints.MP_BR_MD_01,
+        missionPoints.MP_BR_01
       ],
       pickup: [],
-      finish: [missionPoints.MindenBar]
+      finish: [missionPoints.MP_bar_RE_MD]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=chiken"],
@@ -5471,9 +6211,9 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "roadside",
     locations: {
-      offer: [{ description: "Бар между Минденом и Рино", mapPoint: locations.Minden }],
+      offer: [missionPoints.MP_bar_RE_MD],
       pickup: [],
-      finish: [missionPoints.RenoGasStation]
+      finish: [missionPoints.MP_RE_01]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=carnival"],
@@ -5489,9 +6229,12 @@ const quests: Quest[] = [
     giver: "Дороти",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Атаскадеро", mapPoint: locations.Atascadero }],
+      offer: [
+        missionPoints.MP_KM_AT_02,
+        missionPoints.MP_SB_AT_03
+      ],
       pickup: [],
-      finish: [{ description: `Атаскадеро, у тракстопа возле здания с вывеской "The Home Depot"`, mapPoint: locations.Atascadero }]
+      finish: [missionPoints.MP_AT_07]
     },
     groupId: "dorothy-oleary",
     blockers: ["o'Leary=carnival_2"],
