@@ -3,7 +3,9 @@ dist/
 .env
 
 # Game resources
-src/game-data
+tools/game-data/game-files/*
+tools/game-data/extracted/*
+!tools/game-data/manifest.json
 
 # Editor directories and files
 .vscode/*
