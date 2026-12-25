@@ -1,5 +1,5 @@
 /* eslint-disable max-lines */
-import { locations, missionPoints } from "../constants/map.ts";
+import { locations, missionPoints } from "./map.ts";
 import type { Quest } from "@/types";
 
 const quests: Quest[] = [

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { DIMENSIONS } from "@/composables/useMapViewport";
+import { DIMENSIONS } from "@/constants/map";
 import questGroups from "@/data/quest-groups";
 import quests from "@/data/quests";
 import { getBlockerGroups, getGroupData, getQuestData } from "@/helpers/quests";

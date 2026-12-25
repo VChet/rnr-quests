@@ -17,16 +17,16 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import type { Quest } from "@/types";
-import type { Coordinates, MapRoute } from "@/types/map";
+import type { MapRoute, Point } from "@/types/map";
 import MapPointShape from "./map-point-shape.vue";
 
 interface Props {
   quest: Quest
-  offer: Coordinates
+  offer: Point
 }
 const props = defineProps<Props>();
 
-function isSamePoint(a: Coordinates, b: Coordinates): boolean {
+function isSamePoint(a: Point, b: Point): boolean {
   return a.x === b.x && a.y === b.y;
 }
 

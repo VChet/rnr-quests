@@ -1,27 +1,16 @@
 import { computed, ref } from "vue";
-import type { Coordinates } from "@/types/map";
+import { DEFAULT_VIEWPORT, DIMENSIONS } from "@/constants/map";
+import type { Point, Viewport } from "@/types/map";
 
-export const DIMENSIONS = {
-  width: 2000,
-  height: 3000
+const ZOOM = {
+  min: 1,
+  max: 16
 };
-
-const MIN_ZOOM = 1;
-const MAX_ZOOM = 16;
-
-export interface Viewport {
-  x: number
-  y: number
-  width: number
-  height: number
-}
-
-export const DEFAULT_VIEWPORT: Viewport = { x: 0, y: 0, ...DIMENSIONS };
 
 interface PanGesture {
   type: "pan"
   startViewport: Viewport
-  startPoint: Coordinates
+  startPoint: Point
   inverseMatrix: DOMMatrix
 }
 
@@ -29,7 +18,7 @@ interface PinchGesture {
   type: "pinch"
   startViewport: Viewport
   startDistance: number
-  startMidpoint: Coordinates
+  startMidpoint: Point
   inverseMatrix: DOMMatrix
 }
 
@@ -37,8 +26,8 @@ type Gesture = PanGesture | PinchGesture;
 
 function clampViewport(viewport: Viewport): Viewport {
   const width = Math.max(
-    DIMENSIONS.width / MAX_ZOOM,
-    Math.min(DIMENSIONS.width / MIN_ZOOM, viewport.width)
+    DIMENSIONS.width / ZOOM.max,
+    Math.min(DIMENSIONS.width / ZOOM.min, viewport.width)
   );
 
   const height = width * (DIMENSIONS.height / DIMENSIONS.width);
@@ -51,18 +40,18 @@ function clampViewport(viewport: Viewport): Viewport {
   };
 }
 
-function getDistance(a: Coordinates, b: Coordinates): number {
+function getDistance(a: Point, b: Point): number {
   return Math.hypot(b.x - a.x, b.y - a.y);
 }
 
-function getMidpoint(a: Coordinates, b: Coordinates): Coordinates {
+function getMidpoint(a: Point, b: Point): Point {
   return {
     x: (a.x + b.x) / 2,
     y: (a.y + b.y) / 2
   };
 }
 
-function transformPoint(svg: SVGSVGElement, point: Coordinates, matrix: DOMMatrix): Coordinates {
+function transformPoint(svg: SVGSVGElement, point: Point, matrix: DOMMatrix): Point {
   const svgPoint = svg.createSVGPoint();
   svgPoint.x = point.x;
   svgPoint.y = point.y;
@@ -76,7 +65,7 @@ function getInverseMatrix(svg: SVGSVGElement): DOMMatrix | null {
   return matrix ? matrix.inverse() : null;
 }
 
-function zoomViewport(viewport: Viewport, anchor: Coordinates, factor: number): Viewport {
+function zoomViewport(viewport: Viewport, anchor: Point, factor: number): Viewport {
   const { width } = clampViewport({ ...viewport, width: viewport.width * factor });
 
   const scale = width / viewport.width;
@@ -97,15 +86,15 @@ export function useMapViewport(initialViewport: Viewport = { ...DEFAULT_VIEWPORT
     return `${x} ${y} ${width} ${height}`;
   });
 
-  const pointers = new Map<number, Coordinates>();
+  const pointers = new Map<number, Point>();
 
   let gesture: Gesture | null = null;
 
-  function getPointer(event: PointerEvent): Coordinates {
+  function getPointer(event: PointerEvent): Point {
     return { x: event.clientX, y: event.clientY };
   }
 
-  function startPan(svg: SVGSVGElement, pointer: Coordinates) {
+  function startPan(svg: SVGSVGElement, pointer: Point) {
     const inverseMatrix = getInverseMatrix(svg);
     if (!inverseMatrix) return;
 

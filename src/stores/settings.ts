@@ -1,7 +1,8 @@
 import { computed } from "vue";
 import { createGlobalState, useLocalStorage } from "@vueuse/core";
-import { DEFAULT_VIEWPORT, type Viewport } from "@/composables/useMapViewport";
+import { DEFAULT_VIEWPORT } from "@/constants/map";
 import questGroups from "@/data/quest-groups";
+import type { Viewport } from "@/types/map";
 
 const questGroupIds = new Set(questGroups.map(({ id }) => id));
 

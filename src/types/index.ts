@@ -1,8 +1,8 @@
-import type { Coordinates } from "./map";
+import type { Point } from "./map";
 
 export interface QuestLocation {
   description: string
-  mapPoint: Coordinates
+  mapPoint: Point
   /** In-game id */
   id?: string
 }

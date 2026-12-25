@@ -17,7 +17,7 @@
 </template>
 <script setup lang="ts">
 import { computed } from "vue";
-import { isCityPoint } from "@/constants/map";
+import { isCityPoint } from "@/data/map";
 import { MARKER_SIZE } from "@/helpers/map";
 import type { MapMarker } from "@/types/map";
 
