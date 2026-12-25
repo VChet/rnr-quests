@@ -18,7 +18,7 @@
       <badge v-else-if="syncStatus === 'synced'" type="success" title="Успешная синхронизация">
         <icon-cloud-check />
       </badge>
-      <badge v-else-if="syncStatus === 'error'" type="danger" title="Ошибка синхронизации">
+      <badge v-else-if="syncStatus === 'error'" type="danger" button @click="showSyncError">
         <icon-cloud-cancel /> Ошибка
       </badge>
       <button type="button" title="Отключение синхронизации" @click="askForConfirmation('signOut')">
@@ -53,7 +53,7 @@ import {
   IconCloudUpload
 } from "@tabler/icons-vue";
 import { signInWithDiscord, signOut } from "@/services/auth";
-import { startStoreSync, syncStatus } from "@/services/sync";
+import { startStoreSync, syncError, syncStatus } from "@/services/sync";
 import type { SyncConflict } from "@/helpers/sync";
 import Badge from "@/components/badge.vue";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
@@ -108,5 +108,9 @@ async function confirm(): Promise<void> {
   dialogRef.value?.close();
   if (pendingAction.value === "signIn") await signInWithDiscord();
   else if (pendingAction.value === "signOut") await signOut();
+}
+
+function showSyncError(): void {
+  window.alert(syncError.value); // eslint-disable-line no-alert
 }
 </script>

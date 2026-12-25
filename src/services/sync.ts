@@ -28,6 +28,7 @@ const SYNC_DEBOUNCE = convertToMs(3, "seconds");
 const EMPTY_BASELINE: SyncBaseline = { json: "", updatedAt: null };
 
 export const syncStatus = ref<SyncStatus>("guest");
+export const syncError = ref<string | null>(null);
 
 let store: ReturnType<typeof usePlayerStore>;
 let isStarted: boolean = false;
@@ -56,6 +57,11 @@ function isCurrentSession(generation: number, id: string): boolean {
 }
 function hasPendingSync(): boolean {
   return syncRunState === "requested";
+}
+
+function getErrorMessage(error: unknown): string {
+  if (typeof error === "object" && error !== null && "message" in error) return String(error.message);
+  return String(error);
 }
 
 function preferCloudData(cloud: PlayerStore, updatedAt: string): void {
@@ -178,6 +184,7 @@ async function handleSession(session: Session | null, generation: number): Promi
     loadedUserId = null;
     syncBaseline = { ...EMPTY_BASELINE };
     isDirty = false;
+    syncError.value = null;
     syncStatus.value = "guest";
     return;
   }
@@ -187,6 +194,7 @@ async function handleSession(session: Session | null, generation: number): Promi
   if (loadedUserId === id) return;
 
   userId = id;
+  syncError.value = null;
   syncStatus.value = "loading";
 
   const { data: remote, error } = await supabase
@@ -241,6 +249,7 @@ export async function syncNow(): Promise<void> {
   }
 
   syncRunState = "running";
+  syncError.value = null;
   syncStatus.value = "syncing";
 
   try {
@@ -255,6 +264,7 @@ export async function syncNow(): Promise<void> {
     if (!isCurrentSession(generation, id)) return;
 
     console.error("Player sync failed:", error);
+    syncError.value = getErrorMessage(error);
     syncStatus.value = "error";
     isDirty = true;
   } finally {
@@ -302,6 +312,7 @@ export function startStoreSync(conflictResolver: ConflictResolver): void {
         .catch((error) => {
           if (generation !== sessionGeneration) return;
           console.error("Player initialization failed:", error);
+          syncError.value = getErrorMessage(error);
           syncStatus.value = "error";
         })
         .finally(() => { if (generation === sessionGeneration) pendingUserId = undefined; });
@@ -332,6 +343,7 @@ export function startStoreSync(conflictResolver: ConflictResolver): void {
     isDirty = false;
     resolveConflict = undefined;
     syncBaseline = { ...EMPTY_BASELINE };
+    syncError.value = null;
     syncStatus.value = "guest";
     // Cancel a queued follow-up, but let an already running request finish its finally block
     if (hasPendingSync()) syncRunState = "running";
