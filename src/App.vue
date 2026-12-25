@@ -38,13 +38,14 @@
   </footer>
 </template>
 <script setup lang="ts">
-import { provide, ref, useTemplateRef } from "vue";
+import { defineAsyncComponent, provide, ref, useTemplateRef } from "vue";
 import { useDark } from "@vueuse/core";
 import { IconBrandTelegram, IconHome, IconMap, IconMoon, IconSun } from "@tabler/icons-vue";
 import { confirmKey, type ConfirmOptions } from "@/helpers/confirm";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
 import ScrollToTop from "@/components/scroll-to-top.vue";
-import SyncButton from "@/components/sync-button.vue";
+
+const SyncButton = defineAsyncComponent(() => import("@/components/sync-button.vue"));
 
 const isDark = useDark({
   selector: "html",
