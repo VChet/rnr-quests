@@ -213,7 +213,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_OV_SB_01],
-      pickup: [missionPoints.MP_OV_SB_01],
+      pickup: [],
       finish: [missionPoints.MP_SB_01]
     },
     blockers: ["altman_4=poezd_help"]
@@ -226,7 +226,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_Oxnard_Bar_01],
-      pickup: [missionPoints.MP_Oxnard_Bar_01],
+      pickup: [],
       finish: [missionPoints.MP_Bar_SB_01]
     }
   },
@@ -254,7 +254,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_OV_01],
-      pickup: [missionPoints.MP_OV_01],
+      pickup: [],
       finish: [missionPoints.MP_LB_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=R7KRSAPWhEg"
@@ -283,7 +283,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_BR_MD_02],
-      pickup: [missionPoints.MP_BR_MD_02],
+      pickup: [],
       finish: [missionPoints.MP_office_BI_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=bmQ-le4-ryk"
@@ -296,7 +296,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RE_06],
-      pickup: [missionPoints.MP_RE_06],
+      pickup: [],
       finish: [missionPoints.MP_SR_05]
     },
     walkthrough: "https://www.youtube.com/watch?v=a5-vMPBnOHo"
@@ -345,7 +345,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RE_ST_02],
-      pickup: [missionPoints.MP_RE_ST_02],
+      pickup: [],
       finish: [missionPoints.MP_RE_02]
     },
     walkthrough: "https://www.youtube.com/watch?v=cPo8TdgrzOw"
@@ -546,7 +546,7 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_SJ_03],
-      pickup: [missionPoints.MP_SJ_03],
+      pickup: [],
       finish: [missionPoints.MP_FR_04]
     },
     blockers: ["altman_4=ko_ko"]
@@ -558,10 +558,8 @@ const quests: Quest[] = [
     giver: "Дэвид Перез",
     offer: "radio",
     locations: {
-      offer: [
-        missionPoints.MP_FR_05
-      ],
-      pickup: [missionPoints.MP_FR_05],
+      offer: [missionPoints.MP_FR_05],
+      pickup: [],
       finish: [missionPoints.MP_KM_03]
     },
     notes: "Место подбора груза не указано на карте, сразу даётся конечная точка. Комбайн обнаруживаем чисто визуально.",
@@ -605,7 +603,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_KM_01],
-      pickup: [missionPoints.MP_KM_01],
+      pickup: [],
       finish: [missionPoints.MP_motel_Mr_Fr]
     },
     walkthrough: "https://www.youtube.com/watch?v=VSxv7DUTpmg"
@@ -656,7 +654,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RD_WV_01],
-      pickup: [missionPoints.MP_RD_WV_01],
+      pickup: [],
       finish: [missionPoints.MP_bar_WV_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=7kcZd3yNwbY"
@@ -732,7 +730,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RD_WV_01],
-      pickup: [missionPoints.MP_RD_WV_01],
+      pickup: [],
       finish: [missionPoints.MP_WV_01]
     },
     blockers: ["Storm_Express=storm_4"]
@@ -766,8 +764,7 @@ const quests: Quest[] = [
       offer: [
         missionPoints.MP_PL_MJ_02,
         missionPoints.MP_MJ_LP_01,
-        missionPoints.MP_BK_MJ_01,
-        missionPoints.MP_PL_MJ_02
+        missionPoints.MP_BK_MJ_01
       ],
       pickup: [missionPoints.MP_MJ_03],
       finish: [missionPoints.MP_repair_LA_LB]
@@ -816,7 +813,7 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_MJ_02],
-      pickup: [missionPoints.MP_PL_MJ_01],
+      pickup: [],
       finish: [missionPoints.MP_Ok_Sr_02]
     },
     blockers: ["altman_4=poligon"]
@@ -875,7 +872,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SJ_03],
-      pickup: [missionPoints.MP_SJ_03],
+      pickup: [],
       finish: [missionPoints.MP_Ok_Sr_02]
     }
   },
@@ -941,7 +938,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SD_01],
-      pickup: [missionPoints.MP_SD_01],
+      pickup: [],
       finish: [missionPoints.MP_LA_SC_02]
     },
     walkthrough: "https://www.youtube.com/watch?v=pykdIzRvegw"
@@ -974,7 +971,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_TM_01],
-      pickup: [missionPoints.MP_TM_01],
+      pickup: [],
       finish: [missionPoints.MP_Room_SD_SC_Bar]
     },
     walkthrough: "https://www.youtube.com/watch?v=8H0b1H0llxI"
@@ -1004,7 +1001,7 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_motel_VV_LA_01],
-      pickup: [missionPoints.MP_motel_VV_LA_01],
+      pickup: [],
       finish: [missionPoints.MP_SD_05]
     },
     blockers: ["altman_4=cars"]
@@ -1019,8 +1016,7 @@ const quests: Quest[] = [
       offer: [
         missionPoints.MP_MJ_BS_01,
         missionPoints.MP_BS_VV_02,
-        missionPoints.MP_VV_LA_01,
-        missionPoints.MP_MJ_BS_01
+        missionPoints.MP_VV_LA_01
       ],
       pickup: [missionPoints.MP_BS_01],
       finish: [missionPoints.MP_gs_VV_02]
@@ -1063,7 +1059,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_MW_01],
-      pickup: [missionPoints.MP_MW_01],
+      pickup: [],
       finish: [missionPoints.MP_BR_04]
     }
   },
@@ -1156,7 +1152,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RD_WV_01],
-      pickup: [missionPoints.MP_RD_WV_01],
+      pickup: [],
       finish: [missionPoints.MP_bar_WV_01]
     },
     blockers: ["qDineev=qPoputchik14"]
@@ -1184,7 +1180,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_LA_02],
-      pickup: [missionPoints.MP_LA_02],
+      pickup: [],
       finish: [missionPoints.MP_Room_SC_LA_Bar]
     },
     flags: {
@@ -1200,7 +1196,7 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_OK_02],
-      pickup: [missionPoints.MP_OK_02],
+      pickup: [],
       finish: [missionPoints.MP_WV_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=llLyW71vDjc"
@@ -1225,7 +1221,7 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_SF_UK_01],
-      pickup: [missionPoints.MP_SF_UK_01],
+      pickup: [],
       finish: [missionPoints.MP_SJ_01]
     },
     notes: "Через некоторое время после доставки появляются новости о безобразиях осьминога в бассейне. Точка взятия груза не указана, прицеп ищем сами.",
@@ -1239,7 +1235,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_FR_KM_05],
-      pickup: [missionPoints.MP_FR_KM_05],
+      pickup: [],
       finish: [missionPoints.MP_Motel_lb]
     },
     notes: "Возможно несанкционированное перемещение прицепа с начальной точки.",
@@ -1253,7 +1249,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_OV_SB_03],
-      pickup: [missionPoints.MP_OV_SB_03],
+      pickup: [],
       finish: [missionPoints.MP_Oxnard_Motel_01]
     },
     walkthrough: "https://www.youtube.com/watch?v=Emxzaq4jFaI"
@@ -1292,7 +1288,7 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_OV_SB_03],
-      pickup: [missionPoints.MP_OV_SB_03],
+      pickup: [],
       finish: [missionPoints.MP_LB_02]
     },
     blockers: ["altman_4=big_kit"]
@@ -1342,9 +1338,7 @@ const quests: Quest[] = [
         missionPoints.MP_MJ_LP_02,
         missionPoints.MP_MJ_BS_02,
         missionPoints.MP_PD_09,
-        missionPoints.MP_PD_05,
-        missionPoints.MP_BK_MJ_01,
-        missionPoints.MP_PL_MJ_02
+        missionPoints.MP_PD_05
       ],
       pickup: [],
       finish: [missionPoints.MP_bar_MJ_01]
@@ -1359,7 +1353,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SD_SC_02],
-      pickup: [missionPoints.MP_SD_SC_02],
+      pickup: [],
       finish: [missionPoints.MP_SD_03]
     },
     notes: "До выполнения этого задания цепочка от казино продолжаться не будет.",
@@ -1418,7 +1412,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_TM_01],
-      pickup: [missionPoints.MP_TM_01],
+      pickup: [],
       finish: [missionPoints.MP_LA_05]
     }
   },
@@ -1430,7 +1424,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SC_02],
-      pickup: [missionPoints.MP_SC_02],
+      pickup: [],
       finish: [missionPoints.MP_BI_02]
     },
     walkthrough: "https://www.youtube.com/watch?v=T_qcselQCHY"
@@ -1443,7 +1437,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_TM_01],
-      pickup: [missionPoints.MP_TM_01],
+      pickup: [],
       finish: [missionPoints.MP_bar_ST_AL_01]
     },
     blockers: ["qDineev=star"],
@@ -1457,7 +1451,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_Room_Alturas_Bar],
-      pickup: [missionPoints.MP_Room_Alturas_Bar],
+      pickup: [],
       finish: [missionPoints.MP_bar_RE_ST]
     },
     blockers: ["qDineev=star"]
@@ -1472,7 +1466,7 @@ const quests: Quest[] = [
       offer: [
         missionPoints.MP_OL_05
       ],
-      pickup: [missionPoints.MP_OL_05],
+      pickup: [],
       finish: [missionPoints.MP_GS_CF_02]
     },
     notes: `Необходимо прочитать объявление "Надёжный человек для хорошей работы".`
@@ -1531,7 +1525,7 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_LA_02],
-      pickup: [missionPoints.MP_LA_02],
+      pickup: [],
       finish: [missionPoints.MP_PD_01]
     },
     blockers: ["qDineev=qPoputchik1"],
@@ -1620,7 +1614,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SF_SJ_01],
-      pickup: [missionPoints.MP_SF_SJ_01],
+      pickup: [],
       finish: [missionPoints.MP_LG_01]
     }
   },
@@ -1650,9 +1644,7 @@ const quests: Quest[] = [
       offer: [
         missionPoints.MP_KM_02
       ],
-      pickup: [
-        missionPoints.MP_KM_02
-      ],
+      pickup: [],
       finish: [missionPoints.MP_Bar_SB_01]
     },
     blockers: ["altman_4=rab_2"]
@@ -1665,7 +1657,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_KM_AT_02],
-      pickup: [missionPoints.MP_KM_AT_02],
+      pickup: [],
       finish: [missionPoints.MP_AT_04]
     },
     notes: "Во время выполнения первых заданий от Полковника, персонаж исчезает. Позже снова появляется."
@@ -1708,7 +1700,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RE_02],
-      pickup: [missionPoints.MP_RE_02],
+      pickup: [],
       finish: [missionPoints.MP_BR_MW_03]
     },
     flags: {
@@ -1740,7 +1732,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
-      pickup: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
+      pickup: [],
       finish: [missionPoints.MP_Bar_Ptrs_Mn]
     },
     flags: {
@@ -1811,7 +1803,7 @@ const quests: Quest[] = [
       offer: [
         missionPoints.MP_EU_LG_01
       ],
-      pickup: [missionPoints.MP_EU_LG_01],
+      pickup: [],
       finish: [missionPoints.MP_BN_AL_03]
     },
     blockers: ["qDineev=qPoputchik13"],
@@ -1970,7 +1962,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RE_ST_02],
-      pickup: [missionPoints.MP_RE_ST_02],
+      pickup: [],
       finish: [missionPoints.MP_BN_03]
     },
     flags: {
@@ -2041,7 +2033,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RE_MD_02],
-      pickup: [missionPoints.MP_RE_MD_02],
+      pickup: [],
       finish: [missionPoints.MP_office_RE_01]
     },
     flags: {
@@ -2073,7 +2065,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_Oxnard_Bar_01],
-      pickup: [missionPoints.MP_Oxnard_Bar_01],
+      pickup: [],
       finish: [missionPoints.MP_OV_SB_01]
     },
     blockers: ["dnm=hitchhicker4"],
@@ -2111,7 +2103,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_EU_WV_01],
-      pickup: [missionPoints.MP_EU_WV_01],
+      pickup: [],
       finish: [missionPoints.MP_EU_02]
     },
     flags: {
@@ -2127,7 +2119,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
-      pickup: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
+      pickup: [],
       finish: [missionPoints.MP_RE_01]
     },
     blockers: ["qDineev=qLostTrailer"],
@@ -2143,7 +2135,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_ST_01],
-      pickup: [missionPoints.MP_ST_01],
+      pickup: [],
       finish: [missionPoints.MP_RD_BN_01]
     },
     flags: {
@@ -2159,7 +2151,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_Room_SC_LA_Bar],
-      pickup: [missionPoints.MP_Room_SC_LA_Bar],
+      pickup: [],
       finish: [missionPoints.MP_VV_02]
     },
     blockers: ["qDineev=qParcel1", "dnm=drunk_driver"],
@@ -2175,7 +2167,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_Room_SD_SC_Bar],
-      pickup: [missionPoints.MP_Room_SD_SC_Bar],
+      pickup: [],
       finish: [missionPoints.MP_bar_SF_01]
     },
     groupId: "monster-cup",
@@ -2468,7 +2460,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_bar_SF_01],
-      pickup: [missionPoints.MP_bar_SF_01],
+      pickup: [],
       finish: [missionPoints.MP_Bar_SF_SZ_01]
     },
     groupId: "monster-cup",
@@ -2572,7 +2564,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_bar_sf_sj_truckstop],
-      pickup: [missionPoints.MP_bar_sf_sj_truckstop],
+      pickup: [],
       finish: [missionPoints.MP_OK_04]
     },
     groupId: "trans-tijuana",
@@ -2635,7 +2627,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_PS_MT_01],
-      pickup: [missionPoints.MP_PS_MT_01],
+      pickup: [],
       finish: [missionPoints.MP_MT_03]
     },
     groupId: "trans-tijuana"
@@ -2665,7 +2657,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_bar_lb],
-      pickup: [missionPoints.MP_bar_lb],
+      pickup: [],
       finish: [missionPoints.MP_OV_01]
     },
     groupId: "trans-tijuana",
@@ -2864,7 +2856,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_bar_RE_ST],
-      pickup: [missionPoints.MP_bar_RE_ST],
+      pickup: [],
       finish: [missionPoints.MP_bar_scrt04]
     },
     groupId: "rainbow-ltd",
@@ -2938,7 +2930,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_Room_Alturas_Bar],
-      pickup: [missionPoints.MP_Room_Alturas_Bar],
+      pickup: [],
       finish: [missionPoints.MP_RE_01]
     },
     groupId: "rainbow-ltd",
@@ -3049,7 +3041,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_LA_01],
-      pickup: [missionPoints.MP_LA_01],
+      pickup: [],
       finish: [missionPoints.MP_Motel_pl]
     },
     groupId: "rainbow-ltd"
@@ -3069,8 +3061,7 @@ const quests: Quest[] = [
         missionPoints.MP_SB_02,
         missionPoints.MP_GF_AT_02,
         missionPoints.MP_GF_04,
-        missionPoints.MP_GF_01,
-        missionPoints.MP_GF_AT_02
+        missionPoints.MP_GF_01
       ],
       pickup: [missionPoints.MP_AT_02],
       finish: [missionPoints.MP_SF_02]
@@ -3193,8 +3184,7 @@ const quests: Quest[] = [
         missionPoints.MP_BK_FR_01,
         missionPoints.MP_BK_MJ_01,
         missionPoints.MP_BK_LB_04,
-        missionPoints.MP_KM_LB_01,
-        missionPoints.MP_BK_MJ_01
+        missionPoints.MP_KM_LB_01
       ],
       pickup: [missionPoints.MP_Office_BK_01],
       finish: [missionPoints.MP_PD_08]
@@ -3318,7 +3308,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RE_02],
-      pickup: [missionPoints.MP_RE_02],
+      pickup: [],
       finish: [missionPoints.MP_BN_03]
     },
     groupId: "reno-electronics",
@@ -3356,7 +3346,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RE_02],
-      pickup: [missionPoints.MP_RE_02],
+      pickup: [],
       finish: [missionPoints.MP_BI_01]
     },
     groupId: "reno-electronics",
@@ -3419,7 +3409,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RE_02],
-      pickup: [missionPoints.MP_RE_02],
+      pickup: [],
       finish: [missionPoints.MP_BR_03]
     },
     groupId: "reno-electronics",
@@ -3555,7 +3545,7 @@ const quests: Quest[] = [
     offer: "bar",
     locations: {
       offer: [missionPoints.MP_bar_sf_sj_truckstop],
-      pickup: [missionPoints.MP_bar_sf_sj_truckstop],
+      pickup: [],
       finish: [missionPoints.MP_CF_03]
     },
     groupId: "trixy",
@@ -3717,7 +3707,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SF_SJ_01],
-      pickup: [missionPoints.MP_SF_SJ_01],
+      pickup: [],
       finish: [missionPoints.MP_CF_01]
     },
     groupId: "south-sf-airport",
@@ -3756,7 +3746,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SF_SJ_01],
-      pickup: [missionPoints.MP_SF_SJ_01],
+      pickup: [],
       finish: [missionPoints.MP_OK_02]
     },
     groupId: "south-sf-airport",
@@ -3792,7 +3782,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SF_SJ_01],
-      pickup: [missionPoints.MP_SF_SJ_01],
+      pickup: [],
       finish: [missionPoints.MP_MT_11]
     },
     groupId: "south-sf-airport",
@@ -3829,7 +3819,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SF_SJ_01],
-      pickup: [missionPoints.MP_SF_SJ_01],
+      pickup: [],
       finish: [missionPoints.MP_SR_01]
     },
     groupId: "south-sf-airport",
@@ -3972,7 +3962,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_MT_06],
-      pickup: [missionPoints.MP_MT_06],
+      pickup: [],
       finish: [missionPoints.MP_RD_BN_02]
     },
     groupId: "majestic-13",
@@ -4029,7 +4019,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_MT_06],
-      pickup: [missionPoints.MP_MT_06],
+      pickup: [],
       finish: [missionPoints.MP_BR_MW_01]
     },
     groupId: "majestic-13",
@@ -4090,7 +4080,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_MT_06],
-      pickup: [missionPoints.MP_MT_06],
+      pickup: [],
       finish: [missionPoints.MP_BS_01]
     },
     groupId: "majestic-13",
@@ -4131,7 +4121,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RD_05],
-      pickup: [missionPoints.MP_RD_05],
+      pickup: [],
       finish: [missionPoints.MP_BI_04]
     },
     groupId: "ca-daylight",
@@ -4171,7 +4161,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RD_05],
-      pickup: [missionPoints.MP_RD_05],
+      pickup: [],
       finish: [missionPoints.MP_OK_01]
     },
     groupId: "ca-daylight",
@@ -4196,8 +4186,7 @@ const quests: Quest[] = [
         missionPoints.MP_Mc_Fr_01,
         missionPoints.MP_MR_MT_01,
         missionPoints.MP_KM_PT_01,
-        missionPoints.MP_Ok_Sr_02,
-        missionPoints.MP_MT_SR_02
+        missionPoints.MP_Ok_Sr_02
       ],
       pickup: [missionPoints.MP_MT_07],
       finish: [missionPoints.MP_BS_02]
@@ -4237,7 +4226,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RD_05],
-      pickup: [missionPoints.MP_RD_05],
+      pickup: [],
       finish: [missionPoints.MP_FR_01]
     },
     groupId: "ca-daylight",
@@ -4320,7 +4309,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_RD_05],
-      pickup: [missionPoints.MP_RD_05],
+      pickup: [],
       finish: [missionPoints.MP_BN_01]
     },
     groupId: "ca-daylight",
@@ -4398,7 +4387,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SD_03],
-      pickup: [missionPoints.MP_SD_03],
+      pickup: [],
       finish: [missionPoints.MP_TM_02]
     },
     groupId: "new-el-rancho",
@@ -4523,7 +4512,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SD_03],
-      pickup: [missionPoints.MP_SD_03],
+      pickup: [],
       finish: [missionPoints.MP_SD_TM_01]
     },
     groupId: "new-el-rancho",
@@ -4934,8 +4923,7 @@ const quests: Quest[] = [
         missionPoints.MP_OL_SR_02,
         missionPoints.MP_OL_SR_01,
         missionPoints.MP_MT_SR_02,
-        missionPoints.MP_MT_SR_03,
-        missionPoints.MP_MT_SR_02
+        missionPoints.MP_MT_SR_03
       ],
       pickup: [missionPoints.MP_SR_02],
       finish: [missionPoints.MP_OK_01]
@@ -5044,7 +5032,7 @@ const quests: Quest[] = [
     offer: "radio",
     locations: {
       offer: [missionPoints.MP_RE_02],
-      pickup: [missionPoints.MP_RE_02],
+      pickup: [],
       finish: [missionPoints.MP_OK_01]
     },
     groupId: "oakland-port",
@@ -5109,7 +5097,7 @@ const quests: Quest[] = [
       offer: [
         missionPoints.MP_WV_06
       ],
-      pickup: [missionPoints.MP_WV_05],
+      pickup: [],
       finish: [missionPoints.MP_RD_05]
     },
     groupId: "reddings-builders",
@@ -5145,8 +5133,7 @@ const quests: Quest[] = [
         missionPoints.MP_bar_WV_01,
         missionPoints.MP_bar_OL,
         missionPoints.MP_bar_CF_SR,
-        missionPoints.MP_bar_eu_wv03,
-        missionPoints.MP_bar_RD
+        missionPoints.MP_bar_eu_wv03
       ],
       pickup: [missionPoints.MP_RD_06],
       finish: [missionPoints.MP_CF_03]
@@ -5253,7 +5240,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_MT_05],
-      pickup: [missionPoints.MP_MT_05],
+      pickup: [],
       finish: [missionPoints.MP_OV_SB_03]
     },
     groupId: "manteca-auto-repair",
@@ -5314,7 +5301,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_MT_05],
-      pickup: [missionPoints.MP_MT_05],
+      pickup: [],
       finish: [missionPoints.MP_office_RE_01]
     },
     groupId: "manteca-auto-repair",
@@ -5596,8 +5583,7 @@ const quests: Quest[] = [
       offer: [
         missionPoints.MP_MJ_BS_01,
         missionPoints.MP_VV_LA_01,
-        missionPoints.MP_VV_LA_04,
-        missionPoints.MP_MJ_BS_01
+        missionPoints.MP_VV_LA_04
       ],
       pickup: [missionPoints.MP_BS_01],
       finish: [missionPoints.MP_VV_01]
@@ -5855,7 +5841,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_ST_01],
-      pickup: [missionPoints.MP_ST_01],
+      pickup: [],
       finish: [missionPoints.MP_gs_RE_01]
     },
     groupId: "dorothy-oleary",
@@ -6151,7 +6137,7 @@ const quests: Quest[] = [
     offer: "roadside",
     locations: {
       offer: [missionPoints.MP_SD_01],
-      pickup: [missionPoints.MP_SD_01],
+      pickup: [],
       finish: [missionPoints.MP_SD_SC_Motel]
     },
     groupId: "dorothy-oleary",

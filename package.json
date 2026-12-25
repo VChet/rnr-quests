@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite build && vite preview",
-    "test": "vitest --run",
+    "test": "vitest",
     "lint:ts": "vue-tsc",
     "lint:js": "eslint .",
     "lint:js:fix": "pnpm lint:js --fix",
