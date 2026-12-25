@@ -12,10 +12,10 @@
       <badge v-if="syncStatus === 'loading'" type="info" title="Загрузка...">
         <icon-cloud-download />
       </badge>
-      <badge v-else-if="syncStatus === 'syncing'" type="warning" title="Синхронизация...">
+      <badge v-else-if="syncStatus === 'syncing'" type="info" title="Синхронизация...">
         <icon-cloud-upload />
       </badge>
-      <badge v-else-if="syncStatus === 'synced'" type="success" title="Прогресс синхронизирован">
+      <badge v-else-if="syncStatus === 'synced'" type="success" title="Успешная синхронизация">
         <icon-cloud-check />
       </badge>
       <badge v-else-if="syncStatus === 'error'" type="danger" title="Ошибка синхронизации">

@@ -7,7 +7,7 @@
 import type { VNodeChild } from "vue";
 
 interface Props {
-  type?: "danger" | "warning" | "success" | "info"
+  type?: "danger" | "warning" | "success" | "highlight" | "info"
 }
 interface Slots {
   default?: () => VNodeChild
@@ -25,10 +25,13 @@ defineSlots<Slots>();
     color: var(--red);
   }
   &.warning {
-    color: var(--purple);
+    color: var(--orange);
   }
   &.success {
     color: var(--green);
+  }
+  &.highlight {
+    color: var(--purple);
   }
   &.info {
     color: var(--cyan);
