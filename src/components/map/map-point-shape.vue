@@ -58,7 +58,7 @@ const size = computed(() => isCityPoint(props.coords) ? MARKER_SIZE : MARKER_SIZ
   }
   .quest-count {
     font-size: 1.5rem;
-    font-weight: 700;
+    font-weight: bold;
     pointer-events: none;
     fill: var(--white);
     stroke: none;

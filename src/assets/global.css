@@ -1,3 +1,4 @@
+@import url("fonts.css");
 @import url("themes.css");
 *,
 *::before,
@@ -9,7 +10,7 @@ html {
   scrollbar-gutter: stable;
   scroll-behavior: smooth;
   overscroll-behavior-x: none;
-  font-family: "Exo 2", "Open Sans", sans-serif;
+  font-family: Inter, Roboto, Arial, sans-serif;
   font-size: 16px;
   font-weight: normal;
   font-variant-numeric: tabular-nums;
