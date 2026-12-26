@@ -123,7 +123,7 @@ export const missionPoints = {
   },
   MP_AT_04: {
     id: "MP_AT_04",
-    description: "За заправкой у шоссе в Атаскадеро",
+    description: "За АЗС у шоссе в Атаскадеро",
     mapPoint: cities.Atascadero
   },
   MP_AT_06: {
@@ -138,7 +138,7 @@ export const missionPoints = {
   },
   MP_BI_01: {
     id: "MP_BI_01",
-    description: "Бишоп, южный въезд в город (у автобусной остановки)",
+    description: "Бишоп, южный въезд в город, около автобусной остановки",
     mapPoint: { x: 1387, y: 1350 }
   },
   MP_BI_02: {
@@ -153,17 +153,17 @@ export const missionPoints = {
   },
   MP_BI_04: {
     id: "MP_BI_04",
-    description: "Бишоп, у заправки на повороте в центре города, напротив стадиона",
+    description: "Бишоп, около АЗС на повороте",
     mapPoint: mapPoints.BishopCity
   },
   MP_BI_BR_01: {
     id: "MP_BI_BR_01",
-    description: "Между Бишопом и Бриджпортом",
+    description: "Бишоп - Бриджпорт",
     mapPoint: { x: 1322, y: 1202 }
   },
   MP_BI_BR_02: {
     id: "MP_BI_BR_02",
-    description: "Между Бриджпортом и Бишопом",
+    description: "Бишоп - Бриджпорт",
     mapPoint: { x: 1322, y: 1202 }
   },
   MP_BK_02: {
@@ -198,12 +198,12 @@ export const missionPoints = {
   },
   MP_BK_FR_01: {
     id: "MP_BK_FR_01",
-    description: "Между Бейкерсфилд и Фресно",
+    description: "Бейкерсфилд - Фресно",
     mapPoint: { x: 1173, y: 1689 }
   },
   MP_BK_FR_02: {
     id: "MP_BK_FR_02",
-    description: "Между Бейкерсфилд и Фресно",
+    description: "Бейкерсфилд - Фресно",
     mapPoint: { x: 1173, y: 1689 }
   },
   MP_BK_FR_03: {
@@ -218,17 +218,17 @@ export const missionPoints = {
   },
   MP_BK_LB_01: {
     id: "MP_BK_LB_01",
-    description: "Между Бейкерсфилд и Лебек",
+    description: "Бейкерсфилд - Лебек",
     mapPoint: { x: 1142, y: 1907 }
   },
   MP_BK_LB_02: {
     id: "MP_BK_LB_02",
-    description: "Между Бейкерсфилд и Лебек",
+    description: "Бейкерсфилд - Лебек",
     mapPoint: { x: 1142, y: 1907 }
   },
   MP_BK_LB_03: {
     id: "MP_BK_LB_03",
-    description: "Между Бейкерсфилд и Лебек",
+    description: "Бейкерсфилд - Лебек",
     mapPoint: mapPoints.BakersfieldJunction
   },
   MP_BK_LB_04: {
@@ -238,8 +238,8 @@ export const missionPoints = {
   },
   MP_BK_MJ_01: {
     id: "MP_BK_MJ_01",
-    description: "Между Бейкерсфилдом и Мохаве, район ветряков",
-    mapPoint: { x: 1324, y: 1856 }
+    description: "Бейкерсфилд - Мохаве, район ветряков",
+    mapPoint: { x: 1321, y: 1858 }
   },
   MP_BK_MJ_02: {
     id: "MP_BK_MJ_02",
@@ -258,22 +258,22 @@ export const missionPoints = {
   },
   MP_BN_AL_01: {
     id: "MP_BN_AL_01",
-    description: "Недалеко от Берни (при движении со стороны Альтураса)",
+    description: "Недалеко от Берни, при движении со стороны Альтураса",
     mapPoint: mapPoints.BurneyTruckStop
   },
   MP_BN_AL_02: {
     id: "MP_BN_AL_02",
-    description: "Между Берни и Альтурас",
+    description: "Берни - Альтурас",
     mapPoint: { x: 1039, y: 159 }
   },
   MP_BN_AL_03: {
     id: "MP_BN_AL_03",
-    description: "Поворот на тракстоп между Берни и Альтурасом",
+    description: "Берни - Альтурас, поворот на тракстоп",
     mapPoint: mapPoints.BurneyTruckStop
   },
   MP_BN_AL_04: {
     id: "MP_BN_AL_04",
-    description: "Между Альтурасом и Берни, между тракстопами, у горы",
+    description: "Альтурас - Берни, между тракстопами, у горы",
     mapPoint: { x: 1079, y: 165 }
   },
   MP_BR_01: {
@@ -298,7 +298,7 @@ export const missionPoints = {
   },
   MP_BR_MD_01: {
     id: "MP_BR_MD_01",
-    description: "Между Бриджпортом и Минденом на обочине около тракстопа",
+    description: "Бриджпорт - Минден, на обочине около тракстопа",
     mapPoint: mapPoints.BridgeportTruckStop
   },
   MP_BR_MD_02: {
@@ -308,12 +308,12 @@ export const missionPoints = {
   },
   MP_BR_MW_01: {
     id: "MP_BR_MW_01",
-    description: "Небольшая площадка между Бриджпортом и Ми-Вук-Виллидж около посёлка в горах",
+    description: "Бриджпортом - Ми-Вук-Виллидж, небольшая площадка около посёлка в горах",
     mapPoint: { x: 1127, y: 1064 }
   },
   MP_BR_MW_02: {
     id: "MP_BR_MW_02",
-    description: "Между Бриджпорт и Ми-Вук-Виллидж",
+    description: "Бриджпорт -Ми-Вук-Виллидж",
     mapPoint: { x: 1112, y: 1083 }
   },
   MP_BR_MW_03: {
@@ -338,7 +338,7 @@ export const missionPoints = {
   },
   MP_BS_VV_02: {
     id: "MP_BS_VV_02",
-    description: "Между Барстоу и Викторвилл",
+    description: "Барстоу - Викторвилл",
     mapPoint: { x: 1653, y: 2175 }
   },
   MP_Bar_Atsc: {
@@ -348,7 +348,7 @@ export const missionPoints = {
   },
   MP_Bar_BK_FR_01: {
     id: "MP_Bar_BK_FR_01",
-    description: "Тракстоп чуть южнее Фресно, бар",
+    description: "Бар на тракстопе чуть южнее Фресно",
     mapPoint: { x: 1178, y: 1639 }
   },
   MP_Bar_BK_LB_01: {
@@ -383,7 +383,7 @@ export const missionPoints = {
   },
   MP_Bar_SB_01: {
     id: "MP_Bar_SB_01",
-    description: "Санта-Барбара, бар в городе",
+    description: "Бар в Санта-Барбаре",
     mapPoint: cities.SantaBarbara
   },
   MP_Bar_SF_SZ_01: {
@@ -428,27 +428,27 @@ export const missionPoints = {
   },
   MP_CF_04: {
     id: "MP_CF_04",
-    description: "Колфакс, у заправки напортив базы",
+    description: "Колфакс, около АЗС напротив базы",
     mapPoint: cities.Colfax
   },
   MP_CF_RN_01: {
     id: "MP_CF_RN_01",
-    description: "Между Колфакс и Рино",
+    description: "Колфакс - Рино",
     mapPoint: mapPoints.RenoColfax
   },
   MP_CF_RN_02: {
     id: "MP_CF_RN_02",
-    description: "Между Рино и Колфаксом, при подъезде к Колфаксу",
+    description: "Рино - Колфакс, при подъезде к Колфаксу",
     mapPoint: cities.Colfax
   },
   MP_CF_SR_01: {
     id: "MP_CF_SR_01",
-    description: "Между Колфакс и Сакраменто",
+    description: "Колфакс - Сакраменто",
     mapPoint: cities.Colfax
   },
   MP_CF_SR_02: {
     id: "MP_CF_SR_02",
-    description: "Между Колфакс и Сакраменто",
+    description: "Колфакс - Сакраменто",
     mapPoint: { x: 890, y: 773 }
   },
   MP_EU_01: {
@@ -478,7 +478,7 @@ export const missionPoints = {
   },
   MP_EU_LG_04: {
     id: "MP_EU_LG_04",
-    description: "Между Юрика и Легетт",
+    description: "Юрика - Легетт",
     mapPoint: { x: 64, y: 481 }
   },
   MP_EU_WV_01: {
@@ -513,17 +513,17 @@ export const missionPoints = {
   },
   MP_FR_06: {
     id: "MP_FR_06",
-    description: "У поворота на Фресно за заправкой",
+    description: "У поворота на Фресно за АЗС",
     mapPoint: cities.Fresno
   },
   MP_FR_KM_01: {
     id: "MP_FR_KM_01",
-    description: "Между Фресно и Кетлмен-Сити",
+    description: "Фресно - Кетлмен-Сити",
     mapPoint: { x: 1072, y: 1697 }
   },
   MP_FR_KM_02: {
     id: "MP_FR_KM_02",
-    description: "Между Фресно и Кетлмен-Сити",
+    description: "Фресно - Кетлмен-Сити",
     mapPoint: { x: 1072, y: 1697 }
   },
   MP_FR_KM_03: {
@@ -563,7 +563,7 @@ export const missionPoints = {
   },
   MP_GF_AT_01: {
     id: "MP_GF_AT_01",
-    description: "Между Гринфилд и Атаскадеро",
+    description: "Гринфилд - Атаскадеро",
     mapPoint: { x: 730, y: 1800 }
   },
   MP_GF_AT_02: {
@@ -573,7 +573,7 @@ export const missionPoints = {
   },
   MP_GS_CF_02: {
     id: "MP_GS_CF_02",
-    description: "Колфакс, заправка напротив базы",
+    description: "АЗС напротив базы Колфакс",
     mapPoint: cities.Colfax
   },
   MP_KM_01: {
@@ -588,12 +588,12 @@ export const missionPoints = {
   },
   MP_KM_03: {
     id: "MP_KM_03",
-    description: "Кетлмен-Сити, напротив заправки",
+    description: "Кетлмен-Сити, напротив АЗС",
     mapPoint: cities.KettlemanCity
   },
   MP_KM_AT_01: {
     id: "MP_KM_AT_01",
-    description: "Между Атаскадеро и Кетлмен-Сити (не доезжая тракстопа)",
+    description: "Атаскадеро - Кетлмен-Сити, не доезжая тракстопа",
     mapPoint: { x: 936, y: 1923 }
   },
   MP_KM_AT_02: {
@@ -603,22 +603,22 @@ export const missionPoints = {
   },
   MP_KM_LB_01: {
     id: "MP_KM_LB_01",
-    description: "Между Кетлмен-Сити и Лебек",
+    description: "Кетлмен-Сити - Лебек",
     mapPoint: { x: 1160, y: 1974 }
   },
   MP_KM_LB_02: {
     id: "MP_KM_LB_02",
-    description: "Между Кетлмен-Сити и Лебек",
+    description: "Кетлмен-Сити - Лебек",
     mapPoint: { x: 1160, y: 1974 }
   },
   MP_KM_PT_01: {
     id: "MP_KM_PT_01",
-    description: "Тракстоп между Кетлмен-Сити и Паттерсоном",
+    description: "Тракстоп между Кетлмен-Сити - Паттерсоном",
     mapPoint: mapPoints.PattersonSouthTruckStop
   },
   MP_KM_PT_02: {
     id: "MP_KM_PT_02",
-    description: "Между Кетлмен-Сити и Паттерсон",
+    description: "Кетлмен-Сити - Паттерсон",
     mapPoint: mapPoints.PattersonSouthTruckStop
   },
   MP_KM_PT_03: {
@@ -628,12 +628,12 @@ export const missionPoints = {
   },
   MP_KM_PT_04: {
     id: "MP_KM_PT_04",
-    description: "Между Кетлмен-Сити и Паттерсоном",
+    description: "Кетлмен-Сити - Паттерсон",
     mapPoint: { x: 941, y: 1803 }
   },
   MP_Ktlm_Ptrs_Motel: {
     id: "MP_Ktlm_Ptrs_Motel",
-    description: "Тракстоп южнее Паттерсона, мотель",
+    description: "Мотель на тракстопе южнее Паттерсона",
     mapPoint: mapPoints.PattersonSouthTruckStop
   },
   MP_LA_01: {
@@ -658,22 +658,22 @@ export const missionPoints = {
   },
   MP_LA_05: {
     id: "MP_LA_05",
-    description: "На разъезде Сан-Клементе-Темекьюла-ЛА",
+    description: "На разъезде Сан-Клементе - Темекьюла - Лос-Анджелес",
     mapPoint: { x: 1417, y: 2409 }
   },
   MP_LA_06: {
     id: "MP_LA_06",
-    description: "Лос-Анджелес, на повороте: база ЛА - Кетлмен-Сити (пересечение I10 и I110)",
+    description: "Лос-Анджелес, на повороте: база Лос-Анджелес - Кетлмен-Сити, пересечение I10 и I110",
     mapPoint: { x: 1403, y: 2388 }
   },
   MP_LA_LB_01: {
     id: "MP_LA_LB_01",
-    description: "Между Лос-Анджелес и Лебек",
+    description: "Лос-Анджелес - Лебек",
     mapPoint: mapPoints.LebecOxnardLA
   },
   MP_LA_LB_02: {
     id: "MP_LA_LB_02",
-    description: "Между Лос-Анджелес и Лебек",
+    description: "Лос-Анджелес - Лебек",
     mapPoint: mapPoints.LebecOxnardLA
   },
   MP_LA_LB_03: {
@@ -683,7 +683,7 @@ export const missionPoints = {
   },
   MP_LA_LB_04: {
     id: "MP_LA_LB_04",
-    description: "Между Лос-Анджелес и Лебек",
+    description: "Лос-Анджелес - Лебек",
     mapPoint: { x: 1372, y: 2195 }
   },
   MP_LA_SC_01: {
@@ -698,12 +698,12 @@ export const missionPoints = {
   },
   MP_LA_TM_01: {
     id: "MP_LA_TM_01",
-    description: "Между Лос-Анджелес и Темекьюла",
+    description: "Лос-Анджелес - Темекьюла",
     mapPoint: { x: 1531, y: 2411 }
   },
   MP_LA_TM_03: {
     id: "MP_LA_TM_03",
-    description: "Между Лос-Анджелес и Темекьюла",
+    description: "Лос-Анджелес - Темекьюла",
     mapPoint: { x: 1531, y: 2411 }
   },
   MP_LB_01: {
@@ -733,12 +733,12 @@ export const missionPoints = {
   },
   MP_LP_BI_01: {
     id: "MP_LP_BI_01",
-    description: "Между Лон-Пайн и Бишоп",
+    description: "Лон-Пайн - Бишоп",
     mapPoint: { x: 1411, y: 1438 }
   },
   MP_LP_BI_04: {
     id: "MP_LP_BI_04",
-    description: "Между Лон-Пайн и Бишоп",
+    description: "Лон-Пайн - Бишоп",
     mapPoint: { x: 1411, y: 1438 }
   },
   MP_MD_01: {
@@ -783,7 +783,7 @@ export const missionPoints = {
   },
   MP_MJ_BS_01: {
     id: "MP_MJ_BS_01",
-    description: "Между Мохаве и Барстоу",
+    description: "Мохаве - Барстоу",
     mapPoint: { x: 1570, y: 2021 }
   },
   MP_MJ_BS_02: {
@@ -793,22 +793,22 @@ export const missionPoints = {
   },
   MP_MJ_LP_01: {
     id: "MP_MJ_LP_01",
-    description: "Не доезжая тракстопа из Мохаве в Лон-Пайн (Red Rock Canyon)",
+    description: "Не доезжая тракстопа из Мохаве в Лон-Пайн, Red Rock Canyon",
     mapPoint: mapPoints.RedRockCanyon
   },
   MP_MJ_LP_02: {
     id: "MP_MJ_LP_02",
-    description: "Между Мохаве и Лон-Пайн",
+    description: "Мохаве - Лон-Пайн",
     mapPoint: mapPoints.RedRockCanyon
   },
   MP_MJ_LP_03: {
     id: "MP_MJ_LP_03",
-    description: "Между Мохаве и Лон-Пайн",
+    description: "Мохаве - Лон-Пайн",
     mapPoint: mapPoints.RedRockCanyon
   },
   MP_MJ_LP_04: {
     id: "MP_MJ_LP_04",
-    description: "Между Мохаве и Лон-Пайн",
+    description: "Мохаве - Лон-Пайн",
     mapPoint: mapPoints.RedRockCanyon
   },
   MP_MR_01: {
@@ -818,7 +818,7 @@ export const missionPoints = {
   },
   MP_MR_02: {
     id: "MP_MR_02",
-    description: "Мерсед, на мосту, ведущему с базы (слева по ходу движения)",
+    description: "Мерсед, на мосту, ведущему с базы, слева по ходу движения",
     mapPoint: cities.Merced
   },
   MP_MR_MT_01: {
@@ -828,8 +828,8 @@ export const missionPoints = {
   },
   MP_MT_01: {
     id: "MP_MT_01",
-    description: "Мантика",
-    mapPoint: cities.Manteca
+    description: "Мантика, восточный въезд",
+    mapPoint: { x: 812, y: 1228 }
   },
   MP_MT_02: {
     id: "MP_MT_02",
@@ -843,8 +843,8 @@ export const missionPoints = {
   },
   MP_MT_04: {
     id: "MP_MT_04",
-    description: "Мантика, перед заправкой, не доезжая базы",
-    mapPoint: cities.Manteca
+    description: "Мантика, перед АЗС, не доезжая базы",
+    mapPoint: { x: 799, y: 1223 }
   },
   MP_MT_05: {
     id: "MP_MT_05",
@@ -884,7 +884,7 @@ export const missionPoints = {
   MP_MT_MW_01: {
     id: "MP_MT_MW_01",
     description: "Между Мантика и Ми-Вук-Виллидж",
-    mapPoint: { x: 929, y: 1205 }
+    mapPoint: { x: 898, y: 1226 }
   },
   MP_MT_MW_02: {
     id: "MP_MT_MW_02",
@@ -913,12 +913,12 @@ export const missionPoints = {
   },
   MP_MW_02: {
     id: "MP_MW_02",
-    description: "Ми-Вук-Виллидж, напротив заправки",
+    description: "Ми-Вук-Виллидж, напротив АЗС",
     mapPoint: cities.MiWukVillage
   },
   MP_Mc_Fr_01: {
     id: "MP_Mc_Fr_01",
-    description: "Не доезжая базы Мерсед из Фресно",
+    description: "Фресно - Мерсед, перед развязкой на тракстоп",
     mapPoint: { x: 1000, y: 1461 }
   },
   MP_Mc_Fr_02: {
@@ -928,22 +928,22 @@ export const missionPoints = {
   },
   MP_Motel_LA_LB_01: {
     id: "MP_Motel_LA_LB_01",
-    description: "Тракстоп между Лебеком и ЛА (у мотеля)",
+    description: "Мотель на тракстопе между Лебеком и Лос-Анджелесом",
     mapPoint: mapPoints.LebecSouthTruckStop
   },
   MP_Motel_OV_SB_01: {
     id: "MP_Motel_OV_SB_01",
-    description: "Бар на тракстопе между Окснардом и Санта-Барбарой",
+    description: "Мотель на тракстопе между Окснардом и Санта-Барбарой",
     mapPoint: mapPoints.OxnardNorthTruckStop
   },
   MP_Motel_lb: {
     id: "MP_Motel_lb",
-    description: "Лебек, в середине тракстопа, около мотеля",
+    description: "Мотель на тракстопе около Лебека",
     mapPoint: mapPoints.LebecNorthTruckStop
   },
   MP_Motel_pl: {
     id: "MP_Motel_pl",
-    description: "Мотель на тракстопе у Палмдейла",
+    description: "Мотель на тракстопе около Палмдейла",
     mapPoint: cities.Palmdale
   },
   MP_OK_01: {
@@ -978,7 +978,7 @@ export const missionPoints = {
   },
   MP_OL_04: {
     id: "MP_OL_04",
-    description: "Орленд, у развязки (в сторону Сакраменто)",
+    description: "Орленд, у развязки, при движении в сторону Сакраменто",
     mapPoint: cities.Orland
   },
   MP_OL_05: {
@@ -1023,12 +1023,12 @@ export const missionPoints = {
   },
   MP_OV_07: {
     id: "MP_OV_07",
-    description: "Окснард, около конторы Топокинаки (чуть севернее офиса Ника)",
+    description: "Окснард, недалеко от офиса компании Flat Sole",
     mapPoint: cities.Oxnard
   },
   MP_OV_08: {
     id: "MP_OV_08",
-    description: "Окснард, недалеко от офиса Топокинаки",
+    description: "Окснард, недалеко от офиса компании Flat Sole",
     mapPoint: cities.Oxnard
   },
   MP_OV_09: {
@@ -1073,17 +1073,17 @@ export const missionPoints = {
   },
   MP_OV_SB_03: {
     id: "MP_OV_SB_03",
-    description: "Недалеко от Окснарда со стороны Санта-Барбары (напротив лодочной станции)",
+    description: "Недалеко от Окснарда со стороны Санта-Барбары, напротив лодочной станции",
     mapPoint: { x: 1008, y: 2286 }
   },
   MP_Office_BK_01: {
     id: "MP_Office_BK_01",
-    description: "Бейкерсфилд, у офиса",
+    description: "Офис в Бейкерсфилде",
     mapPoint: cities.Bakersfield
   },
   MP_Office_FR_01: {
     id: "MP_Office_FR_01",
-    description: "Фресно, у офиса",
+    description: "Офис в Фресно",
     mapPoint: cities.Fresno
   },
   MP_Ok_Sr_01: {
@@ -1103,7 +1103,7 @@ export const missionPoints = {
   },
   MP_Oxnard_Motel_01: {
     id: "MP_Oxnard_Motel_01",
-    description: "Мотель на тракстопе Окснарда",
+    description: "Мотель на тракстопе в Окснарде",
     mapPoint: cities.Oxnard
   },
   MP_PD_01: {
@@ -1113,7 +1113,7 @@ export const missionPoints = {
   },
   MP_PD_02: {
     id: "MP_PD_02",
-    description: "Палмдейл, напротив заправки перед базой (площадка у домика)",
+    description: "Палмдейл, напротив АЗС перед базой, площадка у домика",
     mapPoint: cities.Palmdale
   },
   MP_PD_03: {
@@ -1148,13 +1148,13 @@ export const missionPoints = {
   },
   MP_PL_MJ_02: {
     id: "MP_PL_MJ_02",
-    description: "Между Палмдейлом и Мохаве (на разделительной)",
+    description: "Между Палмдейлом и Мохаве, на разделительной",
     mapPoint: { x: 1392, y: 1999 }
   },
   MP_PS_01: {
     id: "MP_PS_01",
     description: "Напротив офиса в Паттерсоне, у северного переезда через водный канал",
-    mapPoint: cities.Patterson
+    mapPoint: { x: 779, y: 1461 }
   },
   MP_PS_02: {
     id: "MP_PS_02",
@@ -1168,7 +1168,7 @@ export const missionPoints = {
   },
   MP_PS_04: {
     id: "MP_PS_04",
-    description: "Паттерсон, дополнительная дорога со стороны офиса, на углу, у выезда с базы (около южного переезда через водный канал)",
+    description: "Паттерсон, дополнительная дорога со стороны офиса, на углу, у выезда с базы, около южного переезда через водный канал",
     mapPoint: cities.Patterson
   },
   MP_PS_06: {
@@ -1183,7 +1183,7 @@ export const missionPoints = {
   },
   MP_PS_MT_02: {
     id: "MP_PS_MT_02",
-    description: "Паттерсон, у заправки с противоположной стороне от тракстопа",
+    description: "Паттерсон, около АЗС с противоположной стороны от тракстопа",
     mapPoint: mapPoints.PattersonNorthTruckStop
   },
   MP_RD_01: {
@@ -1208,7 +1208,7 @@ export const missionPoints = {
   },
   MP_RD_06: {
     id: "MP_RD_06",
-    description: "Реддинг, у заправки на въезде со стороны Уивервилла",
+    description: "Реддинг, около АЗС, на въезде со стороны Уивервилла",
     mapPoint: cities.Redding
   },
   MP_RD_BN_01: {
@@ -1233,27 +1233,27 @@ export const missionPoints = {
   },
   MP_RD_WV_01: {
     id: "MP_RD_WV_01",
-    description: "Между Уивервиллом и Реддингом",
+    description: "Реддинг - Уивервилл",
     mapPoint: { x: 498, y: 429 }
   },
   MP_RD_WV_02: {
     id: "MP_RD_WV_02",
-    description: "На полпути между Реддингом и Уивервиллем",
+    description: "Реддинг - Уивервилл",
     mapPoint: cities.Redding
   },
   MP_RD_WV_03: {
     id: "MP_RD_WV_03",
-    description: "Между Реддинг и Уивервилл",
+    description: "Реддинг - Уивервилл",
     mapPoint: { x: 522, y: 445 }
   },
   MP_RD_WV_04: {
     id: "MP_RD_WV_04",
-    description: "Между Реддинг и Уивервилл",
+    description: "Реддинг - Уивервилл",
     mapPoint: { x: 522, y: 445 }
   },
   MP_RE_01: {
     id: "MP_RE_01",
-    description: "Рино, у заправки",
+    description: "Рино, около АЗС",
     mapPoint: cities.Reno
   },
   MP_RE_02: {
@@ -1353,7 +1353,7 @@ export const missionPoints = {
   },
   MP_Room_sd_tem_02_bar: {
     id: "MP_Room_sd_tem_02_bar",
-    description: "Бар на тракстопе около Сан-Диего (в сторону Темекьюлы)",
+    description: "Бар на тракстопе около Сан-Диего, при движении в сторону Темекьюлы",
     mapPoint: { x: 1731, y: 2735 }
   },
   MP_SB_01: {
@@ -1378,12 +1378,12 @@ export const missionPoints = {
   },
   MP_SB_AT_03: {
     id: "MP_SB_AT_03",
-    description: "Южнее Атаскадеро у закрытого поворота (в сторону Санта-Барбары)",
+    description: "Южнее Атаскадеро у закрытого поворота, при движении в сторону Санта-Барбары",
     mapPoint: { x: 796, y: 2063 }
   },
   MP_SB_AT_04: {
     id: "MP_SB_AT_04",
-    description: "На подъезде к Атаскадеро (с юга)",
+    description: "На подъезде к Атаскадеро с юга",
     mapPoint: cities.Atascadero
   },
   MP_SC_01: {
@@ -1458,7 +1458,7 @@ export const missionPoints = {
   },
   MP_SD_Tem_Motel01: {
     id: "MP_SD_Tem_Motel01",
-    description: "Тракстоп около Сан-Диего (в сторону Темекьюлы), у мотеля",
+    description: "Мотель на тракстопе около Сан-Диего, при движении в сторону Темекьюлы",
     mapPoint: cities.SanDiego
   },
   MP_SF_01: {
@@ -1514,7 +1514,7 @@ export const missionPoints = {
   },
   MP_SF_SZ_09: {
     id: "MP_SF_SZ_09",
-    description: "Пасифика, в центре напротив АЗС",
+    description: "Пасифика, в центре, напротив АЗС",
     mapPoint: cities.Pacifica
   },
   MP_SF_SZ_11: {
@@ -1539,12 +1539,12 @@ export const missionPoints = {
   },
   MP_SJ_01: {
     id: "MP_SJ_01",
-    description: "Сан-Хосе, около заправки рядом с базой",
+    description: "Сан-Хосе, около АЗС рядом с базой",
     mapPoint: cities.SanJose
   },
   MP_SJ_02: {
     id: "MP_SJ_02",
-    description: "У поворота к базе Сан-Хосе (в сторону Гринфилда)",
+    description: "У поворота к базе Сан-Хосе, при движении в сторону Гринфилда",
     mapPoint: { x: 686, y: 1622 }
   },
   MP_SJ_03: {
@@ -1579,7 +1579,7 @@ export const missionPoints = {
   },
   MP_SR_03: {
     id: "MP_SR_03",
-    description: "Недалеко от поворота от Сакраменто (в сторону Орленда)",
+    description: "Недалеко от поворота от Сакраменто, при движении в сторону Орленда",
     mapPoint: cities.Sacramento
   },
   MP_SR_05: {
@@ -1604,7 +1604,7 @@ export const missionPoints = {
   },
   MP_ST_02: {
     id: "MP_ST_02",
-    description: "Стэндиш, напротив заправки",
+    description: "Стэндиш, напротив АЗС",
     mapPoint: cities.Standish
   },
   MP_ST_AL_01: {
@@ -1614,7 +1614,7 @@ export const missionPoints = {
   },
   MP_ST_AL_02: {
     id: "MP_ST_AL_02",
-    description: "При подъезде к базе Альтурас (из Стэндиша)",
+    description: "При подъезде к базе Альтурас, при движении из Стэндиша",
     mapPoint: cities.Alturas
   },
   MP_SZ_02: {
@@ -1634,7 +1634,7 @@ export const missionPoints = {
   },
   MP_TM_01: {
     id: "MP_TM_01",
-    description: "Южнее базы Темекьюла (со стороны Сан-Диего)",
+    description: "Южнее базы Темекьюла, при движении со стороны Сан-Диего",
     mapPoint: { x: 1692, y: 2583 }
   },
   MP_TM_02: {
@@ -1649,7 +1649,7 @@ export const missionPoints = {
   },
   MP_VV_01: {
     id: "MP_VV_01",
-    description: "Викторвилл, не доезжая базы, под рекламным щитом (на въезде в город)",
+    description: "Викторвилл, на въезде в город, не доезжая базы, под рекламным щитом",
     mapPoint: cities.Victorville
   },
   MP_VV_02: {
@@ -1679,7 +1679,7 @@ export const missionPoints = {
   },
   MP_WV_01: {
     id: "MP_WV_01",
-    description: "Уивервилл, у въезда в город (со стороны Реддинга)",
+    description: "Уивервилл, у въезда в город, при движении со стороны Реддинга",
     mapPoint: cities.Weaverville
   },
   MP_WV_02: {
@@ -1699,7 +1699,7 @@ export const missionPoints = {
   },
   MP_WV_05: {
     id: "MP_WV_05",
-    description: "Уивервилла, центр города",
+    description: "Уивервилл, центр города",
     mapPoint: cities.Weaverville
   },
   MP_WV_06: {
@@ -1709,17 +1709,17 @@ export const missionPoints = {
   },
   MP_bar_BI_BR_01: {
     id: "MP_bar_BI_BR_01",
-    description: "Тракстоп между Бишопом и Бриджпортом",
+    description: "Бар на тракстопе между Бишопом и Бриджпортом",
     mapPoint: { x: 1301, y: 1147 }
   },
   MP_bar_BN_AL_01: {
     id: "MP_bar_BN_AL_01",
-    description: "Бар, около Берни, между Берни и Альтурасом",
+    description: "Бар около Берни, между Берни и Альтурасом",
     mapPoint: mapPoints.BurneyTruckStop
   },
   MP_bar_BR_MD_01: {
     id: "MP_bar_BR_MD_01",
-    description: "Бар на тракстопе у Бриджпорта",
+    description: "Бар на тракстопе около Бриджпорта",
     mapPoint: mapPoints.BridgeportTruckStop
   },
   MP_bar_BS_01: {
@@ -1749,7 +1749,7 @@ export const missionPoints = {
   },
   MP_bar_MJ_01: {
     id: "MP_bar_MJ_01",
-    description: "Тракстоп в Мохаве, в баре",
+    description: "Бар на тракстопе в Мохаве",
     mapPoint: mapPoints.MojaveTruckStop
   },
   MP_bar_MJ_BS_01: {
@@ -1764,12 +1764,12 @@ export const missionPoints = {
   },
   MP_bar_MT_MW_01: {
     id: "MP_bar_MT_MW_01",
-    description: "Бар между Мантика и Ми-Вук-Виллидж",
+    description: "Бар между Мантикой и Ми-Вук-Виллидж",
     mapPoint: { x: 950, y: 1139 }
   },
   MP_bar_Mr_Fr: {
     id: "MP_bar_Mr_Fr",
-    description: "Бар на тракстопе у Мерседа",
+    description: "Бар на тракстопе около Мерседа",
     mapPoint: cities.Merced
   },
   MP_bar_OL: {
@@ -1854,7 +1854,7 @@ export const missionPoints = {
   },
   MP_bar_sf_sj_truckstop: {
     id: "MP_bar_sf_sj_truckstop",
-    description: "Бар тракстопа севернее Сан-Хосе",
+    description: "Бар на тракстопе севернее Сан-Хосе",
     mapPoint: { x: 426, y: 1377 }
   },
   MP_bar_sj_gf_01: {
@@ -1864,37 +1864,37 @@ export const missionPoints = {
   },
   MP_gas_sj_02: {
     id: "MP_gas_sj_02",
-    description: "Сан-Хосе, около заправки рядом с базой",
+    description: "Сан-Хосе, около АЗС рядом с базой",
     mapPoint: cities.SanJose
   },
   MP_gs_BR_01: {
     id: "MP_gs_BR_01",
-    description: "Бриджпорт, заправка у базы",
+    description: "АЗС около базы Бриджпорта",
     mapPoint: cities.Bridgeport
   },
   MP_gs_LA_01: {
     id: "MP_gs_LA_01",
-    description: "Лос-Анджелес, заправка у выезда с базы",
+    description: "АЗС у выезда с базы Лос-Анджелес",
     mapPoint: cities.LosAngeles
   },
   MP_gs_Ok_01: {
     id: "MP_gs_Ok_01",
-    description: "АЗС в Окленд",
-    mapPoint: cities.Oakland
+    description: "АЗС в Окленде",
+    mapPoint: { x: 521, y: 1179 }
   },
   MP_gs_RE_01: {
     id: "MP_gs_RE_01",
-    description: "Рино, у заправки",
+    description: "АЗС в Рино",
     mapPoint: cities.Reno
   },
   MP_gs_UK_01: {
     id: "MP_gs_UK_01",
-    description: "Юкайя, заправка на тракстопе",
+    description: "АЗС на тракстопе Юкайи",
     mapPoint: cities.Ukiah
   },
   MP_gs_VV_02: {
     id: "MP_gs_VV_02",
-    description: "Викторвилл, заправка напротив базы",
+    description: "АЗС напротив базы Викторвилл",
     mapPoint: cities.Victorville
   },
   MP_motel_MJ_LP_01: {
@@ -1904,37 +1904,37 @@ export const missionPoints = {
   },
   MP_motel_Mr_Fr: {
     id: "MP_motel_Mr_Fr",
-    description: "Мотель на тракстопе у Мерседа",
-    mapPoint: cities.Merced
+    description: "Мотель между Мерсед и Фресно",
+    mapPoint: { x: 974, y: 1449 }
   },
   MP_motel_Ok_01: {
     id: "MP_motel_Ok_01",
-    description: "Тракстоп в Окленде (в сторону Мантики), мотель",
+    description: "Мотель на тракстопе в Окленде, при движении в сторону Мантики",
     mapPoint: cities.Oakland
   },
   MP_motel_RD_01: {
     id: "MP_motel_RD_01",
-    description: "Тракстоп в Реддинге, у мотеля",
+    description: "Мотель на тракстопе в Реддинге",
     mapPoint: cities.Redding
   },
   MP_motel_VV_LA_01: {
     id: "MP_motel_VV_LA_01",
-    description: "Тракстоп около Викторвилла, мотель",
+    description: "Мотель на тракстопе около Викторвилла",
     mapPoint: mapPoints.VictorvilleTruckStop
   },
   MP_motel_scrt04: {
     id: "MP_motel_scrt04",
-    description: "Между Колфаксом и Рино у турникетов (в сторону Рино)",
+    description: "Мотель между Колфаксом и Рино у турникетов, при движении в сторону Рино",
     mapPoint: mapPoints.RenoColfax
   },
   MP_office_BI_01: {
     id: "MP_office_BI_01",
-    description: "Бишоп, у офиса",
+    description: "Офис в Бишопе",
     mapPoint: cities.Bishop
   },
   MP_office_BN_01: {
     id: "MP_office_BN_01",
-    description: "Берни, у офиса",
+    description: "Офис в Берни",
     mapPoint: cities.Burney
   },
   MP_office_OL_01: {
@@ -1950,21 +1950,21 @@ export const missionPoints = {
   MP_office_Ptrs_01: {
     id: "MP_office_Ptrs_01",
     description: "Офис в Паттерсонe",
-    mapPoint: cities.Patterson
+    mapPoint: { x: 779, y: 1461 }
   },
   MP_office_RE_01: {
     id: "MP_office_RE_01",
-    description: "Рино, около офиса",
+    description: "Офис в Рино",
     mapPoint: cities.Reno
   },
   MP_office_scrt_05: {
     id: "MP_office_scrt_05",
-    description: "Сакраменто, у офиса (стоянка за офисом)",
+    description: "Офис в Сакраменто",
     mapPoint: cities.Sacramento
   },
   MP_repair_LA_LB: {
     id: "MP_repair_LA_LB",
-    description: "Тракстоп между Лебеком и Лос-Анджелес, у СТО",
+    description: "СТО на тракстопе между Лебеком и Лос-Анджелесом",
     mapPoint: mapPoints.LebecSouthTruckStop
   },
   MP_repair_SB_AT: {

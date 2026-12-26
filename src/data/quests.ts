@@ -410,9 +410,7 @@ const quests: Quest[] = [
     giver: "Брюс Лэнгли",
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_bar_BN_AL_01
-      ],
+      offer: [missionPoints.MP_bar_BN_AL_01],
       pickup: [],
       finish: [missionPoints.MP_AL_06]
     },
@@ -532,7 +530,6 @@ const quests: Quest[] = [
       pickup: [],
       finish: [missionPoints.MP_SJ_03]
     },
-    blockers: ["short_aeroport=aero_start"],
     flags: {
       shortOfferTimer: true
     },
@@ -612,7 +609,7 @@ const quests: Quest[] = [
     id: "altman_4=woter_chip",
     title: "Чистая вода",
     type: "trailer",
-    giver: `"Hedelson Katapulten"`,
+    giver: `"Hendelson Katapulten, GmbH"`,
     offer: "radio",
     locations: {
       offer: [
@@ -1042,13 +1039,10 @@ const quests: Quest[] = [
     giver: "Роберт Сойер",
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_bar_LP_BI_01
-      ],
+      offer: [missionPoints.MP_bar_LP_BI_01],
       pickup: [],
       finish: [missionPoints.MP_BI_03]
     },
-    blockers: ["qDineev=qTransport5"],
     walkthrough: "https://www.youtube.com/watch?v=TjqztGir350"
   },
   {
@@ -1135,9 +1129,7 @@ const quests: Quest[] = [
     giver: "Мэри Рамирез",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_MT_SR_02
-      ],
+      offer: [missionPoints.MP_MT_SR_02],
       pickup: [],
       finish: [missionPoints.MP_MT_05]
     },
@@ -1164,9 +1156,7 @@ const quests: Quest[] = [
     giver: "Роберт Симонс",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_BK_FR_04
-      ],
+      offer: [missionPoints.MP_BK_FR_04],
       pickup: [],
       finish: [missionPoints.MP_Office_BK_01]
     },
@@ -1366,9 +1356,7 @@ const quests: Quest[] = [
     giver: "Сьюзан Хьюитт",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_MW_02
-      ],
+      offer: [missionPoints.MP_MW_02],
       pickup: [],
       finish: [missionPoints.MP_MT_04]
     },
@@ -1381,9 +1369,7 @@ const quests: Quest[] = [
     giver: "Марта Брайт",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_PS_01
-      ],
+      offer: [missionPoints.MP_PS_01],
       pickup: [],
       finish: [missionPoints.MP_gs_BR_01]
     },
@@ -1396,9 +1382,7 @@ const quests: Quest[] = [
     giver: "Джейсон Нэш",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_SD_TM_02
-      ],
+      offer: [missionPoints.MP_SD_TM_02],
       pickup: [],
       finish: [missionPoints.MP_SD_05]
     },
@@ -1463,9 +1447,7 @@ const quests: Quest[] = [
     giver: `"Caltrak"`,
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_OL_05
-      ],
+      offer: [missionPoints.MP_OL_05],
       pickup: [],
       finish: [missionPoints.MP_GS_CF_02]
     },
@@ -1492,9 +1474,7 @@ const quests: Quest[] = [
     giver: "Аманда Хейз",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_SF_03
-      ],
+      offer: [missionPoints.MP_SF_03],
       pickup: [],
       finish: [missionPoints.MP_GF_03]
     },
@@ -1538,9 +1518,7 @@ const quests: Quest[] = [
     giver: "Дэвид Хоган",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_OV_10
-      ],
+      offer: [missionPoints.MP_OV_10],
       pickup: [],
       finish: [missionPoints.MP_Bar_SB_01]
     },
@@ -1553,9 +1531,7 @@ const quests: Quest[] = [
     giver: "Грегори Ривера",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_SJ_02
-      ],
+      offer: [missionPoints.MP_SJ_02],
       pickup: [],
       finish: [missionPoints.MP_KM_02]
     },
@@ -1581,9 +1557,7 @@ const quests: Quest[] = [
     giver: "Рут Батлер",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_MR_01
-      ],
+      offer: [missionPoints.MP_MR_01],
       pickup: [],
       finish: [missionPoints.MP_bar_Ok_01]
     },
@@ -1597,9 +1571,7 @@ const quests: Quest[] = [
     giver: "Мэри Мелендез",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_MT_SR_02
-      ],
+      offer: [missionPoints.MP_MT_SR_02],
       pickup: [],
       finish: [missionPoints.MP_CF_01]
     },
@@ -1641,9 +1613,7 @@ const quests: Quest[] = [
     giver: "Дэвид Перез, Trans Tijuana",
     offer: "radio",
     locations: {
-      offer: [
-        missionPoints.MP_KM_02
-      ],
+      offer: [missionPoints.MP_KM_02],
       pickup: [],
       finish: [missionPoints.MP_Bar_SB_01]
     },
@@ -1714,9 +1684,7 @@ const quests: Quest[] = [
     giver: "Николас Перепелов",
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_Room_sd_tem_02_bar
-      ],
+      offer: [missionPoints.MP_Room_sd_tem_02_bar],
       pickup: [],
       finish: [missionPoints.MP_TM_01]
     },
@@ -1800,9 +1768,7 @@ const quests: Quest[] = [
     giver: "Хосе Паттерсон",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_EU_LG_01
-      ],
+      offer: [missionPoints.MP_EU_LG_01],
       pickup: [],
       finish: [missionPoints.MP_BN_AL_03]
     },
@@ -1818,9 +1784,7 @@ const quests: Quest[] = [
     giver: "Хосе Паттерсон",
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_bar_OkSc
-      ],
+      offer: [missionPoints.MP_bar_OkSc],
       pickup: [],
       finish: [missionPoints.MP_bar_sf_sj_truckstop]
     },
@@ -1837,9 +1801,7 @@ const quests: Quest[] = [
     giver: "Анжела Рассел",
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_bar_CF_RN
-      ],
+      offer: [missionPoints.MP_bar_CF_RN],
       pickup: [],
       finish: [missionPoints.MP_gs_RE_01]
     },
@@ -1855,9 +1817,7 @@ const quests: Quest[] = [
     giver: "Джессика Мерфи",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_OV_SB_02
-      ],
+      offer: [missionPoints.MP_OV_SB_02],
       pickup: [],
       finish: [missionPoints.MP_repair_SB_AT]
     },
@@ -1943,9 +1903,7 @@ const quests: Quest[] = [
     giver: "Джессика Мерфи",
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_Room_SB_Atsc_Bar
-      ],
+      offer: [missionPoints.MP_Room_SB_Atsc_Bar],
       pickup: [],
       finish: [missionPoints.MP_bar_sf_sj_truckstop]
     },
@@ -1997,9 +1955,7 @@ const quests: Quest[] = [
     giver: "Дэниэл Хейз",
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_bar_MJ_BS_01
-      ],
+      offer: [missionPoints.MP_bar_MJ_BS_01],
       pickup: [],
       finish: [missionPoints.MP_BS_VV_01]
     },
@@ -2047,9 +2003,7 @@ const quests: Quest[] = [
     giver: "Грегори Вилкокс",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_LA_SC_01
-      ],
+      offer: [missionPoints.MP_LA_SC_01],
       pickup: [],
       finish: [missionPoints.MP_LA_02]
     },
@@ -2326,9 +2280,7 @@ const quests: Quest[] = [
     giver: "Аманда Хейз",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_RE_05
-      ],
+      offer: [missionPoints.MP_RE_05],
       pickup: [],
       finish: [missionPoints.MP_MD_03]
     },
@@ -2345,9 +2297,7 @@ const quests: Quest[] = [
     giver: "Джон Гонзалес",
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_bar_SZ_SS
-      ],
+      offer: [missionPoints.MP_bar_SZ_SS],
       pickup: [],
       finish: [missionPoints.MP_KM_PT_01]
     },
@@ -2384,9 +2334,7 @@ const quests: Quest[] = [
     giver: "Аманда Лонг",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_CF_01
-      ],
+      offer: [missionPoints.MP_CF_01],
       pickup: [],
       finish: [missionPoints.MP_OL_04]
     },
@@ -2424,9 +2372,7 @@ const quests: Quest[] = [
     giver: "Кевин Фрост",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_OV_08
-      ],
+      offer: [missionPoints.MP_OV_08],
       pickup: [],
       finish: [missionPoints.MP_BK_02]
     },
@@ -2670,9 +2616,7 @@ const quests: Quest[] = [
     giver: `"Trans Tijuana"`,
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_BK_LB_04
-      ],
+      offer: [missionPoints.MP_BK_LB_04],
       pickup: [],
       finish: [missionPoints.MP_BK_02]
     },
@@ -3024,9 +2968,7 @@ const quests: Quest[] = [
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
-      offer: [
-        missionPoints.MP_motel_scrt04
-      ],
+      offer: [missionPoints.MP_motel_scrt04],
       pickup: [missionPoints.MP_OK_01],
       finish: [missionPoints.MP_MT_09]
     },
@@ -3514,9 +3456,7 @@ const quests: Quest[] = [
     giver: "Трикси",
     offer: "roadside",
     locations: {
-      offer: [
-        missionPoints.MP_OV_10
-      ],
+      offer: [missionPoints.MP_OV_10],
       pickup: [],
       finish: [missionPoints.MP_Motel_OV_SB_01]
     },
@@ -3655,7 +3595,7 @@ const quests: Quest[] = [
     flags: {
       requiresBgPlus: true
     },
-    notes: "ВНИМАНИЕ!! Необходим баланс 71000+. При выполнении задания деньги отбираются. Дешевле отказаться от выполнения задания. Последнее задание от Трикси.",
+    notes: "Последнее задание от Трикси. Необходим баланс $71000+. При выполнении задания деньги списываются.",
     walkthrough: "https://www.youtube.com/watch?v=QXNiEGFiD4g"
   },
   {
@@ -4110,7 +4050,6 @@ const quests: Quest[] = [
       finish: [missionPoints.MP_RD_05]
     },
     groupId: "ca-daylight",
-    blockers: ["qDineev=qTransport8"],
     notes: "Открывает цепочку заданий от телевизионщиков."
   },
   {
@@ -4539,7 +4478,6 @@ const quests: Quest[] = [
       finish: [missionPoints.MP_PS_01]
     },
     groupId: "mitchells-apple",
-    blockers: ["dnm=hitchhicker5"],
     notes: `Необходимо прочитать объявление "Mitchel's Apple ищет водителя".`
   },
   {
@@ -5094,9 +5032,7 @@ const quests: Quest[] = [
     giver: `"Redding's Builders"`,
     offer: "radio",
     locations: {
-      offer: [
-        missionPoints.MP_WV_06
-      ],
+      offer: [missionPoints.MP_WV_06],
       pickup: [],
       finish: [missionPoints.MP_RD_05]
     },
