@@ -117,8 +117,8 @@ describe("quests", () => {
         const [pickup] = locations.pickup;
         if (!pickup || locations.offer.length > 1) continue;
 
-        const offerPoint = locations.offer[0].mapPoint;
-        expect(offerPoint, `Quest "${id}" has the same pickup and offer location`).not.equals(pickup.mapPoint);
+        const offerPoint = locations.offer[0].id;
+        expect(offerPoint, `Quest "${id}" has the same pickup and offer location`).not.equals(pickup.id);
       }
     });
 
