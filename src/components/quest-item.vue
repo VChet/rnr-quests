@@ -142,7 +142,6 @@ import { computed, inject, type CSSProperties } from "vue";
 import { useClipboard, useLocalStorage } from "@vueuse/core";
 import {
   IconBolt,
-  IconBox,
   IconBrandYoutube,
   IconBubbleText,
   IconCircleDot,
@@ -152,6 +151,7 @@ import {
   IconMapPin,
   IconNews,
   IconNotes,
+  IconPackage,
   IconPhoneIncoming,
   IconPuzzle,
   IconRadio,
@@ -221,7 +221,7 @@ const titleStyle = computed<CSSProperties>(() => ({
 const typeData = (() => {
   switch (props.quest.type) {
     case "passenger": return { text: "Пассажир", icon: IconUser };
-    case "parcel": return { text: "Посылка", icon: IconBox };
+    case "parcel": return { text: "Посылка", icon: IconPackage };
     case "trailer": return { text: "Груз", icon: IconSemiTrailer };
     case "other": default: return { text: "Прочее", icon: IconBubbleText };
   }
@@ -279,11 +279,13 @@ const { copy } = useClipboard();
     font-size: 0.875rem;
     .giver {
       display: flex;
+      flex-wrap: wrap;
       margin-block: 0.5rem;
       font-size: 0.75rem;
     }
     .badges {
       display: flex;
+      flex-wrap: wrap;
       gap: 0.5rem;
       align-items: center;
       margin-block: 0.5rem;
@@ -317,6 +319,7 @@ const { copy } = useClipboard();
       }
       .dependencies {
         display: inline-flex;
+        flex-wrap: wrap;
         gap: 0.5rem;
         align-items: center;
       }
