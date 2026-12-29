@@ -97,10 +97,6 @@ definePage({ name: "Источники" });
 .credits-page {
   gap: 0.5rem;
   line-height: 1.25;
-  h2 {
-    margin-block: 0.25rem;
-    font-size: 1.25rem;
-  }
   ul {
     display: grid;
     gap: 0.5rem;

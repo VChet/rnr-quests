@@ -29,6 +29,9 @@ function handleToggle(event: Event): void {
 </script>
 <style>
 .accordion {
+  background-color: var(--surface);
+  border: 0.125rem solid var(--border);
+  border-radius: var(--radius);
   summary {
     padding: 0.75rem;
   }

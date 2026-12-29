@@ -321,10 +321,6 @@ function clearTemporaryPoint(): void {
     @media (pointer: coarse) {
       display: none;
     }
-    h2 {
-      margin-bottom: 0.5rem;
-      font-size: 1.125rem;
-    }
     p {
       margin-block: 0.5rem;
     }

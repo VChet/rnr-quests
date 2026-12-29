@@ -258,9 +258,6 @@ const { copy } = useClipboard();
       display: inline-flex;
       gap: 0.5rem;
       align-items: center;
-      h3 {
-        font-size: 1.125rem;
-      }
       .show-route {
         display: grid;
         place-items: center;
@@ -312,11 +309,6 @@ const { copy } = useClipboard();
       }
       svg {
         color: var(--icon-color);
-      }
-      h4 {
-        display: flex;
-        margin-bottom: 0.25rem;
-        font-size: 0.9rem;
       }
       .dependencies {
         display: inline-flex;

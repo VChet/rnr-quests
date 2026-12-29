@@ -69,18 +69,12 @@ function resetGroup() {
 </script>
 <style>
 .quest-group {
-  background-color: var(--surface);
-  border: 0.125rem solid var(--border);
-  border-radius: var(--radius);
   summary > header {
     display: grid;
     grid-template-columns: 1fr min-content;
     gap: 0.75rem;
     align-items: center;
     justify-content: space-between;
-    h2 {
-      font-size: 1.25rem;
-    }
   }
 }
 </style>
