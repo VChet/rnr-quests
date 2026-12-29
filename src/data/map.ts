@@ -469,7 +469,7 @@ export const missionPoints = {
   MP_EU_LG_01: {
     id: "MP_EU_LG_01",
     description: "Не доезжая Легетта, площадка с медведем перед кемпингом",
-    mapPoint: mapPoints.LeggettTruckStop
+    mapPoint: cities.Leggett
   },
   MP_EU_LG_02: {
     id: "MP_EU_LG_02",
@@ -504,7 +504,7 @@ export const missionPoints = {
   MP_FR_04: {
     id: "MP_FR_04",
     description: "Южнее Фресно, у тракстопа напротив строящийся дороги",
-    mapPoint: cities.Fresno
+    mapPoint: { x: 1129, y: 1630 }
   },
   MP_FR_05: {
     id: "MP_FR_05",
@@ -543,8 +543,8 @@ export const missionPoints = {
   },
   MP_GF_01: {
     id: "MP_GF_01",
-    description: "Гринфилд, не доезжая до базы с севера, по правой стороне, за домами",
-    mapPoint: cities.Greenfield
+    description: "Гринфилд, не доезжая до базы с севера, парковка за домами",
+    mapPoint: { x: 690, y: 1635 }
   },
   MP_GF_02: {
     id: "MP_GF_02",
@@ -958,8 +958,8 @@ export const missionPoints = {
   },
   MP_OK_03: {
     id: "MP_OK_03",
-    description: "Окленд",
-    mapPoint: cities.Oakland
+    description: "Южнее Окленда, около развязки",
+    mapPoint: { x: 583, y: 1222 }
   },
   MP_OK_04: {
     id: "MP_OK_04",
@@ -1203,8 +1203,8 @@ export const missionPoints = {
   },
   MP_RD_05: {
     id: "MP_RD_05",
-    description: "Реддинг, центр города",
-    mapPoint: cities.Redding
+    description: "Реддинг, западный въезд в город",
+    mapPoint: { x: 604, y: 418 }
   },
   MP_RD_06: {
     id: "MP_RD_06",
@@ -1229,17 +1229,17 @@ export const missionPoints = {
   MP_RD_OL_02: {
     id: "MP_RD_OL_02",
     description: "Между Реддинг и Орленд",
-    mapPoint: { x: 652, y: 522 }
+    mapPoint: { x: 664, y: 567 }
   },
   MP_RD_WV_01: {
     id: "MP_RD_WV_01",
     description: "Реддинг - Уивервилл",
-    mapPoint: { x: 498, y: 429 }
+    mapPoint: { x: 511, y: 440 }
   },
   MP_RD_WV_02: {
     id: "MP_RD_WV_02",
     description: "Реддинг - Уивервилл",
-    mapPoint: cities.Redding
+    mapPoint: { x: 493, y: 428 }
   },
   MP_RD_WV_03: {
     id: "MP_RD_WV_03",
@@ -1384,7 +1384,7 @@ export const missionPoints = {
   MP_SB_AT_04: {
     id: "MP_SB_AT_04",
     description: "На подъезде к Атаскадеро с юга",
-    mapPoint: cities.Atascadero
+    mapPoint: { x: 787, y: 2056 }
   },
   MP_SC_01: {
     id: "MP_SC_01",
@@ -1464,12 +1464,12 @@ export const missionPoints = {
   MP_SF_01: {
     id: "MP_SF_01",
     description: "Сан-Франциско, в черте города",
-    mapPoint: cities.SanFrancisco
+    mapPoint: { x: 302, y: 1255 }
   },
   MP_SF_02: {
     id: "MP_SF_02",
     description: "Сан-Франциско, при въезде в город из Окленда",
-    mapPoint: cities.SanFrancisco
+    mapPoint: { x: 302, y: 1242 }
   },
   MP_SF_03: {
     id: "MP_SF_03",
@@ -1545,12 +1545,12 @@ export const missionPoints = {
   MP_SJ_02: {
     id: "MP_SJ_02",
     description: "У поворота к базе Сан-Хосе, при движении в сторону Гринфилда",
-    mapPoint: { x: 686, y: 1622 }
+    mapPoint: cities.SanJose
   },
   MP_SJ_03: {
     id: "MP_SJ_03",
     description: "Севернее Сан-Хосе, напротив АЗС",
-    mapPoint: cities.SanJose
+    mapPoint: { x: 532, y: 1429 }
   },
   MP_SJ_GF_01: {
     id: "MP_SJ_GF_01",
@@ -1770,12 +1770,12 @@ export const missionPoints = {
   MP_bar_Mr_Fr: {
     id: "MP_bar_Mr_Fr",
     description: "Бар на тракстопе около Мерседа",
-    mapPoint: cities.Merced
+    mapPoint: { x: 976, y: 1453 }
   },
   MP_bar_OL: {
     id: "MP_bar_OL",
     description: "Бар на тракстопе Орленда",
-    mapPoint: cities.Orland
+    mapPoint: { x: 695, y: 666 }
   },
   MP_bar_OkSc: {
     id: "MP_bar_OkSc",
@@ -1790,7 +1790,7 @@ export const missionPoints = {
   MP_bar_RD: {
     id: "MP_bar_RD",
     description: "Бар около Реддинга",
-    mapPoint: cities.Redding
+    mapPoint: { x: 634, y: 382 }
   },
   MP_bar_RE_MD: {
     id: "MP_bar_RE_MD",
@@ -1820,7 +1820,7 @@ export const missionPoints = {
   MP_bar_UK_01: {
     id: "MP_bar_UK_01",
     description: "Бар в Юкайя",
-    mapPoint: cities.Ukiah
+    mapPoint: { x: 155, y: 858 }
   },
   MP_bar_VV_LA_01: {
     id: "MP_bar_VV_LA_01",

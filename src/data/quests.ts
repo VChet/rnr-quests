@@ -489,8 +489,7 @@ const quests: Quest[] = [
       ],
       pickup: [missionPoints.MP_SF_02],
       finish: [missionPoints.MP_GF_01]
-    },
-    walkthrough: "https://www.youtube.com/watch?v=EFbdnC24V2g"
+    }
   },
   {
     id: "Storm_Express=storm_9",
@@ -730,7 +729,7 @@ const quests: Quest[] = [
       pickup: [],
       finish: [missionPoints.MP_WV_01]
     },
-    blockers: ["Storm_Express=storm_4"]
+    blockers: ["dnm=qPoputchik3"]
   },
   {
     id: "altman_4=transport",
@@ -957,8 +956,7 @@ const quests: Quest[] = [
       pickup: [],
       finish: [missionPoints.MP_SD_02]
     },
-    notes: `Необходимо прочитать объявление "Звезда Индии" и принять задание в журнале.`,
-    walkthrough: "https://www.youtube.com/watch?v=5AHALREDnyY"
+    notes: `Необходимо прочитать объявление "Звезда Индии" и принять задание в журнале.`
   },
   {
     id: "altman_4=postman_3",
@@ -1147,7 +1145,7 @@ const quests: Quest[] = [
       pickup: [],
       finish: [missionPoints.MP_bar_WV_01]
     },
-    blockers: ["qDineev=qPoputchik14"]
+    blockers: ["Storm_Express=storm_4"]
   },
   {
     id: "Storm_Express=storm_8",
@@ -1372,8 +1370,7 @@ const quests: Quest[] = [
       offer: [missionPoints.MP_PS_01],
       pickup: [],
       finish: [missionPoints.MP_gs_BR_01]
-    },
-    notes: "Открывает цепочку заданий от Mitchel Apple."
+    }
   },
   {
     id: "qDineev=qPoputchik7",
@@ -1548,7 +1545,7 @@ const quests: Quest[] = [
       pickup: [],
       finish: [missionPoints.MP_KM_02]
     },
-    blockers: ["short_army=army_dress"]
+    blockers: []
   },
   {
     id: "qDineev=qParcel4",
@@ -1702,9 +1699,6 @@ const quests: Quest[] = [
       offer: [missionPoints.MP_Room_Ktlm_Ptrs_Bar],
       pickup: [],
       finish: [missionPoints.MP_Bar_Ptrs_Mn]
-    },
-    flags: {
-      requiresBgPlus: true
     },
     walkthrough: "https://www.youtube.com/watch?v=FlfGnpt0kO0"
   },
@@ -3254,8 +3248,7 @@ const quests: Quest[] = [
       finish: [missionPoints.MP_BN_03]
     },
     groupId: "reno-electronics",
-    blockers: ["short_market=market_TV"],
-    walkthrough: "https://www.youtube.com/watch?v=Nq9eebeNKBU"
+    blockers: ["short_market=market_TV"]
   },
   {
     id: "short_market=market_mobila",
@@ -3292,8 +3285,7 @@ const quests: Quest[] = [
       finish: [missionPoints.MP_BI_01]
     },
     groupId: "reno-electronics",
-    blockers: ["short_market=market_mobila"],
-    walkthrough: "https://www.youtube.com/watch?v=aeeK62GPK-I"
+    blockers: ["short_market=market_mobila"]
   },
   {
     id: "short_market=market_cd",
@@ -3637,6 +3629,7 @@ const quests: Quest[] = [
       finish: [missionPoints.MP_SF_SJ_01]
     },
     groupId: "south-sf-airport",
+    notes: `Квест не получится сдать, если не выполнен "Гуманитарная помощь".`,
     walkthrough: "https://www.youtube.com/watch?v=ONIHWzTV7eM"
   },
   {
@@ -4591,8 +4584,7 @@ const quests: Quest[] = [
     blockers: ["altman_4=legenda", ["short_1=appls_1", "short_1=navoz_1"]],
     flags: {
       requiresBgPlus: true
-    },
-    walkthrough: "https://www.youtube.com/watch?v=gvLisIhaEMk"
+    }
   },
   {
     id: "short_1=many",
@@ -5006,7 +4998,7 @@ const quests: Quest[] = [
       finish: [missionPoints.MP_RD_04]
     },
     groupId: "reddings-builders",
-    notes: "При получении задания в районе Орленда времени немного больше. По прибытии помощь уже не понадобится и задание успешно завершится.",
+    notes: "Лучше ехать в сторону базы Реддинга. По прибытии помощь уже не понадобится и задание успешно завершится.",
     walkthrough: "https://www.youtube.com/watch?v=Q3kojJulKyQ"
   },
   {
