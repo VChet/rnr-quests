@@ -49,20 +49,21 @@
       </div>
 
       <div v-if="quest.flags || quest.parentFor || quest.walkthrough" class="badges">
-        <badge v-if="quest.flags?.requiresBgPlus" type="highlight">
-          <icon-puzzle title="Требуется BGPlus" /> BGPlus
+        <badge v-if="quest.flags?.requiresBgPlus" type="highlight" title="Требуется BGPlus">
+          <icon-puzzle /> BGPlus
         </badge>
-        <badge v-if="quest.flags?.requiresMonsterCup" type="highlight">
-          <icon-tir title="Требуется дополнение Большие гонки" /> Большие гонки
+        <badge v-if="quest.flags?.requiresMonsterCup" type="highlight" title="Требуется дополнение Большие гонки">
+          <icon-tir /> Большие гонки
         </badge>
-        <badge v-if="quest.flags?.shortOfferTimer" type="danger">
-          <icon-clock title="Мало времени на получение задания" /> Мало времени на получение
+        <badge v-if="quest.flags?.shortOfferTimer" type="danger" title="Мало времени на получение задания">
+          <icon-clock /> Мало времени на получение
         </badge>
-        <badge v-if="quest.flags?.shortDeliveryTimer" type="danger">
-          <icon-bolt title="Мало времени на доставку" /> Мало времени на выполнение
+        <badge v-if="quest.flags?.shortDeliveryTimer" type="danger" title="Мало времени на доставку">
+          <icon-bolt /> Мало времени на выполнение
         </badge>
-        <badge v-if="quest.parentFor" type="warning">
-          <icon-link title="Начинает следующее задание" /> Начинает следующее задание
+        <badge v-if="quest.parentFor" type="warning" title="Начинает следующее задание">
+          <icon-link />
+          Начинает <quest-link :quest-id="quest.parentFor" :is-map />
         </badge>
         <a v-if="quest.walkthrough" :href="quest.walkthrough" target="_blank">
           <badge type="info">
@@ -92,7 +93,7 @@
         </div>
       </section>
 
-      <section v-show="!isCompleted" class="locations">
+      <section class="locations">
         <div v-if="quest.locations.offer.length" class="card offer">
           <h4 class="inline">
             <icon-circle-dot />
@@ -291,7 +292,7 @@ const { copy } = useClipboard();
       margin-block: 0.5rem;
     }
     .card {
-      max-height: 11.25rem;
+      max-height: 9.5rem;
       padding: 0.25rem 0.5rem;
       overflow-y: auto;
       background: var(--surface-raised);
