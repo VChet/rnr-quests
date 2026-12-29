@@ -348,10 +348,26 @@ const MIGRATION_MAP_V1: MigrationMap = {
   "zvyozdniy-domik": "short_video=video_star"
 };
 
+const MIGRATION_MAP_V2: MigrationMap = {
+  "rescue-dorothy": "m00040",
+  "to-police": "m00322",
+  "meet-stranger": "m00410",
+  "meet-piter-pen": "m00430",
+  "meet-topo": "m00600",
+  "topo-mission": "sc00610",
+  "to-police-2": "m00861",
+  "to-office": "m01020",
+  "meet-dakota": "m01400",
+  "meet-matt": "m01500",
+  "dakota-call": "m02025",
+  "enemy-base": "m02030"
+};
+
 function migrateQuestIds(ids: QuestIds, map: MigrationMap): QuestIds {
   return [...new Set(ids.map((id) => map[id] ?? id))];
 }
 
 export const MIGRATIONS: Record<number, (store: PlayerStore) => PlayerStore> = {
-  1: (store) => ({ version: 2, completedQuests: migrateQuestIds(store.completedQuests, MIGRATION_MAP_V1) })
+  1: (store) => ({ version: 2, completedQuests: migrateQuestIds(store.completedQuests, MIGRATION_MAP_V1) }),
+  2: (store) => ({ version: 3, completedQuests: migrateQuestIds(store.completedQuests, MIGRATION_MAP_V2) })
 };

@@ -131,7 +131,7 @@
         </div>
       </section>
 
-      <div v-if="quest.notes" v-show="!isCompleted" class="inline card">
+      <div v-if="quest.notes" class="inline card">
         <icon-notes />
         {{ quest.notes }}
       </div>

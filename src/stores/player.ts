@@ -10,7 +10,7 @@ export interface PlayerStore {
 }
 
 export const DEFAULT_STORE: PlayerStore = {
-  version: 2,
+  version: 3,
   completedQuests: []
 };
 

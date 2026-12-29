@@ -1,10 +1,10 @@
 /* eslint-disable max-lines */
-import { locations, missionPoints } from "./map.ts";
+import { locations, missionPoints, storyPoints } from "./map.ts";
 import type { Quest } from "@/types";
 
 const quests: Quest[] = [
   {
-    id: "rescue-dorothy",
+    id: "m00040",
     title: "Спасти Дороти",
     type: "passenger",
     giver: "Мэтью Тирсон",
@@ -14,28 +14,28 @@ const quests: Quest[] = [
       pickup: [missionPoints.MP_Oxnard_Bar_01],
       finish: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }]
     },
-    groupId: "main-story",
+    groupId: "story",
     flags: {
       shortOfferTimer: true
     },
     notes: "При согласии возможна отмена текущего заказа. Если принять и не успеть забрать Дороти или проиграть погоню, Ник погибает."
   },
   {
-    id: "to-police",
+    id: "m00322",
     title: "Приехать в полицию",
     type: "other",
     giver: "Марк Мецгер",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
       pickup: [],
-      finish: [{ description: "Окснард, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
+      finish: [storyPoints.SP_Oxnard_Police]
     },
-    groupId: "main-story",
+    groupId: "story",
     notes: "Первое посещение полицейского участка в сюжетной линии. Отказ от сотрудничества останавливает развитие сюжета."
   },
   {
-    id: "meet-stranger",
+    id: "m00410",
     title: "Встретиться с незнакомцем",
     type: "other",
     giver: "Джон До",
@@ -45,27 +45,42 @@ const quests: Quest[] = [
       pickup: [],
       finish: [missionPoints.MP_Oxnard_Bar_01]
     },
-    groupId: "main-story",
-    blockers: ["to-police"],
-    notes: "Джон До появляется в баре вечером; приезжать слишком рано не стоит."
+    groupId: "story",
+    blockers: ["m00322"],
+    notes: "Джон До будет в баре c 16:00 до 00:00."
   },
   {
-    id: "meet-piter-pen",
+    id: "m00430",
     title: "Встретиться с Пеном",
     type: "other",
     giver: "Джон До",
     offer: "bar",
     locations: {
-      offer: [{ description: "Окснард, северный въезд в город, бар", mapPoint: locations.OxnardNorthTruckStop }],
-      pickup: [missionPoints.MP_Bar_SB_01],
-      finish: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }]
+      offer: [missionPoints.MP_Bar_SB_01],
+      pickup: [],
+      finish: [missionPoints.MP_Bar_SB_01]
     },
-    groupId: "main-story",
-    blockers: ["meet-stranger"],
-    notes: "При первом посещении Питера Пена не окажется на месте. Бандиты посоветуют приехать на следующий вечер."
+    groupId: "story",
+    blockers: ["m00410"],
+    notes: "Необходимо приехать между 16:00 и 00:00. Питера Пена не окажется на месте, бандиты посоветуют приехать на следующий вечер."
   },
   {
-    id: "meet-topo",
+    id: "m00454",
+    title: "Встретиться с Пеном",
+    type: "other",
+    giver: "Джон До",
+    offer: "bar",
+    locations: {
+      offer: [missionPoints.MP_Bar_SB_01],
+      pickup: [],
+      finish: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }]
+    },
+    groupId: "story",
+    blockers: ["m00430"],
+    notes: "Питер Пен будет в баре c 16:00 до 00:00."
+  },
+  {
+    id: "m00600",
     title: "Встретиться с Топо",
     type: "other",
     giver: "Николас Перепелов",
@@ -73,31 +88,31 @@ const quests: Quest[] = [
     locations: {
       offer: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }],
       pickup: [],
-      finish: [{ description: "Окснард, офис компании Flat Sole", mapPoint: locations.Oxnard }]
+      finish: [storyPoints.SP_Topo_Office]
     },
-    groupId: "main-story",
-    blockers: ["meet-piter-pen"]
+    groupId: "story",
+    blockers: ["m00454"]
   },
   {
-    id: "topo-mission",
+    id: "sc00610",
     title: "Доставка спецгруза",
     type: "trailer",
     giver: "Спирос Топокинаки",
     offer: "other",
     locations: {
-      offer: [{ description: "Окснард, офис компании Flat Sole", mapPoint: locations.Oxnard }],
+      offer: [storyPoints.SP_Topo_Office],
       pickup: [],
       finish: [{ description: "Палмдейл, шоссе 14, возле припаркованного чёрного грузовика", mapPoint: { x: 1369, y: 2184 } }]
     },
-    groupId: "main-story",
-    blockers: ["meet-topo"],
+    groupId: "story",
+    blockers: ["m00600"],
     flags: {
       shortDeliveryTimer: true
     },
     notes: "Во время задания маршрут несколько раз меняется по указанию заказчика через СВ-радио. Сохранение недоступно."
   },
   {
-    id: "to-police-2",
+    id: "m00861",
     title: "Приехать в полицию",
     type: "other",
     giver: "Марк Мецгер",
@@ -105,41 +120,41 @@ const quests: Quest[] = [
     locations: {
       offer: [missionPoints.MP_office_OV_01],
       pickup: [],
-      finish: [{ description: "Окснард, полицейский участок", mapPoint: locations.OxnardPacificHwy }]
+      finish: [storyPoints.SP_Oxnard_Police]
     },
-    groupId: "main-story",
-    blockers: ["topo-mission"]
+    groupId: "story",
+    blockers: ["sc00610"]
   },
   {
-    id: "to-office",
+    id: "m01020",
     title: "Встретиться с Каннингом",
     type: "other",
     giver: "Памела Рассел",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
       pickup: [],
       finish: [missionPoints.MP_office_OV_01]
     },
-    groupId: "main-story",
-    blockers: ["to-police-2"]
+    groupId: "story",
+    blockers: ["m00861"]
   },
   {
-    id: "meet-dakota",
+    id: "m01400",
     title: "Встретиться с Дакотой",
     type: "other",
     giver: "Фрэнк Дакота",
     offer: "radio",
     locations: {
-      offer: [{ description: "Около Окснарда", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
       pickup: [],
       finish: [missionPoints.MP_office_OV_01]
     },
-    groupId: "main-story",
-    blockers: ["to-office"]
+    groupId: "story",
+    blockers: ["m01020"]
   },
   {
-    id: "meet-matt",
+    id: "m01500",
     title: "Встретиться с Мэтью",
     type: "other",
     giver: "Мэтью Тирсон",
@@ -147,14 +162,14 @@ const quests: Quest[] = [
     locations: {
       offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
       pickup: [],
-      finish: [{ description: "Red Rock Canyon, шоссе 14 между Мохаве и Лон-Пайн", mapPoint: locations.RedRockCanyon }]
+      finish: [missionPoints.MP_MJ_LP_01]
     },
-    groupId: "main-story",
-    blockers: ["meet-dakota"],
+    groupId: "story",
+    blockers: ["m01400"],
     notes: "Встреча необязательная. При согласии возможна отмена текущего заказа."
   },
   {
-    id: "dakota-call",
+    id: "m02025",
     title: "Встреча на тракстопе",
     type: "other",
     giver: "Фрэнк Дакота",
@@ -162,28 +177,28 @@ const quests: Quest[] = [
     locations: {
       offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
       pickup: [],
-      finish: [missionPoints.MP_bar_BR_MD_01]
+      finish: [storyPoints.SP_truckstop_BR_MD_01]
     },
-    groupId: "main-story",
-    blockers: ["meet-matt"],
+    groupId: "story",
+    blockers: ["m01500"],
     flags: {
       shortDeliveryTimer: true
     },
     notes: "На встречу отводится около 5 минут. Лучше заранее подъехать поближе, но не заезжать на территорию стоянки до получения задания."
   },
   {
-    id: "enemy-base",
+    id: "m02030",
     title: "Встреча в ущелье",
     type: "other",
     giver: "Фрэнк Дакота",
     offer: "other",
     locations: {
-      offer: [missionPoints.MP_bar_BR_MD_01],
+      offer: [storyPoints.SP_truckstop_BR_MD_01],
       pickup: [],
-      finish: [{ description: "База в горах возле Ми-Вук-Виллидж", mapPoint: locations.MiWukVillage }]
+      finish: [storyPoints.SP_EnemyBaseTunnel]
     },
-    groupId: "main-story",
-    blockers: ["dakota-call"],
+    groupId: "story",
+    blockers: ["m02025"],
     flags: {
       shortDeliveryTimer: true
     },
@@ -5581,7 +5596,7 @@ const quests: Quest[] = [
       finish: [missionPoints.MP_BK_FR_03]
     },
     groupId: "dorothy-oleary",
-    blockers: ["rescue-dorothy", "enemy-base"],
+    blockers: ["m00040", "m02030"],
     notes: "Задания от Дороти последовательны. Это - открывает цепочку.",
     walkthrough: "https://www.youtube.com/watch?v=fApG5b32QI0"
   },

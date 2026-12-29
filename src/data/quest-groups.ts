@@ -1,9 +1,10 @@
 import type { QuestGroup } from "@/types";
 
-export const SIDE_QUESTS_ID = "side-quests";
+export const STORY_QUESTS_ID = "story";
+export const SIDE_QUESTS_ID = "side";
 
 const questGroups: QuestGroup[] = [
-  { id: "main-story", title: "Сюжетные задания" },
+  { id: STORY_QUESTS_ID, title: "Сюжетные задания" },
   { id: SIDE_QUESTS_ID, title: "Побочные задания" },
   { id: "monster-cup", title: "Большие гонки" },
   { id: "trans-tijuana", title: `"Trans Tijuana"` },

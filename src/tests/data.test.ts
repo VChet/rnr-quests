@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { DIMENSIONS } from "@/constants/map";
-import questGroups from "@/data/quest-groups";
+import questGroups, { STORY_QUESTS_ID } from "@/data/quest-groups";
 import quests from "@/data/quests";
 import { getBlockerGroups, getGroupData, getQuestData } from "@/helpers/quests";
 
@@ -77,7 +77,7 @@ describe("quests", () => {
   describe("locations", () => {
     it("has location IDs for side-quests", () => {
       for (const { id: questId, groupId, locations } of quests) {
-        if (groupId === "main-story") continue;
+        if (groupId === STORY_QUESTS_ID) continue;
 
         for (const [type, questLocations] of Object.entries(locations)) {
           for (const { id } of questLocations) {

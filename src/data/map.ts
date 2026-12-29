@@ -80,6 +80,29 @@ const mapPoints = {
 
 export const locations = { ...cities, ...mapPoints };
 
+export const storyPoints = {
+  SP_Oxnard_Police: {
+    id: "SP_Oxnard_Police",
+    description: "Окснард, полицейский участок",
+    mapPoint: locations.OxnardPacificHwy
+  },
+  SP_Topo_Office: {
+    id: "SP_Topo_Office",
+    description: "Окснард, офис компании Flat Sole",
+    mapPoint: locations.Oxnard
+  },
+  SP_truckstop_BR_MD_01: {
+    id: "SP_truckstop_BR_MD_01",
+    description: "Тракстоп около Бриджпорта",
+    mapPoint: mapPoints.BridgeportTruckStop
+  },
+  SP_EnemyBaseTunnel: {
+    id: "SP_EnemyBaseTunnel",
+    description: "База в горах восточнее Ми-Вук-Виллидж",
+    mapPoint: { x: 1143, y: 1030 }
+  }
+};
+
 export const missionPoints = {
   MP_AL_01: {
     id: "MP_AL_01",
