@@ -11,7 +11,7 @@
         <span v-if="isLoading">Чтение файла…</span>
         <span v-else>{{ save ? "Выбрать другой файл" : "Выбрать файл сохранения" }}</span>
       </button>
-      <p v-if="save && fileName" class="file-meta">
+      <p v-if="save && fileName">
         {{ fileName }} · {{ formatBytes(save.fileSize) }}
       </p>
       <p v-if="errorMessage" class="error">
@@ -30,7 +30,7 @@
         </dl>
       </section>
 
-      <section>
+      <section class="quests-table">
         <h2>Задания из сохранения</h2>
         <p class="subtitle">
           Состояния берутся из списков активных и завершенных заданий и журнала миссий.
@@ -69,7 +69,7 @@
 
       <section>
         <h2>Данные сохранения</h2>
-        <ul class="save-data">
+        <ul class="data-groups">
           <li v-for="group in dataGroups" :key="group.title">
             <accordion>
               <template #summary>
@@ -166,6 +166,9 @@ function formatJSON(payload: unknown): string {
     font-size: 0.875rem;
     color: var(--bg-muted);
   }
+  .error {
+    color: var(--red);
+  }
   .file-picker,
   .stat-card {
     padding: 0.75rem;
@@ -177,12 +180,6 @@ function formatJSON(payload: unknown): string {
     display: grid;
     gap: 0.5rem;
     justify-items: start;
-    .file-meta {
-      overflow-wrap: anywhere;
-    }
-  }
-  .error {
-    color: var(--red);
   }
   .stat-cards {
     display: grid;
@@ -201,45 +198,48 @@ function formatJSON(payload: unknown): string {
       }
     }
   }
-  .table-wrap {
-    overflow-x: auto;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    table {
-      width: 100%;
-      text-align: left;
-      border-collapse: collapse;
-      th,
-      td {
-        padding: 0.5rem;
-        vertical-align: top;
-        border-bottom: 1px solid var(--border);
+  .quests-table {
+    overflow: auto;
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      table {
+        width: 100%;
+        text-align: left;
+        border-collapse: collapse;
+        th,
+        td {
+          padding: 0.5rem;
+          vertical-align: top;
+          border-bottom: 1px solid var(--border);
+        }
+        th {
+          font-weight: bold;
+        }
+        tbody tr:last-child > * {
+          border-bottom: 0;
+        }
+        code {
+          display: block;
+          font-size: 0.75rem;
+          color: var(--bg-muted);
+        }
       }
-      th {
+      .status {
         font-weight: bold;
-      }
-      tbody tr:last-child > * {
-        border-bottom: 0;
-      }
-      code {
-        display: block;
-        font-size: 0.75rem;
-        color: var(--bg-muted);
+        white-space: nowrap;
+        &.completed {
+          color: var(--green);
+        }
+        &.failed {
+          color: var(--red);
+        }
       }
     }
   }
-  .status {
-    font-weight: bold;
-    white-space: nowrap;
-    &.completed {
-      color: var(--green);
-    }
-    &.failed {
-      color: var(--red);
-    }
-  }
-  .save-data {
+  .data-groups {
     display: flex;
     flex-direction: column;
     gap: 0.25rem;
