@@ -7,6 +7,9 @@
       <router-link to="/map">
         <icon-map title="Перейти на карту" />
       </router-link>
+      <router-link to="/save">
+        <icon-file-search title="Просмотр сохранения" />
+      </router-link>
       <button type="button" class="icon" title="Смена цветовой темы" @click="isDark = !isDark">
         <component :is="isDark ? IconSun : IconMoon" />
       </button>
@@ -40,7 +43,7 @@
 <script setup lang="ts">
 import { defineAsyncComponent, provide, ref, useTemplateRef } from "vue";
 import { useDark } from "@vueuse/core";
-import { IconBrandTelegram, IconHome, IconMap, IconMoon, IconSun } from "@tabler/icons-vue";
+import { IconBrandTelegram, IconFileSearch, IconHome, IconMap, IconMoon, IconSun } from "@tabler/icons-vue";
 import { confirmKey, type ConfirmOptions } from "@/helpers/confirm";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
 import ScrollToTop from "@/components/scroll-to-top.vue";

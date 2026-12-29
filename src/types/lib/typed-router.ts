@@ -61,6 +61,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    'Просмотр сохранения': RouteRecordInfo<
+      'Просмотр сохранения',
+      '/save',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     'Условия использования': RouteRecordInfo<
       'Условия использования',
       '/terms',
@@ -108,6 +115,14 @@ declare module 'vue-router/auto-routes' {
     'src/pages/privacy.vue': {
       routes:
         | 'Политика конфиденциальности'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/save.vue': {
+      routes:
+        | 'Просмотр сохранения'
       views:
         | never
       pathParamNames:

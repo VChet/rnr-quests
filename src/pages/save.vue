@@ -1,0 +1,254 @@
+<template>
+  <main class="container main-container save-page">
+    <header>
+      <h1>Просмотр сохранения</h1>
+      <p>Выберите файл сохранения Rig'n'Roll в формате SPSV. Файл обрабатывается в браузере и не отправляется на сервер.</p>
+    </header>
+
+    <section class="file-picker">
+      <button type="button" :disabled="isLoading" @click="importFile()">
+        <icon-folder-open />
+        <span v-if="isLoading">Чтение файла…</span>
+        <span v-else>{{ save ? "Выбрать другой файл" : "Выбрать файл сохранения" }}</span>
+      </button>
+      <p v-if="save && fileName" class="file-meta">
+        {{ fileName }} · {{ formatBytes(save.fileSize) }}
+      </p>
+      <p v-if="errorMessage" class="error">
+        {{ errorMessage }}
+      </p>
+    </section>
+
+    <template v-if="save">
+      <section>
+        <h2>Сводка</h2>
+        <dl class="stat-cards">
+          <div v-for="stat in summaryStats" :key="stat.label" class="stat-card">
+            <dt>{{ stat.label }}</dt>
+            <dd>{{ stat.value }}</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Задания из сохранения</h2>
+        <p class="subtitle">
+          Состояния берутся из списков активных и завершенных заданий и журнала миссий.
+          Провал определяется по событиям журнала с признаками fail, abort или forfeit.
+          Если ID совпадает с каталогом сайта, рядом отображается название задания.
+        </p>
+        <div v-if="savedMissions.length" class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Задание</th>
+                <th>Тип</th>
+                <th>Состояние</th>
+                <th>События журнала</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="mission in savedMissions" :key="mission.id">
+                <th scope="row">
+                  <span>{{ mission.title }}</span>
+                  <code>{{ mission.id }}</code>
+                </th>
+                <td>{{ mission.type }}</td>
+                <td class="status" :class="mission.status">
+                  {{ statusLabels[mission.status] }}
+                </td>
+                <td>{{ mission.events.join(", ") || "—" }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p v-else class="subtitle">
+          В сохранении нет записей об активных, завершенных или зарегистрированных в журнале заданиях.
+        </p>
+      </section>
+
+      <section>
+        <h2>Данные сохранения</h2>
+        <ul class="save-data">
+          <li v-for="group in dataGroups" :key="group.title">
+            <accordion>
+              <template #summary>
+                {{ group.title }}
+                <span v-if="group.count" class="subtitle">({{ group.count }})</span>
+              </template>
+              <pre class="raw-data">{{ formatJSON(group.value) }}</pre>
+            </accordion>
+          </li>
+        </ul>
+      </section>
+    </template>
+  </main>
+</template>
+<script setup lang="ts">
+import { computed, ref } from "vue";
+import { useFileDialog, whenever } from "@vueuse/core";
+import { IconFolderOpen } from "@tabler/icons-vue";
+import { formatBytes, NumberFormatter } from "@/helpers/format";
+import { decodeSPSV, getSavedMissions, type DecodedSave, type MissionStatus } from "@/services/save-parser";
+import Accordion from "@/components/accordion.vue";
+
+definePage({ name: "Просмотр сохранения" });
+
+interface DataGroup {
+  title: string
+  value: unknown
+  count?: number
+}
+
+const save = ref<DecodedSave | null>(null);
+const fileName = ref<string>("");
+const isLoading = ref<boolean>(false);
+const errorMessage = ref<string>("");
+const { open: importFile, files } = useFileDialog({ accept: ".spsv", multiple: false });
+whenever(files, async ({ 0: file }) => {
+  isLoading.value = true;
+  errorMessage.value = "";
+  save.value = null;
+  fileName.value = file.name;
+  try {
+    save.value = await decodeSPSV(file);
+  } catch (error) {
+    fileName.value = "";
+    errorMessage.value = error instanceof Error ? error.message : String(error);
+  } finally {
+    isLoading.value = false;
+  }
+});
+
+const savedMissions = computed(() => save.value ? getSavedMissions(save.value) : []);
+const statusLabels: Record<MissionStatus, string> = {
+  completed: "Выполнено",
+  failed: "Провалено",
+  active: "Активно",
+  recorded: "В журнале"
+};
+const summaryStats = computed(() => {
+  if (!save.value) return [];
+  return [
+    { label: "Версия сохранения", value: save.value.saveVersion ?? "—" },
+    { label: "Активные задания", value: NumberFormatter.format(savedMissions.value.filter(({ status }) => status === "active").length) },
+    { label: "Выполненные задания", value: NumberFormatter.format(savedMissions.value.filter(({ status }) => status === "completed").length) },
+    { label: "Проваленные задания", value: NumberFormatter.format(savedMissions.value.filter(({ status }) => status === "failed").length) },
+    { label: "Сюжетные задания", value: NumberFormatter.format(save.value.statistics.storyMissionsCompleted) },
+    { label: "Побочные задания", value: NumberFormatter.format(save.value.statistics.sideMissionsCompleted) }
+  ];
+});
+
+const dataGroups = computed<DataGroup[]>(() => {
+  if (!save.value) return [];
+  return [
+    { title: "Секции файла", value: save.value.sections, count: save.value.sections.length },
+    { title: "Флаги сценария", value: save.value.scenarioFlags, count: Object.keys(save.value.scenarioFlags).length },
+    { title: "Пул активных миссий", value: save.value.activeMissionPool, count: save.value.activeMissionPool.length },
+    { title: "Завершенные миссии", value: save.value.finishedMissionIds, count: save.value.finishedMissionIds.length },
+    { title: "Приоритеты миссий", value: save.value.missionPriorities, count: save.value.missionPriorities.length },
+    { title: "Журнал миссий", value: save.value.missionLog, count: save.value.missionLog.length },
+    { title: "Статистика заказов", value: save.value.statistics, count: Object.keys(save.value.statistics).length },
+    { title: "Журнал событий", value: save.value.journal, count: save.value.journal.length },
+    { title: "Объявления о доставках", value: save.value.newspaper.tenders, count: save.value.newspaper.tenders.length },
+    { title: "Объявления о Больших гонках", value: save.value.newspaper.bigRaceAnnouncements, count: save.value.newspaper.bigRaceAnnouncements.length },
+    { title: "Состояние Больших гонок", value: save.value.bigRace }
+  ];
+});
+
+function formatJSON(payload: unknown): string {
+  return JSON.stringify(payload, null, 2);
+}
+</script>
+<style>
+.save-page {
+  .subtitle {
+    font-size: 0.875rem;
+    color: var(--bg-muted);
+  }
+  .file-picker,
+  .stat-card {
+    padding: 0.75rem;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+  .file-picker {
+    display: grid;
+    gap: 0.5rem;
+    justify-items: start;
+    .file-meta {
+      overflow-wrap: anywhere;
+    }
+  }
+  .error {
+    color: var(--red);
+  }
+  .stat-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    gap: 0.5rem;
+    .stat-card {
+      display: grid;
+      gap: 0.25rem;
+      dt {
+        font-size: 0.875rem;
+        color: var(--bg-muted);
+      }
+      dd {
+        font-size: 1.25rem;
+        font-weight: bold;
+      }
+    }
+  }
+  .table-wrap {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    table {
+      width: 100%;
+      text-align: left;
+      border-collapse: collapse;
+      th,
+      td {
+        padding: 0.5rem;
+        vertical-align: top;
+        border-bottom: 1px solid var(--border);
+      }
+      th {
+        font-weight: bold;
+      }
+      tbody tr:last-child > * {
+        border-bottom: 0;
+      }
+      code {
+        display: block;
+        font-size: 0.75rem;
+        color: var(--bg-muted);
+      }
+    }
+  }
+  .status {
+    font-weight: bold;
+    white-space: nowrap;
+    &.completed {
+      color: var(--green);
+    }
+    &.failed {
+      color: var(--red);
+    }
+  }
+  .save-data {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    .raw-data {
+      max-height: 30rem;
+      margin-top: 0.75rem;
+      overflow: auto;
+      white-space: pre-wrap;
+    }
+  }
+}
+</style>
