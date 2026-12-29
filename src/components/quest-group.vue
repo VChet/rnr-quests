@@ -1,6 +1,6 @@
 <template>
   <li class="quest-group">
-    <accordion :id="groupId">
+    <accordion :open="isGroupOpen(groupId)" @toggle="setGroupState(groupId, $event)">
       <template #summary>
         <header>
           <div>
@@ -42,7 +42,7 @@ interface Props {
 }
 const props = defineProps<Props>();
 
-const { settings } = useSettings();
+const { settings, isGroupOpen, setGroupState } = useSettings();
 const { completedQuests, toggleGroupState } = usePlayerStore();
 
 const groupData = getGroupData(props.groupId);

@@ -1,5 +1,5 @@
 <template>
-  <details class="accordion" :open="isGroupOpen(id)" @toggle="handleToggle">
+  <details class="accordion" :open @toggle="handleToggle">
     <summary>
       <slot name="summary" />
     </summary>
@@ -9,22 +9,24 @@
 </template>
 <script setup lang="ts">
 import type { VNodeChild } from "vue";
-import { useSettings } from "@/stores/settings";
 
 interface Props {
-  id: string
+  open?: boolean
+}
+interface Emits {
+  toggle: [state: boolean]
 }
 interface Slots {
   summary?: () => VNodeChild
   default?: () => VNodeChild
 }
-const props = defineProps<Props>();
+const props = withDefaults(defineProps<Props>(), { open: false });
+const emit = defineEmits<Emits>();
 defineSlots<Slots>();
 
-const { isGroupOpen, setGroupState } = useSettings();
 function handleToggle(event: Event): void {
   const details = event.currentTarget as HTMLDetailsElement;
-  setGroupState(props.id, details.open);
+  emit("toggle", details.open);
 }
 </script>
 <style>
