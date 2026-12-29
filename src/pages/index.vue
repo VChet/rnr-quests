@@ -14,6 +14,7 @@
 import { computed } from "vue";
 import { SIDE_QUESTS_ID } from "@/data/quest-groups";
 import questsData from "@/data/quests";
+import { PercentFormatter } from "@/helpers/format";
 import { usePlayerStore } from "@/stores/player";
 import { useSettings } from "@/stores/settings";
 import type { Quest } from "@/types";
@@ -53,7 +54,6 @@ const questChains = computed(() => {
 const completedCount = computed(() => {
   return trackableQuests.value.filter(({ id }) => completedQuests.value.has(id)).length;
 });
-const PercentFormatter = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 0 });
 const progressPercentage = computed<string>(() => {
   const value = completedCount.value / trackableQuests.value.length * 100;
   return `${PercentFormatter.format(value)}%`;

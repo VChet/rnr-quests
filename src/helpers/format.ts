@@ -1,3 +1,7 @@
+export const NumberFormatter = new Intl.NumberFormat("ru-RU");
+export const PercentFormatter = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 0 });
+export const ByteFormatter = new Intl.NumberFormat("ru-RU", { maximumFractionDigits: 1 });
+
 export function round(value: number, decimalPlaces = 2): number {
   const factor = 10 ** decimalPlaces;
   return Math.round(value * factor) / factor;
