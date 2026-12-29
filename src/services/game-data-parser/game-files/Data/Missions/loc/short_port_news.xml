@@ -1,0 +1,16 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		newspaper
+		<entry>
+			<id>short_port=musor_4=start=Newspaper</id>
+			<value_eng>A driver with his own tractor is needed to deliver a trailer of counterfeit goods to the Oakland seaport for subsequent shipment by water for recycling. Please be advised that the information on the media has been destroyed and subsequent commercial use of the discs is impossible. You can pick up the cargo on the 101, outside the San Jose city limits, near the turnoff to the truck stop. Upon arrival in Oakland, arrange acceptance of the cargo with Jeffrey Davis, a port employee.</value_eng>
+			<value>Нужен водитель со своим тягачом для доставки прицепа с грузом контрафактной продукции в морской порт Окленда для последующей водной транспортировки на переработку. Ставим вас в известность о том, что информация на носителях уничтожена и последующее коммерческое использование дисков невозможно. Груз вы сможете забрать на 101-ом, за городской чертой Сан-Хосе, возле поворота на тракстоп. При прибытии в Окленд оформите приемку груза у Джеффри Дэвиса, сотрудника порта.</value>
+		</entry>
+		<entry>
+			<id>short_port=musor_4=start=Newspaper header</id>
+			<value_eng>San Jose police department seeks a driver</value_eng>
+			<value>Полицейский департамент Сан-Хосе ищет водителя</value>
+		</entry>
+	</namespace>
+</loctable>

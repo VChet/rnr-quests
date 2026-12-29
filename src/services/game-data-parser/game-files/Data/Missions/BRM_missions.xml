@@ -1,0 +1,1490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<missions>
+  <mission name="BRM=ForfeitCargo" bounded="false" uniq="true" description="" org="BRM=ForfeitCargo" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_bar_OkSc" model="SPARE_PARTS"/>
+    <point name="MP_SF_SZ_09" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_THOMAS_3" resource="BRM=ForfeitCargo=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_OK_04"/>
+        <point name="MP_SR_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_OK_04"/>
+    <point name="MP_SR_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_JASON_3" resource="BRM=ForfeitCargo=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SF_SZ_09"/>
+          <add_item AddItemVehicle="" model="PETERBILT_378_CONTAINER" color="4"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SF_SZ_09"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_THOMAS_3" resource="BRM=ForfeitCargo=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_THOMAS_3" resource="BRM=ForfeitCargo=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_THOMAS_3" resource="BRM=ForfeitCargo=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="BRM=BrokenPhone"/>
+    </req>
+  </mission>
+  <mission name="BRM=WorldChampion" bounded="true" uniq="true" description="" org="BRM=WorldChampion" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_Room_SD_SC_Bar" model="ID_LARRY_1"/>
+    <point name="MP_bar_SF_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="InBarTalkChannel" npc="ID_LARRY_1" resource="BRM=WorldChampion=start=InBarTalk">
+        <appear>
+          <action startmission="" name="this"/>
+        </appear>
+        <decline/>
+        <accept/>
+        <point name="MP_Room_SD_SC_Bar"/>
+      </infochannel>
+    </channels>
+    <point name="MP_Room_SD_SC_Bar"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_LARRY_1" resource="BRM=WorldChampion=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_LARRY_1" resource="BRM=WorldChampion=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_OV_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OV_05"/>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_LARRY_1" resource="BRM=WorldChampion=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_OV_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OV_05"/>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_LARRY_1" resource="BRM=WorldChampion=decline=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_OV_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OV_05"/>
+    <req>
+      <RatingRequirement lowerBound="0.11"/>
+    </req>
+  </mission>
+  <mission name="BRM=BrokenPhone" bounded="false" uniq="true" description="" org="BRM=BrokenPhone" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_SB_AT_04" model="TELEPHONES"/>
+    <point name="MP_SZ_SS_08" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_FRED_4" resource="BRM=BrokenPhone=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_KM_AT_02"/>
+        <point name="MP_GF_AT_02"/>
+        <point name="MP_Oxnard_Bar_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_KM_AT_02"/>
+    <point name="MP_GF_AT_02"/>
+    <point name="MP_Oxnard_Bar_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_ELIZABETH_4" resource="BRM=BrokenPhone=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SZ_SS_08"/>
+          <add_item AddItemVehicle="" model="Lincoln_Town_Car" color="2"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SZ_SS_08"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_FRED_4" resource="BRM=BrokenPhone=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_FRED_4" resource="BRM=BrokenPhone=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_FRED_4" resource="BRM=BrokenPhone=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_FRED_4" resource="BRM=BrokenPhone=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <RankRequirement lowerBound="0.13"/>
+    </req>
+  </mission>
+  <mission name="BRM=LostInTranslate" bounded="false" uniq="true" description="" org="BRM=LostInTranslate" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_RE_05" model="ID_AMANDA_4"/>
+    <point name="MP_MD_03" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="LiveDialogChannel" npc="ID_AMANDA_4" resource="BRM=LostInTranslate=start=LiveDialog">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_RE_05"/>
+        <add_item AddItemVehicle="" model="Chevrolet_Cavalier"/>
+      </infochannel>
+    </channels>
+    <point name="MP_RE_05"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_AMANDA_4" resource="BRM=LostInTranslate=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_MD_03"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MD_03"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_AMANDA_4" resource="BRM=LostInTranslate=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_MD_03"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MD_03"/>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_AMANDA_4" resource="BRM=LostInTranslate=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_MD_03"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MD_03"/>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_AMANDA_4" resource="BRM=LostInTranslate=decline=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_MD_03"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MD_03"/>
+    <req>
+      <RatingRequirement lowerBound="0.22"/>
+    </req>
+  </mission>
+  <mission name="BRM=Singer" bounded="false" uniq="true" description="" org="BRM=Singer" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_SD_04" model="ID_MICHAEL_R_4"/>
+    <point name="MP_RE_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_BILL_4" resource="BRM=Singer=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_LA_05"/>
+        <point name="MP_PD_01"/>
+        <point name="MP_LB_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_LA_05"/>
+    <point name="MP_PD_01"/>
+    <point name="MP_LB_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_MICHAEL_R_4" resource="BRM=Singer=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SS_AT_01"/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <point name="MP_SS_AT_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_BILL_4" resource="BRM=Singer=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_MICHAEL_R_4" resource="BRM=Singer=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_SS_AT_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SS_AT_01"/>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_MICHAEL_R_4" resource="BRM=Singer=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_SS_AT_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SS_AT_01"/>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <RatingRequirement lowerBound="0.23"/>
+    </req>
+  </mission>
+  <mission name="BRM=ConcertOrganization" bounded="false" uniq="true" description="" org="BRM=ConcertOrganization" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_SS_AT_02" model="MUSIC_INSTRUMENTS"/>
+    <point name="MP_SF_SZ_08" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_MICHAEL_R_4" resource="BRM=ConcertOrganization=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SB_AT_01"/>
+        <point name="MP_KM_AT_02"/>
+        <point name="MP_GF_AT_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SB_AT_01"/>
+    <point name="MP_KM_AT_02"/>
+    <point name="MP_GF_AT_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_MICHAEL_R_4" resource="BRM=ConcertOrganization=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_MICHAEL_R_4" resource="BRM=ConcertOrganization=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_MICHAEL_R_4" resource="BRM=ConcertOrganization=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_MICHAEL_R_4" resource="BRM=ConcertOrganization=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="BRM=Singer"/>
+    </req>
+  </mission>
+  <mission name="BRM=MikeReturns" bounded="false" uniq="true" description="" org="BRM=MikeReturns" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_SF_SZ_11" model="ID_MICHAEL_R_4"/>
+    <point name="MP_Bar_SS" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_MICHAEL_R_4" resource="BRM=MikeReturns=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SF_AA_01"/>
+        <point name="MP_SF_SJ_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SF_AA_01"/>
+    <point name="MP_SF_SJ_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_MICHAEL_R_4" resource="BRM=MikeReturns=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_Bar_SS"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_Bar_SS"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_MICHAEL_R_4" resource="BRM=MikeReturns=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_MICHAEL_R_4" resource="BRM=MikeReturns=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_Bar_SS"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_Bar_SS"/>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_MICHAEL_R_4" resource="BRM=MikeReturns=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_Bar_SS"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_Bar_SS"/>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="BRM=ConcertOrganization"/>
+    </req>
+  </mission>
+  <mission name="BRM=HCompetitor" bounded="false" uniq="true" description="" org="BRM=HCompetitor" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_BR_03" model="SPARE_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_LARRY_1" resource="BRM=HCompetitor=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_BI_BR_01"/>
+        <point name="MP_MD_02"/>
+        <point name="MP_MT_11"/>
+      </infochannel>
+    </channels>
+    <point name="MP_BI_BR_01"/>
+    <point name="MP_MD_02"/>
+    <point name="MP_MT_11"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_LARRY_1" resource="BRM=HCompetitor=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_LARRY_1" resource="BRM=HCompetitor=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_LARRY_1" resource="BRM=HCompetitor=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_LARRY_1" resource="BRM=HCompetitor=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <RatingRequirement lowerBound="0.23"/>
+    </req>
+  </mission>
+  <mission name="BRM=GirlsLike" bounded="false" uniq="true" description="" org="BRM=GirlsLike" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_BR_MD_02" model="ID_DOROTHY_CLUB"/>
+    <point name="MP_BI_04" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_DOROTHY_CLUB" resource="BRM=GirlsLike=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_BR_MW_01"/>
+        <point name="MP_RE_MD_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_BR_MW_01"/>
+    <point name="MP_RE_MD_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_DOROTHY_CLUB" resource="BRM=GirlsLike=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_BI_04"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_BI_04"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_DOROTHY_CLUB" resource="BRM=GirlsLike=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_DOROTHY_CLUB" resource="BRM=GirlsLike=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_BI_04"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_BI_04"/>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_DOROTHY_CLUB" resource="BRM=GirlsLike=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_BI_04"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_BI_04"/>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <RatingRequirement lowerBound="0.21"/>
+    </req>
+  </mission>
+  <mission name="BRM=VaxHole" bounded="false" uniq="true" description="" org="BRM=VaxHole" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_bar_SZ_SS" model="ID_JOHN_3"/>
+    <point name="MP_KM_PT_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="InBarTalkChannel" npc="ID_JOHN_3" resource="BRM=VaxHole=start=InBarTalk">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_bar_SZ_SS"/>
+      </infochannel>
+    </channels>
+    <point name="MP_bar_SZ_SS"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_JOHN_3" resource="BRM=VaxHole=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_KM_PT_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_KM_PT_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_JOHN_3" resource="BRM=VaxHole=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_KM_PT_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_KM_PT_01"/>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_JOHN_3" resource="BRM=VaxHole=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_KM_PT_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_KM_PT_01"/>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_JOHN_3" resource="BRM=VaxHole=decline=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_KM_PT_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_KM_PT_01"/>
+    <req>
+      <RatingRequirement lowerBound="0.11"/>
+    </req>
+  </mission>
+  <mission name="BRM=PasDeliv" bounded="false" uniq="true" description="" org="BRM=PasDeliv" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_BI_BR_01" model="ID_BERTOLD_3"/>
+    <point name="MP_BK_MJ_02" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="LiveDialogChannel" npc="ID_ANTONIO_4" resource="BRM=PasDeliv=start=LiveDialog">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_EU_03"/>
+        <add_item AddItemVehicle="" model="Ford_CV" color="1"/>
+      </infochannel>
+    </channels>
+    <point name="MP_EU_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_BERTOLD_3" resource="BRM=PasDeliv=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_BK_MJ_02"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_BK_MJ_02"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_BERTOLD_3" resource="BRM=PasDeliv=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_BK_MJ_02"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_BK_MJ_02"/>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_BERTOLD_3" resource="BRM=PasDeliv=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_BK_MJ_02"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_BK_MJ_02"/>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_BERTOLD_3" resource="BRM=PasDeliv=decline=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_BK_MJ_02"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_BK_MJ_02"/>
+    <req>
+      <RatingRequirement lowerBound="0.21"/>
+    </req>
+  </mission>
+  <mission name="BRM=MysHit" bounded="false" uniq="true" description="" org="BRM=MysHit" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_OV_08" model="ID_KEVIN_4"/>
+    <point name="MP_BK_02" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="LiveDialogChannel" npc="ID_KEVIN_4" resource="BRM=MysHit=start=LiveDialog">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_OV_08"/>
+        <add_item AddItemVehicle="" model="Ford_CV_police"/>
+      </infochannel>
+    </channels>
+    <point name="MP_OV_08"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_KEVIN_4" resource="BRM=MysHit=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_KEVIN_4" resource="BRM=MysHit=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_KEVIN_4" resource="BRM=MysHit=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_KEVIN_4" resource="BRM=MysHit=decline=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <RatingRequirement lowerBound="0.22"/>
+    </req>
+  </mission>
+  <mission name="BRM=NewEngine" bounded="false" uniq="true" description="" org="BRM=NewEngine" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_SZ_02" model="SPARE_PARTS"/>
+    <point name="MP_SF_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_THOMAS_4" resource="BRM=NewEngine=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SZ_SS_09"/>
+        <point name="MP_KM_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SZ_SS_09"/>
+    <point name="MP_KM_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_THOMAS_4" resource="BRM=NewEngine=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_THOMAS_4" resource="BRM=NewEngine=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_THOMAS_4" resource="BRM=NewEngine=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_THOMAS_4" resource="BRM=NewEngine=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <RatingRequirement lowerBound="0.32"/>
+    </req>
+  </mission>
+  <mission name="BRM=LostJudge" bounded="false" uniq="true" description="" org="BRM=LostJudge" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_bar_SZ_SS" model="ID_CHRISTOPHER_1"/>
+    <point name="MP_LG_UK_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=LostJudge=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SS_02"/>
+        <point name="MP_MJ_04"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SS_02"/>
+    <point name="MP_MJ_04"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_CHRISTOPHER_1" resource="BRM=LostJudge=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=LostJudge=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_CHRISTOPHER_1" resource="BRM=LostJudge=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_LG_UK_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_LG_UK_01"/>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_CHRISTOPHER_1" resource="BRM=LostJudge=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+          <point name="MP_LG_UK_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_LG_UK_01"/>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <RatingRequirement lowerBound="0.32"/>
+    </req>
+  </mission>
+  <mission name="BRM=Promo" bounded="false" uniq="true" description="" org="BRM=Promo" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_KM_02" model="BEER"/>
+    <point name="MP_OV_09" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=Promo=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SZ_SS_08"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SZ_SS_08"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=Promo=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=Promo=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=Promo=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=Promo=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="BRM=LostJudge"/>
+    </req>
+  </mission>
+  <mission name="BRM=LostTrl" bounded="false" uniq="true" description="" org="BRM=LostTrl" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_WV_02" model="HANDTOOLS"/>
+    <point name="MP_OK_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="InBarTalkChannel" npc="ID_JASON_1" resource="BRM=LostTrl=start=InBarTalk">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_bar_RD"/>
+        <point name="MP_bar_eu_lgt_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_bar_RD"/>
+    <point name="MP_bar_eu_lgt_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=LostTrl=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=LostTrl=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=LostTrl=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JASON_1" resource="BRM=LostTrl=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="BRM=Promo"/>
+    </req>
+  </mission>
+  <mission name="BRM=WorldTour" bounded="false" uniq="true" description="" org="BRM=WorldTour" dependByActivation="false" depend="false">
+    <quest_item QINpc="" place="MP_CF_01" model="ID_AMANDA_3"/>
+    <point name="MP_OL_04" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="LiveDialogChannel" npc="ID_AMANDA_3" resource="BRM=WorldTour=start=LiveDialog">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_CF_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_CF_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_AMANDA_3" resource="BRM=WorldTour=success=CarDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_AMANDA_3" resource="BRM=WorldTour=fail_timeout_complete=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CarDialogChannel" npc="ID_AMANDA_3" resource="BRM=WorldTour=fail_damaged=CarDialog" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <RatingRequirement lowerBound="0.33"/>
+    </req>
+  </mission>
+  <mission name="BRM=MRoman" bounded="false" uniq="true" description="" org="BRM=MRoman" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_AT_07" model="CARS"/>
+    <point name="MP_SJ_GF_03" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_RONALD_3" resource="BRM=MRoman=start=CbVideo">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_OV_SB_03"/>
+        <point name="MP_KM_LB_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_OV_SB_03"/>
+    <point name="MP_KM_LB_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_RONALD_3" resource="BRM=MRoman=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_RONALD_3" resource="BRM=MRoman=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_RONALD_3" resource="BRM=MRoman=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_RONALD_3" resource="BRM=MRoman=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="BRM=WorldTour"/>
+    </req>
+  </mission>
+  <mission name="BRM=TOPDRIVER" bounded="false" uniq="true" description="" org="BRM=TOPDRIVER" dependByActivation="false" depend="false">
+    <quest_item QIPackage="" place="MP_bar_SF_01" model="GENERAL_PACKAGE_BIG"/>
+    <point name="MP_Bar_SF_SZ_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="InBarTalkChannel" npc="ID_FISCAL" resource="BRM=TOPDRIVER=start=InBarTalk">
+        <appear/>
+        <decline/>
+        <accept>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_bar_SF_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_bar_SF_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="InBarTalkChannel" npc="ID_ALAN_4" resource="BRM=TOPDRIVER=success=InBarTalk" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_Bar_SB_01"/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <point name="MP_Bar_SB_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_FISCAL" resource="BRM=TOPDRIVER=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_FISCAL" resource="BRM=TOPDRIVER=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+    </end>
+    <req>
+      <RatingRequirement lowerBound="0.33"/>
+    </req>
+  </mission>
+</missions>
+

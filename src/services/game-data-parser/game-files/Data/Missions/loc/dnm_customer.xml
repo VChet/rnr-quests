@@ -1,0 +1,46 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>dnm=HK1=customer</id>
+			<value_eng>Hendelson Catapulten, GmbH</value_eng>
+			<value>Hendelson Katapulten, HmbH</value>
+		</entry>
+		<entry>
+			<id>dnm=HK2=customer</id>
+			<value_eng>Hendelson Catapulten, GmbH</value_eng>
+			<value>Hendelson Katapulten, GmbH</value>
+		</entry>
+		<entry>
+			<id>dnm=HK1-1=customer</id>
+			<value_eng>Hendelson Catapulten, GmbH</value_eng>
+			<value>Hendelson Katapulten, HmbH</value>
+		</entry>
+		<entry>
+			<id>dnm=HK2-1=customer</id>
+			<value_eng>Hendelson Catapulten, GmbH</value_eng>
+			<value>Hendelson Katapulten, GmbH</value>
+		</entry>
+		<entry>
+			<id>dnm=copyofhorses=customer</id>
+			<value_eng>"Lucky Mare" Racetrack</value_eng>
+			<value>Ипподром "Счастливая кобыла"</value>
+		</entry>
+		<entry>
+			<id>dnm=copyofhorses_back=customer</id>
+			<value_eng>"Lucky Mare" Racetrack</value_eng>
+			<value>Ипподром "Счастливая кобыла"</value>
+		</entry>
+		<entry>
+			<id>dnm=Black_devil=customer</id>
+			<value_eng>"Lucky Mare" Racetrack</value_eng>
+			<value>Ипподром "Счастливая кобыла"</value>
+		</entry>
+		<entry>
+			<id>dnm=horses_revenge1=customer</id>
+			<value_eng>Nicholas Armstrong</value_eng>
+			<value>Николай Перепелов</value>
+		</entry>
+	</namespace>
+</loctable>

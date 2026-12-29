@@ -1,0 +1,246 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>altman_4=casino_man</id>
+			<value_eng>Man of chance</value_eng>
+			<value>Человек удачи</value>
+		</entry>
+		<entry>
+			<id>altman_4=casino_man2</id>
+			<value_eng>Money for the daughter</value_eng>
+			<value>Деньги для дочурки</value>
+		</entry>
+		<entry>
+			<id>altman_4=car_viever</id>
+			<value_eng>Orland hitcher</value_eng>
+			<value>Попутчик до Орленда</value>
+		</entry>
+		<entry>
+			<id>altman_4=most</id>
+			<value_eng>Bulldozer to Redding</value_eng>
+			<value>Бульдозер едет в Реддинг</value>
+		</entry>
+		<entry>
+			<id>altman_4=most_info</id>
+			<value_eng>CAD 305</value_eng>
+			<value>Бульдозер CAD 305</value>
+		</entry>
+		<entry>
+			<id>altman_4=poezd_info</id>
+			<value_eng>Diesel fuel</value_eng>
+			<value>Топливо для дизеля</value>
+		</entry>
+		<entry>
+			<id>altman_4=poezd</id>
+			<value_eng>The roads got to roll</value_eng>
+			<value>Дороги должны катиться</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_1</id>
+			<value_eng>Redding cleanup</value_eng>
+			<value>За чистоту Реддинга</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_2</id>
+			<value_eng>Standish waste</value_eng>
+			<value>Отходы из Стэндиша</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_3</id>
+			<value_eng>Super-track waste</value_eng>
+			<value>Супер-трак мусор</value>
+		</entry>
+		<entry>
+			<id>altman_4=rab</id>
+			<value_eng>Patterson's gardener</value_eng>
+			<value>Отпускник из Паттерсона</value>
+		</entry>
+		<entry>
+			<id>altman_4=rab_2</id>
+			<value_eng>Businessman's vacation</value_eng>
+			<value>Отпуск для бизнесмена</value>
+		</entry>
+		<entry>
+			<id>altman_4=cor</id>
+			<value_eng>Interview in Death Valley</value_eng>
+			<value>Интервью в Долине Смерти</value>
+		</entry>
+		<entry>
+			<id>altman_4=bus</id>
+			<value_eng>For the children</value_eng>
+			<value>Все лучшее - детям</value>
+		</entry>
+		<entry>
+			<id>altman_4=vis_test</id>
+			<value_eng>Butler in the box</value_eng>
+			<value>Батлер в коробке</value>
+		</entry>
+		<entry>
+			<id>altman_4=vis_test_2</id>
+			<value_eng>Money for Levi</value_eng>
+			<value>Деньги для Лэвиса</value>
+		</entry>
+		<entry>
+			<id>altman_4=trans</id>
+			<value_eng>Total automation</value_eng>
+			<value>Полная автоматизация</value>
+		</entry>
+		<entry>
+			<id>altman_4=trans_2</id>
+			<value_eng>Eye in the sky</value_eng>
+			<value>Глаз в небо</value>
+		</entry>
+		<entry>
+			<id>altman_4=shina</id>
+			<value_eng>Old tires</value_eng>
+			<value>Старые покрышки</value>
+		</entry>
+		<entry>
+			<id>altman_4=legenda</id>
+			<value_eng>Big Joe</value_eng>
+			<value>Большой Джо</value>
+		</entry>
+		<entry>
+			<id>altman_4=sekta</id>
+			<value_eng>Something important</value_eng>
+			<value>Важная вещь</value>
+		</entry>
+		<entry>
+			<id>altman_4=woter_chip</id>
+			<value_eng>Clean water</value_eng>
+			<value>Чистая вода</value>
+		</entry>
+		<entry>
+			<id>altman_4=krok</id>
+			<value_eng>A crocodile in Redding</value_eng>
+			<value>Крокодил из Рединга</value>
+		</entry>
+		<entry>
+			<id>altman_4=avaria</id>
+			<value_eng>Police rescue</value_eng>
+			<value>Добровольная помощь полиции</value>
+		</entry>
+		<entry>
+			<id>altman_4=flowers</id>
+			<value_eng>Flowers for the winners</value_eng>
+			<value>Цветы для победителя</value>
+		</entry>
+		<entry>
+			<id>altman_4=poput_3</id>
+			<value_eng>Hitcher Bruce</value_eng>
+			<value>Попутчик Брюс</value>
+		</entry>
+		<entry>
+			<id>altman_4=transport</id>
+			<value_eng>State fuel</value_eng>
+			<value>Казенный бензин</value>
+		</entry>
+		<entry>
+			<id>altman_4=passenger</id>
+			<value_eng>Just a stranger</value_eng>
+			<value>Случайный пассажир</value>
+		</entry>
+		<entry>
+			<id>altman_4=postman_6</id>
+			<value_eng>A little magic</value_eng>
+			<value>Немножечко вуду</value>
+		</entry>
+		<entry>
+			<id>altman_4=qDivorce</id>
+			<value_eng>Divorce trouble</value_eng>
+			<value>Дело о разводе</value>
+		</entry>
+		<entry>
+			<id>altman_4=help_2</id>
+			<value_eng>Roadside TVs</value_eng>
+			<value>Ценный товар без присмотра</value>
+		</entry>
+		<entry>
+			<id>altman_4=cd_games</id>
+			<value_eng>All in</value_eng>
+			<value>Играют все</value>
+		</entry>
+		<entry>
+			<id>altman_4=ko_ko</id>
+			<value_eng>Cockfights</value_eng>
+			<value>Петушиные бои</value>
+		</entry>
+		<entry>
+			<id>altman_4=ko_ko_2</id>
+			<value_eng>Cockfights, part 2</value_eng>
+			<value>Петушиные бои, часть 2</value>
+		</entry>
+		<entry>
+			<id>altman_4=big_kit</id>
+			<value_eng>Whaleman</value_eng>
+			<value>Китобой</value>
+		</entry>
+		<entry>
+			<id>altman_4=big_kit_2</id>
+			<value_eng>Whaleman, part 2</value_eng>
+			<value>Китобой, часть 2</value>
+		</entry>
+		<entry>
+			<id>altman_4=horek</id>
+			<value_eng>All about ferrets</value_eng>
+			<value>О хорьках</value>
+		</entry>
+		<entry>
+			<id>altman_4=horek_2</id>
+			<value_eng>Ferret-lover</value_eng>
+			<value>IT хорек</value>
+		</entry>
+		<entry>
+			<id>altman_4=poligon</id>
+			<value_eng>Race course</value_eng>
+			<value>Полигон</value>
+		</entry>
+		<entry>
+			<id>altman_4=poligon_2</id>
+			<value_eng>Land of the cultists</value_eng>
+			<value>Земля сектантам</value>
+		</entry>
+		<entry>
+			<id>altman_4=straus</id>
+			<value_eng>Californian runner</value_eng>
+			<value>Калифорнийский бегун</value>
+		</entry>
+		<entry>
+			<id>altman_4=straus_2</id>
+			<value_eng>Californian runner</value_eng>
+			<value>Калифорнийский бегун</value>
+		</entry>
+		<entry>
+			<id>altman_4=poezd_help</id>
+			<value_eng>Train trouble</value_eng>
+			<value>Поезд задерживается</value>
+		</entry>
+		<entry>
+			<id>altman_4=poezd_help2</id>
+			<value_eng>Train trouble, part 2</value_eng>
+			<value>Поезд задерживается, часть 2</value>
+		</entry>
+		<entry>
+			<id>altman_4=cars</id>
+			<value_eng>Money-back</value_eng>
+			<value>Автовозврат</value>
+		</entry>
+		<entry>
+			<id>altman_4=cars_2</id>
+			<value_eng>Money-back, part 2</value_eng>
+			<value>Автовозврат, часть 2</value>
+		</entry>
+		<entry>
+			<id>altman_4=postman_3</id>
+			<value_eng>A Bumper Year</value_eng>
+			<value>Урожайный год</value>
+		</entry>
+		<entry>
+			<id>altman_4=postman_5</id>
+			<value_eng>Fresh Fish</value_eng>
+			<value>Свежая рыбка</value>
+		</entry>
+	</namespace>
+</loctable>

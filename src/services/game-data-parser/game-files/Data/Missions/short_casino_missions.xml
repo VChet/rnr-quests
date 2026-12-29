@@ -1,0 +1,894 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<missions>
+  <mission name="short_casino=casino_bandit" bounded="false" uniq="true" description="Старт линейки, груз из Сан-Клементе в Сан-Диего. НУЖЕН. тентованый полуприцеп без маркировки." org="short_casino=casino_bandit" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_SC_02" model="AIRCRAFT_PARTS"/>
+    <point name="MP_SD_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bandit=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_casino=casino_bandit=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_casino=casino_bandit=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SD_06"/>
+        <point name="MP_SD_TM_01"/>
+        <point name="MP_LA_02"/>
+        <point name="MP_LA_03"/>
+        <point name="MP_LA_SC_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SD_06"/>
+    <point name="MP_SD_TM_01"/>
+    <point name="MP_LA_02"/>
+    <point name="MP_LA_03"/>
+    <point name="MP_LA_SC_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bandit=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SD_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SD_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bandit=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bandit=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bandit=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bandit=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_casino=casino_box" bounded="false" uniq="true" description="Груз из Л.А. в Сан-Диего. НУЖЕН. тентованый полуприцеп без маркировки." org="short_casino=casino_box" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_LA_05" model="AIRCRAFT_PARTS"/>
+    <point name="MP_SD_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_box=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_casino=casino_box=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_casino=casino_box=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_LA_03"/>
+        <point name="MP_LA_01"/>
+        <point name="MP_OV_11"/>
+        <point name="MP_LA_TM_01"/>
+        <point name="MP_LA_SC_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_LA_03"/>
+    <point name="MP_LA_01"/>
+    <point name="MP_OV_11"/>
+    <point name="MP_LA_TM_01"/>
+    <point name="MP_LA_SC_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_SUSAN_3" resource="short_casino=casino_box=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SD_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SD_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_box=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_box=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_box=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_box=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_casino=casino_bandit"/>
+    </req>
+  </mission>
+  <mission name="short_casino=casino_ruletka" bounded="false" uniq="true" description="Груз из Окснарда в Сан-Диего. НУЖЕН фургон без маркировки." org="short_casino=casino_ruletka" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_OV_05" model="AIRCRAFT_PARTS"/>
+    <point name="MP_SD_03" finish=""/>
+    <dependences>
+      <parentFor mission="short_casino=casino_ruletka_2"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_casino=casino_ruletka=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_casino=casino_ruletka=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_OV_11"/>
+        <point name="MP_LA_LB_01"/>
+        <point name="MP_LB_01"/>
+        <point name="MP_LA_01"/>
+        <point name="MP_SB_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_OV_11"/>
+    <point name="MP_LA_LB_01"/>
+    <point name="MP_LB_01"/>
+    <point name="MP_LA_01"/>
+    <point name="MP_SB_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_casino=casino_ruletka=success=LiveDialog=decline"/>
+            <action name="short_casino=casino_ruletka_2" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_casino=casino_ruletka=success=LiveDialog=accept"/>
+            <action startmission="" name="short_casino=casino_ruletka_2"/>
+          </accept>
+          <point name="MP_SD_05"/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <point name="MP_SD_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_casino=casino_ruletka_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_casino=casino_ruletka_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_casino=casino_ruletka_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_casino=casino_ruletka_2" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_casino=casino_box"/>
+    </req>
+  </mission>
+  <mission name="short_casino=casino_ruletka_2" bounded="false" uniq="true" description="Груз из Сан-Диего в Темекьюлу. НУЖЕН фургон без маркировки." org="short_casino=casino_ruletka_2" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_SD_03" model="AIRCRAFT_PARTS"/>
+    <point name="MP_TM_02" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka_2=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka_2=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka_2=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ruletka_2=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_casino=casino_bar" bounded="false" uniq="true" description="груз из Темекьюлы в Сан-Диего." org="short_casino=casino_bar" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_TM_01" model="WINE"/>
+    <point name="MP_SD_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bar=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_casino=casino_bar=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_casino=casino_bar=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_VV_LA_01"/>
+        <point name="MP_LA_04"/>
+        <point name="MP_LA_SC_02"/>
+        <point name="MP_VV_LA_03"/>
+        <point name="MP_LA_SC_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_VV_LA_01"/>
+    <point name="MP_LA_04"/>
+    <point name="MP_LA_SC_02"/>
+    <point name="MP_VV_LA_03"/>
+    <point name="MP_LA_SC_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bar=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SD_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SD_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bar=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bar=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bar=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_bar=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_casino=casino_box"/>
+      <MissionCompleteRequirement mission="short_casino=casino_ruletka"/>
+    </req>
+  </mission>
+  <mission name="short_casino=casino_hotel" bounded="false" uniq="true" description="НУЖЕН. тентованый полуприцеп без маркировки." org="short_casino=casino_hotel" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_PD_02" model="AIRCRAFT_PARTS"/>
+    <point name="MP_SD_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_hotel=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_casino=casino_hotel=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_casino=casino_hotel=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_MJ_BS_02"/>
+        <point name="MP_LA_LB_04"/>
+        <point name="MP_LB_01"/>
+        <point name="MP_LA_LB_01"/>
+        <point name="MP_MJ_02"/>
+        <point name="MP_OV_LB_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_MJ_BS_02"/>
+    <point name="MP_LA_LB_04"/>
+    <point name="MP_LB_01"/>
+    <point name="MP_LA_LB_01"/>
+    <point name="MP_MJ_02"/>
+    <point name="MP_OV_LB_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_SUSAN_3" resource="short_casino=casino_hotel=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SD_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SD_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_hotel=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_hotel=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_hotel=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_hotel=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_casino=casino_bar"/>
+      <MissionCompleteRequirement mission="short_casino=casino_ruletka_2"/>
+    </req>
+  </mission>
+  <mission name="short_casino=casino_ohrana" bounded="false" uniq="true" description="Доставка груза из Лебека в Сан-Диего. НУЖНО. фургон без маркировки." org="short_casino=casino_ohrana" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_LB_02" model="AIRCRAFT_PARTS"/>
+    <point name="MP_SD_05" finish=""/>
+    <dependences>
+      <parentFor mission="short_casino=casino_vip"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ohrana=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_casino=casino_ohrana=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_casino=casino_ohrana=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_KM_LB_01"/>
+        <point name="MP_BK_LB_01"/>
+        <point name="MP_OV_LB_01"/>
+        <point name="MP_LA_LB_02"/>
+        <point name="MP_LA_05"/>
+        <point name="MP_PD_02"/>
+        <point name="MP_OV_11"/>
+      </infochannel>
+    </channels>
+    <point name="MP_KM_LB_01"/>
+    <point name="MP_BK_LB_01"/>
+    <point name="MP_OV_LB_01"/>
+    <point name="MP_LA_LB_02"/>
+    <point name="MP_LA_05"/>
+    <point name="MP_PD_02"/>
+    <point name="MP_OV_11"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ohrana=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_casino=casino_ohrana=success=LiveDialog=decline"/>
+            <action name="short_casino=casino_vip" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_casino=casino_ohrana=success=LiveDialog=accept"/>
+            <action startmission="" name="short_casino=casino_vip"/>
+          </accept>
+          <point name="MP_SD_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SD_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ohrana=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_casino=casino_vip" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ohrana=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_casino=casino_vip" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ohrana=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_casino=casino_vip" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_ohrana=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_casino=casino_vip" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_casino=casino_hotel"/>
+      <MissionCompleteRequirement mission="short_casino=casino_bar"/>
+    </req>
+  </mission>
+  <mission name="short_casino=casino_vip" bounded="false" uniq="true" description="Груз со стороны Сан-Диего в направлении Темекьюлы. НУЖЕН тентованый полуприцеп без маркировки." org="short_casino=casino_vip" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_SD_03" model="AIRCRAFT_PARTS"/>
+    <point name="MP_SD_TM_01" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_vip=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_vip=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_vip=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_vip=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_casino=casino_generator" bounded="false" uniq="true" description="Груз из Викторвиля в Сан-Диего. НУЖЕН. фургон без маркировки." org="short_casino=casino_generator" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_VV_LA_03" model="AIRCRAFT_PARTS"/>
+    <point name="MP_SD_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_generator=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_casino=casino_generator=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_casino=casino_generator=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_BS_VV_01"/>
+        <point name="MP_BS_VV_02"/>
+        <point name="MP_LA_03"/>
+        <point name="MP_LA_05"/>
+        <point name="MP_TM_02"/>
+        <point name="MP_TM_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_BS_VV_01"/>
+    <point name="MP_BS_VV_02"/>
+    <point name="MP_LA_03"/>
+    <point name="MP_LA_05"/>
+    <point name="MP_TM_02"/>
+    <point name="MP_TM_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_SUSAN_3" resource="short_casino=casino_generator=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SD_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SD_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_generator=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_generator=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_generator=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_generator=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_casino=casino_vip"/>
+      <MissionCompleteRequirement mission="short_casino=casino_hotel"/>
+    </req>
+  </mission>
+  <mission name="short_casino=casino_seif" bounded="false" uniq="true" description="Груз из Мохаве в Сан-Диего. НУЖЕН. тентованый полуприцеп без маркировки." org="short_casino=casino_seif" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_MJ_01" model="AIRCRAFT_PARTS"/>
+    <point name="MP_SD_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_seif=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_casino=casino_seif=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_casino=casino_seif=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_MJ_BS_02"/>
+        <point name="MP_PD_09"/>
+        <point name="MP_PD_05"/>
+        <point name="MP_BK_07"/>
+        <point name="MP_MJ_LP_04"/>
+      </infochannel>
+    </channels>
+    <point name="MP_MJ_BS_02"/>
+    <point name="MP_PD_09"/>
+    <point name="MP_PD_05"/>
+    <point name="MP_BK_07"/>
+    <point name="MP_MJ_LP_04"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_SUSAN_3" resource="short_casino=casino_seif=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_SD_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_SD_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_seif=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_seif=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_seif=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_SUSAN_3" resource="short_casino=casino_seif=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_casino=casino_generator"/>
+    </req>
+  </mission>
+</missions>
+

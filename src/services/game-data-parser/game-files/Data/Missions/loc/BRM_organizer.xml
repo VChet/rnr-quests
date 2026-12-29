@@ -1,0 +1,101 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>BRM=ForfeitCargo</id>
+			<value_eng>Seized Cargo</value_eng>
+			<value>Конфискованный груз</value>
+		</entry>
+		<entry>
+			<id>BRM=WorldChampion</id>
+			<value_eng>Legendary Trucker</value_eng>
+			<value>Легендарный тракер</value>
+		</entry>
+		<entry>
+			<id>BRM=BrokenPhone</id>
+			<value_eng>Defective Phones</value_eng>
+			<value>Бракованные телефоны</value>
+		</entry>
+		<entry>
+			<id>BRM=LostInTranslate</id>
+			<value_eng>Lost in Translation</value_eng>
+			<value>Трудности перевода</value>
+		</entry>
+		<entry>
+			<id>BRM=Singer</id>
+			<value_eng>Scandalous Singer</value_eng>
+			<value>Скандальный певец</value>
+		</entry>
+		<entry>
+			<id>BRM=ConcertOrganization</id>
+			<value_eng>Preparation for the Concert</value_eng>
+			<value>Подготовка Концерта</value>
+		</entry>
+		<entry>
+			<id>BRM=MikeReturns</id>
+			<value_eng>Mike Is Back</value_eng>
+			<value>Возвращение Майка</value>
+		</entry>
+		<entry>
+			<id>BRM=HCompetitor</id>
+			<value_eng>Helping a Rival</value_eng>
+			<value>Помощь конкуренту</value>
+		</entry>
+		<entry>
+			<id>BRM=GirlsLike</id>
+			<value_eng>Girls Like Athletes</value_eng>
+			<value>Девушки любят спортсменов</value>
+		</entry>
+		<entry>
+			<id>BRM=VaxHole</id>
+			<value_eng>Unfortunate Mistake</value_eng>
+			<value>Досадная ошибка</value>
+		</entry>
+		<entry>
+			<id>BRM=PasDeliv</id>
+			<value_eng>Californian Brotherhood</value_eng>
+			<value>Калифорнийское братство</value>
+		</entry>
+		<entry>
+			<id>BRM=MysHit</id>
+			<value_eng>Mysterious Hitch-Hiker</value_eng>
+			<value>Загадочный попутчик</value>
+		</entry>
+		<entry>
+			<id>BRM=NewEngine</id>
+			<value_eng>New Engines</value_eng>
+			<value>Новые двигатели</value>
+		</entry>
+		<entry>
+			<id>BRM=LostJudge</id>
+			<value_eng>Lost Judge</value_eng>
+			<value>Потерянный судья</value>
+		</entry>
+		<entry>
+			<id>BRM=Promo</id>
+			<value_eng>Promo Action</value_eng>
+			<value>Промо-акция</value>
+		</entry>
+		<entry>
+			<id>BRM=LostTrl</id>
+			<value_eng>Lost Trailer</value_eng>
+			<value>Потерянный трейлер</value>
+		</entry>
+		<entry>
+			<id>BRM=WorldTour</id>
+			<value_eng>Tourist Program</value_eng>
+			<value>Туристическая программа</value>
+		</entry>
+		<entry>
+			<id>BRM=MRoman</id>
+			<value_eng>Brother Roman</value_eng>
+			<value>Кузен Роман</value>
+		</entry>
+		<entry>
+			<id>BRM=TOPDRIVER</id>
+			<value_eng>Carrier</value_eng>
+			<value>Перевозчик</value>
+		</entry>
+	</namespace>
+</loctable>

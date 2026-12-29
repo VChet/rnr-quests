@@ -1,0 +1,36 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>qDineev=bonus=customer</id>
+			<value_eng>Nick Trucking</value_eng>
+			<value>"Nick Trucking "</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport6=customer</id>
+			<value_eng>San Jose airport</value_eng>
+			<value>Аэропорт Сан-Хосе</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit2=customer</id>
+			<value_eng>Me</value_eng>
+			<value>Я</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit3=customer</id>
+			<value_eng>Me</value_eng>
+			<value>Я</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport8=customer</id>
+			<value_eng>"Redding's Builders"</value_eng>
+			<value>"Redding's Builders"</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport10=customer</id>
+			<value_eng>"Redding's Builders"</value_eng>
+			<value>"Redding's Builders"</value>
+		</entry>
+	</namespace>
+</loctable>

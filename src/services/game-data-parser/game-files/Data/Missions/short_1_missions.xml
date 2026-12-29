@@ -1,0 +1,1151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<missions>
+  <mission name="short_1=frukt_info_1" bounded="false" uniq="true" description="информ квест через газету выводящий на квест frukt_vstrecha и стартующий линейку про Фермера." org="short_1=frukt_info_1" dependByActivation="false" depend="false">
+    <channels>
+      <infochannel name="NewspaperChannel" resource="short_1=frukt_info_1=start=Newspaper">
+        <appear>
+          <action journal_active="" description="short_1=frukt_info_1=start=Newspaper=appear" time="60"/>
+        </appear>
+        <decline/>
+        <accept/>
+        <point name="MP_bar_Ok_01"/>
+        <point name="MP_bar_OkSc"/>
+        <point name="MP_Bar_manteca"/>
+        <point name="MP_bar_MT_MW_01"/>
+        <point name="MP_Bar_Ptrs_Mn_02"/>
+        <point name="MP_Room_Alturas_Bar"/>
+        <point name="MP_bar_BN_AL_01"/>
+        <point name="MP_bar_ST_AL_01"/>
+        <point name="MP_bar_RE_ST"/>
+        <point name="MP_bar_CF_RN"/>
+        <point name="MP_bar_RD"/>
+        <point name="MP_bar_RE_MD"/>
+        <point name="MP_bar_CF_SR"/>
+        <point name="MP_bar_scrt04"/>
+        <point name="MP_bar_OL"/>
+        <point name="MP_bar_WV_01"/>
+        <point name="MP_bar_eu_wv03"/>
+        <point name="MP_bar_BR_MD_01"/>
+        <point name="MP_bar_BI_BR_01"/>
+        <point name="MP_bar_LP_BI_01"/>
+        <point name="MP_bar_MJ_LP_01"/>
+        <point name="MP_Room_Bakersfield_Bar02"/>
+        <point name="MP_Room_Bakersfield_Bar"/>
+        <point name="MP_bar_Mr_Fr"/>
+        <point name="MP_Room_Ktlm_Ptrs_Bar"/>
+        <point name="MP_Bar_BK_LB_01"/>
+        <point name="MP_bar_MJ_BS_01"/>
+        <point name="MP_Bar_LA_LB_01"/>
+        <point name="MP_bar_VV_LA_01"/>
+        <point name="MP_Oxnard_Bar_01"/>
+        <point name="MP_Bar_OV_SB_01"/>
+        <point name="MP_Room_sd_tem_02_bar"/>
+        <point name="MP_Room_SD_SC_Bar"/>
+        <point name="MP_Room_SC_LA_Bar"/>
+        <point name="MP_Bar_SB_01"/>
+        <point name="MP_Room_SB_Atsc_Bar"/>
+        <point name="MP_Room_Ktlm_Atsc_Bar"/>
+        <point name="MP_Bar_Atsc"/>
+        <point name="MP_bar_sj_gf_01"/>
+        <point name="MP_bar_sf_sj_truckstop"/>
+        <point name="MP_bar_UK_01"/>
+        <point name="MP_bar_eu_lgt_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_bar_Ok_01"/>
+    <point name="MP_bar_OkSc"/>
+    <point name="MP_Bar_manteca"/>
+    <point name="MP_bar_MT_MW_01"/>
+    <point name="MP_Bar_Ptrs_Mn_02"/>
+    <point name="MP_Room_Alturas_Bar"/>
+    <point name="MP_bar_BN_AL_01"/>
+    <point name="MP_bar_ST_AL_01"/>
+    <point name="MP_bar_RE_ST"/>
+    <point name="MP_bar_CF_RN"/>
+    <point name="MP_bar_RD"/>
+    <point name="MP_bar_RE_MD"/>
+    <point name="MP_bar_CF_SR"/>
+    <point name="MP_bar_scrt04"/>
+    <point name="MP_bar_OL"/>
+    <point name="MP_bar_WV_01"/>
+    <point name="MP_bar_eu_wv03"/>
+    <point name="MP_bar_BR_MD_01"/>
+    <point name="MP_bar_BI_BR_01"/>
+    <point name="MP_bar_LP_BI_01"/>
+    <point name="MP_bar_MJ_LP_01"/>
+    <point name="MP_Room_Bakersfield_Bar02"/>
+    <point name="MP_Room_Bakersfield_Bar"/>
+    <point name="MP_bar_Mr_Fr"/>
+    <point name="MP_Room_Ktlm_Ptrs_Bar"/>
+    <point name="MP_Bar_BK_LB_01"/>
+    <point name="MP_bar_MJ_BS_01"/>
+    <point name="MP_Bar_LA_LB_01"/>
+    <point name="MP_bar_VV_LA_01"/>
+    <point name="MP_Oxnard_Bar_01"/>
+    <point name="MP_Bar_OV_SB_01"/>
+    <point name="MP_Room_sd_tem_02_bar"/>
+    <point name="MP_Room_SD_SC_Bar"/>
+    <point name="MP_Room_SC_LA_Bar"/>
+    <point name="MP_Bar_SB_01"/>
+    <point name="MP_Room_SB_Atsc_Bar"/>
+    <point name="MP_Room_Ktlm_Atsc_Bar"/>
+    <point name="MP_Bar_Atsc"/>
+    <point name="MP_bar_sj_gf_01"/>
+    <point name="MP_bar_sf_sj_truckstop"/>
+    <point name="MP_bar_UK_01"/>
+    <point name="MP_bar_eu_lgt_02"/>
+  </mission>
+  <mission name="short_1=frukt" bounded="false" uniq="true" description="Выход на квест frukt." org="short_1=frukt" dependByActivation="false" depend="false">
+    <quest_item QIVisit="" model="VISIT"/>
+    <point name="MP_PS_01" finish=""/>
+    <dependences>
+      <parentFor mission="short_1=frukt_2"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=frukt=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=frukt=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=frukt=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_PS_02"/>
+        <point name="MP_PS_MT_02"/>
+        <point name="MP_PS_04"/>
+        <point name="MP_KM_PT_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_PS_02"/>
+    <point name="MP_PS_MT_02"/>
+    <point name="MP_PS_04"/>
+    <point name="MP_KM_PT_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_KEVIN_1" resource="short_1=frukt=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_1=frukt=success=LiveDialog=decline"/>
+            <action name="short_1=frukt_2" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_1=frukt=success=LiveDialog=accept"/>
+            <action startmission="" name="short_1=frukt_2"/>
+          </accept>
+          <point name="MP_PS_01"/>
+          <add_item AddItemVehicle="" model="Dodge_Intrepid" color="1"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_PS_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+      <action name="short_1=frukt_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=frukt=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_1=frukt_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels/>
+      <action name="short_1=frukt_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=frukt=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_1=frukt_2" deactivatemission=""/>
+    </end>
+    <req>
+      <PlayerInformedAboutMissionRequirement mission="short_1=frukt_info_1"/>
+    </req>
+  </mission>
+  <mission name="short_1=frukt_2" bounded="false" uniq="true" description="Квест на доставку фруктов из Паттерсона в Окленд." org="short_1=frukt_2" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_PS_01" model="MELONS"/>
+    <point name="MP_motel_Ok_01" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=frukt_2=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=frukt_2=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=frukt_2=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=frukt_2=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_1=appricot_1" bounded="false" uniq="true" description="квест на доставку абрикосов из Паттерсона в Сан Хосе" org="short_1=appricot_1" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_PS_01" model="APRICOTS"/>
+    <point name="MP_SJ_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appricot_1=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=appricot_1=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=appricot_1=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_MT_SR_01"/>
+        <point name="MP_MT_SR_03"/>
+        <point name="MP_MT_02"/>
+        <point name="MP_MR_MT_01"/>
+        <point name="MP_MT_07"/>
+        <point name="MP_MR_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_MT_SR_01"/>
+    <point name="MP_MT_SR_03"/>
+    <point name="MP_MT_02"/>
+    <point name="MP_MR_MT_01"/>
+    <point name="MP_MT_07"/>
+    <point name="MP_MR_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appricot_1=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appricot_1=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appricot_1=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appricot_1=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_1=frukt_2"/>
+    </req>
+  </mission>
+  <mission name="short_1=navoz_1" bounded="false" uniq="true" description="доставка полуприцепа в Паттерсон со стороны Кеттелмен-Сити. НУЖНО, прицеп для сыпучих грузов без иконки и маркировки." org="short_1=navoz_1" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_FR_KM_04" model="AIRCRAFT_PARTS"/>
+    <point name="MP_PS_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=navoz_1=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=navoz_1=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=navoz_1=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SD_TM_01"/>
+        <point name="MP_KM_AT_01"/>
+        <point name="MP_FR_02"/>
+        <point name="MP_BK_FR_04"/>
+        <point name="MP_FR_KM_01"/>
+        <point name="MP_FR_KM_02"/>
+        <point name="MP_KM_03"/>
+        <point name="MP_KM_01"/>
+        <point name="MP_KM_LB_01"/>
+        <point name="MP_KM_PT_04"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SD_TM_01"/>
+    <point name="MP_KM_AT_01"/>
+    <point name="MP_FR_02"/>
+    <point name="MP_BK_FR_04"/>
+    <point name="MP_FR_KM_01"/>
+    <point name="MP_FR_KM_02"/>
+    <point name="MP_KM_03"/>
+    <point name="MP_KM_01"/>
+    <point name="MP_KM_LB_01"/>
+    <point name="MP_KM_PT_04"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=navoz_1=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=navoz_1=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=navoz_1=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=navoz_1=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=navoz_1=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_1=frukt_2"/>
+    </req>
+  </mission>
+  <mission name="short_1=appls_1" bounded="false" uniq="true" description="задание на доставку груза яблок в Минден." org="short_1=appls_1" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_RE_MD_02" model="APPLES"/>
+    <point name="MP_MD_03" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appls_1=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=appls_1=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=appls_1=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_RE_MD_04"/>
+        <point name="MP_RE_MD_01"/>
+        <point name="MP_RE_04"/>
+        <point name="MP_CF_RN_01"/>
+        <point name="MP_RE_02"/>
+        <point name="MP_MD_01"/>
+        <point name="MP_BR_MD_01"/>
+        <point name="MP_RE_ST_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_RE_MD_04"/>
+    <point name="MP_RE_MD_01"/>
+    <point name="MP_RE_04"/>
+    <point name="MP_CF_RN_01"/>
+    <point name="MP_RE_02"/>
+    <point name="MP_MD_01"/>
+    <point name="MP_BR_MD_01"/>
+    <point name="MP_RE_ST_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appls_1=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appls_1=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appls_1=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appls_1=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=appls_1=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_1=navoz_1"/>
+      <MissionCompleteRequirement mission="short_1=appricot_1"/>
+    </req>
+  </mission>
+  <mission name="short_1=himia" bounded="false" uniq="true" description="Прицеп с химикатами из Сан-Диего в Паттерсон. НУЖНО- контейнеровоз без маркировок." org="short_1=himia" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_SD_01" model="AIRCRAFT_PARTS"/>
+    <point name="MP_PS_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=himia=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=himia=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=himia=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SD_05"/>
+        <point name="MP_SD_04"/>
+        <point name="MP_SD_07"/>
+        <point name="MP_SD_TM_01"/>
+        <point name="MP_SD_TM_02"/>
+        <point name="MP_SD_SC_01"/>
+        <point name="MP_SD_SC_02"/>
+        <point name="MP_SC_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SD_05"/>
+    <point name="MP_SD_04"/>
+    <point name="MP_SD_07"/>
+    <point name="MP_SD_TM_01"/>
+    <point name="MP_SD_TM_02"/>
+    <point name="MP_SD_SC_01"/>
+    <point name="MP_SD_SC_02"/>
+    <point name="MP_SC_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=himia=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=himia=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=himia=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=himia=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=himia=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_1=appls_1"/>
+      <MissionCompleteRequirement mission="short_1=navoz_1"/>
+    </req>
+  </mission>
+  <mission name="short_1=many" bounded="false" uniq="true" description="информ квест на many_2" org="short_1=many" dependByActivation="false" depend="false">
+    <quest_item QIVisit="" model="VISIT"/>
+    <point name="MP_Bar_Ptrs_Mn_02" finish=""/>
+    <dependences>
+      <parentFor mission="short_1=many_2"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=many=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=many=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=many=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_KM_PT_03"/>
+        <point name="MP_PS_MT_01"/>
+        <point name="MP_PS_01"/>
+        <point name="MP_KM_PT_02"/>
+        <point name="MP_KM_PT_04"/>
+      </infochannel>
+    </channels>
+    <point name="MP_KM_PT_03"/>
+    <point name="MP_PS_MT_01"/>
+    <point name="MP_PS_01"/>
+    <point name="MP_KM_PT_02"/>
+    <point name="MP_KM_PT_04"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="InBarTalkChannel" npc="ID_KEVIN_1" resource="short_1=many=success=InBarTalk" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_1=many=success=InBarTalk=decline"/>
+            <action name="short_1=many_2" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_1=many=success=InBarTalk=accept"/>
+            <action startmission="" name="short_1=many_2"/>
+          </accept>
+          <point name="MP_Bar_Ptrs_Mn_02"/>
+          <add_item AddItemVehicle="" model="Dodge_Intrepid" color="1"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_Bar_Ptrs_Mn_02"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+      <action name="short_1=many_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=many=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_1=many_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels/>
+      <action name="short_1=many_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=many=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_1=many_2" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_1=himia"/>
+      <MissionCompleteRequirement mission="short_1=appls_1"/>
+    </req>
+  </mission>
+  <mission name="short_1=many_2" bounded="false" uniq="true" description="&quot;визит&quot; из Паттерсона в Мерсед." org="short_1=many_2" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_PS_01" model="APPLES"/>
+    <point name="MP_MR_01" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_KEVIN_1" resource="short_1=many_2=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_MR_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MR_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=many_2=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=many_2=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=many_2=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_1=wine_info" bounded="false" uniq="true" description="информ квест через СВ-Радио на wine_3" org="short_1=wine_info" dependByActivation="false" depend="false">
+    <quest_item QIVisit="" model="VISIT"/>
+    <point name="MP_Bar_Ptrs_Mn_02" finish=""/>
+    <dependences>
+      <parentFor mission="short_1=copy_wine_3"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_info=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=wine_info=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=wine_info=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SF_04"/>
+        <point name="MP_OK_02"/>
+        <point name="MP_OK_03"/>
+        <point name="MP_SF_SJ_02"/>
+        <point name="MP_SF_SJ_01"/>
+        <point name="MP_SF_02"/>
+        <point name="MP_MT_SR_01"/>
+        <point name="MP_Ok_Sr_01"/>
+        <point name="MP_MT_SR_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SF_04"/>
+    <point name="MP_OK_02"/>
+    <point name="MP_OK_03"/>
+    <point name="MP_SF_SJ_02"/>
+    <point name="MP_SF_SJ_01"/>
+    <point name="MP_SF_02"/>
+    <point name="MP_MT_SR_01"/>
+    <point name="MP_Ok_Sr_01"/>
+    <point name="MP_MT_SR_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="InBarTalkChannel" npc="ID_KEVIN_1" resource="short_1=wine_info=success=InBarTalk" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_1=wine_info=success=InBarTalk=decline"/>
+            <action name="short_1=copy_wine_3" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_1=wine_info=success=InBarTalk=accept"/>
+            <action startmission="" name="short_1=copy_wine_3"/>
+          </accept>
+          <point name="MP_Bar_Ptrs_Mn_02"/>
+          <add_item AddItemVehicle="" model="Dodge_Intrepid" color="1"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_Bar_Ptrs_Mn_02"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+      <action name="short_1=copy_wine_3" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_info=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_1=copy_wine_3" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels/>
+      <action name="short_1=copy_wine_3" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_info=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_1=copy_wine_3" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_1=himia"/>
+      <MissionCompleteRequirement mission="short_1=many_2"/>
+    </req>
+  </mission>
+  <mission name="short_1=copy_wine_3" bounded="false" uniq="true" description="Прицеп из Паттерсона в Мантику." org="short_1=copy_wine_3" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_PS_01" model="PLUMS"/>
+    <point name="MP_MT_10" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=copy_wine_3=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=copy_wine_3=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=copy_wine_3=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=copy_wine_3=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=copy_wine_3=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_1=wine_4" bounded="false" uniq="true" description="ЗДЕСЬ КАРТИНКА. Прицеп с готовым вином из Мантеки в Паттерсон. НУЖЕН тентованый прицеп без маркировки." org="short_1=wine_4" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_MT_10" model="WINE"/>
+    <point name="MP_PS_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_4=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=wine_4=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=wine_4=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_MR_01"/>
+        <point name="MP_Mc_Fr_01"/>
+        <point name="MP_FR_03"/>
+        <point name="MP_FR_KM_01"/>
+        <point name="MP_FR_KM_02"/>
+        <point name="MP_BK_FR_01"/>
+        <point name="MP_KM_LB_02"/>
+        <point name="MP_BK_MJ_02"/>
+        <point name="MP_KM_AT_01"/>
+        <point name="MP_MJ_LP_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_MR_01"/>
+    <point name="MP_Mc_Fr_01"/>
+    <point name="MP_FR_03"/>
+    <point name="MP_FR_KM_01"/>
+    <point name="MP_FR_KM_02"/>
+    <point name="MP_BK_FR_01"/>
+    <point name="MP_KM_LB_02"/>
+    <point name="MP_BK_MJ_02"/>
+    <point name="MP_KM_AT_01"/>
+    <point name="MP_MJ_LP_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_KEVIN_1" resource="short_1=wine_4=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_PS_01"/>
+          <add_item AddItemVehicle="" model="Dodge_Intrepid" color="1"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_PS_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_4=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_4=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_4=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_4=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_1=copy_wine_3"/>
+    </req>
+  </mission>
+  <mission name="short_1=wine_5" bounded="false" uniq="true" description="Повторяющийся квест на доставку плодового сырья для вина из Паттерсона в Мантику. НУЖЕН тентованый прицеп без маркировки или с маркировкой компании &quot;Mitchell's Apple&quot;." org="short_1=wine_5" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_PS_01" model="WINE"/>
+    <point name="MP_MT_10" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_5=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_1=wine_5=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_1=wine_5=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_OK_03"/>
+        <point name="MP_MT_SR_01"/>
+        <point name="MP_MT_01"/>
+        <point name="MP_MR_MT_01"/>
+        <point name="MP_KM_PT_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_OK_03"/>
+    <point name="MP_MT_SR_01"/>
+    <point name="MP_MT_01"/>
+    <point name="MP_MR_MT_01"/>
+    <point name="MP_KM_PT_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_5=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_5=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_5=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_5=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_KEVIN_1" resource="short_1=wine_5=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_1=wine_4"/>
+    </req>
+  </mission>
+</missions>
+

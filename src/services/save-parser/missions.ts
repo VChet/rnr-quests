@@ -1,6 +1,9 @@
 import { getQuestData } from "@/helpers/quests";
+import infoMissionIds from "@/services/game-data-parser/extracted/info-mission-ids.json";
 import type { Quest } from "@/types/quests";
 import type { MissionLogEntry, MissionType } from "@/types/save-parser";
+
+const infoMissionIdSet = new Set(infoMissionIds);
 
 export type MissionStatus = "completed" | "failed" | "active" | "recorded";
 export interface SavedMission {
@@ -14,7 +17,7 @@ export interface SavedMission {
 
 export function getMissionType(id: SavedMission["id"]): MissionType {
   if (/^(?:m\d+|sc\d+)$/i.test(id)) return "story";
-  if (id.includes("info")) return "info";
+  if (infoMissionIdSet.has(id)) return "info";
   if (id.includes("=")) return "side";
   return "unknown";
 }

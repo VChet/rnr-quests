@@ -1,0 +1,66 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		newspaper
+		<entry>
+			<id>altman_4=most_info=start=Newspaper</id>
+			<value_eng>Redding Construction development company is looking for a driver to take a CAD 305 bulldozer from Sacramento to Redding. The pay is standard. The semitrailer is already loaded, and can be found on highway 80, at the entrance to Sacramento, coming from Colfax.</value_eng>
+			<value>Компания "Redding's builders" заплатит за доставку бульдозера CAD 305 из промзоны г. Сакраменто в г. Реддинг. Полуприцеп с подготовленным для транспортировки бульдозером находится на 80-ом, на въезде в Сакраменто со стороны Колфакса.</value>
+		</entry>
+		<entry>
+			<id>altman_4=most_info=start=Newspaper header</id>
+			<value_eng>Trucker needed to transport construction machinery</value_eng>
+			<value>Ищем водителя для доставки строительной техники</value>
+		</entry>
+		<entry>
+			<id>altman_4=poezd_info=start=Newspaper</id>
+			<value_eng>Greetings from Caltrak company! "The roads got to roll" -- that's our motto, and if you share our passion we'll be glad to welcome you as our part-time partner! We work hard to make sure our railroad service is the best in California! Are you an experienced driver? Do you have disciplined? Do you know the value of time? If your answer to all these questions is "Hell yeah!", then we need you at the Orland city warehouse right away! We require a tanker truck of diesel fuel to be taken to Colfax, and you are the best person for the job! Don't waste any time! And remember -- the roads got to roll!</value_eng>
+			<value>Вас приветствует компания "Caltrak"! Девиз нашей компании: "Дороги должны катиться". И для этого наши поезда должны получать достаточное количество топлива вовремя и в тех местах, где это необходимо. Вы опытный водитель? Вы дисциплинированы? Вы знаете цену времени? Если ответ на эти вопросы - "да", отправляйтесь к городскому складу в Орленде. Там вас будет ждать готовый к транспортировке груз прекрасного дизельного топлива для наших поездов в Колфаксе. И помните - "Дороги должны катиться"!</value>
+		</entry>
+		<entry>
+			<id>altman_4=poezd_info=start=Newspaper header</id>
+			<value_eng>A reliable man for a good job</value_eng>
+			<value>Надежный человек для хорошей работы</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_1=start=Newspaper</id>
+			<value_eng>Redding Construction development company is looking for a trucker to take a load of construction waste from Redding. The fully loaded dumper will be parked at the intersection of highways 5 and the 299. From there it must be delivered to Colfax for processing. Upon delivery, contact Thomas Smith, whose frequency will be enclosed in the waybill left in the dumper.</value_eng>
+			<value>Компания "Redding's builders" наймет водителя для вывоза строительного мусора с территории города Реддинг. Полностью загруженный и готовый к транспортировке самосвал будет запаркован возле пересечения 5-ого и 299-ого. Мусор должен быть доставлен в город Колфакс для дальнейшей утилизации. По прибытии, необходимо отчитаться Томасу Смиту. Частота его СВ-радио указана в накладной, приложенной к грузу.</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_1=start=Newspaper header</id>
+			<value_eng>Construction waste disposal</value_eng>
+			<value>Вывоз строительного мусора</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_2=start=Newspaper</id>
+			<value_eng>Standish City Hall is looking for a driver with a truck to remove household waste from the Weekend CV Park. The waste products are packed in hermetically sealed containers and will be left at the park's entrance. They should be taken to Colfax for processing. Upon delivery, contact Thomas Smith, whose frequency will be enclosed in the waybill accompanying the cargo.</value_eng>
+			<value>Мэрия города Стэндиш предлагает подряд на вывоз бытовых отходов кемпинга "Days End RV Park". Отходы упакованы в герметичные контейнеры и будут выставлены на въезде в кемпинг. Отходы нужно доставить в город Колфакс для дальнейшей переработки. О доставке сообщить Томасу Смиту через СВ-радио. Частота указана в накладной, приложенной к грузу.</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_2=start=Newspaper header</id>
+			<value_eng>Household waste disposal</value_eng>
+			<value>Вывоз бытового мусора</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_3=start=Newspaper</id>
+			<value_eng>Reno City Hall is looking for a driver for transportation of waste products -- mainly non-food products that were left after a concert. City administration is paying for this cargo to be taken to Colfax as soon as possible. The fully loaded dumper will be left at the intersection of highways 80 and 395. Upon delivery, contact Thomas Smith, whose frequency will be enclosed in the waybill that is waiting with the cargo.</value_eng>
+			<value>Мэрия города Рино ищет водителя для эвакуации мусора. Просим учесть, что по большей части, это непищевые отходы, оставшиеся после проведения музыкального шоу. Это значит, что срочности в вывозе не наблюдается, но администрация заинтересована в том, чтобы эти отходы покинули город в ближайшее время и отправились в Колфакс. Самосвал с мусором будет находиться на пересечении 80-ого и 395-ого. При доставке свяжитесь с Томасом Смитом посредством СВ-радио. Частоту его радиостанции вы сможете узнать из накладной, приложенной к грузу.</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_3=start=Newspaper header</id>
+			<value_eng>Waste disposal</value_eng>
+			<value>Вывоз мусора</value>
+		</entry>
+		<entry>
+			<id>altman_4=shina=start=Newspaper</id>
+			<value_eng>A maintenance garage located at the truck stop between Bishop and Bridgeport is looking for a driver to remove a load of used tires. The cargo has been loaded onto a trailer at the truck stop entrance, from where it should be taken to the junkyard in Mi-Wuk Village. When the delivery is complete, report to the junkyard manager, Robert Johnson.</value_eng>
+			<value>Ремонтная мастерская, расположенная на тракстопе между Бишопом и Бриджпортом, ищет водителя для вывоза б/у покрышек. Груз выставлен на въезде на тракстоп и ждет, пока его доставят на автомобильное кладбище в Ми-Вук Виллидж. О доставке сообщите директору кладбища, Роберту Джонсону.</value>
+		</entry>
+		<entry>
+			<id>altman_4=shina=start=Newspaper header</id>
+			<value_eng>Used tires</value_eng>
+			<value>Вывоз покрышек</value>
+		</entry>
+	</namespace>
+</loctable>

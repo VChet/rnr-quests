@@ -1,0 +1,31 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>short_port=musor_4=customer</id>
+			<value_eng>"San Jose police department".</value_eng>
+			<value>"Полицейский департамент Сан-Хосе".</value>
+		</entry>
+		<entry>
+			<id>short_port=musor_5=customer</id>
+			<value_eng>"Poseidon oil inc"</value_eng>
+			<value>"Poseidon oil inc"</value>
+		</entry>
+		<entry>
+			<id>short_port=wine_2=customer</id>
+			<value_eng>"Temecula Old Wine"</value_eng>
+			<value>"Temecula Old Wine"</value>
+		</entry>
+		<entry>
+			<id>short_port=truba=customer</id>
+			<value_eng>"Nick Trucking"</value_eng>
+			<value>"Nick Trucking"</value>
+		</entry>
+		<entry>
+			<id>short_port=avto_2=customer</id>
+			<value_eng>"Nippon Hydro Ltd."</value_eng>
+			<value>"Nippon Hydro Ltd."</value>
+		</entry>
+	</namespace>
+</loctable>

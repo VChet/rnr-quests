@@ -1,0 +1,76 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		newspaper
+		<entry>
+			<id>qDineev=qTransportInfo1=start=Newspaper</id>
+			<value_eng>After an incident this Friday which left almost half the city without electricity for much of the weekend, the government has finally decided to replace one of the turbines at the Oakland power station. The turbine itself is already prepared for transportation.</value_eng>
+			<value>После пятничной аварии, оставившей часть города без света почти на половину уикенда, власти, наконец, приняли решение заменить одну из турбин орлендской электростанции. Она ожидает транспортировки из Окленда.</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransportInfo1=start=Newspaper header</id>
+			<value_eng>Malfunctioning turbine to be replaced</value_eng>
+			<value>Неисправная турбина будет заменена</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport4=success=Newspaper</id>
+			<value_eng>A giant octopus became the star of the show and a new attraction in the Swimming Together aquarium in San Jose. So many people are hoping to swim with this wonder of nature that the creature won't have even a minute's loneliness before the end of the next month. Meanwhile, a doctor from a nearby clinic, who wished to remain anonymous, remarked that "soon there will be several idiots less in San Jose".</value_eng>
+			<value>Гигантский осьминог стал новой приманкой для любителей острых ощущений и гвоздем программы в аквариуме "Ныряем вместе!" в Сан-Хосе. Очередь на ныряние к спруту расписана на месяц вперед, в то время как врач близлежащей больницы, пожелавший остаться неизвестным, отметил, что "скоро в Сан-Хосе станет еще на несколько идиотов меньше".</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport4=success=Newspaper header</id>
+			<value_eng>New attraction in the aquarium</value_eng>
+			<value>Новый аттракцион в аквариуме</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransportInfo2=start=Newspaper</id>
+			<value_eng>The preparations for the upcoming festival in Bishop are in full swing, with the amount of tourists visiting this year estimated at over thirty thousand. Mule racing has become a popular attraction in the recent years. San Clemente's stud farm got an order for several dozen mules, which are scheduled to be transported to Bishop in the near future.</value_eng>
+			<value>Вовсю идет подготовка к очередному фестивалю в Бишопе, на который, как ожидается, съедутся более 30000 туристов. Гонки на мулах стали известной достопримечательностью этого города. Конный завод в Сан-Клементе получил заказ на поставку нескольких десятков мулов, которые будут перевезены в Бишоп в ближайшее время.</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransportInfo2=start=Newspaper header</id>
+			<value_eng>Annual festival in Bishop</value_eng>
+			<value>Подготовка к ежегодному фестивалю в Бишопе</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport6=success=Newspaper</id>
+			<value_eng>Thanks to the timely delivery of spare parts, the San Jose Airport has resumed its regular flight schedule. The contract was given to Nick Trucking company, which handled the urgent and delicate delivery brilliantly.</value_eng>
+			<value>Благодаря своевременно доставленным запчастям, полеты авиалайнеров были возобновлены из аэропорта Сан-Хосе. Контракт был заключен с фирмой "Nick Trucking", с блеском осуществившей срочную перевозку.</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport6=success=Newspaper header</id>
+			<value_eng>Flights resumed</value_eng>
+			<value>Полеты возобновлены</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy4=success=Newspaper</id>
+			<value_eng>It is still unclear how the trailer full of illegal immigrants arrived in Alturas, which is a great distance from Mexico. Most likely it was taken there by a private transport company. The police are still investigating the case.</value_eng>
+			<value>Пока непонятно, как трейлер, битком набитый нелегальными иммигрантами, оказался в Альтурасе, на большом расстоянии от Мексики - скорее всего, он был доставлен одной из мелких транспортных фирм. Полиция ведет расследование.</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy4=success=Newspaper header</id>
+			<value_eng>Trailer filled with illegals found in Alturas</value_eng>
+			<value>Трейлер с нелегальными мигрантами обнаружен в Альтурасе</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit2=start=Newspaper</id>
+			<value_eng>As is usual this time of year, the scenic view in the forest vale between Burney and Redding attracts droves of tourists, thanks to the magnificent scenery. The beautiful forested hills stretch as far as the eye can see, and will leave you breathless.</value_eng>
+			<value>Как и всегда в это время года, смотровая площадка в лесной долине по дороге между Берни и Реддингом привлекает многих туристов, благодаря красивому виду, открывающемуся с нее. Вид на поросшие лесом холмы - один из немногих уголков дикой природы, оставшихся в наше время и почти не затронутых цивилизацией, не оставит вас равнодушным.</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit2=start=Newspaper header</id>
+			<value_eng>Scene of virgin nature</value_eng>
+			<value>Уголок первозданной природы</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit3=start=Newspaper</id>
+			<value_eng>The oldest functioning sailing ship, the Star of India, will be spending the next several weeks moored in the city docks. The citizens of  San Diego are invited to come down to the shipyard and witness this veritable living legend firsthand. The ship, built in 1861, is a remnant of an age when such ships ensured the city's prosperity. It now belongs to the sea museum and may be considered the newest symbol of San Diego.</value_eng>
+			<value>В гавани Сан-Диего обязательно стоит увидеть парусный корабль "Звезда Индии", самый старый корабль из ныне функционирующих - он был построен еще в 1861 году. Сейчас он принадлежит морскому музею и является одним из символов Сан-Диего - реликт эпохи, когда такие корабли были залогом процветания города.</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit3=start=Newspaper header</id>
+			<value_eng>The Star of India</value_eng>
+			<value>Звезда Индии</value>
+		</entry>
+	</namespace>
+</loctable>

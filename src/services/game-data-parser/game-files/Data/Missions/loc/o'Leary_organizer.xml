@@ -1,0 +1,171 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>o'Leary=koleso_n</id>
+			<value_eng>Traveling truck service</value_eng>
+			<value>Выездной автосервис</value>
+		</entry>
+		<entry>
+			<id>o'Leary=car_helper</id>
+			<value_eng>Repair work</value_eng>
+			<value>Крепежные работы</value>
+		</entry>
+		<entry>
+			<id>o'Leary=girl_helper</id>
+			<value_eng>A good guy</value_eng>
+			<value>Хороший парень</value>
+		</entry>
+		<entry>
+			<id>o'Leary=kofe_girl</id>
+			<value_eng>A cup of coffee</value_eng>
+			<value>Чашечка кофе</value>
+		</entry>
+		<entry>
+			<id>o'Leary=lunch_n</id>
+			<value_eng>Health food</value_eng>
+			<value>Вкусная и здоровая пища</value>
+		</entry>
+		<entry>
+			<id>o'Leary=cinema</id>
+			<value_eng>To the movies</value_eng>
+			<value>В кино</value>
+		</entry>
+		<entry>
+			<id>o'Leary=cinema_2</id>
+			<value_eng>The premier</value_eng>
+			<value>Премьерный показ</value>
+		</entry>
+		<entry>
+			<id>o'Leary=biliard</id>
+			<value_eng>A game of pool</value_eng>
+			<value>На бильярде</value>
+		</entry>
+		<entry>
+			<id>o'Leary=golden_gate</id>
+			<value_eng>Golden Gate</value_eng>
+			<value>Золотые Ворота</value>
+		</entry>
+		<entry>
+			<id>o'Leary=big_gonki_1</id>
+			<value_eng>O'Leary in Standish</value_eng>
+			<value>В Стэндиш за О'Лири</value>
+		</entry>
+		<entry>
+			<id>o'Leary=big_gonki2</id>
+			<value_eng>Monster Truck show</value_eng>
+			<value>Monster Truck шоу</value>
+		</entry>
+		<entry>
+			<id>o'Leary=koncert_3</id>
+			<value_eng>O'Leary in Barstow</value_eng>
+			<value>В Барстоу за О'Лири</value>
+		</entry>
+		<entry>
+			<id>o'Leary=koncert_4</id>
+			<value_eng>Country music</value_eng>
+			<value>Кантри</value>
+		</entry>
+		<entry>
+			<id>o'Leary=bowling_n</id>
+			<value_eng>On the way to Bridgeport</value_eng>
+			<value>По дороге в Бриджпорт</value>
+		</entry>
+		<entry>
+			<id>o'Leary=bowling_2_n</id>
+			<value_eng>Bowling</value_eng>
+			<value>Боулинг</value>
+		</entry>
+		<entry>
+			<id>o'Leary=truks_nn</id>
+			<value_eng>On the way to Colfax</value_eng>
+			<value>По дороге в Колфакс</value>
+		</entry>
+		<entry>
+			<id>o'Leary=truks_2</id>
+			<value_eng>Hit that ball!</value_eng>
+			<value>Бей по мячу!</value>
+		</entry>
+		<entry>
+			<id>o'Leary=prezent</id>
+			<value_eng>Family business</value_eng>
+			<value>Дела семейные</value>
+		</entry>
+		<entry>
+			<id>o'Leary=retro_n</id>
+			<value_eng>Origins</value_eng>
+			<value>К истокам</value>
+		</entry>
+		<entry>
+			<id>o'Leary=drunk</id>
+			<value_eng>Trucker party</value_eng>
+			<value>Вечеринка по-тракерски</value>
+		</entry>
+		<entry>
+			<id>o'Leary=beach</id>
+			<value_eng>To the bar for O'Leary</value_eng>
+			<value>В бар за О'Лири</value>
+		</entry>
+		<entry>
+			<id>o'Leary=beach_2</id>
+			<value_eng>California mojitos</value_eng>
+			<value>Калифорнийский мохито</value>
+		</entry>
+		<entry>
+			<id>o'Leary=real_carnival_2</id>
+			<value_eng>Carnival in Manteca</value_eng>
+			<value>Карнавал в Мантике</value>
+		</entry>
+		<entry>
+			<id>o'Leary=rancho</id>
+			<value_eng>Deadwood ranch</value_eng>
+			<value>Ранчо "Deadwood"</value>
+		</entry>
+		<entry>
+			<id>o'Leary=hello_nick</id>
+			<value_eng>Cool guy</value_eng>
+			<value>Крутому парню</value>
+		</entry>
+		<entry>
+			<id>o'Leary=shar</id>
+			<value_eng>Meeting with Dorothy</value_eng>
+			<value>На встречу с Дороти</value>
+		</entry>
+		<entry>
+			<id>o'Leary=shar_2</id>
+			<value_eng>Flying high</value_eng>
+			<value>С высоты птичьего полета</value>
+		</entry>
+		<entry>
+			<id>o'Leary=koncert</id>
+			<value_eng>On the way to San Diego</value_eng>
+			<value>По дороге в Сан-Диего</value>
+		</entry>
+		<entry>
+			<id>o'Leary=koncert_2</id>
+			<value_eng>Lullaby</value_eng>
+			<value>Колыбельная</value>
+		</entry>
+		<entry>
+			<id>o'Leary=chiken</id>
+			<value_eng>Forbidden fruit</value_eng>
+			<value>Запретный плод</value>
+		</entry>
+		<entry>
+			<id>o'Leary=carnival</id>
+			<value_eng>On the way to Reno</value_eng>
+			<value>По дороге в Рино</value>
+		</entry>
+		<entry>
+			<id>o'Leary=carnival_2</id>
+			<value_eng>Bar raid</value_eng>
+			<value>Барный рейд</value>
+		</entry>
+		<entry>
+			<id>o'Leary=tatoo</id>
+			<value_eng>Tattoo</value_eng>
+			<value>Тату</value>
+		</entry>
+	</namespace>
+</loctable>

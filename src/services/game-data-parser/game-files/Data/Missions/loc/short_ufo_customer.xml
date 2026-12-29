@@ -1,0 +1,66 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>short_ufo=ufo_lift=customer</id>
+			<value_eng>Majestic 13</value_eng>
+			<value>"Маджестик-13"</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_lift_2=customer</id>
+			<value_eng>Majestic 13</value_eng>
+			<value>"Маджестик-13"</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_animal=customer</id>
+			<value_eng>Majestic 13.</value_eng>
+			<value>"Маджестик-13".</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_rosuel=customer</id>
+			<value_eng>Majestic 13.</value_eng>
+			<value>"Маджестик-13 ".</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_eqip=customer</id>
+			<value_eng>Majestic 13.</value_eng>
+			<value>"Маджестик-13".</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_disk=customer</id>
+			<value_eng>Majestic 13.</value_eng>
+			<value>"Маджестик-13".</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_lab=customer</id>
+			<value_eng>Majestic 13.</value_eng>
+			<value>"Маджестик-13".</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_art=customer</id>
+			<value_eng>Majestic 13</value_eng>
+			<value>"Маджестик-13"</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_shar=customer</id>
+			<value_eng>Majestic 13</value_eng>
+			<value>"Маджестик-13"</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_list=customer</id>
+			<value_eng>Majestic 13.</value_eng>
+			<value>"Маджестик 13".</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_grunt=customer</id>
+			<value_eng>Majestic 13</value_eng>
+			<value>"Маджестик-13"</value>
+		</entry>
+		<entry>
+			<id>short_ufo=ufo_ot"ezd=customer</id>
+			<value_eng>Majestic 13</value_eng>
+			<value>"Маджестик-13"</value>
+		</entry>
+	</namespace>
+</loctable>

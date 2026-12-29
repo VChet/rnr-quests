@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<org>
+  <element name="short_avtoservis=avto_shina" description="short_avtoservis=avto_shina" importance="true" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="urgent"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_avtoservis=avto_shina=finish"/>
+    <fail_timeout_pickup description="short_avtoservis=avto_shina=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_avtoservis=avto_shina=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_shina=fail_damaged"/>
+    <decline description="short_avtoservis=avto_shina=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_lift" description="short_avtoservis=avto_lift" importance="false" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_avtoservis=avto_lift=finish"/>
+    <fail_timeout_pickup description="short_avtoservis=avto_lift=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_avtoservis=avto_lift=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_lift=fail_damaged"/>
+    <decline description="short_avtoservis=avto_lift=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_vint" description="short_avtoservis=avto_vint" importance="false" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="1.2" rank="1" rating="1"/>
+    <forfeit money="1.2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_pickup description="short_avtoservis=avto_vint=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_avtoservis=avto_vint=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_vint=fail_damaged"/>
+    <decline description="short_avtoservis=avto_vint=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_uaguar" description="short_avtoservis=avto_uaguar" importance="false" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="2.5" rank="1" rating="1"/>
+    <forfeit money="2.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_avtoservis=avto_uaguar=finish"/>
+    <fail_timeout_complete description="short_avtoservis=avto_uaguar=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_uaguar=fail_damaged"/>
+    <decline description="short_avtoservis=avto_uaguar=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_jeep" description="short_avtoservis=avto_jeep" importance="false" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_avtoservis=avto_jeep=finish"/>
+    <fail_timeout_pickup description="short_avtoservis=avto_jeep=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_avtoservis=avto_jeep=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_jeep=fail_damaged"/>
+    <decline description="short_avtoservis=avto_jeep=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_baggy" description="short_avtoservis=avto_baggy" importance="false" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_pickup description="short_avtoservis=avto_baggy=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_avtoservis=avto_baggy=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_baggy=fail_damaged"/>
+    <decline description="short_avtoservis=avto_baggy=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_retro" description="short_avtoservis=avto_retro" importance="false" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="2.2" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_avtoservis=avto_retro=finish"/>
+    <fail_timeout_complete description="short_avtoservis=avto_retro=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_retro=fail_damaged"/>
+    <decline description="short_avtoservis=avto_retro=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_bolid" description="short_avtoservis=avto_bolid" importance="false" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_avtoservis=avto_bolid=finish"/>
+    <fail_timeout_pickup description="short_avtoservis=avto_bolid=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_avtoservis=avto_bolid=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_bolid=fail_damaged"/>
+    <decline description="short_avtoservis=avto_bolid=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_plazma" description="short_avtoservis=avto_plazma" importance="false" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="1.5" rank="2" rating="1"/>
+    <forfeit money="1.5" rank="2" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_avtoservis=avto_plazma=finish"/>
+    <fail_timeout_pickup description="short_avtoservis=avto_plazma=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_avtoservis=avto_plazma=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_plazma=fail_damaged"/>
+    <decline description="short_avtoservis=avto_plazma=decline"/>
+  </element>
+  <element name="short_avtoservis=avto_bmp" description="short_avtoservis=avto_bmp" importance="true" type="trailerClientDelivery" customer_npc="ID_CHARLES_3">
+    <reward money="3" rank="1.5" rating="1"/>
+    <forfeit money="3" rank="1.5" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_avtoservis=avto_bmp=finish"/>
+    <fail_timeout_pickup description="short_avtoservis=avto_bmp=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_avtoservis=avto_bmp=fail_timeout_complete"/>
+    <fail_damaged description="short_avtoservis=avto_bmp=fail_damaged"/>
+    <decline description="short_avtoservis=avto_bmp=decline"/>
+  </element>
+</org>
+

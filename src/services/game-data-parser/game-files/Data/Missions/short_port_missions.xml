@@ -1,0 +1,1055 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<missions>
+  <mission name="short_port=musor_4" bounded="false" uniq="true" description="Доставка прицепа из Сан_Хосе в Окленд." org="short_port=musor_4" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_SF_SJ_03" model="COMPUTER_DISKS"/>
+    <point name="MP_OK_02" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="NewspaperChannel" resource="short_port=musor_4=start=Newspaper">
+        <appear>
+          <action journal_active="" description="short_port=musor_4=start=Newspaper=appear" time="60"/>
+        </appear>
+        <decline>
+          <action journal="" description="short_port=musor_4=start=Newspaper=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_port=musor_4=start=Newspaper=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_bar_Ok_01"/>
+        <point name="MP_Bar_Gf_Atsc"/>
+        <point name="MP_bar_sf_sj_truckstop"/>
+        <point name="MP_Bar_SF_UK_01"/>
+        <point name="MP_bar_UK_01"/>
+        <point name="MP_Room_Alturas_Bar"/>
+        <point name="MP_bar_ST_AL_01"/>
+        <point name="MP_bar_RE_ST"/>
+        <point name="MP_bar_BN_AL_01"/>
+        <point name="MP_bar_CF_SR"/>
+        <point name="MP_bar_RD"/>
+        <point name="MP_bar_RE_MD"/>
+        <point name="MP_bar_scrt04"/>
+        <point name="MP_bar_OL"/>
+        <point name="MP_bar_BR_MD_01"/>
+        <point name="MP_bar_MT_MW_01"/>
+        <point name="MP_bar_OkSc"/>
+        <point name="MP_bar_BI_BR_01"/>
+        <point name="MP_bar_WV_01"/>
+        <point name="MP_bar_eu_wv03"/>
+        <point name="MP_bar_eu_lgt_02"/>
+        <point name="MP_bar_Mr_Fr"/>
+        <point name="MP_Room_Bakersfield_Bar"/>
+        <point name="MP_bar_LP_BI_01"/>
+        <point name="MP_bar_MJ_LP_01"/>
+        <point name="MP_bar_MJ_01"/>
+        <point name="MP_bar_MJ_BS_01"/>
+        <point name="MP_bar_BS_01"/>
+        <point name="MP_bar_VV_LA_01"/>
+        <point name="MP_bar_LA_TM_01"/>
+        <point name="MP_Room_sd_tem_02_bar"/>
+        <point name="MP_Room_SD_SC_Bar"/>
+        <point name="MP_Bar_LA_LB_01"/>
+        <point name="MP_Bar_pl"/>
+        <point name="MP_Oxnard_Bar_01"/>
+        <point name="MP_Bar_OV_SB_01"/>
+        <point name="MP_Room_Bakersfield_Bar02"/>
+        <point name="MP_Bar_BK_LB_01"/>
+        <point name="MP_Bar_SB_01"/>
+        <point name="MP_Room_SB_Atsc_Bar"/>
+        <point name="MP_Room_Ktlm_Atsc_Bar"/>
+        <point name="MP_Bar_Atsc"/>
+        <point name="MP_Bar_Ptrs_Mn_02"/>
+        <point name="MP_bar_sj_gf_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_bar_Ok_01"/>
+    <point name="MP_Bar_Gf_Atsc"/>
+    <point name="MP_bar_sf_sj_truckstop"/>
+    <point name="MP_Bar_SF_UK_01"/>
+    <point name="MP_bar_UK_01"/>
+    <point name="MP_Room_Alturas_Bar"/>
+    <point name="MP_bar_ST_AL_01"/>
+    <point name="MP_bar_RE_ST"/>
+    <point name="MP_bar_BN_AL_01"/>
+    <point name="MP_bar_CF_SR"/>
+    <point name="MP_bar_RD"/>
+    <point name="MP_bar_RE_MD"/>
+    <point name="MP_bar_scrt04"/>
+    <point name="MP_bar_OL"/>
+    <point name="MP_bar_BR_MD_01"/>
+    <point name="MP_bar_MT_MW_01"/>
+    <point name="MP_bar_OkSc"/>
+    <point name="MP_bar_BI_BR_01"/>
+    <point name="MP_bar_WV_01"/>
+    <point name="MP_bar_eu_wv03"/>
+    <point name="MP_bar_eu_lgt_02"/>
+    <point name="MP_bar_Mr_Fr"/>
+    <point name="MP_Room_Bakersfield_Bar"/>
+    <point name="MP_bar_LP_BI_01"/>
+    <point name="MP_bar_MJ_LP_01"/>
+    <point name="MP_bar_MJ_01"/>
+    <point name="MP_bar_MJ_BS_01"/>
+    <point name="MP_bar_BS_01"/>
+    <point name="MP_bar_VV_LA_01"/>
+    <point name="MP_bar_LA_TM_01"/>
+    <point name="MP_Room_sd_tem_02_bar"/>
+    <point name="MP_Room_SD_SC_Bar"/>
+    <point name="MP_Bar_LA_LB_01"/>
+    <point name="MP_Bar_pl"/>
+    <point name="MP_Oxnard_Bar_01"/>
+    <point name="MP_Bar_OV_SB_01"/>
+    <point name="MP_Room_Bakersfield_Bar02"/>
+    <point name="MP_Bar_BK_LB_01"/>
+    <point name="MP_Bar_SB_01"/>
+    <point name="MP_Room_SB_Atsc_Bar"/>
+    <point name="MP_Room_Ktlm_Atsc_Bar"/>
+    <point name="MP_Bar_Atsc"/>
+    <point name="MP_Bar_Ptrs_Mn_02"/>
+    <point name="MP_bar_sj_gf_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_JEFFREY_1" resource="short_port=musor_4=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_OK_02"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OK_02"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=musor_4=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=musor_4=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=musor_4=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_port=musor_5" bounded="false" uniq="true" description="Доствка прицепа из Мантики в Окленд. НУЖЕН самосвал для сыпучих грузов без маркировки." org="short_port=musor_5" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_MT_11" model="CEMENT"/>
+    <point name="MP_OK_02" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=musor_5=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_port=musor_5=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_port=musor_5=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_MT_SR_02"/>
+        <point name="MP_MT_MW_02"/>
+        <point name="MP_MR_MT_01"/>
+        <point name="MP_MR_02"/>
+        <point name="MP_MT_SR_01"/>
+        <point name="MP_OK_03"/>
+        <point name="MP_PS_02"/>
+      </infochannel>
+    </channels>
+    <point name="MP_MT_SR_02"/>
+    <point name="MP_MT_MW_02"/>
+    <point name="MP_MR_MT_01"/>
+    <point name="MP_MR_02"/>
+    <point name="MP_MT_SR_01"/>
+    <point name="MP_OK_03"/>
+    <point name="MP_PS_02"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_JEFFREY_1" resource="short_port=musor_5=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_OK_02"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OK_02"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=musor_5=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=musor_5=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=musor_5=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_port=musor_4"/>
+    </req>
+  </mission>
+  <mission name="short_port=wine_2" bounded="false" uniq="true" description="Доставка прицепа из Темекьюлы в Орленд." org="short_port=wine_2" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_TM_01" model="WINE"/>
+    <point name="MP_OK_02" finish=""/>
+    <dependences>
+      <parentFor mission="short_port=port_oil"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_JUAN_1" resource="short_port=wine_2=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_port=wine_2=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_port=wine_2=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SD_TM_02"/>
+        <point name="MP_LA_TM_03"/>
+        <point name="MP_VV_LA_05"/>
+        <point name="MP_LA_TM_01"/>
+        <point name="MP_SD_TM_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SD_TM_02"/>
+    <point name="MP_LA_TM_03"/>
+    <point name="MP_VV_LA_05"/>
+    <point name="MP_LA_TM_01"/>
+    <point name="MP_SD_TM_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_JEFFREY_1" resource="short_port=wine_2=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_port=wine_2=success=LiveDialog=decline"/>
+            <action name="short_port=port_oil" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_port=wine_2=success=LiveDialog=accept"/>
+            <action startmission="" name="short_port=port_oil"/>
+          </accept>
+          <point name="MP_OK_02"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OK_02"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JUAN_1" resource="short_port=wine_2=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_oil" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JUAN_1" resource="short_port=wine_2=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_oil" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JUAN_1" resource="short_port=wine_2=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_oil" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JUAN_1" resource="short_port=wine_2=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_oil" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_port=musor_4"/>
+    </req>
+  </mission>
+  <mission name="short_port=port_oil" bounded="false" uniq="true" description="Доставка нефти из Окленда в Сан-Хосе." org="short_port=port_oil" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_OK_02" model="FUEL_OIL"/>
+    <point name="MP_gas_sj_02" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_oil=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_oil=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_oil=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_oil=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_port=truba" bounded="false" uniq="true" description="Визит в Рино. Выход на квест truba_2" org="short_port=truba" dependByActivation="false" depend="false">
+    <quest_item QIVisit="" model="VISIT"/>
+    <point name="MP_RE_02" finish=""/>
+    <dependences>
+      <parentFor mission="short_port=truba_2"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=truba=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_port=truba=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_port=truba=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_RE_ST_02"/>
+        <point name="MP_ST_02"/>
+        <point name="MP_CF_RN_01"/>
+        <point name="MP_RE_MD_02"/>
+        <point name="MP_RE_MD_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_RE_ST_02"/>
+    <point name="MP_ST_02"/>
+    <point name="MP_CF_RN_01"/>
+    <point name="MP_RE_MD_02"/>
+    <point name="MP_RE_MD_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_ALAN_4" resource="short_port=truba=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_port=truba=success=LiveDialog=decline"/>
+            <action name="short_port=truba_2" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_port=truba=success=LiveDialog=accept"/>
+            <action startmission="" name="short_port=truba_2"/>
+          </accept>
+          <point name="MP_RE_02"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_RE_02"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+      <action name="short_port=truba_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=truba=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=truba_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels/>
+      <action name="short_port=truba_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=truba=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=truba_2" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_port=port_oil"/>
+      <MissionCompleteRequirement mission="short_port=musor_5"/>
+    </req>
+  </mission>
+  <mission name="short_port=truba_2" bounded="false" uniq="true" description="Доставка полуприцепа из Рино в Окленд." org="short_port=truba_2" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_RE_02" model="MOBILE_PHONES"/>
+    <point name="MP_OK_01" finish=""/>
+    <dependences>
+      <parentFor mission="short_port=port_coal"/>
+    </dependences>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_JEFFREY_1" resource="short_port=truba_2=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_port=truba_2=success=LiveDialog=decline"/>
+            <action name="short_port=port_coal" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_port=truba_2=success=LiveDialog=accept"/>
+            <action startmission="" name="short_port=port_coal"/>
+          </accept>
+          <point name="MP_OK_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OK_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+      <action name="short_port=port_coal" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=truba_2=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_coal" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=truba_2=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_coal" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels/>
+      <action name="short_port=port_coal" deactivatemission=""/>
+    </end>
+  </mission>
+  <mission name="short_port=port_coal" bounded="false" uniq="true" description="Уголь из Окленда в Мантику. НУЖЕН самосвал для сыпучих грузов без маркировки." org="short_port=port_coal" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_OK_01" model="GRAVEL"/>
+    <point name="MP_MT_11" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_coal=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_coal=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_coal=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_coal=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_port=port_motor" bounded="false" uniq="true" description="Доставка мотора из Сакраменто в порт Окленда. НУЖЕН тентованый прицеп без маркировки." org="short_port=port_motor" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_SR_02" model="AIRCRAFT_PARTS"/>
+    <point name="MP_OK_01" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_motor=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_port=port_motor=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_port=port_motor=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_CF_SR_02"/>
+        <point name="MP_OL_SR_02"/>
+        <point name="MP_OL_SR_01"/>
+        <point name="MP_MT_SR_02"/>
+        <point name="MP_MT_SR_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_CF_SR_02"/>
+    <point name="MP_OL_SR_02"/>
+    <point name="MP_OL_SR_01"/>
+    <point name="MP_MT_SR_02"/>
+    <point name="MP_MT_SR_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_JEFFREY_1" resource="short_port=port_motor=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_OK_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OK_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_motor=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_motor=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_motor=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_motor=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_port=port_oil"/>
+      <MissionCompleteRequirement mission="short_port=port_coal"/>
+    </req>
+  </mission>
+  <mission name="short_port=port_uran" bounded="false" uniq="true" description="Доставка радиоактивных отходов из Реддинга в Окленд. НУЖНО: контейнеровоз без маркировки." org="short_port=port_uran" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_RD_06" model="AIRCRAFT_PARTS"/>
+    <point name="MP_OK_01" finish=""/>
+    <dependences>
+      <parentFor mission="short_port=port_comp"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_uran=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_port=port_uran=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_port=port_uran=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_RD_WV_04"/>
+        <point name="MP_RD_BN_01"/>
+        <point name="MP_OL_04"/>
+        <point name="MP_BN_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_RD_WV_04"/>
+    <point name="MP_RD_BN_01"/>
+    <point name="MP_OL_04"/>
+    <point name="MP_BN_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_JEFFREY_1" resource="short_port=port_uran=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_port=port_uran=success=LiveDialog=decline"/>
+            <action name="short_port=port_comp" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_port=port_uran=success=LiveDialog=accept"/>
+            <action startmission="" name="short_port=port_comp"/>
+          </accept>
+          <point name="MP_OK_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OK_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_uran=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_comp" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_uran=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_comp" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_uran=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_comp" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_uran=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=port_comp" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_port=port_coal"/>
+      <MissionCompleteRequirement mission="short_port=port_motor"/>
+    </req>
+  </mission>
+  <mission name="short_port=port_comp" bounded="false" uniq="true" description="Доставка компов из Окленда в Фриско." org="short_port=port_comp" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_OK_01" model="COMPUTERS"/>
+    <point name="MP_SF_02" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_comp=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_comp=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_comp=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=port_comp=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_port=avto" bounded="false" uniq="true" description="Визит в Сан-Диего." org="short_port=avto" dependByActivation="false" depend="false">
+    <quest_item QIVisit="" model="VISIT"/>
+    <point name="MP_OK_01" finish=""/>
+    <dependences>
+      <parentFor mission="short_port=avto_2"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=avto=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_port=avto=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_port=avto=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SF_03"/>
+        <point name="MP_OK_04"/>
+        <point name="MP_OK_03"/>
+        <point name="MP_Ok_Sr_02"/>
+        <point name="MP_MT_SR_02"/>
+        <point name="MP_PS_02"/>
+        <point name="MP_MT_07"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SF_03"/>
+    <point name="MP_OK_04"/>
+    <point name="MP_OK_03"/>
+    <point name="MP_Ok_Sr_02"/>
+    <point name="MP_MT_SR_02"/>
+    <point name="MP_PS_02"/>
+    <point name="MP_MT_07"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_JEFFREY_1" resource="short_port=avto=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_port=avto=success=LiveDialog=decline"/>
+            <action name="short_port=avto_2" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_port=avto=success=LiveDialog=accept"/>
+            <action startmission="" name="short_port=avto_2"/>
+          </accept>
+          <point name="MP_OK_01"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_OK_01"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+      <action name="short_port=avto_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=avto=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=avto_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels/>
+      <action name="short_port=avto_2" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=avto=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_port=avto_2" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_port=port_comp"/>
+    </req>
+  </mission>
+  <mission name="short_port=avto_2" bounded="false" uniq="true" description="Доставка прицепа из Сан-Диего в Л.А." org="short_port=avto_2" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_OK_01" model="IMPORTED_CARS"/>
+    <point name="MP_gs_LA_01" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_THOMAS_4" resource="short_port=avto_2=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_LA_02"/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <point name="MP_LA_02"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=avto_2=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=avto_2=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_JEFFREY_1" resource="short_port=avto_2=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+</missions>
+

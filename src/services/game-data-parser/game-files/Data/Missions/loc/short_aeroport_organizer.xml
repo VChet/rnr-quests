@@ -1,0 +1,56 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>short_aeroport=aero_start</id>
+			<value_eng>Humanitarian aid</value_eng>
+			<value>Гуманитарная помощь</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_beisbol</id>
+			<value_eng>Baseball export</value_eng>
+			<value>Бейсбол на экспорт</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_meteo</id>
+			<value_eng>Valuable junk</value_eng>
+			<value>Дорогой металлолом</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_meat</id>
+			<value_eng>Cold meat</value_eng>
+			<value>Холодное мясо</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_radio</id>
+			<value_eng>Decommissioned</value_eng>
+			<value>Под списание</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_stanok</id>
+			<value_eng>A short flight</value_eng>
+			<value>Короткий рейс</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_util</id>
+			<value_eng>Forbidden luggage</value_eng>
+			<value>Запрещенные предметы</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_scaner</id>
+			<value_eng>Security upgrades</value_eng>
+			<value>Усиление безопасности</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_bagaj</id>
+			<value_eng>Lost luggage</value_eng>
+			<value>Потерявшийся багаж</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_fuel</id>
+			<value_eng>Highly refined fuel</value_eng>
+			<value>Редкое топливо</value>
+		</entry>
+	</namespace>
+</loctable>

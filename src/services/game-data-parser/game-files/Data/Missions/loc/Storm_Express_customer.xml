@@ -1,0 +1,71 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>Storm_Express=storm_1=customer</id>
+			<value_eng>"Trans Tijuana"</value_eng>
+			<value>"Trans Tijuana"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_2=customer</id>
+			<value_eng>"Trans Tijuana"</value_eng>
+			<value>"Trans Tijuana"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_3=customer</id>
+			<value_eng>Lightspeed deliveries</value_eng>
+			<value>"Очень специальная доставка".</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_4=customer</id>
+			<value_eng>"Paloma Post"</value_eng>
+			<value>"Paloma Post"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=armatura_2=customer</id>
+			<value_eng>"Trans Tijuana"</value_eng>
+			<value>"Trans Tijuana"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call=customer</id>
+			<value_eng>"Trans Tijuana".</value_eng>
+			<value>"Trans Tijuana".</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call_2=customer</id>
+			<value_eng>"Trans Tijuana"</value_eng>
+			<value>"Trans Tijuana"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call_3=customer</id>
+			<value_eng>"Trans Tijuana"</value_eng>
+			<value>"Trans Tijuana"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call_4=customer</id>
+			<value_eng>"Trans Tijuana"</value_eng>
+			<value>"Trans Tijuana"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call_5=customer</id>
+			<value_eng>"Trans Tijuana"</value_eng>
+			<value>"Trans Tijuana"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_9=customer</id>
+			<value_eng>"Paloma Post"</value_eng>
+			<value>"Paloma Post"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=police_4=customer</id>
+			<value_eng>F.B.R.K.</value_eng>
+			<value>Ф.Б.Р.К.</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=gopstop=customer</id>
+			<value_eng>CWA</value_eng>
+			<value>CWA</value>
+		</entry>
+	</namespace>
+</loctable>

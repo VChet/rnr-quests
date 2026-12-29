@@ -1,0 +1,56 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>short_aeroport=aero_start=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_beisbol=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_meteo=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_meat=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_radio=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_stanok=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_util=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_scaner=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_bagaj=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+		<entry>
+			<id>short_aeroport=aero_fuel=customer</id>
+			<value_eng>SF South Airport</value_eng>
+			<value>"SF South Airport".</value>
+		</entry>
+	</namespace>
+</loctable>

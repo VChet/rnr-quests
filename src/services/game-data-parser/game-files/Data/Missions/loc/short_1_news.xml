@@ -1,0 +1,16 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		newspaper
+		<entry>
+			<id>short_1=frukt_info_1=start=Newspaper</id>
+			<value_eng>"Mitchell's Apple" is offering a one-time contract to deliver a load of fresh fruit from Patterson to Oakland. For details, contact Kevin Mitchell on CB radio.</value_eng>
+			<value>"Mitchell's Apple" предоставляет разовый контракт на доставку груза свежих фруктов из Паттерсона в Окленд. За деталями общайтесь по СВ-радио к Кевину Митчелу.</value>
+		</entry>
+		<entry>
+			<id>short_1=frukt_info_1=start=Newspaper header</id>
+			<value_eng>"Mitchell's Apple" Seeks a Driver</value_eng>
+			<value>"Mitchell's Apple" ищет водителя</value>
+		</entry>
+	</namespace>
+</loctable>

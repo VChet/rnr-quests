@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<org>
+  <element name="short_port=musor_4" description="short_port=musor_4" importance="false" type="trailerClientDelivery" customer="short_port=musor_4=customer">
+    <reward money="0.7" rank="1" rating="1"/>
+    <forfeit money="0.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_port=musor_4=finish"/>
+    <fail_timeout_pickup description="short_port=musor_4=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_port=musor_4=fail_timeout_complete"/>
+    <fail_damaged description="short_port=musor_4=fail_damaged"/>
+    <decline description="short_port=musor_4=decline"/>
+  </element>
+  <element name="short_port=musor_5" description="short_port=musor_5" importance="false" type="trailerClientDelivery" customer="short_port=musor_5=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_port=musor_5=finish"/>
+    <fail_timeout_pickup description="short_port=musor_5=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_port=musor_5=fail_timeout_complete"/>
+    <fail_damaged description="short_port=musor_5=fail_damaged"/>
+    <decline description="short_port=musor_5=decline"/>
+  </element>
+  <element name="short_port=wine_2" description="short_port=wine_2" importance="false" type="trailerClientDelivery" customer="short_port=wine_2=customer">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_pickup description="short_port=wine_2=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_port=wine_2=fail_timeout_complete"/>
+    <fail_damaged description="short_port=wine_2=fail_damaged"/>
+    <decline description="short_port=wine_2=decline"/>
+  </element>
+  <element name="short_port=port_oil" description="short_port=port_oil" importance="false" type="trailerClientDelivery" customer_npc="ID_JEFFREY_1">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_port=port_oil=finish"/>
+    <fail_timeout_complete description="short_port=port_oil=fail_timeout_complete"/>
+    <fail_damaged description="short_port=port_oil=fail_damaged"/>
+    <decline description="short_port=port_oil=decline"/>
+  </element>
+  <element name="short_port=truba" description="short_port=truba" importance="false" type="visit" customer="short_port=truba=customer">
+    <reward money="0" rank="0" rating="0"/>
+    <forfeit money="0" rank="0" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_complete description="short_port=truba=fail_timeout_complete"/>
+    <decline description="short_port=truba=decline"/>
+  </element>
+  <element name="short_port=truba_2" description="short_port=truba_2" importance="false" type="trailerClientDelivery" customer_npc="ID_ALAN_4">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="0.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_port=truba_2=finish"/>
+    <fail_timeout_complete description="short_port=truba_2=fail_timeout_complete"/>
+    <fail_damaged description="short_port=truba_2=fail_damaged"/>
+    <decline description="short_port=truba_2=decline"/>
+  </element>
+  <element name="short_port=port_coal" description="short_port=port_coal" importance="false" type="trailerClientDelivery" customer_npc="ID_JEFFREY_1">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_port=port_coal=finish"/>
+    <fail_timeout_complete description="short_port=port_coal=fail_timeout_complete"/>
+    <fail_damaged description="short_port=port_coal=fail_damaged"/>
+    <decline description="short_port=port_coal=decline"/>
+  </element>
+  <element name="short_port=port_motor" description="short_port=port_motor" importance="false" type="trailerClientDelivery" customer_npc="ID_JEFFREY_1">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="urgent"/>
+    <periods outoftime_mission="urgent"/>
+    <finish description="short_port=port_motor=finish"/>
+    <fail_timeout_pickup description="short_port=port_motor=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_port=port_motor=fail_timeout_complete"/>
+    <fail_damaged description="short_port=port_motor=fail_damaged"/>
+    <decline description="short_port=port_motor=decline"/>
+  </element>
+  <element name="short_port=port_uran" description="short_port=port_uran" importance="false" type="trailerClientDelivery" customer_npc="ID_JEFFREY_1">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="1.5"/>
+    <periods outoftime_mission="custom" timecoef="1.5"/>
+    <fail_timeout_pickup description="short_port=port_uran=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_port=port_uran=fail_timeout_complete"/>
+    <fail_damaged description="short_port=port_uran=fail_damaged"/>
+    <decline description="short_port=port_uran=decline"/>
+  </element>
+  <element name="short_port=port_comp" description="short_port=port_comp" importance="false" type="trailerClientDelivery" customer_npc="ID_JEFFREY_1">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_port=port_comp=finish"/>
+    <fail_timeout_complete description="short_port=port_comp=fail_timeout_complete"/>
+    <fail_damaged description="short_port=port_comp=fail_damaged"/>
+    <decline description="short_port=port_comp=decline"/>
+  </element>
+  <element name="short_port=avto" description="short_port=avto" importance="false" type="visit" customer_npc="ID_JEFFREY_1">
+    <reward money="0" rank="0" rating="0"/>
+    <forfeit money="0" rank="0" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_complete description="short_port=avto=fail_timeout_complete"/>
+    <decline description="short_port=avto=decline"/>
+  </element>
+  <element name="short_port=avto_2" description="short_port=avto_2" importance="false" type="trailerClientDelivery" customer="short_port=avto_2=customer">
+    <reward money="3" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_port=avto_2=finish"/>
+    <fail_timeout_complete description="short_port=avto_2=fail_timeout_complete"/>
+    <fail_damaged description="short_port=avto_2=fail_damaged"/>
+    <decline description="short_port=avto_2=decline"/>
+  </element>
+</org>
+

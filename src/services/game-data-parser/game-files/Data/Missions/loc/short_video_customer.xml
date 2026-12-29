@@ -1,0 +1,61 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>short_video=video_start=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_dolina=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight"</value>
+		</entry>
+		<entry>
+			<id>short_video=video_dekor=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_reklama=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_zavod=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_retrans=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_clip=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_terror=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_comp=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_beisboll=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+		<entry>
+			<id>short_video=video_star=customer</id>
+			<value_eng>CA Daylight</value_eng>
+			<value>"CA daylight".</value>
+		</entry>
+	</namespace>
+</loctable>

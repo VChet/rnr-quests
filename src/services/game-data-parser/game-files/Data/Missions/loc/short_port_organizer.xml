@@ -1,0 +1,66 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>short_port=musor_4</id>
+			<value_eng>Counterfeit Goods</value_eng>
+			<value>Контрафакт</value>
+		</entry>
+		<entry>
+			<id>short_port=musor_5</id>
+			<value_eng>Concrete for Poseidon</value_eng>
+			<value>Бетон для Посейдона</value>
+		</entry>
+		<entry>
+			<id>short_port=wine_2</id>
+			<value_eng>Cheap Wine</value_eng>
+			<value>Дешевое вино</value>
+		</entry>
+		<entry>
+			<id>short_port=port_oil</id>
+			<value_eng>Offshore Oil</value_eng>
+			<value>Морская нефть</value>
+		</entry>
+		<entry>
+			<id>short_port=truba</id>
+			<value_eng>Urgent Disposal</value_eng>
+			<value>Срочная утилизация</value>
+		</entry>
+		<entry>
+			<id>short_port=truba_2</id>
+			<value_eng>Urgent Disposal, Part 2</value_eng>
+			<value>Срочная утилизация, часть 2</value>
+		</entry>
+		<entry>
+			<id>short_port=port_coal</id>
+			<value_eng>Coal</value_eng>
+			<value>Уголь</value>
+		</entry>
+		<entry>
+			<id>short_port=port_motor</id>
+			<value_eng>Port Cranes</value_eng>
+			<value>Портовые краны</value>
+		</entry>
+		<entry>
+			<id>short_port=port_uran</id>
+			<value_eng>Peaceful Atom for Mexico</value_eng>
+			<value>Мирный атом для Мексики</value>
+		</entry>
+		<entry>
+			<id>short_port=port_comp</id>
+			<value_eng>Computer Delivery</value_eng>
+			<value>Доставка компьютеров</value>
+		</entry>
+		<entry>
+			<id>short_port=avto</id>
+			<value_eng>Eternal Fuel</value_eng>
+			<value>Вечное топливо</value>
+		</entry>
+		<entry>
+			<id>short_port=avto_2</id>
+			<value_eng>Eternal Fuel, Continued</value_eng>
+			<value>Вечное топливо, продолжение</value>
+		</entry>
+	</namespace>
+</loctable>

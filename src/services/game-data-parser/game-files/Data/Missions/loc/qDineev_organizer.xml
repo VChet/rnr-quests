@@ -1,0 +1,296 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>qDineev=qTrixy1</id>
+			<value_eng>Trixy</value_eng>
+			<value>Трикси</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy2</id>
+			<value_eng>Driving with Trixy</value_eng>
+			<value>Покатушки с Трикси</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy2a</id>
+			<value_eng>Package for Levi</value_eng>
+			<value>Пакет для Лэвиса</value>
+		</entry>
+		<entry>
+			<id>qDineev=qParcel1</id>
+			<value_eng>Spare tire</value_eng>
+			<value>Запасное колесо</value>
+		</entry>
+		<entry>
+			<id>qDineev=qLostTrailer</id>
+			<value_eng>Milk Express</value_eng>
+			<value>Молоко-экспресс</value>
+		</entry>
+		<entry>
+			<id>qDineev=qUFO1</id>
+			<value_eng>To see a UFO</value_eng>
+			<value>Увидеть НЛО!</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransportInfo1</id>
+			<value_eng>Turbine business</value_eng>
+			<value>Турбина</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport2</id>
+			<value_eng>Harvester transportation</value_eng>
+			<value>Перевозка комбайна</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport2bis</id>
+			<value_eng>Harvester's return</value_eng>
+			<value>Возврат комбайна</value>
+		</entry>
+		<entry>
+			<id>qDineev=star</id>
+			<value_eng>The road to the Oscars</value_eng>
+			<value>Дорога к "Оскару"</value>
+		</entry>
+		<entry>
+			<id>qDineev=bonus</id>
+			<value_eng>Free ice cream</value_eng>
+			<value>Бесплатное мороженое</value>
+		</entry>
+		<entry>
+			<id>qDineev=qParcel3</id>
+			<value_eng>Manual labor</value_eng>
+			<value>Чернорабочий</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport4</id>
+			<value_eng>Octopus</value_eng>
+			<value>Осьминог</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport5</id>
+			<value_eng>Mules</value_eng>
+			<value>Мулы</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransportInfo2</id>
+			<value_eng>Bishop mules</value_eng>
+			<value>Бишопские мулы</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport6</id>
+			<value_eng>Airplane parts</value_eng>
+			<value>Доставка авиазапчастей</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit1</id>
+			<value_eng>A friend in need</value_eng>
+			<value>Помощь коллеге</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport4bis</id>
+			<value_eng>Octopus prime</value_eng>
+			<value>Осьминог к сроку</value>
+		</entry>
+		<entry>
+			<id>qDineev=qSquid</id>
+			<value_eng>Five dead bodies</value_eng>
+			<value>Пять жертв осьминога</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy3</id>
+			<value_eng>Trixy again</value_eng>
+			<value>Опять Трикси</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy4</id>
+			<value_eng>Cattle truck</value_eng>
+			<value>Скотовоз</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy5</id>
+			<value_eng>Meeting with Trixy</value_eng>
+			<value>Встреча с Трикси</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy6</id>
+			<value_eng>Just a package</value_eng>
+			<value>"Просто посылка"</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTrixy7</id>
+			<value_eng>From Trixy with love</value_eng>
+			<value>От Трикси с любовью</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport17</id>
+			<value_eng>American souvenirs</value_eng>
+			<value>Американские сувениры</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit2</id>
+			<value_eng>Magnificent view</value_eng>
+			<value>Красивый вид</value>
+		</entry>
+		<entry>
+			<id>qDineev=qVizit3</id>
+			<value_eng>The Star of India</value_eng>
+			<value>"Звезда Индии"</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport1</id>
+			<value_eng>Turbine to Orland</value_eng>
+			<value>Турбина в Орленд</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik1</id>
+			<value_eng>Ride to LA</value_eng>
+			<value>Попутчик до LA</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik2</id>
+			<value_eng>Passenger to Fresno</value_eng>
+			<value>Пассажир до Фресно</value>
+		</entry>
+		<entry>
+			<id>qDineev=qParcel2</id>
+			<value_eng>Parcel to the Bar</value_eng>
+			<value>Посылка в бар</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik4</id>
+			<value_eng>Passenger to Patterson</value_eng>
+			<value>Пассажир до Паттерсона</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik5</id>
+			<value_eng>Passenger to Greenfield</value_eng>
+			<value>Пассажир до Гринфилда</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik6</id>
+			<value_eng>Passenger to Manteca</value_eng>
+			<value>Пассажир до Мантики</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik7</id>
+			<value_eng>Ride to LA</value_eng>
+			<value>Попутчик до LA</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport7</id>
+			<value_eng>Helicopter Parts</value_eng>
+			<value>Запчасти к вертолету</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik8</id>
+			<value_eng>Christina</value_eng>
+			<value>Кристина</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik9</id>
+			<value_eng>Ride to Lebec</value_eng>
+			<value>Попутчик до Лебека</value>
+		</entry>
+		<entry>
+			<id>qDineev=qParcel4</id>
+			<value_eng>Ruth Butler's Parcel</value_eng>
+			<value>Посылка Рут Батлер</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik10</id>
+			<value_eng>Ride to Colfax</value_eng>
+			<value>Попутчик до Колфакса</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport8</id>
+			<value_eng>Logs for Builders</value_eng>
+			<value>Бревна для строителей</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport9</id>
+			<value_eng>Perishable Goods</value_eng>
+			<value>Скоропортящиеся продукты</value>
+		</entry>
+		<entry>
+			<id>qDineev=qParcel5</id>
+			<value_eng>Parcel for My Sister</value_eng>
+			<value>Посылка сестре</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik11</id>
+			<value_eng>Ride to the Port</value_eng>
+			<value>Попутчик в порт</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport10</id>
+			<value_eng>Plywood for Builders</value_eng>
+			<value>Фанера для строителей</value>
+		</entry>
+		<entry>
+			<id>qDineev=qParcel6</id>
+			<value_eng>The Shy Parcel</value_eng>
+			<value>Застенчивая посылка</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik12</id>
+			<value_eng>The Rude Guy</value_eng>
+			<value>Грубиян</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport11</id>
+			<value_eng>Trailer of Kiwis</value_eng>
+			<value>Прицеп с киви</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik13</id>
+			<value_eng>Ride to Burney</value_eng>
+			<value>Попутчик до Берни</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport12</id>
+			<value_eng>Fresh Fish</value_eng>
+			<value>Свежая рыба</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport13</id>
+			<value_eng>Glass Accessories</value_eng>
+			<value>Стеклянные аксессуары</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport14</id>
+			<value_eng>Wooden Accessories</value_eng>
+			<value>Деревянные аксессуары</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport15</id>
+			<value_eng>Leather Accessories</value_eng>
+			<value>Кожаные аксессуары</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport16</id>
+			<value_eng>Cosmetics</value_eng>
+			<value>Косметика</value>
+		</entry>
+		<entry>
+			<id>qDineev=qTransport18</id>
+			<value_eng>Exquisite Bath Salt</value_eng>
+			<value>Изысканная соль для ванн</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik14</id>
+			<value_eng>To Weaverville</value_eng>
+			<value>До Уивервилля</value>
+		</entry>
+		<entry>
+			<id>qDineev=qPoputchik15</id>
+			<value_eng>The Tourist</value_eng>
+			<value>Турист</value>
+		</entry>
+		<entry>
+			<id>qDineev=qParcel7</id>
+			<value_eng>Generator for the Bar</value_eng>
+			<value>Генератор в бар</value>
+		</entry>
+	</namespace>
+</loctable>

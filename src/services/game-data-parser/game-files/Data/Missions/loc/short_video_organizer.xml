@@ -1,0 +1,61 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>short_video=video_start</id>
+			<value_eng>Getting acquainted</value_eng>
+			<value>Первое знакомство</value>
+		</entry>
+		<entry>
+			<id>short_video=video_dolina</id>
+			<value_eng>To the Death Valley</value_eng>
+			<value>К Долине смерти</value>
+		</entry>
+		<entry>
+			<id>short_video=video_dekor</id>
+			<value_eng>Heavy set pieces</value_eng>
+			<value>Тяжелые декорации</value>
+		</entry>
+		<entry>
+			<id>short_video=video_reklama</id>
+			<value_eng>A yogurt to advertise</value_eng>
+			<value>Рекламный йогурт</value>
+		</entry>
+		<entry>
+			<id>short_video=video_zavod</id>
+			<value_eng>Shooting in Oakland</value_eng>
+			<value>Съемки в Окленде</value>
+		</entry>
+		<entry>
+			<id>short_video=video_retrans</id>
+			<value_eng>Full coverage</value_eng>
+			<value>Полное покрытие</value>
+		</entry>
+		<entry>
+			<id>short_video=video_clip</id>
+			<value_eng>Return haul</value_eng>
+			<value>Обратный рейс</value>
+		</entry>
+		<entry>
+			<id>short_video=video_terror</id>
+			<value_eng>Dangerous job</value_eng>
+			<value>Немного опасная работа</value>
+		</entry>
+		<entry>
+			<id>short_video=video_comp</id>
+			<value_eng>New possibilities</value_eng>
+			<value>Новые возможности</value>
+		</entry>
+		<entry>
+			<id>short_video=video_beisboll</id>
+			<value_eng>Californian baseball</value_eng>
+			<value>Калифорнийский бейсбол</value>
+		</entry>
+		<entry>
+			<id>short_video=video_star</id>
+			<value_eng>House for a star</value_eng>
+			<value>Звездный домик</value>
+		</entry>
+	</namespace>
+</loctable>

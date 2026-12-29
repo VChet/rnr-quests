@@ -3,10 +3,15 @@ import quests from "@/data/quests";
 import { toArray } from "./format";
 import type { Quest, QuestBlocker, QuestGroup } from "@/types/quests";
 
-export const questMap = new Map(quests.map((quest) => [quest.id, quest]));
-export const questKeys = new Set(questMap.keys());
-const groupMap = new Map(groupData.map((group) => [group.id, group]));
-const groupQuestsMap = Map.groupBy(quests, (quest) => quest.groupId ?? SIDE_QUESTS_ID);
+// Quests
+export const questMap: Map<Quest["id"], Quest> = new Map(quests.map((quest) => [quest.id, quest]));
+export const questKeys: Set<Quest["id"]> = new Set(questMap.keys());
+export const sideQuestKeys: Set<Quest["id"]> = new Set(
+  quests.filter(({ groupId }) => groupId !== "story").map(({ id }) => id)
+);
+// Quest Groups
+const groupMap: Map<QuestGroup["id"], QuestGroup> = new Map(groupData.map((group) => [group.id, group]));
+const groupQuestsMap: Map<QuestGroup["id"], Quest[]> = Map.groupBy(quests, (quest) => quest.groupId ?? SIDE_QUESTS_ID);
 
 const childrenMap = new Map<string, Quest[]>();
 for (const quest of quests) {

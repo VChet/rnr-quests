@@ -1,0 +1,16 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		newspaper
+		<entry>
+			<id>dnm=WoodDelivery1=start=Newspaper</id>
+			<value_eng>There is a transport crisis in Leggett -- a local logging operator cut so much timber that all the nearest transport companies are struggling to take it all out, and with little success. Leggett's City Hall credits the words of Antonio Martinez, the man in charge of the city's transport service. He says that it is impossible to handle the situation without involving outside help. In an attempt to recruit any truckers passing through, he spends most of his time in the local Sixty Miles, recruiting everyone who has a truck and can drive. Sounds like the lumberjacks have been hard at work. -- And good for them.</value_eng>
+			<value>В Леггетте транспортный кризис - у перевозчиков не хватает ресурсов для обслуживания местных лесозаготовок. По сообщению сотрудника мэрии Леггетта Антонио Мартинеза, ответственного за транспортное обеспечение города, без привлечения перевозчиков со стороны преодолеть кризис не удастся.  "Я уже не знаю, что делать", - говорит мистер Мартинес, - "я сутками торчу в баре "60 миль", пытаюсь вербовать дальнобойщиков. Пока глухо. Замечательно, конечно, отработали лесорубы. Но мне их успехи могут стоить карьеры!"</value>
+		</entry>
+		<entry>
+			<id>dnm=WoodDelivery1=start=Newspaper header</id>
+			<value_eng>Timber trouble in Leggett</value_eng>
+			<value>Перевозчики Леггетта не справляются с вывозом леса</value>
+		</entry>
+	</namespace>
+</loctable>

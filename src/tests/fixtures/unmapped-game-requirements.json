@@ -1,0 +1,787 @@
+[
+  {
+    "missionId": "BRM=WorldChampion",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.11"
+    }
+  },
+  {
+    "missionId": "BRM=BrokenPhone",
+    "path": [
+      "RankRequirement"
+    ],
+    "type": "RankRequirement",
+    "attributes": {
+      "lowerBound": "0.13"
+    }
+  },
+  {
+    "missionId": "BRM=LostInTranslate",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.22"
+    }
+  },
+  {
+    "missionId": "BRM=Singer",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.23"
+    }
+  },
+  {
+    "missionId": "BRM=HCompetitor",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.23"
+    }
+  },
+  {
+    "missionId": "BRM=GirlsLike",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.21"
+    }
+  },
+  {
+    "missionId": "BRM=VaxHole",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.11"
+    }
+  },
+  {
+    "missionId": "BRM=PasDeliv",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.21"
+    }
+  },
+  {
+    "missionId": "BRM=MysHit",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.22"
+    }
+  },
+  {
+    "missionId": "BRM=NewEngine",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.32"
+    }
+  },
+  {
+    "missionId": "BRM=LostJudge",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.32"
+    }
+  },
+  {
+    "missionId": "BRM=WorldTour",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.33"
+    }
+  },
+  {
+    "missionId": "BRM=TOPDRIVER",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.33"
+    }
+  },
+  {
+    "missionId": "Storm_Express=storm_2",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "Storm_Express=storm_1"
+    }
+  },
+  {
+    "missionId": "Storm_Express=bad_boy_dead",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "Storm_Express=bad_boy"
+    }
+  },
+  {
+    "missionId": "Storm_Express=armatura_2",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "Storm_Express=armatura"
+    }
+  },
+  {
+    "missionId": "Storm_Express=call_4",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "Storm_Express=call"
+    }
+  },
+  {
+    "missionId": "Storm_Express=call_4",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "Storm_Express=call_2"
+    }
+  },
+  {
+    "missionId": "Storm_Express=call_4",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "Storm_Express=call_3"
+    }
+  },
+  {
+    "missionId": "altman_4=most",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "altman_4=most_info"
+    }
+  },
+  {
+    "missionId": "altman_4=poezd",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "altman_4=poezd_info"
+    }
+  },
+  {
+    "missionId": "altman_4=postman_6",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "altman_4=passenger"
+    }
+  },
+  {
+    "missionId": "altman_4=qDivorce",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "altman_4=postman_6"
+    }
+  },
+  {
+    "missionId": "altman_4=horek_2",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "altman_4=horek"
+    }
+  },
+  {
+    "missionId": "dnm=HK0",
+    "path": [
+      "MissionFailureRequirement"
+    ],
+    "type": "MissionFailureRequirement",
+    "attributes": {
+      "mission": "dnm=jessica_bc",
+      "reason": "ANY"
+    }
+  },
+  {
+    "missionId": "dnm=HK1",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "dnm=HK0"
+    }
+  },
+  {
+    "missionId": "dnm=HK1-1",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "dnm=HK0-1"
+    }
+  },
+  {
+    "missionId": "dnm=copyofhorses",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "dnm=horsesinfo"
+    }
+  },
+  {
+    "missionId": "dnm=horses_revenge1",
+    "path": [
+      "MissionFailureRequirement"
+    ],
+    "type": "MissionFailureRequirement",
+    "attributes": {
+      "mission": "dnm=copyofhorses",
+      "reason": "FRIGHT_BROKEN"
+    }
+  },
+  {
+    "missionId": "dnm=horses_revenge1",
+    "path": [
+      "MissionFailureRequirement"
+    ],
+    "type": "MissionFailureRequirement",
+    "attributes": {
+      "mission": "dnm=copyofhorses_back",
+      "reason": "FRIGHT_BROKEN"
+    }
+  },
+  {
+    "missionId": "dnm=horses_revenge1",
+    "path": [
+      "MissionFailureRequirement"
+    ],
+    "type": "MissionFailureRequirement",
+    "attributes": {
+      "mission": "dnm=Black_devil",
+      "reason": "FRIGHT_BROKEN"
+    }
+  },
+  {
+    "missionId": "dnm=qTransport3",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "dnm=drunk_driver"
+    }
+  },
+  {
+    "missionId": "dnm=help",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "dnm=qTransport3"
+    }
+  },
+  {
+    "missionId": "dnm=bulldozer",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "dnm=qPoputchik3"
+    }
+  },
+  {
+    "missionId": "o'Leary=koleso_n",
+    "path": [
+      "ScenarioFlagReq"
+    ],
+    "type": "ScenarioFlagReq",
+    "attributes": {
+      "name": "Dorothy_is_available"
+    }
+  },
+  {
+    "missionId": "o'Leary=car_helper",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=koleso_n"
+    }
+  },
+  {
+    "missionId": "o'Leary=girl_helper",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=car_helper"
+    }
+  },
+  {
+    "missionId": "o'Leary=kofe_girl",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=girl_helper"
+    }
+  },
+  {
+    "missionId": "o'Leary=lunch_n",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=kofe_girl"
+    }
+  },
+  {
+    "missionId": "o'Leary=cinema",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=lunch_n"
+    }
+  },
+  {
+    "missionId": "o'Leary=biliard",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=cinema_2"
+    }
+  },
+  {
+    "missionId": "o'Leary=golden_gate",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=biliard"
+    }
+  },
+  {
+    "missionId": "o'Leary=big_gonki_1",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=golden_gate"
+    }
+  },
+  {
+    "missionId": "o'Leary=koncert_3",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=big_gonki2"
+    }
+  },
+  {
+    "missionId": "o'Leary=bowling_n",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=koncert_4"
+    }
+  },
+  {
+    "missionId": "o'Leary=truks_nn",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=bowling_2_n"
+    }
+  },
+  {
+    "missionId": "o'Leary=prezent",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=truks_2"
+    }
+  },
+  {
+    "missionId": "o'Leary=retro_n",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=prezent"
+    }
+  },
+  {
+    "missionId": "o'Leary=drunk",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=retro_n"
+    }
+  },
+  {
+    "missionId": "o'Leary=beach",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=drunk"
+    }
+  },
+  {
+    "missionId": "o'Leary=real_carnival_2",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=beach_2"
+    }
+  },
+  {
+    "missionId": "o'Leary=rancho",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=real_carnival_2"
+    }
+  },
+  {
+    "missionId": "o'Leary=shar",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=rancho"
+    }
+  },
+  {
+    "missionId": "o'Leary=koncert",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=shar_2"
+    }
+  },
+  {
+    "missionId": "o'Leary=chiken",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=koncert_2"
+    }
+  },
+  {
+    "missionId": "o'Leary=carnival",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=chiken"
+    }
+  },
+  {
+    "missionId": "o'Leary=tatoo",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "o'Leary=carnival_2"
+    }
+  },
+  {
+    "missionId": "qDineev=qTrixy2",
+    "path": [
+      "TimeRequirement"
+    ],
+    "type": "TimeRequirement",
+    "attributes": {
+      "lowerBound": "1"
+    }
+  },
+  {
+    "missionId": "qDineev=qTransport1",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "qDineev=qTransportInfo1"
+    }
+  },
+  {
+    "missionId": "qDineev=qTransportInfo1",
+    "path": [
+      "RatingRequirement"
+    ],
+    "type": "RatingRequirement",
+    "attributes": {
+      "lowerBound": "0.3"
+    }
+  },
+  {
+    "missionId": "qDineev=qParcel2",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "qDineev=star"
+    }
+  },
+  {
+    "missionId": "qDineev=qTransport5",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "qDineev=qTransportInfo2"
+    }
+  },
+  {
+    "missionId": "qDineev=qParcel4",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "qDineev=qPoputchik2"
+    }
+  },
+  {
+    "missionId": "qDineev=qTransport4bis",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "qDineev=qSquid"
+    }
+  },
+  {
+    "missionId": "qDineev=qTrixy3",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "qDineev=qTrixy2"
+    }
+  },
+  {
+    "missionId": "qDineev=qTransport12",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "qDineev=qPoputchik13"
+    }
+  },
+  {
+    "missionId": "qDineev=qParcel7",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "qDineev=qTransport12"
+    }
+  },
+  {
+    "missionId": "short_1=frukt",
+    "path": [
+      "PlayerInformedAboutMissionRequirement"
+    ],
+    "type": "PlayerInformedAboutMissionRequirement",
+    "attributes": {
+      "mission": "short_1=frukt_info_1"
+    }
+  },
+  {
+    "missionId": "short_2_1=wine",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_2_1=pigs"
+    }
+  },
+  {
+    "missionId": "short_2_1=promo_mat",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_2_1=pigs"
+    }
+  },
+  {
+    "missionId": "short_2_1=beer",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_2_1=pigs"
+    }
+  },
+  {
+    "missionId": "short_2_1=cards",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_2_1=pigs"
+    }
+  },
+  {
+    "missionId": "short_2_1=raduga_1",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_2_1=beer"
+    }
+  },
+  {
+    "missionId": "short_2_1=raduga_1",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_2_1=postman_2"
+    }
+  },
+  {
+    "missionId": "short_2_1=rock",
+    "path": [
+      "MissionCompleteRequirement",
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_2_1=nm"
+    }
+  },
+  {
+    "missionId": "short_army=army_mans",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_army=army_dizel"
+    }
+  },
+  {
+    "missionId": "short_army=army_mans",
+    "path": [
+      "MissionDeclinedRequirement"
+    ],
+    "type": "MissionDeclinedRequirement",
+    "attributes": {
+      "mission": "short_army=army_dizel"
+    }
+  },
+  {
+    "missionId": "short_ufo=ufo_info",
+    "path": [
+      "MissionFinishedRequirement"
+    ],
+    "type": "MissionFinishedRequirement",
+    "attributes": {
+      "mission": "short_ufo=ufo_ot\"ezd"
+    }
+  }
+]

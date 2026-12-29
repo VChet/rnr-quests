@@ -1,0 +1,81 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>short_army=army_start</id>
+			<value_eng>Welcome to the army!</value_eng>
+			<value>Добро пожаловать в армию!</value>
+		</entry>
+		<entry>
+			<id>short_army=army_dizel</id>
+			<value_eng>War games</value_eng>
+			<value>Военные игры</value>
+		</entry>
+		<entry>
+			<id>short_army=army_mans</id>
+			<value_eng>Caution, live load</value_eng>
+			<value>Осторожно, люди</value>
+		</entry>
+		<entry>
+			<id>short_army=army_draiver</id>
+			<value_eng>Colonel's personal driver</value_eng>
+			<value>Личный водитель полковника</value>
+		</entry>
+		<entry>
+			<id>short_army=army_draiver_2</id>
+			<value_eng>On duty</value_eng>
+			<value>На службе</value>
+		</entry>
+		<entry>
+			<id>short_army=army_beton</id>
+			<value_eng>A dutiful soldier</value_eng>
+			<value>Исполнительный солдат</value>
+		</entry>
+		<entry>
+			<id>short_army=army_cel</id>
+			<value_eng>Bull's eye</value_eng>
+			<value>Точно в цель</value>
+		</entry>
+		<entry>
+			<id>short_army=army_cel_1</id>
+			<value_eng>First target</value_eng>
+			<value>Цель номер раз</value>
+		</entry>
+		<entry>
+			<id>short_army=army_cel_2</id>
+			<value_eng>Second target</value_eng>
+			<value>Цель номер два</value>
+		</entry>
+		<entry>
+			<id>short_army=army_cel_3</id>
+			<value_eng>Third target</value_eng>
+			<value>Цель номер три</value>
+		</entry>
+		<entry>
+			<id>short_army=army_med</id>
+			<value_eng>Soldier's aspirin</value_eng>
+			<value>Солдатский аспирин</value>
+		</entry>
+		<entry>
+			<id>short_army=army_dress</id>
+			<value_eng>New uniforms</value_eng>
+			<value>Новая форма</value>
+		</entry>
+		<entry>
+			<id>short_army=army_mex</id>
+			<value_eng>Aid needed</value_eng>
+			<value>Госпомощь</value>
+		</entry>
+		<entry>
+			<id>short_army=army_food</id>
+			<value_eng>Field rations</value_eng>
+			<value>Полевая кухня</value>
+		</entry>
+		<entry>
+			<id>short_army=army_dizel_2</id>
+			<value_eng>Fuel for the colonel</value_eng>
+			<value>Топливо для полковника</value>
+		</entry>
+	</namespace>
+</loctable>

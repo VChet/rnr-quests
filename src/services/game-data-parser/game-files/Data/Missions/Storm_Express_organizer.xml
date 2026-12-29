@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<org>
+  <element name="Storm_Express=storm_1" description="Storm_Express=storm_1" importance="false" type="trailerClientDelivery" customer="Storm_Express=storm_1=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=storm_1=finish"/>
+    <fail_timeout_complete description="Storm_Express=storm_1=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=storm_1=fail_damaged"/>
+    <decline description="Storm_Express=storm_1=decline"/>
+  </element>
+  <element name="Storm_Express=Taxi_info" description="Storm_Express=Taxi_info"/>
+  <element name="Storm_Express=storm_2" description="Storm_Express=storm_2" importance="false" type="trailerClientDelivery" customer="Storm_Express=storm_2=customer">
+    <reward money="1.2" rank="1.3" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="urgent"/>
+    <finish description="Storm_Express=storm_2=finish"/>
+    <fail_timeout_complete description="Storm_Express=storm_2=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=storm_2=fail_damaged"/>
+    <decline description="Storm_Express=storm_2=decline"/>
+  </element>
+  <element name="Storm_Express=black_1" description="Storm_Express=black_1" importance="false" type="passangerDelivery" customer_npc="ID_TIMOTHY_3">
+    <reward money="0" rank="1.2" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=black_1=finish"/>
+    <fail_timeout_pickup description="Storm_Express=black_1=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=black_1=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=black_1=fail_damaged"/>
+    <decline description="Storm_Express=black_1=decline"/>
+  </element>
+  <element name="Storm_Express=bad_boy" description="Storm_Express=bad_boy" importance="false" type="passangerDelivery" customer_npc="ID_MICHAEL_R_3">
+    <reward money="0" rank="1.2" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=bad_boy=finish"/>
+    <fail_timeout_pickup description="Storm_Express=bad_boy=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=bad_boy=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=bad_boy=fail_damaged"/>
+    <decline description="Storm_Express=bad_boy=decline"/>
+  </element>
+  <element name="Storm_Express=bad_boy_dead" description="Storm_Express=bad_boy_dead" importance="false" type="visit" customer_npc="ID_TIMOTHY_3">
+    <reward money="0" rank="1.2" rating="0"/>
+    <forfeit money="0" rank="0.5" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="custom" timecoef="2"/>
+    <finish description="Storm_Express=bad_boy_dead=finish"/>
+    <fail_timeout_complete description="Storm_Express=bad_boy_dead=fail_timeout_complete"/>
+    <decline description="Storm_Express=bad_boy_dead=decline"/>
+  </element>
+  <element name="Storm_Express=armatura" description="Storm_Express=armatura" importance="false" type="passangerDelivery" customer_npc="ID_DAVID_3">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1.1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=armatura=finish"/>
+    <fail_timeout_pickup description="Storm_Express=armatura=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=armatura=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=armatura=fail_damaged"/>
+    <decline description="Storm_Express=armatura=decline"/>
+  </element>
+  <element name="Storm_Express=storm_3" description="Storm_Express=storm_3" importance="false" type="visit" customer="Storm_Express=storm_3=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="0.5" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="urgent"/>
+    <finish description="Storm_Express=storm_3=finish"/>
+    <fail_timeout_complete description="Storm_Express=storm_3=fail_timeout_complete"/>
+    <decline description="Storm_Express=storm_3=decline"/>
+  </element>
+  <element name="Storm_Express=storm_4" description="Storm_Express=storm_4" importance="false" type="pakageDelivery" customer="Storm_Express=storm_4=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="urgent"/>
+    <finish description="Storm_Express=storm_4=finish"/>
+    <fail_timeout_complete description="Storm_Express=storm_4=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=storm_4=fail_damaged"/>
+    <decline description="Storm_Express=storm_4=decline"/>
+  </element>
+  <element name="Storm_Express=taxi_info_2" description="Storm_Express=taxi_info_2"/>
+  <element name="Storm_Express=storm_5" description="Storm_Express=storm_5" importance="false" type="passangerDelivery" customer_npc="ID_JOSE_3">
+    <reward money="0" rank="1.1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=storm_5=finish"/>
+    <fail_timeout_pickup description="Storm_Express=storm_5=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=storm_5=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=storm_5=fail_damaged"/>
+    <decline description="Storm_Express=storm_5=decline"/>
+  </element>
+  <element name="Storm_Express=armatura_2" description="Storm_Express=armatura_2" importance="false" type="trailerClientDelivery" customer="Storm_Express=armatura_2=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="0.8" rank="0.8" rating="0.8"/>
+    <periods outoftime_questitem="custom" timecoef="0.9"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=armatura_2=finish"/>
+    <fail_timeout_pickup description="Storm_Express=armatura_2=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=armatura_2=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=armatura_2=fail_damaged"/>
+    <decline description="Storm_Express=armatura_2=decline"/>
+  </element>
+  <element name="Storm_Express=storm_6" description="Storm_Express=storm_6" importance="false" type="passangerDelivery" customer_npc="ID_RONALD_3">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=storm_6=finish"/>
+    <fail_timeout_pickup description="Storm_Express=storm_6=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=storm_6=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=storm_6=fail_damaged"/>
+    <decline description="Storm_Express=storm_6=decline"/>
+  </element>
+  <element name="Storm_Express=helper" description="Storm_Express=helper" importance="false" type="visit" customer_npc="ID_KENNETH_3">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="urgent"/>
+    <finish description="Storm_Express=helper=finish"/>
+    <fail_timeout_complete description="Storm_Express=helper=fail_timeout_complete"/>
+    <decline description="Storm_Express=helper=decline"/>
+  </element>
+  <element name="Storm_Express=storm_7" description="Storm_Express=storm_7" importance="false" type="trailerClientDelivery" customer_npc="ID_KENNETH_3">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=storm_7=finish"/>
+    <fail_timeout_pickup description="Storm_Express=storm_7=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=storm_7=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=storm_7=fail_damaged"/>
+    <decline description="Storm_Express=storm_7=decline"/>
+  </element>
+  <element name="Storm_Express=storm_8" description="Storm_Express=storm_8" importance="false" type="passangerDelivery" customer_npc="ID_ROBERT_3">
+    <reward money="0" rank="1.1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=storm_8=finish"/>
+    <fail_timeout_pickup description="Storm_Express=storm_8=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=storm_8=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=storm_8=fail_damaged"/>
+    <decline description="Storm_Express=storm_8=decline"/>
+  </element>
+  <element name="Storm_Express=call" description="Storm_Express=call" importance="false" type="visit" customer="Storm_Express=call=customer">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_complete description="Storm_Express=call=fail_timeout_complete"/>
+    <decline description="Storm_Express=call=decline"/>
+  </element>
+  <element name="Storm_Express=call_2" description="Storm_Express=call_2" importance="false" type="passangerDelivery" customer="Storm_Express=call_2=customer">
+    <reward money="0" rank="1.5" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=call_2=finish"/>
+    <fail_timeout_pickup description="Storm_Express=call_2=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=call_2=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=call_2=fail_damaged"/>
+    <decline description="Storm_Express=call_2=decline"/>
+  </element>
+  <element name="Storm_Express=call_3" description="Storm_Express=call_3" importance="false" type="trailerClientDelivery" customer="Storm_Express=call_3=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=call_3=finish"/>
+    <fail_timeout_pickup description="Storm_Express=call_3=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=call_3=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=call_3=fail_damaged"/>
+    <decline description="Storm_Express=call_3=decline"/>
+  </element>
+  <element name="Storm_Express=call_4" description="Storm_Express=call_4" importance="false" type="visit" customer="Storm_Express=call_4=customer">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_complete description="Storm_Express=call_4=fail_timeout_complete"/>
+    <decline description="Storm_Express=call_4=decline"/>
+  </element>
+  <element name="Storm_Express=call_5" description="Storm_Express=call_5" importance="false" type="pakageDelivery" customer="Storm_Express=call_5=customer">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=call_5=finish"/>
+    <fail_timeout_complete description="Storm_Express=call_5=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=call_5=fail_damaged"/>
+    <decline description="Storm_Express=call_5=decline"/>
+  </element>
+  <element name="Storm_Express=storm_9" description="Storm_Express=storm_9" importance="false" type="visit" customer="Storm_Express=storm_9=customer">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="urgent"/>
+    <periods outoftime_mission="urgent"/>
+    <finish description="Storm_Express=storm_9=finish"/>
+    <fail_timeout_complete description="Storm_Express=storm_9=fail_timeout_complete"/>
+    <decline description="Storm_Express=storm_9=decline"/>
+  </element>
+  <element name="Storm_Express=police_4" description="Storm_Express=police_4" importance="false" type="passangerDelivery" customer="Storm_Express=police_4=customer">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=police_4=finish"/>
+    <fail_timeout_pickup description="Storm_Express=police_4=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=police_4=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=police_4=fail_damaged"/>
+    <decline description="Storm_Express=police_4=decline"/>
+  </element>
+  <element name="Storm_Express=passajir" description="Storm_Express=passajir" importance="false" type="passangerDelivery" customer_npc="ID_SARAH_3">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=passajir=finish"/>
+    <fail_timeout_pickup description="Storm_Express=passajir=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=passajir=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=passajir=fail_damaged"/>
+    <decline description="Storm_Express=passajir=decline"/>
+  </element>
+  <element name="Storm_Express=storm_10" description="Storm_Express=storm_10" importance="false" type="passangerDelivery" customer_npc="ID_JUAN_3">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=storm_10=finish"/>
+    <fail_timeout_pickup description="Storm_Express=storm_10=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=storm_10=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=storm_10=fail_damaged"/>
+    <decline description="Storm_Express=storm_10=decline"/>
+  </element>
+  <element name="Storm_Express=helper_2" description="Storm_Express=helper_2" importance="false" type="trailerClientDelivery" customer_npc="ID_JUAN_3">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=helper_2=finish"/>
+    <fail_timeout_pickup description="Storm_Express=helper_2=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=helper_2=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=helper_2=fail_damaged"/>
+    <decline description="Storm_Express=helper_2=decline"/>
+  </element>
+  <element name="Storm_Express=helper_3" description="Storm_Express=helper_3" importance="false" type="visit" customer_npc="ID_JUAN_3">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="1" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=helper_3=finish"/>
+    <fail_timeout_complete description="Storm_Express=helper_3=fail_timeout_complete"/>
+    <decline description="Storm_Express=helper_3=decline"/>
+  </element>
+  <element name="Storm_Express=gopstop" description="Storm_Express=gopstop" importance="false" type="trailerClientDelivery" customer="Storm_Express=gopstop=customer">
+    <reward money="0" rank="0" rating="0"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=gopstop=finish"/>
+    <fail_timeout_pickup description="Storm_Express=gopstop=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=gopstop=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=gopstop=fail_damaged"/>
+    <decline description="Storm_Express=gopstop=decline"/>
+  </element>
+  <element name="Storm_Express=storm_info_3" description="Storm_Express=storm_info_3"/>
+  <element name="Storm_Express=storm_info_4" description="Storm_Express=storm_info_4"/>
+  <element name="Storm_Express=storm_info_5" description="Storm_Express=storm_info_5"/>
+  <element name="Storm_Express=alko" description="Storm_Express=alko" importance="false" type="visit" customer_npc="ID_BRUCE_3">
+    <reward money="0" rank="0.3" rating="0"/>
+    <forfeit money="0" rank="0" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="Storm_Express=alko=finish"/>
+    <fail_timeout_complete description="Storm_Express=alko=fail_timeout_complete"/>
+    <decline description="Storm_Express=alko=decline"/>
+  </element>
+  <element name="Storm_Express=avaria_1" description="Storm_Express=avaria_1" importance="false" type="passangerDelivery" customer_npc="ID_THOMAS_3">
+    <reward money="0" rank="1" rating="0"/>
+    <forfeit money="0" rank="3" rating="0"/>
+    <periods outoftime_questitem="urgent"/>
+    <periods outoftime_mission="urgent"/>
+    <finish description="Storm_Express=avaria_1=finish"/>
+    <fail_timeout_pickup description="Storm_Express=avaria_1=fail_timeout_pickup"/>
+    <fail_timeout_complete description="Storm_Express=avaria_1=fail_timeout_complete"/>
+    <fail_damaged description="Storm_Express=avaria_1=fail_damaged"/>
+    <decline description="Storm_Express=avaria_1=decline"/>
+  </element>
+</org>
+

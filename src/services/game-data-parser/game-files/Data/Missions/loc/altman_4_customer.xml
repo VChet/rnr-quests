@@ -1,0 +1,91 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>altman_4=most=customer</id>
+			<value_eng>Redding Construction</value_eng>
+			<value>"Redding's builders"</value>
+		</entry>
+		<entry>
+			<id>altman_4=poezd=customer</id>
+			<value_eng>Caltrak</value_eng>
+			<value>"Caltrak"</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_1=customer</id>
+			<value_eng>Redding Construction</value_eng>
+			<value>"Redding's builders"</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_2=customer</id>
+			<value_eng>Standish city hall</value_eng>
+			<value>Мэрия города Стэндиш</value>
+		</entry>
+		<entry>
+			<id>altman_4=musor_3=customer</id>
+			<value_eng>Reno city hall</value_eng>
+			<value>Мэрия города Рино</value>
+		</entry>
+		<entry>
+			<id>altman_4=trans=customer</id>
+			<value_eng>Caltrak</value_eng>
+			<value>"Caltrak"</value>
+		</entry>
+		<entry>
+			<id>altman_4=trans_2=customer</id>
+			<value_eng>Caltrak</value_eng>
+			<value>"Caltrak"</value>
+		</entry>
+		<entry>
+			<id>altman_4=sekta=customer</id>
+			<value_eng>Lightspeed deliveries</value_eng>
+			<value>"Очень специальная доставка".</value>
+		</entry>
+		<entry>
+			<id>altman_4=woter_chip=customer</id>
+			<value_eng>Hendelson Catapulten</value_eng>
+			<value>"Hedelson Katapulten"</value>
+		</entry>
+		<entry>
+			<id>altman_4=krok=customer</id>
+			<value_eng>Redding Construction</value_eng>
+			<value>"Redding's builders"</value>
+		</entry>
+		<entry>
+			<id>altman_4=flowers=customer</id>
+			<value_eng>L.A. SHOW</value_eng>
+			<value>"L. A. SHOW"</value>
+		</entry>
+		<entry>
+			<id>altman_4=ko_ko=customer</id>
+			<value_eng>San Jose police department</value_eng>
+			<value>Полицейский департамент Сан-Хосе.</value>
+		</entry>
+		<entry>
+			<id>altman_4=ko_ko_2=customer</id>
+			<value_eng>San Jose police department</value_eng>
+			<value>Полицейский департамент Сан-Хосе.</value>
+		</entry>
+		<entry>
+			<id>altman_4=poligon=customer</id>
+			<value_eng>Bred Motors Build</value_eng>
+			<value>"Bred Motors Bild"</value>
+		</entry>
+		<entry>
+			<id>altman_4=poligon_2=customer</id>
+			<value_eng>Bred Motors Build</value_eng>
+			<value>"Bred Motors Bild"</value>
+		</entry>
+		<entry>
+			<id>altman_4=cars=customer</id>
+			<value_eng>Capital Motors</value_eng>
+			<value>"Capital Motors"</value>
+		</entry>
+		<entry>
+			<id>altman_4=cars_2=customer</id>
+			<value_eng>Capital Motors</value_eng>
+			<value>"Capital Motors"</value>
+		</entry>
+	</namespace>
+</loctable>

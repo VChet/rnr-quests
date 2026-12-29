@@ -1,0 +1,56 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>short_casino=casino_bandit=customer</id>
+			<value_eng>"New El Rancho"</value_eng>
+			<value>"New El Rancho"</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_box=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_ruletka=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_ruletka_2=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_bar=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_hotel=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_ohrana=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_vip=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_generator=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+		<entry>
+			<id>short_casino=casino_seif=customer</id>
+			<value_eng>"New El Rancho."</value_eng>
+			<value>"New El Rancho".</value>
+		</entry>
+	</namespace>
+</loctable>

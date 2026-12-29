@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<org>
+  <element name="BRM=ForfeitCargo" description="BRM=ForfeitCargo" importance="true" type="trailerClientDelivery" customer_npc="ID_THOMAS_3">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=ForfeitCargo=start"/>
+    <finish description="BRM=ForfeitCargo=finish"/>
+    <fail_timeout_pickup description="BRM=ForfeitCargo=fail_timeout_pickup"/>
+    <fail_timeout_complete description="BRM=ForfeitCargo=fail_timeout_complete"/>
+  </element>
+  <element name="BRM=WorldChampion" description="BRM=WorldChampion" importance="true" type="passangerDelivery" customer_npc="ID_LARRY_1">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=WorldChampion=start"/>
+    <finish description="BRM=WorldChampion=finish"/>
+    <fail_timeout_complete description="BRM=WorldChampion=fail_timeout_complete"/>
+    <fail_damaged description="BRM=WorldChampion=fail_damaged"/>
+    <decline description="BRM=WorldChampion=decline"/>
+  </element>
+  <element name="BRM=BrokenPhone" description="BRM=BrokenPhone" importance="true" type="trailerClientDelivery" customer_npc="ID_FRED_4">
+    <reward money="1.2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=BrokenPhone=start"/>
+    <finish description="BRM=BrokenPhone=finish"/>
+    <fail_timeout_pickup description="BRM=BrokenPhone=fail_timeout_pickup"/>
+    <fail_timeout_complete description="BRM=BrokenPhone=fail_timeout_complete"/>
+    <fail_damaged description="BRM=BrokenPhone=fail_damaged"/>
+    <decline description="BRM=BrokenPhone=decline"/>
+  </element>
+  <element name="BRM=LostInTranslate" description="BRM=LostInTranslate" importance="true" type="passangerDelivery" customer_npc="ID_AMANDA_4">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=LostInTranslate=start"/>
+    <finish description="BRM=LostInTranslate=finish"/>
+    <fail_timeout_complete description="BRM=LostInTranslate=fail_timeout_complete"/>
+    <fail_damaged description="BRM=LostInTranslate=fail_damaged"/>
+    <decline description="BRM=LostInTranslate=decline"/>
+  </element>
+  <element name="BRM=Singer" description="BRM=Singer" importance="true" type="passangerDelivery" customer_npc="ID_BILL_4">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=Singer=start"/>
+    <finish description="BRM=Singer=finish"/>
+    <fail_timeout_pickup description="BRM=Singer=fail_timeout_pickup"/>
+    <fail_timeout_complete description="BRM=Singer=fail_timeout_complete"/>
+    <fail_damaged description="BRM=Singer=fail_damaged"/>
+  </element>
+  <element name="BRM=ConcertOrganization" description="BRM=ConcertOrganization" importance="true" type="trailerClientDelivery" customer_npc="ID_MICHAEL_R_4">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=ConcertOrganization=start"/>
+    <finish description="BRM=ConcertOrganization=finish"/>
+  </element>
+  <element name="BRM=MikeReturns" description="BRM=MikeReturns" importance="true" type="passangerDelivery" customer_npc="ID_MICHAEL_R_4">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=MikeReturns=start"/>
+    <finish description="BRM=MikeReturns=finish"/>
+    <fail_timeout_pickup description="BRM=MikeReturns=fail_timeout_pickup"/>
+    <fail_timeout_complete description="BRM=MikeReturns=fail_timeout_complete"/>
+  </element>
+  <element name="BRM=HCompetitor" description="BRM=HCompetitor" importance="true" type="trailerClientDelivery" customer_npc="ID_LARRY_1">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=HCompetitor=start"/>
+    <finish description="BRM=HCompetitor=finish"/>
+  </element>
+  <element name="BRM=GirlsLike" description="BRM=GirlsLike" importance="true" type="passangerDelivery" customer_npc="ID_DOROTHY_CLUB">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=GirlsLike=start"/>
+    <finish description="BRM=GirlsLike=finish"/>
+    <fail_timeout_complete description="BRM=GirlsLike=fail_timeout_complete"/>
+  </element>
+  <element name="BRM=VaxHole" description="BRM=VaxHole" importance="true" type="passangerDelivery" customer_npc="ID_JOHN_3">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=VaxHole=start"/>
+    <finish description="BRM=VaxHole=finish"/>
+  </element>
+  <element name="BRM=PasDeliv" description="BRM=PasDeliv" importance="true" type="passangerDelivery" customer_npc="ID_ANTONIO_4">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=PasDeliv=start"/>
+    <finish description="BRM=PasDeliv=finish"/>
+  </element>
+  <element name="BRM=MysHit" description="BRM=MysHit" importance="true" type="passangerDelivery" customer_npc="ID_KEVIN_4">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=MysHit=start"/>
+    <finish description="BRM=MysHit=finish"/>
+  </element>
+  <element name="BRM=NewEngine" description="BRM=NewEngine" importance="true" type="trailerClientDelivery" customer_npc="ID_THOMAS_4">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=NewEngine=start"/>
+    <finish description="BRM=NewEngine=finish"/>
+    <fail_damaged description="BRM=NewEngine=fail_damaged"/>
+  </element>
+  <element name="BRM=LostJudge" description="BRM=LostJudge" importance="true" type="passangerDelivery" customer_npc="ID_JASON_1">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=LostJudge=start"/>
+    <finish description="BRM=LostJudge=finish"/>
+  </element>
+  <element name="BRM=Promo" description="BRM=Promo" importance="true" type="trailerClientDelivery" customer_npc="ID_JASON_1">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=Promo=start"/>
+    <finish description="BRM=Promo=finish"/>
+  </element>
+  <element name="BRM=LostTrl" description="BRM=LostTrl" importance="true" type="trailerClientDelivery" customer_npc="ID_JASON_1">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=LostTrl=start"/>
+    <finish description="BRM=LostTrl=finish"/>
+    <fail_damaged description="BRM=LostTrl=fail_damaged"/>
+  </element>
+  <element name="BRM=WorldTour" description="BRM=WorldTour" importance="true" type="passangerDelivery" customer_npc="ID_AMANDA_3">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=WorldTour=start"/>
+  </element>
+  <element name="BRM=MRoman" description="BRM=MRoman" importance="true" type="trailerClientDelivery" customer_npc="ID_RONALD_3">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=MRoman=start"/>
+    <finish description="BRM=MRoman=finish"/>
+  </element>
+  <element name="BRM=TOPDRIVER" description="BRM=TOPDRIVER" importance="true" type="pakageDelivery" customer_npc="ID_FISCAL">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="normal" timecoef="1"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <start description="BRM=TOPDRIVER=start"/>
+    <finish description="BRM=TOPDRIVER=finish"/>
+  </element>
+</org>
+

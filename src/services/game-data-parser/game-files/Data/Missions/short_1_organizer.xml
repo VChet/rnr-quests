@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<org>
+  <element name="short_1=frukt_info_1" description="short_1=frukt_info_1"/>
+  <element name="short_1=frukt" description="short_1=frukt" importance="true" type="visit" customer="short_1=frukt=customer">
+    <reward money="0" rank="0" rating="0"/>
+    <forfeit money="0" rank="0" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_complete description="short_1=frukt=fail_timeout_complete"/>
+    <decline description="short_1=frukt=decline"/>
+  </element>
+  <element name="short_1=frukt_2" description="short_1=frukt_2" importance="true" type="trailerClientDelivery" customer="short_1=frukt_2=customer">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="0.8"/>
+    <periods outoftime_mission="custom" timecoef="0.8"/>
+    <finish description="short_1=frukt_2=finish"/>
+    <fail_timeout_complete description="short_1=frukt_2=fail_timeout_complete"/>
+    <fail_damaged description="short_1=frukt_2=fail_damaged"/>
+    <decline description="short_1=frukt_2=decline"/>
+  </element>
+  <element name="short_1=appricot_1" description="short_1=appricot_1" importance="true" type="trailerClientDelivery" customer="short_1=appricot_1=customer">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_1=appricot_1=finish"/>
+    <fail_timeout_complete description="short_1=appricot_1=fail_timeout_complete"/>
+    <fail_damaged description="short_1=appricot_1=fail_damaged"/>
+    <decline description="short_1=appricot_1=decline"/>
+  </element>
+  <element name="short_1=navoz_1" description="short_1=navoz_1" importance="true" type="trailerClientDelivery" customer="short_1=navoz_1=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="urgent"/>
+    <periods outoftime_mission="custom" timecoef="2"/>
+    <finish description="short_1=navoz_1=finish"/>
+    <fail_timeout_pickup description="short_1=navoz_1=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_1=navoz_1=fail_timeout_complete"/>
+    <fail_damaged description="short_1=navoz_1=fail_damaged"/>
+    <decline description="short_1=navoz_1=decline"/>
+  </element>
+  <element name="short_1=appls_1" description="short_1=appls_1" importance="true" type="trailerClientDelivery" customer="short_1=appls_1=customer">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="0.5" rank="0.5" rating="0.5"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_1=appls_1=finish"/>
+    <fail_timeout_pickup description="short_1=appls_1=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_1=appls_1=fail_timeout_complete"/>
+    <fail_damaged description="short_1=appls_1=fail_damaged"/>
+    <decline description="short_1=appls_1=decline"/>
+  </element>
+  <element name="short_1=himia" description="short_1=himia" importance="true" type="trailerClientDelivery" customer="short_1=himia=customer">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_1=himia=finish"/>
+    <fail_timeout_pickup description="short_1=himia=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_1=himia=fail_timeout_complete"/>
+    <fail_damaged description="short_1=himia=fail_damaged"/>
+    <decline description="short_1=himia=decline"/>
+  </element>
+  <element name="short_1=many" description="short_1=many" importance="true" type="visit" customer="short_1=many=customer">
+    <reward money="0" rank="0" rating="0"/>
+    <forfeit money="0" rank="0" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_complete description="short_1=many=fail_timeout_complete"/>
+    <decline description="short_1=many=decline"/>
+  </element>
+  <element name="short_1=many_2" description="short_1=many_2" importance="true" type="trailerClientDelivery" customer="short_1=many_2=customer">
+    <reward money="1.5" rank="1.5" rating="1"/>
+    <forfeit money="2" rank="1.5" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_1=many_2=finish"/>
+    <fail_timeout_complete description="short_1=many_2=fail_timeout_complete"/>
+    <fail_damaged description="short_1=many_2=fail_damaged"/>
+    <decline description="short_1=many_2=decline"/>
+  </element>
+  <element name="short_1=wine_info" description="short_1=wine_info" importance="true" type="visit" customer="short_1=wine_info=customer">
+    <reward money="0" rank="0" rating="0"/>
+    <forfeit money="0" rank="0" rating="0"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_complete description="short_1=wine_info=fail_timeout_complete"/>
+    <decline description="short_1=wine_info=decline"/>
+  </element>
+  <element name="short_1=copy_wine_3" description="short_1=copy_wine_3" importance="true" type="trailerClientDelivery" customer="short_1=copy_wine_3=customer">
+    <reward money="2" rank="1.5" rating="1"/>
+    <forfeit money="2" rank="1.5" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_1=copy_wine_3=finish"/>
+    <fail_timeout_pickup description="short_1=copy_wine_3=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_1=copy_wine_3=fail_timeout_complete"/>
+    <fail_damaged description="short_1=copy_wine_3=fail_damaged"/>
+    <decline description="short_1=copy_wine_3=decline"/>
+  </element>
+  <element name="short_1=wine_4" description="short_1=wine_4" importance="true" type="trailerClientDelivery" customer="short_1=wine_4=customer">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_1=wine_4=finish"/>
+    <fail_timeout_pickup description="short_1=wine_4=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_1=wine_4=fail_timeout_complete"/>
+    <fail_damaged description="short_1=wine_4=fail_damaged"/>
+    <decline description="short_1=wine_4=decline"/>
+  </element>
+  <element name="short_1=wine_5" description="short_1=wine_5" importance="false" type="trailerClientDelivery" customer="short_1=wine_5=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="0.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_1=wine_5=finish"/>
+    <fail_timeout_pickup description="short_1=wine_5=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_1=wine_5=fail_timeout_complete"/>
+    <fail_damaged description="short_1=wine_5=fail_damaged"/>
+    <decline description="short_1=wine_5=decline"/>
+  </element>
+</org>
+

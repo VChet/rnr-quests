@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<org>
+  <element name="short_casino=casino_bandit" description="short_casino=casino_bandit" importance="true" type="trailerClientDelivery" customer="short_casino=casino_bandit=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_casino=casino_bandit=finish"/>
+    <fail_timeout_pickup description="short_casino=casino_bandit=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_bandit=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_bandit=fail_damaged"/>
+    <decline description="short_casino=casino_bandit=decline"/>
+  </element>
+  <element name="short_casino=casino_box" description="short_casino=casino_box" importance="false" type="trailerClientDelivery" customer="short_casino=casino_box=customer">
+    <reward money="1.2" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_casino=casino_box=finish"/>
+    <fail_timeout_pickup description="short_casino=casino_box=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_box=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_box=fail_damaged"/>
+    <decline description="short_casino=casino_box=decline"/>
+  </element>
+  <element name="short_casino=casino_ruletka" description="short_casino=casino_ruletka" importance="false" type="trailerClientDelivery" customer="short_casino=casino_ruletka=customer">
+    <reward money="1" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_pickup description="short_casino=casino_ruletka=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_ruletka=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_ruletka=fail_damaged"/>
+    <decline description="short_casino=casino_ruletka=decline"/>
+  </element>
+  <element name="short_casino=casino_ruletka_2" description="short_casino=casino_ruletka_2" importance="false" type="trailerClientDelivery" customer="short_casino=casino_ruletka_2=customer">
+    <reward money="1.3" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_casino=casino_ruletka_2=finish"/>
+    <fail_timeout_pickup description="short_casino=casino_ruletka_2=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_ruletka_2=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_ruletka_2=fail_damaged"/>
+    <decline description="short_casino=casino_ruletka_2=decline"/>
+  </element>
+  <element name="short_casino=casino_bar" description="short_casino=casino_bar" importance="false" type="trailerClientDelivery" customer="short_casino=casino_bar=customer">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_casino=casino_bar=finish"/>
+    <fail_timeout_pickup description="short_casino=casino_bar=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_bar=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_bar=fail_damaged"/>
+    <decline description="short_casino=casino_bar=decline"/>
+  </element>
+  <element name="short_casino=casino_hotel" description="short_casino=casino_hotel" importance="false" type="trailerClientDelivery" customer="short_casino=casino_hotel=customer">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_casino=casino_hotel=finish"/>
+    <fail_timeout_pickup description="short_casino=casino_hotel=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_hotel=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_hotel=fail_damaged"/>
+    <decline description="short_casino=casino_hotel=decline"/>
+  </element>
+  <element name="short_casino=casino_ohrana" description="short_casino=casino_ohrana" importance="false" type="trailerClientDelivery" customer="short_casino=casino_ohrana=customer">
+    <reward money="2" rank="1" rating="1"/>
+    <forfeit money="2" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <fail_timeout_pickup description="short_casino=casino_ohrana=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_ohrana=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_ohrana=fail_damaged"/>
+    <decline description="short_casino=casino_ohrana=decline"/>
+  </element>
+  <element name="short_casino=casino_vip" description="short_casino=casino_vip" importance="false" type="trailerClientDelivery" customer="short_casino=casino_vip=customer">
+    <reward money="1.5" rank="1" rating="1"/>
+    <forfeit money="1" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_casino=casino_vip=finish"/>
+    <fail_timeout_pickup description="short_casino=casino_vip=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_vip=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_vip=fail_damaged"/>
+    <decline description="short_casino=casino_vip=decline"/>
+  </element>
+  <element name="short_casino=casino_generator" description="short_casino=casino_generator" importance="false" type="trailerClientDelivery" customer="short_casino=casino_generator=customer">
+    <reward money="2.5" rank="1" rating="1"/>
+    <forfeit money="2.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_casino=casino_generator=finish"/>
+    <fail_timeout_pickup description="short_casino=casino_generator=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_generator=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_generator=fail_damaged"/>
+    <decline description="short_casino=casino_generator=decline"/>
+  </element>
+  <element name="short_casino=casino_seif" description="short_casino=casino_seif" importance="true" type="trailerClientDelivery" customer="short_casino=casino_seif=customer">
+    <reward money="3" rank="1" rating="1"/>
+    <forfeit money="1.5" rank="1" rating="1"/>
+    <periods outoftime_questitem="custom" timecoef="3"/>
+    <periods outoftime_mission="normal" timecoef="1"/>
+    <finish description="short_casino=casino_seif=finish"/>
+    <fail_timeout_pickup description="short_casino=casino_seif=fail_timeout_pickup"/>
+    <fail_timeout_complete description="short_casino=casino_seif=fail_timeout_complete"/>
+    <fail_damaged description="short_casino=casino_seif=fail_damaged"/>
+    <decline description="short_casino=casino_seif=decline"/>
+  </element>
+</org>
+

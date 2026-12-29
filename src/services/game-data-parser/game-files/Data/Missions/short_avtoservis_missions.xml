@@ -1,0 +1,909 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<missions>
+  <mission name="short_avtoservis=avto_shina" bounded="false" uniq="true" description="Старт линейки, груз из Колфакса в Мантику. НУЖЕН: тентованый полуприцеп без маркировки." org="short_avtoservis=avto_shina" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_CF_01" model="AIRCRAFT_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_shina=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_avtoservis=avto_shina=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_avtoservis=avto_shina=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_RE_ST_02"/>
+        <point name="MP_RE_ST_01"/>
+        <point name="MP_RE_MD_01"/>
+        <point name="MP_MD_01"/>
+        <point name="MP_SR_01"/>
+        <point name="MP_SR_05"/>
+        <point name="MP_SR_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_RE_ST_02"/>
+    <point name="MP_RE_ST_01"/>
+    <point name="MP_RE_MD_01"/>
+    <point name="MP_MD_01"/>
+    <point name="MP_SR_01"/>
+    <point name="MP_SR_05"/>
+    <point name="MP_SR_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_shina=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_MT_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MT_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_shina=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_shina=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_shina=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_shina=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_avtoservis=avto_lift" bounded="false" uniq="true" description="Груз из Сан-Франциско в Мантику. НУЖЕН: тентованый полуприцеп без маркировки." org="short_avtoservis=avto_lift" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_SF_04" model="AIRCRAFT_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_lift=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_avtoservis=avto_lift=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_avtoservis=avto_lift=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_SF_UK_03"/>
+        <point name="MP_SF_UK_02"/>
+        <point name="MP_OK_01"/>
+        <point name="MP_OK_04"/>
+        <point name="MP_SF_SJ_04"/>
+        <point name="MP_SF_SJ_03"/>
+        <point name="MP_OK_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_SF_UK_03"/>
+    <point name="MP_SF_UK_02"/>
+    <point name="MP_OK_01"/>
+    <point name="MP_OK_04"/>
+    <point name="MP_SF_SJ_04"/>
+    <point name="MP_SF_SJ_03"/>
+    <point name="MP_OK_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_lift=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_MT_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MT_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_lift=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_lift=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_lift=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_lift=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_shina"/>
+    </req>
+  </mission>
+  <mission name="short_avtoservis=avto_vint" bounded="false" uniq="true" description="Груз из Окленда в Мантику. НУЖЕН. Тентованый полуприцеп без маркировки." org="short_avtoservis=avto_vint" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_OK_02" model="AIRCRAFT_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences>
+      <parentFor mission="short_avtoservis=avto_uaguar"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_vint=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_avtoservis=avto_vint=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_avtoservis=avto_vint=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_Ok_Sr_02"/>
+        <point name="MP_SF_AA_01"/>
+        <point name="MP_SF_UK_03"/>
+        <point name="MP_SF_SJ_02"/>
+        <point name="MP_SF_SJ_01"/>
+        <point name="MP_OK_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_Ok_Sr_02"/>
+    <point name="MP_SF_AA_01"/>
+    <point name="MP_SF_UK_03"/>
+    <point name="MP_SF_SJ_02"/>
+    <point name="MP_SF_SJ_01"/>
+    <point name="MP_OK_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_vint=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_avtoservis=avto_vint=success=LiveDialog=decline"/>
+            <action name="short_avtoservis=avto_uaguar" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_avtoservis=avto_vint=success=LiveDialog=accept"/>
+            <action startmission="" name="short_avtoservis=avto_uaguar"/>
+          </accept>
+          <point name="MP_MT_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MT_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_vint=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_avtoservis=avto_uaguar" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_vint=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_avtoservis=avto_uaguar" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_vint=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_avtoservis=avto_uaguar" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_vint=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_avtoservis=avto_uaguar" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_lift"/>
+    </req>
+  </mission>
+  <mission name="short_avtoservis=avto_uaguar" bounded="false" uniq="true" description="Груз из Мантики в Рино. НУЖЕН: фургон без маркировки." org="short_avtoservis=avto_uaguar" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_MT_05" model="AIRCRAFT_PARTS"/>
+    <point name="MP_office_RE_01" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_uaguar=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_uaguar=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_uaguar=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_uaguar=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_avtoservis=avto_jeep" bounded="false" uniq="true" description="Груз из Окснарда в Мантику. НУЖЕН фургон без маркировки." org="short_avtoservis=avto_jeep" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_OV_07" model="AIRCRAFT_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_jeep=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_avtoservis=avto_jeep=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_avtoservis=avto_jeep=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_LA_01"/>
+        <point name="MP_OV_SB_03"/>
+        <point name="MP_OV_SB_02"/>
+        <point name="MP_LA_LB_02"/>
+        <point name="MP_LB_01"/>
+        <point name="MP_LA_LB_01"/>
+        <point name="MP_LA_05"/>
+        <point name="MP_BK_LB_03"/>
+      </infochannel>
+    </channels>
+    <point name="MP_LA_01"/>
+    <point name="MP_OV_SB_03"/>
+    <point name="MP_OV_SB_02"/>
+    <point name="MP_LA_LB_02"/>
+    <point name="MP_LB_01"/>
+    <point name="MP_LA_LB_01"/>
+    <point name="MP_LA_05"/>
+    <point name="MP_BK_LB_03"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_jeep=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_MT_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MT_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_jeep=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_jeep=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_jeep=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_jeep=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_lift"/>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_vint"/>
+    </req>
+  </mission>
+  <mission name="short_avtoservis=avto_baggy" bounded="false" uniq="true" description="груз из Колфакса в Мантику. НУЖЕН. тентованый полуприцеп без маркировки." org="short_avtoservis=avto_baggy" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_RE_06" model="AIRCRAFT_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences>
+      <parentFor mission="short_avtoservis=avto_retro"/>
+    </dependences>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_baggy=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_avtoservis=avto_baggy=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_avtoservis=avto_baggy=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_RE_MD_01"/>
+        <point name="MP_RE_MD_02"/>
+        <point name="MP_RE_ST_02"/>
+        <point name="MP_RE_ST_01"/>
+        <point name="MP_CF_SR_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_RE_MD_01"/>
+    <point name="MP_RE_MD_02"/>
+    <point name="MP_RE_ST_02"/>
+    <point name="MP_RE_ST_01"/>
+    <point name="MP_CF_SR_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_baggy=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline>
+            <action journal="" description="short_avtoservis=avto_baggy=success=LiveDialog=decline"/>
+            <action name="short_avtoservis=avto_retro" deactivatemission=""/>
+          </decline>
+          <accept>
+            <action journal="" description="short_avtoservis=avto_baggy=success=LiveDialog=accept"/>
+            <action startmission="" name="short_avtoservis=avto_retro"/>
+          </accept>
+          <point name="MP_MT_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MT_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_baggy=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_avtoservis=avto_retro" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_baggy=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_avtoservis=avto_retro" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_baggy=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_avtoservis=avto_retro" deactivatemission=""/>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_baggy=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action name="short_avtoservis=avto_retro" deactivatemission=""/>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_uaguar"/>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_jeep"/>
+    </req>
+  </mission>
+  <mission name="short_avtoservis=avto_retro" bounded="false" uniq="true" description="Груз из Мантики в Санта-Барбару. НУЖЕН. Фургон без маркировки." org="short_avtoservis=avto_retro" dependByActivation="false" depend="true">
+    <quest_item QISemitrailer="" place="MP_MT_05" model="AIRCRAFT_PARTS"/>
+    <point name="MP_OV_SB_03" finish=""/>
+    <dependences/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_retro=success=CbVideo" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+      <action faderemoveresource=""/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels/>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_retro=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_retro=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_retro=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+  </mission>
+  <mission name="short_avtoservis=avto_bolid" bounded="false" uniq="true" description="Доставка груза из Бейкерсфилда в Мантику. НУЖЕН. Фургон без маркировки." org="short_avtoservis=avto_bolid" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_BK_02" model="AIRCRAFT_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bolid=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_avtoservis=avto_bolid=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_avtoservis=avto_bolid=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_BK_FR_02"/>
+        <point name="MP_BK_MJ_02"/>
+        <point name="MP_MJ_03"/>
+        <point name="MP_BK_LB_04"/>
+        <point name="MP_FR_KM_05"/>
+        <point name="MP_KM_02"/>
+        <point name="MP_KM_LB_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_BK_FR_02"/>
+    <point name="MP_BK_MJ_02"/>
+    <point name="MP_MJ_03"/>
+    <point name="MP_BK_LB_04"/>
+    <point name="MP_FR_KM_05"/>
+    <point name="MP_KM_02"/>
+    <point name="MP_KM_LB_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bolid=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_MT_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MT_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bolid=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bolid=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bolid=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bolid=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_retro"/>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_jeep"/>
+    </req>
+  </mission>
+  <mission name="short_avtoservis=avto_plazma" bounded="false" uniq="true" description="Доставка груза из Атаскадеро в Мантику. НУЖЕН. Фургон без маркировки." org="short_avtoservis=avto_plazma" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_AT_01" model="AIRCRAFT_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_plazma=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_avtoservis=avto_plazma=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_avtoservis=avto_plazma=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_KM_AT_01"/>
+        <point name="MP_KM_AT_02"/>
+        <point name="MP_GF_AT_02"/>
+        <point name="MP_SB_AT_01"/>
+        <point name="MP_GF_04"/>
+      </infochannel>
+    </channels>
+    <point name="MP_KM_AT_01"/>
+    <point name="MP_KM_AT_02"/>
+    <point name="MP_GF_AT_02"/>
+    <point name="MP_SB_AT_01"/>
+    <point name="MP_GF_04"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_plazma=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_MT_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MT_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_plazma=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_plazma=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_plazma=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_plazma=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_bolid"/>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_baggy"/>
+    </req>
+  </mission>
+  <mission name="short_avtoservis=avto_bmp" bounded="false" uniq="true" description="Груз из Кеттелмен сити в Мантику. НУЖЕН тентованный полуприцеп без маркировки." org="short_avtoservis=avto_bmp" dependByActivation="false" depend="false">
+    <quest_item QISemitrailer="" place="MP_KM_02" model="AIRCRAFT_PARTS"/>
+    <point name="MP_MT_05" finish=""/>
+    <dependences/>
+    <channels>
+      <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bmp=start=CbVideo">
+        <appear/>
+        <decline>
+          <action journal="" description="short_avtoservis=avto_bmp=start=CbVideo=decline"/>
+        </decline>
+        <accept>
+          <action journal="" description="short_avtoservis=avto_bmp=start=CbVideo=accept"/>
+          <action startmission="" name="this"/>
+        </accept>
+        <point name="MP_KM_LB_02"/>
+        <point name="MP_FR_KM_01"/>
+        <point name="MP_FR_KM_02"/>
+        <point name="MP_BK_05"/>
+        <point name="MP_FR_02"/>
+        <point name="MP_BK_06"/>
+        <point name="MP_BK_MJ_01"/>
+      </infochannel>
+    </channels>
+    <point name="MP_KM_LB_02"/>
+    <point name="MP_FR_KM_01"/>
+    <point name="MP_FR_KM_02"/>
+    <point name="MP_BK_05"/>
+    <point name="MP_FR_02"/>
+    <point name="MP_BK_06"/>
+    <point name="MP_BK_MJ_01"/>
+    <start>
+      <action startorg="" name="this"/>
+    </start>
+    <end>
+      <cond missionend="" type="success"/>
+      <action name="this" finishorg=""/>
+      <channels>
+        <infochannel name="LiveDialogChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bmp=success=LiveDialog" main="" success="">
+          <appear>
+            <action removeresources=""/>
+          </appear>
+          <decline/>
+          <accept/>
+          <point name="MP_MT_05"/>
+        </infochannel>
+      </channels>
+    </end>
+    <point name="MP_MT_05"/>
+    <end>
+      <cond missionend="" type="fail timeout pickup"/>
+      <action name="this" failorg="" type_fail="0"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bmp=fail_timeout_pickup=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail timeout complete"/>
+      <action name="this" failorg="" type_fail="1"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bmp=fail_timeout_complete=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="fail damaged"/>
+      <action name="this" failorg="" type_fail="2"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bmp=fail_damaged=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <end>
+      <cond missionend="" type="decline"/>
+      <action name="this" failorg="" type_fail="3"/>
+      <channels>
+        <infochannel name="CbvChannel" npc="ID_CHARLES_3" resource="short_avtoservis=avto_bmp=decline=CbVideo" main="">
+          <appear/>
+          <decline/>
+          <accept/>
+        </infochannel>
+      </channels>
+    </end>
+    <req>
+      <MissionCompleteRequirement mission="short_avtoservis=avto_plazma"/>
+    </req>
+  </mission>
+</missions>
+

@@ -1,0 +1,56 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>short_avtoservis=avto_shina</id>
+			<value_eng>Big Wheels</value_eng>
+			<value>Большие колеса</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_lift</id>
+			<value_eng>Lift for Slick Charly</value_eng>
+			<value>Подъемник для Ловкого Чарли</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_vint</id>
+			<value_eng>Screw Drive</value_eng>
+			<value>Винтовая тяга</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_uaguar</id>
+			<value_eng>Prize Jaguar</value_eng>
+			<value>Призовой "Ягуар"</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_jeep</id>
+			<value_eng>R'n'B Jeep</value_eng>
+			<value>R'n'B Джип</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_baggy</id>
+			<value_eng>Bigfoot</value_eng>
+			<value>Бигфут</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_retro</id>
+			<value_eng>Retro Convertible</value_eng>
+			<value>Ретро-кабриолет</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_bolid</id>
+			<value_eng>Formula One</value_eng>
+			<value>Формула Раз</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_plazma</id>
+			<value_eng>Advertising Plasma Screens</value_eng>
+			<value>Рекламная плазма</value>
+		</entry>
+		<entry>
+			<id>short_avtoservis=avto_bmp</id>
+			<value_eng>Armored Rap Machine</value_eng>
+			<value>Бронированная Рэп-Машина</value>
+		</entry>
+	</namespace>
+</loctable>

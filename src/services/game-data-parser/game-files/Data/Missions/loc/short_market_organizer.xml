@@ -1,0 +1,56 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>short_market=market_start</id>
+			<value_eng>Recover the lights</value_eng>
+			<value>Спасенный свет</value>
+		</entry>
+		<entry>
+			<id>short_market=market_holod</id>
+			<value_eng>Communications test</value_eng>
+			<value>Проверка связи</value>
+		</entry>
+		<entry>
+			<id>short_market=market_slots</id>
+			<value_eng>Children's games</value_eng>
+			<value>Детские игры</value>
+		</entry>
+		<entry>
+			<id>short_market=market_TV</id>
+			<value_eng>TVs for the Neon Babylon</value_eng>
+			<value>ТВ для Неонового Вавилона</value>
+		</entry>
+		<entry>
+			<id>short_market=market_brak</id>
+			<value_eng>Non-urgent return</value_eng>
+			<value>Несрочный возврат</value>
+		</entry>
+		<entry>
+			<id>short_market=market_mobila</id>
+			<value_eng>Home video</value_eng>
+			<value>Домашнее видео</value>
+		</entry>
+		<entry>
+			<id>short_market=market_food</id>
+			<value_eng>Food waste</value_eng>
+			<value>Пищевые отходы</value>
+		</entry>
+		<entry>
+			<id>short_market=market_cd</id>
+			<value_eng>CD</value_eng>
+			<value>CD</value>
+		</entry>
+		<entry>
+			<id>short_market=market_plazma</id>
+			<value_eng>Superplasma</value_eng>
+			<value>Супер-плазма</value>
+		</entry>
+		<entry>
+			<id>short_market=market_vip</id>
+			<value_eng>Very important client</value_eng>
+			<value>Очень важный клиент</value>
+		</entry>
+	</namespace>
+</loctable>

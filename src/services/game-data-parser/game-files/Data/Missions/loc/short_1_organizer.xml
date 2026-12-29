@@ -1,0 +1,71 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>short_1=frukt_info_1</id>
+			<value_eng>A Trucker for Mitchell's Apple</value_eng>
+			<value>Тракер для Mitchell's Apple</value>
+		</entry>
+		<entry>
+			<id>short_1=frukt</id>
+			<value_eng>Meeting Mitchell</value_eng>
+			<value>Встреча с Митчелом</value>
+		</entry>
+		<entry>
+			<id>short_1=frukt_2</id>
+			<value_eng>Mitchell's Melons</value_eng>
+			<value>Дыни Митчела</value>
+		</entry>
+		<entry>
+			<id>short_1=appricot_1</id>
+			<value_eng>Silicon Apricots</value_eng>
+			<value>Силиконовые абрикосы</value>
+		</entry>
+		<entry>
+			<id>short_1=navoz_1</id>
+			<value_eng>Urgent Fertilizer Delivery</value_eng>
+			<value>Срочная доставка удобрений</value>
+		</entry>
+		<entry>
+			<id>short_1=appls_1</id>
+			<value_eng>Apple Kevin</value_eng>
+			<value>Яблочный Кевин</value>
+		</entry>
+		<entry>
+			<id>short_1=himia</id>
+			<value_eng>Clean Production</value_eng>
+			<value>Чистое производство</value>
+		</entry>
+		<entry>
+			<id>short_1=many</id>
+			<value_eng>Apple Kevin</value_eng>
+			<value>Яблочный Кевин</value>
+		</entry>
+		<entry>
+			<id>short_1=many_2</id>
+			<value_eng>Apple Kevin</value_eng>
+			<value>Яблочный Кевин</value>
+		</entry>
+		<entry>
+			<id>short_1=wine_info</id>
+			<value_eng>An Important Matter</value_eng>
+			<value>Важное дело</value>
+		</entry>
+		<entry>
+			<id>short_1=copy_wine_3</id>
+			<value_eng>Fruit Wine</value_eng>
+			<value>Плодовое вино</value>
+		</entry>
+		<entry>
+			<id>short_1=wine_4</id>
+			<value_eng>Fruit Wine</value_eng>
+			<value>Плодовое вино</value>
+		</entry>
+		<entry>
+			<id>short_1=wine_5</id>
+			<value_eng>Chinese Contract</value_eng>
+			<value>Китайский контракт</value>
+		</entry>
+	</namespace>
+</loctable>

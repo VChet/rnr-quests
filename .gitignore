@@ -2,11 +2,6 @@ node_modules/
 dist/
 .env
 
-# Game resources
-src/services/game-data-parser/game-files/*
-src/services/game-data-parser/extracted/*
-!src/services/game-data-parser/manifest.json
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

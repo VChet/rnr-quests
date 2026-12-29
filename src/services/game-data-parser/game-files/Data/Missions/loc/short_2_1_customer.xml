@@ -1,0 +1,126 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		customer
+		<entry>
+			<id>short_2_1=pigs=customer</id>
+			<value_eng>The Shasta Festival company</value_eng>
+			<value>"Компания Shasta Festival"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=wine=customer</id>
+			<value_eng>Shasta Festival</value_eng>
+			<value>"Shasta Festival"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=promo_mat=customer</id>
+			<value_eng>Shasta Festival</value_eng>
+			<value>"Shasta Festival"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=horses=customer</id>
+			<value_eng>Shasta Festival</value_eng>
+			<value>"Shasta Festival"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=gun=customer</id>
+			<value_eng>Toshiro Kaboyashi</value_eng>
+			<value>Тоширо Кабояши</value>
+		</entry>
+		<entry>
+			<id>short_2_1=gun_finish=customer</id>
+			<value_eng>Toshiro Kaboyashi</value_eng>
+			<value>Тоширо Кабояши</value>
+		</entry>
+		<entry>
+			<id>short_2_1=beer=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=cards=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=postman_1=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=raduga_1=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD".</value>
+		</entry>
+		<entry>
+			<id>short_2_1=raduga_2=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD".</value>
+		</entry>
+		<entry>
+			<id>short_2_1=raduga_3=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"."Rainbow LTD".</value>
+		</entry>
+		<entry>
+			<id>short_2_1=zaglushka=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=zaglushka_2=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=suvenir=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD".</value>
+		</entry>
+		<entry>
+			<id>short_2_1=svord_info_1=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=sword=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_2=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_3=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_4=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_5=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_6=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_7=customer</id>
+			<value_eng>Rainbow LTD</value_eng>
+			<value>"Rainbow LTD"</value>
+		</entry>
+	</namespace>
+</loctable>

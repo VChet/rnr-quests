@@ -1,0 +1,203 @@
+[
+  {
+    "missionId": "BRM=BrokenPhone",
+    "blockers": [
+      "BRM=WorldChampion"
+    ]
+  },
+  {
+    "missionId": "BRM=HCompetitor",
+    "blockers": [
+      "BRM=ForfeitCargo"
+    ]
+  },
+  {
+    "missionId": "BRM=LostJudge",
+    "blockers": [
+      "BRM=NewEngine"
+    ]
+  },
+  {
+    "missionId": "BRM=NewEngine",
+    "blockers": [
+      "BRM=HCompetitor"
+    ]
+  },
+  {
+    "missionId": "BRM=PasDeliv",
+    "blockers": [
+      "Storm_Express=call_3"
+    ]
+  },
+  {
+    "missionId": "Storm_Express=call_4",
+    "blockers": [
+      "altman_4=musor_2"
+    ]
+  },
+  {
+    "missionId": "altman_4=big_kit",
+    "blockers": [
+      "altman_4=passenger"
+    ]
+  },
+  {
+    "missionId": "altman_4=casino_man2",
+    "blockers": [
+      "qDineev=qParcel5"
+    ]
+  },
+  {
+    "missionId": "altman_4=postman_6",
+    "blockers": [
+      "qDineev=qTrixy1"
+    ]
+  },
+  {
+    "missionId": "dnm=HK1",
+    "blockers": [
+      "dnm=jessica_bc"
+    ]
+  },
+  {
+    "missionId": "dnm=car_garbage",
+    "blockers": [
+      "qDineev=qPoputchik6"
+    ]
+  },
+  {
+    "missionId": "dnm=drunk_driver",
+    "blockers": [
+      "dnm=hitchhicker4"
+    ]
+  },
+  {
+    "missionId": "dnm=hitchhicker2",
+    "blockers": [
+      "qDineev=star"
+    ]
+  },
+  {
+    "missionId": "dnm=qPoputchik3",
+    "blockers": [
+      "Storm_Express=storm_4"
+    ]
+  },
+  {
+    "missionId": "dnm=qTransport3",
+    "blockers": [
+      "qDineev=qParcel1"
+    ]
+  },
+  {
+    "missionId": "dnm=writer",
+    "blockers": [
+      "Storm_Express=call_3"
+    ]
+  },
+  {
+    "missionId": "o'Leary=koleso_n",
+    "blockers": [
+      "m00040",
+      "m02030"
+    ]
+  },
+  {
+    "missionId": "qDineev=qParcel5",
+    "blockers": [
+      "qDineev=qLostTrailer"
+    ]
+  },
+  {
+    "missionId": "qDineev=qPoputchik10",
+    "blockers": [
+      "altman_4=bus"
+    ]
+  },
+  {
+    "missionId": "qDineev=qPoputchik14",
+    "blockers": [
+      "dnm=qPoputchik3"
+    ]
+  },
+  {
+    "missionId": "qDineev=qTransport1",
+    "blockers": [
+      "altman_4=poezd"
+    ]
+  },
+  {
+    "missionId": "qDineev=qTransport11",
+    "blockers": [
+      "altman_4=rab_2"
+    ]
+  },
+  {
+    "missionId": "qDineev=qTransport6",
+    "blockers": [
+      "short_port=musor_5"
+    ]
+  },
+  {
+    "missionId": "qDineev=qTransport7",
+    "blockers": [
+      "qDineev=qPoputchik1"
+    ]
+  },
+  {
+    "missionId": "short_1=himia",
+    "blockers": [
+      "altman_4=legenda"
+    ]
+  },
+  {
+    "missionId": "short_2_1=horses",
+    "blockers": [
+      "qDineev=qPoputchik6"
+    ]
+  },
+  {
+    "missionId": "short_aeroport=aero_stanok",
+    "blockers": [
+      "short_port=musor_4"
+    ]
+  },
+  {
+    "missionId": "short_army=army_draiver_2",
+    "blockers": [
+      "short_army=army_dizel",
+      "short_army=army_mans"
+    ]
+  },
+  {
+    "missionId": "short_army=army_start",
+    "blockers": [
+      "qDineev=qTransport11"
+    ]
+  },
+  {
+    "missionId": "short_casino=casino_ruletka",
+    "blockers": [
+      "BRM=WorldChampion",
+      "Storm_Express=black_1"
+    ]
+  },
+  {
+    "missionId": "short_port=musor_4",
+    "blockers": [
+      "altman_4=ko_ko"
+    ]
+  },
+  {
+    "missionId": "short_ufo=ufo_eqip",
+    "blockers": [
+      "altman_4=rab_2"
+    ]
+  },
+  {
+    "missionId": "short_video=video_clip",
+    "blockers": [
+      "altman_4=passenger"
+    ]
+  }
+]

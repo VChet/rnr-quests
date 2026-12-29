@@ -1,0 +1,136 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>short_2_1=nm</id>
+			<value_eng>Cold War</value_eng>
+			<value>"Nuclear Meltdowns"</value>
+		</entry>
+		<entry>
+			<id>short_2_1=pigs</id>
+			<value_eng>Meat for the champion</value_eng>
+			<value>Мясо для чемпиона</value>
+		</entry>
+		<entry>
+			<id>short_2_1=wine</id>
+			<value_eng>Wine from a sunny place</value_eng>
+			<value>Вино из солнечного местечка</value>
+		</entry>
+		<entry>
+			<id>short_2_1=promo_mat</id>
+			<value_eng>Advertising in Reno</value_eng>
+			<value>Реклама в Рино</value>
+		</entry>
+		<entry>
+			<id>short_2_1=horses</id>
+			<value_eng>Pony-express</value_eng>
+			<value>Пони-экспресс</value>
+		</entry>
+		<entry>
+			<id>short_2_1=gun</id>
+			<value_eng>Package for Kaboyashi</value_eng>
+			<value>Посылка для Кабояши</value>
+		</entry>
+		<entry>
+			<id>short_2_1=gun_finish</id>
+			<value_eng>Package for Kaboyashi, part 2</value_eng>
+			<value>Посылка для Кабояши, часть 2</value>
+		</entry>
+		<entry>
+			<id>short_2_1=beer</id>
+			<value_eng>Nappy beer</value_eng>
+			<value>Пенистое пиво</value>
+		</entry>
+		<entry>
+			<id>short_2_1=cards</id>
+			<value_eng>Red spades, black hearts</value_eng>
+			<value>Красные пики, черные червы</value>
+		</entry>
+		<entry>
+			<id>short_2_1=postman_1</id>
+			<value_eng>A package for Mr. O.G.</value_eng>
+			<value>Посылка для мистера О.Ж.</value>
+		</entry>
+		<entry>
+			<id>short_2_1=postman_2</id>
+			<value_eng>A pipe for Mr. O.G.</value_eng>
+			<value>Трубка для господина О.Ж.</value>
+		</entry>
+		<entry>
+			<id>short_2_1=raduga_1</id>
+			<value_eng>Healthy competition</value_eng>
+			<value>Здоровая конкуренция</value>
+		</entry>
+		<entry>
+			<id>short_2_1=raduga_2</id>
+			<value_eng>O.G.'s holiday</value_eng>
+			<value>Праздник мистера О.Ж.</value>
+		</entry>
+		<entry>
+			<id>short_2_1=raduga_3</id>
+			<value_eng>A gainful contract</value_eng>
+			<value>Особо выгодный контракт</value>
+		</entry>
+		<entry>
+			<id>short_2_1=zaglushka</id>
+			<value_eng>Catapulten at it again</value_eng>
+			<value>"Katapulten" снова в строю?</value>
+		</entry>
+		<entry>
+			<id>short_2_1=zaglushka_2</id>
+			<value_eng>Catapulten at it again</value_eng>
+			<value>"Katapulten" снова в строю?</value>
+		</entry>
+		<entry>
+			<id>short_2_1=suvenir</id>
+			<value_eng>Base metal</value_eng>
+			<value>Цветной металл</value>
+		</entry>
+		<entry>
+			<id>short_2_1=svord_info_1</id>
+			<value_eng>Flowers for Billy</value_eng>
+			<value>Цветы для старины Билла</value>
+		</entry>
+		<entry>
+			<id>short_2_1=sword</id>
+			<value_eng>Flowers for Billy</value_eng>
+			<value>Цветы для старины Билла</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock</id>
+			<value_eng>The show must go on</value_eng>
+			<value>Шоу должно начинаться</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_2</id>
+			<value_eng>To the capital!</value_eng>
+			<value>На столицу!</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_3</id>
+			<value_eng>A show in Manteca</value_eng>
+			<value>Концерт в Мантике</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_4</id>
+			<value_eng>Cold War in Fresno</value_eng>
+			<value>Транс-ядерное Фресно</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_5</id>
+			<value_eng>From Fresno with love</value_eng>
+			<value>Из Фресно с любовью</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_6</id>
+			<value_eng>War-torn Palmdale</value_eng>
+			<value>Палмдейл Meltdown</value>
+		</entry>
+		<entry>
+			<id>short_2_1=rock_7</id>
+			<value_eng>Home stretch</value_eng>
+			<value>Финишная прямая</value>
+		</entry>
+	</namespace>
+</loctable>

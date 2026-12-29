@@ -1,0 +1,156 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>dnm=WoodDelivery1</id>
+			<value_eng>Excess logging</value_eng>
+			<value>Лесозаготовки</value>
+		</entry>
+		<entry>
+			<id>dnm=WoodDelivery_2</id>
+			<value_eng>Excess logging</value_eng>
+			<value>Лесозаготовки</value>
+		</entry>
+		<entry>
+			<id>dnm=brocken_car</id>
+			<value_eng>Road incident</value_eng>
+			<value>Поломка на трассе</value>
+		</entry>
+		<entry>
+			<id>dnm=jessica_bc</id>
+			<value_eng>Mysterious package</value_eng>
+			<value>Таинственная посылка</value>
+		</entry>
+		<entry>
+			<id>dnm=HK0</id>
+			<value_eng>Hendelson Catapulten, GmbH</value_eng>
+			<value>Hendelson Katapulten, HmbH</value>
+		</entry>
+		<entry>
+			<id>dnm=HK0-1</id>
+			<value_eng>Hendelson Catapulten, GmbH</value_eng>
+			<value>Hendelson Katapulten, HmbH</value>
+		</entry>
+		<entry>
+			<id>dnm=HK1</id>
+			<value_eng>Hendelson Catapulten, GmbH</value_eng>
+			<value>Hendelson Katapulten, HmbH</value>
+		</entry>
+		<entry>
+			<id>dnm=HK2</id>
+			<value_eng>Astral segregator</value_eng>
+			<value>Астральный сегрегатор</value>
+		</entry>
+		<entry>
+			<id>dnm=HK1-1</id>
+			<value_eng>Hendelson Catapulten, GmbH</value_eng>
+			<value>Hendelson Katapulten, HmbH</value>
+		</entry>
+		<entry>
+			<id>dnm=HK2-1</id>
+			<value_eng>Astral segregator</value_eng>
+			<value>Астральный сегрегатор</value>
+		</entry>
+		<entry>
+			<id>dnm=drunk_driver</id>
+			<value_eng>Apricots</value_eng>
+			<value>Абрикосы</value>
+		</entry>
+		<entry>
+			<id>dnm=qTransport3</id>
+			<value_eng>Solar energy</value_eng>
+			<value>Энергия солнца</value>
+		</entry>
+		<entry>
+			<id>dnm=help</id>
+			<value_eng>Demon attack</value_eng>
+			<value>Бесы в атаке</value>
+		</entry>
+		<entry>
+			<id>dnm=buffalo_bill</id>
+			<value_eng>Bill's beef</value_eng>
+			<value>Говядина Билла</value>
+		</entry>
+		<entry>
+			<id>dnm=qPoputchik3</id>
+			<value_eng>A hitcher to Weaverville</value_eng>
+			<value>Попутчик до Уивервилла</value>
+		</entry>
+		<entry>
+			<id>dnm=bulldozer</id>
+			<value_eng>Big dig</value_eng>
+			<value>Раскопки</value>
+		</entry>
+		<entry>
+			<id>dnm=writer</id>
+			<value_eng>Personal copies</value_eng>
+			<value>Авторские экземпляры</value>
+		</entry>
+		<entry>
+			<id>dnm=car_garbage</id>
+			<value_eng>Unusual Building Material</value_eng>
+			<value>Необычный стройматериал</value>
+		</entry>
+		<entry>
+			<id>dnm=horsesinfo</id>
+			<value_eng>Horse Races in San Diego</value_eng>
+			<value>Скачки в Сан-Диего</value>
+		</entry>
+		<entry>
+			<id>dnm=copyofhorses</id>
+			<value_eng>Horse Races in San Diego</value_eng>
+			<value>Скачки в Сан-Диего</value>
+		</entry>
+		<entry>
+			<id>dnm=copyofhorses_back</id>
+			<value_eng>Returning the Horses</value_eng>
+			<value>Возвращение лошадей</value>
+		</entry>
+		<entry>
+			<id>dnm=Black_devil</id>
+			<value_eng>Sale of "Black Devil"</value_eng>
+			<value>Продажа "Черного Дьявола"</value>
+		</entry>
+		<entry>
+			<id>dnm=horses_revenge1</id>
+			<value_eng>The Ghost of the Horse</value_eng>
+			<value>Призрак лошади</value>
+		</entry>
+		<entry>
+			<id>dnm=package_tv</id>
+			<value_eng>A TV for Grandma</value_eng>
+			<value>Телевизор для бабушки</value>
+		</entry>
+		<entry>
+			<id>dnm=package_diesel</id>
+			<value_eng>Generator for the Farm</value_eng>
+			<value>Генератор на ферму</value>
+		</entry>
+		<entry>
+			<id>dnm=peterson_a1</id>
+			<value_eng>Ride to Santa Barbara</value_eng>
+			<value>Попутчица до Санта-Барбары</value>
+		</entry>
+		<entry>
+			<id>dnm=hitchhicker2</id>
+			<value_eng>Hitchhiking Across California</value_eng>
+			<value>Автостопом по Калифорнии</value>
+		</entry>
+		<entry>
+			<id>dnm=hitchhicker4</id>
+			<value_eng>Passenger</value_eng>
+			<value>Попутчик</value>
+		</entry>
+		<entry>
+			<id>dnm=hitchhicker5</id>
+			<value_eng>Hitchhiking</value_eng>
+			<value>Автостоп</value>
+		</entry>
+		<entry>
+			<id>dnm=mule_show</id>
+			<value_eng>Mule Day</value_eng>
+			<value>День мула</value>
+		</entry>
+	</namespace>
+</loctable>

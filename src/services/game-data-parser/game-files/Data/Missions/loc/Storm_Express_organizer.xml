@@ -1,0 +1,171 @@
+?xml version="1.0" encoding="utf-8"?>
+<loctable>
+	<namespace>
+		organizer
+		<entry>
+			<id>Storm_Express=storm_1</id>
+			<value_eng>Aching Ribs</value_eng>
+			<value>Больные ребра</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=Taxi_info</id>
+			<value_eng>Disturbing News</value_eng>
+			<value>Тревожные вести</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_2</id>
+			<value_eng>Faulty Reefer</value_eng>
+			<value>Неисправный рефрижератор</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=black_1</id>
+			<value_eng>Black Brother</value_eng>
+			<value>Черный брат</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=bad_boy</id>
+			<value_eng>The Hothead</value_eng>
+			<value>Резкий парень</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=bad_boy_dead</id>
+			<value_eng>The Hothead's Death</value_eng>
+			<value>Смерть резкого парня</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=armatura</id>
+			<value_eng>Newspaper and Rebar</value_eng>
+			<value>Газета и арматура</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_3</id>
+			<value_eng>Black Mark</value_eng>
+			<value>Черная марка</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_4</id>
+			<value_eng>Pigeon Post</value_eng>
+			<value>Голубиная почта</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=taxi_info_2</id>
+			<value_eng>"Shadows Gather"</value_eng>
+			<value>"Тени сгущаются"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_5</id>
+			<value_eng>Abandoning Ship</value_eng>
+			<value>С тонущего корабля</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=armatura_2</id>
+			<value_eng>Someone Else's Job</value_eng>
+			<value>Чужая работа</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_6</id>
+			<value_eng>On Foot to Reno</value_eng>
+			<value>Пешком до Рино</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=helper</id>
+			<value_eng>Dangerous Road</value_eng>
+			<value>Опасная дорога</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_7</id>
+			<value_eng>Flowers of Evil</value_eng>
+			<value>Цветы зла</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_8</id>
+			<value_eng>Your Goods or Your Life</value_eng>
+			<value>Товар или жизнь</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call</id>
+			<value_eng>Evacuation</value_eng>
+			<value>Эвакуация</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call_2</id>
+			<value_eng>Evacuation, Continued</value_eng>
+			<value>Эвакуация, продолжение</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call_3</id>
+			<value_eng>Beer for Customers!</value_eng>
+			<value>Пиво - клиентам!</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call_4</id>
+			<value_eng>Postal Call</value_eng>
+			<value>Почтовый вызов</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=call_5</id>
+			<value_eng>Postal Delivery</value_eng>
+			<value>Почтовая доставка</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_9</id>
+			<value_eng>Mutual Aid</value_eng>
+			<value>Взаимовыручка</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=police_4</id>
+			<value_eng>Surveillance Troubles</value_eng>
+			<value>Трудности слежки</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=passajir</id>
+			<value_eng>"Very Urgent Delivery"</value_eng>
+			<value>"Очень Срочная Доставка"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_10</id>
+			<value_eng>Furlough</value_eng>
+			<value>Увольнительная</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=helper_2</id>
+			<value_eng>Fast Delivery</value_eng>
+			<value>Быстрая доставка</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=helper_3</id>
+			<value_eng>Slashed Tires</value_eng>
+			<value>Вспоротые колеса</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=gopstop</id>
+			<value_eng>Awkward Situation</value_eng>
+			<value>Неловкая ситуация</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_info_3</id>
+			<value_eng>Tightened Security Measures</value_eng>
+			<value>Усиление мер безопасности</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_info_4</id>
+			<value_eng>"Good Advice"</value_eng>
+			<value>"Добрые советы"</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=storm_info_5</id>
+			<value_eng>First Successes</value_eng>
+			<value>Первые успехи</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=alko</id>
+			<value_eng>On the Dangers of Alcohol</value_eng>
+			<value>О вреде алкоголя</value>
+		</entry>
+		<entry>
+			<id>Storm_Express=avaria_1</id>
+			<value_eng>Buckle Up</value_eng>
+			<value>Пристегните ремни</value>
+		</entry>
+	</namespace>
+</loctable>
