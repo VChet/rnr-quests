@@ -35,7 +35,6 @@ export interface Quest {
   flags?: {
     shortOfferTimer?: true
     shortDeliveryTimer?: true
-    persistentObject?: true
     requiresMonsterCup?: true
     requiresBgPlus?: true
   }

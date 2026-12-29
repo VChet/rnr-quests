@@ -652,9 +652,6 @@ const quests: Quest[] = [
       finish: [missionPoints.MP_RD_03]
     },
     blockers: ["Storm_Express=call_3"],
-    flags: {
-      persistentObject: true
-    },
     notes: "При получении задания в районе Орленда времени даётся гораздо больше, хватает на обходные пути и выполнение других заданий."
   },
   {
@@ -1655,9 +1652,6 @@ const quests: Quest[] = [
       pickup: [missionPoints.MP_RE_02],
       finish: [missionPoints.MP_AL_06]
     },
-    flags: {
-      persistentObject: true
-    },
     notes: "С точкой за базой Рино связано очень много заданий. Это задание может некоторое время блокировать все остальные.",
     walkthrough: "https://www.youtube.com/watch?v=4UmQaQf6AOA"
   },
@@ -1684,9 +1678,6 @@ const quests: Quest[] = [
       offer: [missionPoints.MP_RE_02],
       pickup: [],
       finish: [missionPoints.MP_BR_MW_03]
-    },
-    flags: {
-      persistentObject: true
     }
   },
   {
