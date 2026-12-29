@@ -23,7 +23,7 @@ const quests: Quest[] = [
   {
     id: "m00322",
     title: "Приехать в полицию",
-    type: "other",
+    type: "visit",
     giver: "Марк Мецгер",
     offer: "radio",
     locations: {
@@ -37,7 +37,7 @@ const quests: Quest[] = [
   {
     id: "m00410",
     title: "Встретиться с незнакомцем",
-    type: "other",
+    type: "visit",
     giver: "Джон До",
     offer: "radio",
     locations: {
@@ -52,7 +52,7 @@ const quests: Quest[] = [
   {
     id: "m00430",
     title: "Встретиться с Пеном",
-    type: "other",
+    type: "visit",
     giver: "Джон До",
     offer: "bar",
     locations: {
@@ -67,7 +67,7 @@ const quests: Quest[] = [
   {
     id: "m00454",
     title: "Встретиться с Пеном",
-    type: "other",
+    type: "visit",
     giver: "Джон До",
     offer: "bar",
     locations: {
@@ -82,9 +82,9 @@ const quests: Quest[] = [
   {
     id: "m00600",
     title: "Встретиться с Топо",
-    type: "other",
+    type: "visit",
     giver: "Николас Перепелов",
-    offer: "other",
+    offer: "radio",
     locations: {
       offer: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }],
       pickup: [],
@@ -98,7 +98,7 @@ const quests: Quest[] = [
     title: "Доставка спецгруза",
     type: "trailer",
     giver: "Спирос Топокинаки",
-    offer: "other",
+    offer: "visit",
     locations: {
       offer: [storyPoints.SP_Topo_Office],
       pickup: [],
@@ -114,9 +114,9 @@ const quests: Quest[] = [
   {
     id: "m00861",
     title: "Приехать в полицию",
-    type: "other",
+    type: "visit",
     giver: "Марк Мецгер",
-    offer: "other",
+    offer: "radio",
     locations: {
       offer: [missionPoints.MP_office_OV_01],
       pickup: [],
@@ -128,7 +128,7 @@ const quests: Quest[] = [
   {
     id: "m01020",
     title: "Встретиться с Каннингом",
-    type: "other",
+    type: "visit",
     giver: "Памела Рассел",
     offer: "radio",
     locations: {
@@ -142,7 +142,7 @@ const quests: Quest[] = [
   {
     id: "m01400",
     title: "Встретиться с Дакотой",
-    type: "other",
+    type: "visit",
     giver: "Фрэнк Дакота",
     offer: "radio",
     locations: {
@@ -156,7 +156,7 @@ const quests: Quest[] = [
   {
     id: "m01500",
     title: "Встретиться с Мэтью",
-    type: "other",
+    type: "visit",
     giver: "Мэтью Тирсон",
     offer: "radio",
     locations: {
@@ -171,7 +171,7 @@ const quests: Quest[] = [
   {
     id: "m02025",
     title: "Встреча на тракстопе",
-    type: "other",
+    type: "visit",
     giver: "Фрэнк Дакота",
     offer: "radio",
     locations: {
@@ -189,9 +189,9 @@ const quests: Quest[] = [
   {
     id: "m02030",
     title: "Встреча в ущелье",
-    type: "other",
+    type: "visit",
     giver: "Фрэнк Дакота",
-    offer: "other",
+    offer: "radio",
     locations: {
       offer: [storyPoints.SP_truckstop_BR_MD_01],
       pickup: [],
@@ -208,7 +208,7 @@ const quests: Quest[] = [
     id: "altman_4=poezd_help",
     parentFor: "altman_4=poezd_help2",
     title: "Поезд задерживается",
-    type: "other",
+    type: "visit",
     giver: "Грегори Ривера",
     offer: "news",
     locations: {
@@ -248,7 +248,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=help_2",
     title: "Ценный товар без присмотра",
-    type: "other",
+    type: "visit",
     giver: "Джон Ли",
     offer: "radio",
     locations: {
@@ -277,7 +277,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qVizit1",
     title: "Помощь коллеге",
-    type: "other",
+    type: "visit",
     giver: "Хосе Рамирез",
     offer: "radio",
     locations: {
@@ -319,7 +319,7 @@ const quests: Quest[] = [
   {
     id: "Storm_Express=storm_3",
     title: "Черная марка",
-    type: "parcel",
+    type: "package",
     giver: `"Очень специальная доставка"`,
     offer: "roadside",
     locations: {
@@ -368,7 +368,7 @@ const quests: Quest[] = [
   {
     id: "Storm_Express=helper",
     title: "Опасная дорога",
-    type: "other",
+    type: "visit",
     giver: "Кеннет Дженкинс",
     offer: "radio",
     locations: {
@@ -390,7 +390,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=bonus",
     title: "Бесплатное мороженое",
-    type: "other",
+    type: "visit",
     giver: `"Nick Trucking"`,
     offer: "news",
     locations: {
@@ -409,7 +409,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qUFO1",
     title: "Увидеть НЛО!",
-    type: "other",
+    type: "visit",
     giver: "Николас Перепелов",
     offer: "news",
     locations: {
@@ -435,7 +435,7 @@ const quests: Quest[] = [
     id: "dnm=WoodDelivery1",
     parentFor: "dnm=WoodDelivery_2",
     title: "Лесозаготовки",
-    type: "other",
+    type: "visit",
     giver: "Антонио Мартинез",
     offer: "news",
     locations: {
@@ -509,7 +509,7 @@ const quests: Quest[] = [
   {
     id: "Storm_Express=storm_9",
     title: "Взаимовыручка",
-    type: "other",
+    type: "visit",
     giver: `"Paloma Post"`,
     offer: "radio",
     locations: {
@@ -529,7 +529,7 @@ const quests: Quest[] = [
     id: "altman_4=ko_ko",
     parentFor: "altman_4=ko_ko_2",
     title: "Петушиные бои",
-    type: "other",
+    type: "visit",
     giver: "Полицейский департамент Сан-Хосе",
     offer: "news",
     locations: {
@@ -592,7 +592,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=avaria",
     title: "Добровольная помощь полиции",
-    type: "other",
+    type: "visit",
     giver: "Ларри Шепард",
     offer: "radio",
     locations: {
@@ -639,7 +639,7 @@ const quests: Quest[] = [
   {
     id: "dnm=writer",
     title: "Авторские экземпляры",
-    type: "parcel",
+    type: "package",
     giver: "Кевин Верн",
     offer: "radio",
     locations: {
@@ -660,7 +660,7 @@ const quests: Quest[] = [
   {
     id: "Storm_Express=storm_4",
     title: "Голубиная почта",
-    type: "parcel",
+    type: "package",
     giver: `"Paloma Post"`,
     offer: "roadside",
     locations: {
@@ -673,7 +673,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=postman_5",
     title: "Свежая рыбка",
-    type: "parcel",
+    type: "package",
     giver: "Кеннет Робинсон",
     offer: "roadside",
     locations: {
@@ -686,7 +686,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qVizit2",
     title: "Красивый вид",
-    type: "other",
+    type: "visit",
     giver: "Николас Перепелов",
     offer: "newspaper",
     locations: {
@@ -799,7 +799,7 @@ const quests: Quest[] = [
     id: "altman_4=poligon",
     parentFor: "altman_4=poligon_2",
     title: "Полигон",
-    type: "other",
+    type: "visit",
     giver: `"Bred Motors Bild"`,
     offer: "news",
     locations: {
@@ -846,7 +846,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=horek_2",
     title: "IT хорек",
-    type: "parcel",
+    type: "package",
     giver: "Грегори Ривера",
     offer: "roadside",
     locations: {
@@ -957,7 +957,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qVizit3",
     title: `"Звезда Индии"`,
-    type: "other",
+    type: "visit",
     giver: "Николас Перепелов",
     offer: "newspaper",
     locations: {
@@ -976,7 +976,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=postman_3",
     title: "Урожайный год",
-    type: "parcel",
+    type: "package",
     giver: "Джозеф Васкез",
     offer: "roadside",
     locations: {
@@ -990,7 +990,7 @@ const quests: Quest[] = [
     id: "altman_4=cars",
     parentFor: "altman_4=cars_2",
     title: "Автовозврат",
-    type: "other",
+    type: "visit",
     giver: `"Capital Motors"`,
     offer: "news",
     locations: {
@@ -1261,7 +1261,7 @@ const quests: Quest[] = [
     id: "altman_4=big_kit",
     parentFor: "altman_4=big_kit_2",
     title: "Китобой",
-    type: "other",
+    type: "visit",
     giver: "Джанет Гриффин",
     offer: "news",
     locations: {
@@ -1300,7 +1300,7 @@ const quests: Quest[] = [
     id: "altman_4=vis_test",
     parentFor: "altman_4=vis_test_2",
     title: "Батлер в коробке",
-    type: "other",
+    type: "visit",
     giver: "Фред Батлер",
     offer: "radio",
     locations: {
@@ -1319,7 +1319,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=vis_test_2",
     title: "Деньги для Лэвиса",
-    type: "parcel",
+    type: "package",
     giver: "Чарльз Лэвис",
     offer: "roadside",
     locations: {
@@ -1332,7 +1332,7 @@ const quests: Quest[] = [
   {
     id: "Storm_Express=bad_boy_dead",
     title: "Смерть резкого парня",
-    type: "other",
+    type: "visit",
     giver: "Тимоти Беннет",
     offer: "roadside",
     locations: {
@@ -1442,7 +1442,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qParcel2",
     title: "Посылка в бар",
-    type: "parcel",
+    type: "package",
     giver: "Маргарет Брукс",
     offer: "bar",
     locations: {
@@ -1526,7 +1526,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=postman_6",
     title: "Немножечко вуду",
-    type: "parcel",
+    type: "package",
     giver: "Дэвид Хоган",
     offer: "roadside",
     locations: {
@@ -1565,7 +1565,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qParcel4",
     title: "Посылка Рут Батлер",
-    type: "parcel",
+    type: "package",
     giver: "Рут Батлер",
     offer: "roadside",
     locations: {
@@ -1593,7 +1593,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qParcel6",
     title: "Застенчивая посылка",
-    type: "parcel",
+    type: "package",
     giver: "Майкл Браун",
     offer: "roadside",
     locations: {
@@ -1647,7 +1647,7 @@ const quests: Quest[] = [
   {
     id: "dnm=package_tv",
     title: "Телевизор для бабушки",
-    type: "parcel",
+    type: "package",
     giver: "Элизабет Беннет",
     offer: "bar",
     locations: {
@@ -1664,7 +1664,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=casino_man2",
     title: "Деньги для дочурки",
-    type: "parcel",
+    type: "package",
     giver: "Линда Уильямс",
     offer: "bar",
     locations: {
@@ -1677,7 +1677,7 @@ const quests: Quest[] = [
   {
     id: "dnm=package_diesel",
     title: "Генератор на ферму",
-    type: "parcel",
+    type: "package",
     giver: "Дэниэл Роуз",
     offer: "roadside",
     locations: {
@@ -1692,7 +1692,7 @@ const quests: Quest[] = [
   {
     id: "dnm=horses_revenge1",
     title: "Призрак лошади",
-    type: "other",
+    type: "visit",
     giver: "Николас Перепелов",
     offer: "bar",
     locations: {
@@ -1707,7 +1707,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qParcel3",
     title: "Чернорабочий",
-    type: "parcel",
+    type: "package",
     giver: "Рональд Кембл",
     offer: "bar",
     locations: {
@@ -1740,7 +1740,7 @@ const quests: Quest[] = [
     id: "dnm=HK1",
     parentFor: "dnm=HK2",
     title: "Hendelson Katapulten, GmbH",
-    type: "other",
+    type: "visit",
     giver: "Бертольд Шварц",
     offer: "radio",
     locations: {
@@ -1789,7 +1789,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qParcel7",
     title: "Генератор в бар",
-    type: "parcel",
+    type: "package",
     giver: "Хосе Паттерсон",
     offer: "bar",
     locations: {
@@ -1891,7 +1891,7 @@ const quests: Quest[] = [
   {
     id: "Storm_Express=alko",
     title: "О вреде алкоголя",
-    type: "other",
+    type: "visit",
     giver: "Брюс Грей",
     offer: "roadside",
     locations: {
@@ -1908,7 +1908,7 @@ const quests: Quest[] = [
   {
     id: "dnm=jessica_bc",
     title: "Таинственная посылка",
-    type: "parcel",
+    type: "package",
     giver: "Джессика Мерфи",
     offer: "bar",
     locations: {
@@ -1960,7 +1960,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qParcel1",
     title: "Запасное колесо",
-    type: "parcel",
+    type: "package",
     giver: "Дэниэл Хейз",
     offer: "bar",
     locations: {
@@ -1975,7 +1975,7 @@ const quests: Quest[] = [
   {
     id: "Storm_Express=helper_3",
     title: "Вспоротые колеса",
-    type: "other",
+    type: "visit",
     giver: "Хуан Лонг",
     offer: "radio",
     locations: {
@@ -2040,7 +2040,7 @@ const quests: Quest[] = [
   {
     id: "dnm=help",
     title: "Бесы в атаке",
-    type: "other",
+    type: "visit",
     giver: "Фред Фукс",
     offer: "radio",
     locations: {
@@ -2077,7 +2077,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qParcel5",
     title: "Посылка сестре",
-    type: "parcel",
+    type: "package",
     giver: "Гэри Вуд",
     offer: "bar",
     locations: {
@@ -2410,7 +2410,7 @@ const quests: Quest[] = [
   {
     id: "BRM=TOPDRIVER",
     title: "Перевозчик",
-    type: "parcel",
+    type: "package",
     giver: "Рональд Райт",
     offer: "bar",
     locations: {
@@ -2493,7 +2493,7 @@ const quests: Quest[] = [
     id: "Storm_Express=call",
     parentFor: "Storm_Express=call_2",
     title: "Эвакуация",
-    type: "other",
+    type: "visit",
     giver: `"Trans Tijuana"`,
     offer: "radio",
     locations: {
@@ -2545,7 +2545,7 @@ const quests: Quest[] = [
     id: "Storm_Express=call_4",
     parentFor: "Storm_Express=call_5",
     title: "Почтовый вызов",
-    type: "other",
+    type: "visit",
     giver: `"Trans Tijuana"`,
     offer: "radio",
     locations: {
@@ -2563,7 +2563,7 @@ const quests: Quest[] = [
   {
     id: "Storm_Express=call_5",
     title: "Почтовая доставка",
-    type: "parcel",
+    type: "package",
     giver: `"Trans Tijuana"`,
     offer: "bar",
     locations: {
@@ -2780,7 +2780,7 @@ const quests: Quest[] = [
     id: "short_2_1=svord_info_1",
     parentFor: "short_2_1=sword",
     title: "Цветы для старины Билла",
-    type: "other",
+    type: "visit",
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
@@ -2804,7 +2804,7 @@ const quests: Quest[] = [
   {
     id: "short_2_1=sword",
     title: "Цветы для старины Билла, часть 2",
-    type: "parcel",
+    type: "package",
     giver: `"Rainbow LTD"`,
     offer: "bar",
     locations: {
@@ -2857,7 +2857,7 @@ const quests: Quest[] = [
     id: "short_2_1=gun",
     parentFor: "short_2_1=gun_finish",
     title: "Посылка для Кабояши",
-    type: "other",
+    type: "visit",
     giver: "Тоширо Кабояши",
     offer: "radio",
     locations: {
@@ -2878,7 +2878,7 @@ const quests: Quest[] = [
   {
     id: "short_2_1=gun_finish",
     title: "Посылка для Кабояши, часть 2",
-    type: "parcel",
+    type: "package",
     giver: "Тоширо Кабояши",
     offer: "bar",
     locations: {
@@ -2896,7 +2896,7 @@ const quests: Quest[] = [
     id: "short_2_1=postman_1",
     parentFor: "short_2_1=postman_2",
     title: "Посылка для мистера О.Ж.",
-    type: "other",
+    type: "visit",
     giver: `"Rainbow LTD"`,
     offer: "radio",
     locations: {
@@ -2919,7 +2919,7 @@ const quests: Quest[] = [
   {
     id: "short_2_1=postman_2",
     title: "Трубка для господина О.Ж.",
-    type: "parcel",
+    type: "package",
     giver: "Билл Уолкер",
     offer: "bar",
     locations: {
@@ -3487,7 +3487,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qTrixy2a",
     title: "Пакет для Лэвиса",
-    type: "parcel",
+    type: "package",
     giver: "Джеймс Райт",
     offer: "bar",
     locations: {
@@ -3561,7 +3561,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qTrixy6",
     title: `"Просто посылка"`,
-    type: "parcel",
+    type: "package",
     giver: "Трикси",
     offer: "radio",
     locations: {
@@ -3583,7 +3583,7 @@ const quests: Quest[] = [
   {
     id: "qDineev=qTrixy7",
     title: "От Трикси с любовью",
-    type: "parcel",
+    type: "package",
     giver: "Трикси",
     offer: "radio",
     locations: {
@@ -3802,7 +3802,7 @@ const quests: Quest[] = [
     id: "short_ufo=ufo_lift",
     parentFor: "short_ufo=ufo_lift_2",
     title: `Заказ для "Маджестик-13"`,
-    type: "other",
+    type: "visit",
     giver: `"Маджестик-13"`,
     offer: "radio",
     locations: {
@@ -4039,7 +4039,7 @@ const quests: Quest[] = [
     id: "short_video=video_start",
     parentFor: "short_video=video_dolina",
     title: "Первое знакомство",
-    type: "other",
+    type: "visit",
     giver: `"CA daylight"`,
     offer: "radio",
     locations: {
@@ -4454,7 +4454,7 @@ const quests: Quest[] = [
   {
     id: "short_casino=casino_vip",
     title: "Устранение последствий",
-    type: "other",
+    type: "visit",
     giver: `"New El Rancho"`,
     offer: "roadside",
     locations: {
@@ -4472,7 +4472,7 @@ const quests: Quest[] = [
     id: "short_1=frukt",
     parentFor: "short_1=frukt_2",
     title: "Встреча с Митчелом",
-    type: "other",
+    type: "visit",
     giver: `"Mitchell's Apple"`,
     offer: "radio",
     locations: {
@@ -4646,7 +4646,7 @@ const quests: Quest[] = [
     id: "short_1=wine_info",
     parentFor: "short_1=copy_wine_3",
     title: "Важное дело",
-    type: "other",
+    type: "visit",
     giver: `"Mitchell's Apple"`,
     offer: "radio",
     locations: {
@@ -4690,7 +4690,7 @@ const quests: Quest[] = [
   {
     id: "short_1=wine_4",
     title: "Плодовое вино, часть 2",
-    type: "other",
+    type: "visit",
     giver: `"Mitchell's Apple"`,
     offer: "radio",
     locations: {
@@ -4718,7 +4718,7 @@ const quests: Quest[] = [
   {
     id: "short_1=wine_5",
     title: "Китайский контракт",
-    type: "other",
+    type: "visit",
     giver: `"Mitchell's Apple"`,
     offer: "radio",
     locations: {
@@ -4914,7 +4914,7 @@ const quests: Quest[] = [
     id: "short_port=avto",
     parentFor: "short_port=avto_2",
     title: "Вечное топливо",
-    type: "other",
+    type: "visit",
     giver: "Джеффри Дэвис, Порт Окленда",
     offer: "radio",
     locations: {
@@ -4951,7 +4951,7 @@ const quests: Quest[] = [
     id: "short_port=truba",
     parentFor: "short_port=truba_2",
     title: "Срочная утилизация",
-    type: "other",
+    type: "visit",
     giver: `"Nick Trucking"`,
     offer: "radio",
     locations: {
@@ -5000,7 +5000,7 @@ const quests: Quest[] = [
   {
     id: "altman_4=krok",
     title: "Крокодил из Рединга",
-    type: "other",
+    type: "visit",
     giver: `"Redding's Builders"`,
     offer: "radio",
     locations: {
@@ -5297,7 +5297,7 @@ const quests: Quest[] = [
     id: "short_army=army_start",
     parentFor: "short_army=army_dizel",
     title: "Добро пожаловать в армию!",
-    type: "other",
+    type: "visit",
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
@@ -5360,7 +5360,7 @@ const quests: Quest[] = [
     title: "На службе",
     type: "passenger",
     giver: "Полковник Алан Беннет",
-    offer: "other",
+    offer: "radio",
     locations: {
       offer: [missionPoints.MP_SB_AT_02],
       pickup: [],
@@ -5413,7 +5413,7 @@ const quests: Quest[] = [
     id: "short_army=army_cel",
     parentFor: "short_army=army_cel_1",
     title: "Точно в цель",
-    type: "other",
+    type: "visit",
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
@@ -5435,7 +5435,7 @@ const quests: Quest[] = [
     id: "short_army=army_cel_1",
     parentFor: "short_army=army_cel_2",
     title: "Цель номер раз",
-    type: "other",
+    type: "visit",
     giver: "Полковник Алан Беннет",
     offer: "roadside",
     locations: {
@@ -5450,7 +5450,7 @@ const quests: Quest[] = [
     id: "short_army=army_cel_2",
     parentFor: "short_army=army_cel_3",
     title: "Цель номер два",
-    type: "other",
+    type: "visit",
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
@@ -5464,7 +5464,7 @@ const quests: Quest[] = [
   {
     id: "short_army=army_cel_3",
     title: "Цель номер три",
-    type: "other",
+    type: "visit",
     giver: "Полковник Алан Беннет",
     offer: "radio",
     locations: {
@@ -5577,7 +5577,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=koleso_n",
     title: "Выездной автосервис",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5603,7 +5603,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=car_helper",
     title: "Крепежные работы",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5625,7 +5625,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=girl_helper",
     title: "Хороший парень",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5648,7 +5648,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=kofe_girl",
     title: "Чашечка кофе",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5667,7 +5667,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=lunch_n",
     title: "Вкусная и здоровая пища",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5688,7 +5688,7 @@ const quests: Quest[] = [
     id: "o'Leary=cinema",
     parentFor: "o'Leary=cinema_2",
     title: "В кино",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5722,7 +5722,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=biliard",
     title: "На бильярде",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5742,7 +5742,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=golden_gate",
     title: "Золотые Ворота",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5762,7 +5762,7 @@ const quests: Quest[] = [
     id: "o'Leary=big_gonki_1",
     parentFor: "o'Leary=big_gonki2",
     title: "В Стэндиш за О'Лири",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5794,7 +5794,7 @@ const quests: Quest[] = [
     id: "o'Leary=koncert_3",
     parentFor: "o'Leary=koncert_4",
     title: "В Барстоу за О'Лири",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5827,7 +5827,7 @@ const quests: Quest[] = [
     id: "o'Leary=bowling_n",
     parentFor: "o'Leary=bowling_2_n",
     title: "По дороге в Бриджпорт",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5860,7 +5860,7 @@ const quests: Quest[] = [
     id: "o'Leary=truks_nn",
     parentFor: "o'Leary=truks_2",
     title: "По дороге в Колфакс",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5891,7 +5891,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=prezent",
     title: "Дела семейные",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5911,7 +5911,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=retro_n",
     title: "К истокам",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5929,7 +5929,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=drunk",
     title: "Вечеринка по-тракерски",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5948,7 +5948,7 @@ const quests: Quest[] = [
     id: "o'Leary=beach",
     parentFor: "o'Leary=beach_2",
     title: "В бар за О'Лири",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -5983,7 +5983,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=real_carnival_2",
     title: "Карнавал в Мантике",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -6002,7 +6002,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=rancho",
     title: `Ранчо "Deadwood"`,
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -6021,7 +6021,7 @@ const quests: Quest[] = [
     id: "o'Leary=shar",
     parentFor: "o'Leary=shar_2",
     title: "На встречу с Дороти",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -6053,7 +6053,7 @@ const quests: Quest[] = [
     id: "o'Leary=koncert",
     parentFor: "o'Leary=koncert_2",
     title: "По дороге в Сан-Диего",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -6092,7 +6092,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=chiken",
     title: "Запретный плод",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -6114,7 +6114,7 @@ const quests: Quest[] = [
     id: "o'Leary=carnival",
     parentFor: "o'Leary=carnival_2",
     title: "По дороге в Рино",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {
@@ -6154,7 +6154,7 @@ const quests: Quest[] = [
   {
     id: "o'Leary=tatoo",
     title: "Тату",
-    type: "other",
+    type: "visit",
     giver: "Дороти",
     offer: "radio",
     locations: {

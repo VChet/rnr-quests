@@ -7,8 +7,8 @@ export interface QuestLocation {
   id?: string
 }
 
-type QuestType = "passenger" | "parcel" | "trailer" | "other";
-type QuestOfferMethod = "radio" | "news" | "roadside" | "bar" | "newspaper" | "other";
+type QuestType = "passenger" | "package" | "trailer" | "visit";
+type QuestOfferMethod = "radio" | "news" | "roadside" | "bar" | "newspaper" | "visit";
 export type QuestBlocker = Quest["id"] | Quest["id"][];
 
 export interface QuestGroup {

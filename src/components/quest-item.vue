@@ -222,9 +222,9 @@ const titleStyle = computed<CSSProperties>(() => ({
 const typeData = (() => {
   switch (props.quest.type) {
     case "passenger": return { text: "Пассажир", icon: IconUser };
-    case "parcel": return { text: "Посылка", icon: IconPackage };
+    case "package": return { text: "Посылка", icon: IconPackage };
     case "trailer": return { text: "Груз", icon: IconSemiTrailer };
-    case "other": default: return { text: "Прочее", icon: IconBubbleText };
+    case "visit": default: return { text: "Встреча", icon: IconBubbleText };
   }
 })();
 
@@ -235,7 +235,7 @@ const offerData = (() => {
     case "roadside": return { text: "У дороги", icon: IconRoad };
     case "bar": return { text: "Бар", icon: IconToolsKitchen2 };
     case "newspaper": return { text: "Объявление в баре", icon: IconNews };
-    case "other": default: return { text: "Прочее", icon: IconBubbleText };
+    case "visit": default: return { text: "Встреча", icon: IconBubbleText };
   }
 })();
 
