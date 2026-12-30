@@ -1,6 +1,6 @@
 <template>
   <header class="container main-header">
-    <nav>
+    <nav class="inline">
       <router-link to="/">
         <icon-home title="Вернуться на главную" />
       </router-link>
@@ -10,14 +10,16 @@
       <router-link to="/save">
         <icon-file-search title="Просмотр сохранения" />
       </router-link>
+    </nav>
+    <div class="inline">
       <button type="button" class="icon" title="Смена цветовой темы" @click="isDark = !isDark">
         <component :is="isDark ? IconSun : IconMoon" />
       </button>
       <a href="https://t.me/rnr_quests" target="_blank" title="Группа проекта в Telegram">
         <icon-brand-telegram />
       </a>
-    </nav>
-    <sync-button />
+      <sync-button />
+    </div>
   </header>
   <router-view v-slot="{ Component }">
     <keep-alive>
@@ -88,14 +90,12 @@ provide(confirmKey, { ask });
 }
 .main-header {
   border-bottom: 1px solid var(--border);
-  nav {
-    display: inline-flex;
-    gap: 0.75rem;
-    align-items: center;
-  }
   svg {
     width: 1.5rem;
     height: 1.5rem;
+  }
+  > .inline {
+    gap: 0.75rem;
   }
 }
 .main-footer {
