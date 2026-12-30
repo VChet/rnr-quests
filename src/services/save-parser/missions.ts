@@ -24,7 +24,7 @@ interface SavedMissionsPayload {
   activeMissionPool: string[]
   missionLog: Pick<MissionLogEntry, "id" | "type" | "events" | "completed">[]
 }
-export function getSavedMissions({ activeMissionPool, missionLog }: SavedMissionsPayload): SavedMission[] {
+export function getMissionsFromSave({ activeMissionPool, missionLog }: SavedMissionsPayload): SavedMission[] {
   const missions = new Map<string, SavedMission>();
 
   function addMission(id: string, status: MissionStatus, events: string[] = []): void {

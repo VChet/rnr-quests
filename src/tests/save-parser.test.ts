@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   decodeSPSV,
-  getSavedMissions,
+  getMissionsFromSave,
   parseSaveXML,
   SPSVDecodeError
 } from "@/services/save-parser";
@@ -351,7 +351,7 @@ describe("save parser", () => {
       expect(result.statistics).toEqual({ sideMissionsCompleted: 1, storyMissionsCompleted: 1 });
     });
   });
-  describe("getSavedMissions", () => {
+  describe("getMissionsFromSave", () => {
     const emptySave = () => ({
       activeMissionPool: [],
       finishedMissionIds: [],
@@ -362,7 +362,7 @@ describe("save parser", () => {
     it.each(["PLAYER_DECLINED_MISSION", "FREIGHT_DELIVERY_EXPIRED"])(
       "marks mission log entries containing %s as failed",
       (event) => {
-        const missions = getSavedMissions({
+        const missions = getMissionsFromSave({
           ...emptySave(),
           missionLog: [{ id: "side=failed", type: "side", events: [event], completed: false }]
         });
@@ -378,7 +378,7 @@ describe("save parser", () => {
     );
 
     it("preserves mission log events and removes duplicates", () => {
-      const missions = getSavedMissions({
+      const missions = getMissionsFromSave({
         ...emptySave(),
         missionLog: [{
           id: "side=mission",
@@ -398,7 +398,7 @@ describe("save parser", () => {
     });
 
     it("does not duplicate missions found in multiple sources", () => {
-      const missions = getSavedMissions({
+      const missions = getMissionsFromSave({
         activeMissionPool: ["side=shared"],
         missionLog: [{ id: "side=shared", type: "side", events: ["MISSION_COMPLETE"], completed: true }]
       });
@@ -414,7 +414,7 @@ describe("save parser", () => {
     });
 
     it("uses the priority recorded < active < failed < completed", () => {
-      const missions = getSavedMissions({
+      const missions = getMissionsFromSave({
         activeMissionPool: ["side=priority"],
         missionLog: [{
           id: "side=priority",
@@ -428,7 +428,7 @@ describe("save parser", () => {
     });
 
     it("combines missions from active pool and mission logs", () => {
-      const missions = getSavedMissions({
+      const missions = getMissionsFromSave({
         activeMissionPool: ["side=active"],
         missionLog: [
           { id: "m1", type: "story", events: ["MISSION_COMPLETE"], completed: true },

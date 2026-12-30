@@ -165,6 +165,10 @@ button {
     text-fit: shrink;
   }
 }
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--bg-muted);
+}
 .no-wrap {
   white-space: nowrap;
 }

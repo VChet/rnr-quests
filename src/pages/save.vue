@@ -5,7 +5,7 @@
       <p>Выберите файл сохранения Rig'n'Roll в формате SPSV. Файл обрабатывается в браузере и не отправляется на сервер.</p>
     </header>
 
-    <section class="file-picker">
+    <section class="card">
       <button type="button" :disabled="isLoading" @click="importFile()">
         <icon-folder-open />
         <span v-if="isLoading">Чтение файла…</span>
@@ -22,9 +22,11 @@
     <template v-if="save">
       <section>
         <h2>Сводка</h2>
-        <dl class="stat-cards">
-          <div v-for="stat in summaryStats" :key="stat.label" class="stat-card">
-            <dt>{{ stat.label }}</dt>
+        <dl class="statistics">
+          <div v-for="stat in summaryStats" :key="stat.label" class="card">
+            <dt class="subtitle">
+              {{ stat.label }}
+            </dt>
             <dd>{{ stat.value }}</dd>
           </div>
         </dl>
@@ -33,11 +35,11 @@
       <section class="quests-table">
         <h2>Задания из сохранения</h2>
         <p class="subtitle">
-          Состояния берутся из списков активных и завершенных заданий и журнала миссий.
-          Провал определяется по событиям журнала с признаками fail, abort или forfeit.
+          Состояния берутся из списков активных заданий и журнала миссий.
+          Провал определяется по событиям журнала с признаками declined или expired.
           Если ID совпадает с каталогом сайта, рядом отображается название задания.
         </p>
-        <div v-if="savedMissions.length" class="table-wrap">
+        <div v-if="missions.length" class="table-wrap">
           <table>
             <thead>
               <tr>
@@ -48,7 +50,7 @@
               </tr>
             </thead>
             <tbody>
-              <tr v-for="mission in savedMissions" :key="mission.id">
+              <tr v-for="mission in missions" :key="mission.id">
                 <th scope="row">
                   <span>{{ mission.title }}</span>
                   <code>{{ mission.id }}</code>
@@ -63,7 +65,7 @@
           </table>
         </div>
         <p v-else class="subtitle">
-          В сохранении нет записей об активных, завершенных или зарегистрированных в журнале заданиях.
+          В сохранении нет записей об активных или зарегистрированных в журнале заданиях.
         </p>
       </section>
 
@@ -81,24 +83,42 @@
           </li>
         </ul>
       </section>
+
+      <section v-if="difference.size">
+        <h2>Обновить данные на сайте</h2>
+        <p class="subtitle">
+          В сохранении следующие задания уже выполнены, но на сайте не отмечены как завершенные
+        </p>
+        <div class="card">
+          <p>{{ stringifyQuests([...difference]) }}</p>
+          <button v-if="save" type="button" @click="dialogRef?.open">
+            Отметить выполненными
+          </button>
+        </div>
+      </section>
     </template>
+    <confirm-dialog
+      ref="dialogElement"
+      title="Отметить задания выполненными?"
+      :message="stringifyQuests([...difference])"
+      confirm-text="Подтвердить"
+      @confirm="markQuestsCompleted"
+    />
   </main>
 </template>
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { computed, ref, useTemplateRef } from "vue";
 import { useFileDialog, whenever } from "@vueuse/core";
 import { IconFolderOpen } from "@tabler/icons-vue";
 import { formatBytes, NumberFormatter } from "@/helpers/format";
-import { decodeSPSV, getSavedMissions, type DecodedSave, type MissionStatus } from "@/services/save-parser";
+import { getQuestData, questKeys } from "@/helpers/quests";
+import { decodeSPSV, getMissionsFromSave, type DecodedSave, type MissionStatus } from "@/services/save-parser";
+import { usePlayerStore } from "@/stores/player";
+import type { Quest } from "@/types";
 import Accordion from "@/components/accordion.vue";
+import ConfirmDialog from "@/components/confirm-dialog.vue";
 
 definePage({ name: "Просмотр сохранения" });
-
-interface DataGroup {
-  title: string
-  value: unknown
-  count?: number
-}
 
 const save = ref<DecodedSave | null>(null);
 const fileName = ref<string>("");
@@ -120,7 +140,7 @@ whenever(files, async ({ 0: file }) => {
   }
 });
 
-const savedMissions = computed(() => save.value ? getSavedMissions(save.value) : []);
+const missions = computed(() => save.value ? getMissionsFromSave(save.value) : []);
 const statusLabels: Record<MissionStatus, string> = {
   completed: "Выполнено",
   failed: "Провалено",
@@ -131,14 +151,19 @@ const summaryStats = computed(() => {
   if (!save.value) return [];
   return [
     { label: "Версия сохранения", value: save.value.saveVersion ?? "—" },
-    { label: "Активные задания", value: NumberFormatter.format(savedMissions.value.filter(({ status }) => status === "active").length) },
-    { label: "Выполненные задания", value: NumberFormatter.format(savedMissions.value.filter(({ status }) => status === "completed").length) },
-    { label: "Проваленные задания", value: NumberFormatter.format(savedMissions.value.filter(({ status }) => status === "failed").length) },
+    { label: "Активные задания", value: NumberFormatter.format(missions.value.filter(({ status }) => status === "active").length) },
+    { label: "Выполненные задания", value: NumberFormatter.format(missions.value.filter(({ status }) => status === "completed").length) },
+    { label: "Проваленные задания", value: NumberFormatter.format(missions.value.filter(({ status }) => status === "failed").length) },
     { label: "Сюжетные задания", value: NumberFormatter.format(save.value.statistics.storyMissionsCompleted) },
     { label: "Побочные задания", value: NumberFormatter.format(save.value.statistics.sideMissionsCompleted) }
   ];
 });
 
+interface DataGroup {
+  title: string
+  value: unknown
+  count?: number
+}
 const dataGroups = computed<DataGroup[]>(() => {
   if (!save.value) return [];
   return [
@@ -159,43 +184,44 @@ const dataGroups = computed<DataGroup[]>(() => {
 function formatJSON(payload: unknown): string {
   return JSON.stringify(payload, null, 2);
 }
+
+// Sync with store
+const { completedQuests } = usePlayerStore();
+const dialogRef = useTemplateRef("dialogElement");
+
+const missionIds = computed<Set<Quest["id"]>>(() => new Set(
+  missions.value.filter(({ status }) => status === "completed").map(({ id }) => id)
+));
+const difference = computed(() => missionIds.value.difference(completedQuests.value).intersection(questKeys));
+function stringifyQuests(ids: Quest["id"][]): string {
+  return ids.map((id) => getQuestData(id)?.title ?? id).join(", ");
+}
+function markQuestsCompleted(): void {
+  completedQuests.value = completedQuests.value.union(difference.value);
+  dialogRef.value?.close();
+}
 </script>
 <style>
 .save-page {
-  .subtitle {
-    font-size: 0.875rem;
-    color: var(--bg-muted);
-  }
   .error {
     color: var(--red);
   }
-  .file-picker,
-  .stat-card {
+  .card {
+    display: grid;
+    gap: 0.25rem;
+    justify-items: start;
     padding: 0.75rem;
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
   }
-  .file-picker {
-    display: grid;
-    gap: 0.5rem;
-    justify-items: start;
-  }
-  .stat-cards {
+  .statistics {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
     gap: 0.5rem;
-    .stat-card {
-      display: grid;
-      gap: 0.25rem;
-      dt {
-        font-size: 0.875rem;
-        color: var(--bg-muted);
-      }
-      dd {
-        font-size: 1.25rem;
-        font-weight: bold;
-      }
+    dd {
+      font-size: 1.25rem;
+      font-weight: bold;
     }
   }
   .quests-table {

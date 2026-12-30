@@ -3,6 +3,7 @@ import quests from "@/data/quests";
 import type { Quest, QuestBlocker, QuestGroup } from "@/types";
 
 export const questMap = new Map(quests.map((quest) => [quest.id, quest]));
+export const questKeys = new Set(questMap.keys());
 const groupMap = new Map(groupData.map((group) => [group.id, group]));
 const groupQuestsMap = Map.groupBy(quests, (quest) => quest.groupId ?? SIDE_QUESTS_ID);
 

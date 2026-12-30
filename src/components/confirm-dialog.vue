@@ -29,7 +29,11 @@ interface Emits {
   confirm: []
   cancel: []
 }
-withDefaults(defineProps<Props>(), { title: "Потвердите действие", cancelText: "Отмена", confirmText: "Ок" });
+withDefaults(defineProps<Props>(), {
+  title: "Подтвердите действие",
+  confirmText: "Ок",
+  cancelText: "Отмена"
+});
 const emit = defineEmits<Emits>();
 
 const dialogRef = useTemplateRef("dialogElement");

@@ -36,9 +36,9 @@
     </header>
 
     <section class="quest-body">
-      <badge v-if="showId" @click="copy(quest.id)">
+      <span v-if="showId" class="subtitle" @click="copy(quest.id)">
         {{ quest.id }}
-      </badge>
+      </span>
 
       <div class="inline giver">
         <badge type="info">
