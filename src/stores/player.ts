@@ -61,14 +61,12 @@ export const usePlayerStore = createGlobalState(() => {
     return getBlockerGroups(quest.blockers).some((group) => !group.some(isQuestCompleted));
   }
   function toggleGroupState(quests: Quest[]): void {
-    const questIds = quests.map(({ id }) => id);
-    const hasCompleted = questIds.some(isQuestCompleted);
+    const questIds = new Set(quests.map(({ id }) => id));
+    const hasCompleted = [...questIds].some(isQuestCompleted);
 
-    if (hasCompleted) {
-      player.value.completedQuests = player.value.completedQuests.filter((id) => !questIds.includes(id));
-    } else {
-      player.value.completedQuests.push(...questIds);
-    }
+    completedQuests.value = hasCompleted ?
+      completedQuests.value.difference(questIds) :
+      completedQuests.value.union(questIds);
   }
 
   return {

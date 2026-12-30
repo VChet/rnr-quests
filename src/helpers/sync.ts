@@ -26,8 +26,8 @@ export function createSyncConflict(cloud: PlayerStore, local: PlayerStore): Sync
     cloudCompletedQuests: cloudQuestSet.size,
     localCompletedQuests: localQuestSet.size,
     questDiff: {
-      onlyCloud: [...cloudQuestSet].filter((id) => !localQuestSet.has(id)),
-      onlyLocal: [...localQuestSet].filter((id) => !cloudQuestSet.has(id))
+      onlyCloud: [...cloudQuestSet.difference(localQuestSet)],
+      onlyLocal: [...localQuestSet.difference(cloudQuestSet)]
     }
   };
 }
