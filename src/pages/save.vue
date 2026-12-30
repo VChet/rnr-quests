@@ -110,6 +110,7 @@
 import { computed, ref, useTemplateRef } from "vue";
 import { useFileDialog, whenever } from "@vueuse/core";
 import { IconFolderOpen } from "@tabler/icons-vue";
+import { toast } from "vue-sonner";
 import { formatBytes, NumberFormatter } from "@/helpers/format";
 import { getQuestData, questKeys } from "@/helpers/quests";
 import { decodeSPSV, getMissionsFromSave, type DecodedSave, type MissionStatus } from "@/services/save-parser";
@@ -199,6 +200,7 @@ function stringifyQuests(ids: Quest["id"][]): string {
 function markQuestsCompleted(): void {
   completedQuests.value = completedQuests.value.union(difference.value);
   dialogRef.value?.close();
+  toast.success("Данные обновлены");
 }
 </script>
 <style>

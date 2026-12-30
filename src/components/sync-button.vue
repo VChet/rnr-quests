@@ -44,7 +44,7 @@
   </div>
 </template>
 <script setup lang="ts">
-import { computed, onMounted, ref, useTemplateRef } from "vue";
+import { computed, onMounted, ref, useTemplateRef, watch } from "vue";
 import {
   IconBrandDiscord,
   IconCloudCancel,
@@ -52,6 +52,7 @@ import {
   IconCloudDownload,
   IconCloudUpload
 } from "@tabler/icons-vue";
+import { toast } from "vue-sonner";
 import { signInWithDiscord, signOut } from "@/services/auth";
 import { startStoreSync, syncError, syncStatus } from "@/services/sync";
 import type { SyncConflict } from "@/helpers/sync";
@@ -108,6 +109,8 @@ function resolveSyncConflict(resolution: ConflictResolution): void {
 }
 
 function showSyncError(): void {
-  window.alert(syncError.value); // eslint-disable-line no-alert
+  if (!syncError.value) return;
+  toast.error(`Ошибка синхронизации: ${syncError.value}`);
 }
+watch(syncError, showSyncError);
 </script>

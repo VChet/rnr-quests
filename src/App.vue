@@ -32,6 +32,7 @@
     @confirm="confirm"
   />
   <scroll-to-top />
+  <toaster rich-colors :theme="isDark ? 'dark' : 'light'" />
   <footer class="container main-footer">
     <router-link to="/credits">Источники</router-link>
     <nav aria-label="Правовая информация">
@@ -44,9 +45,11 @@
 import { defineAsyncComponent, provide, ref, useTemplateRef } from "vue";
 import { useDark } from "@vueuse/core";
 import { IconBrandTelegram, IconFileSearch, IconHome, IconMap, IconMoon, IconSun } from "@tabler/icons-vue";
+import { Toaster } from "vue-sonner";
 import { confirmKey, type ConfirmOptions } from "@/helpers/confirm";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
 import ScrollToTop from "@/components/scroll-to-top.vue";
+import "vue-sonner/style.css";
 
 const SyncButton = defineAsyncComponent(() => import("@/components/sync-button.vue"));
 

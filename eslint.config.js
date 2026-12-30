@@ -67,8 +67,8 @@ export default antfu({
         ["value-parent", "value-sibling", "value-index"],
         "type-internal",
         ["type-parent", "type-sibling", "type-index"],
-        "side-effect",
         "vue-components",
+        "side-effect",
         "ts-equals-import",
         "unknown"
       ],
