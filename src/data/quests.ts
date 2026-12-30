@@ -459,7 +459,7 @@ const quests: Quest[] = [
   },
   {
     id: "dnm=WoodDelivery_2",
-    title: "Лесозаготовки, часть 2",
+    title: "Лесозаготовки",
     type: "trailer",
     giver: "Антонио Мартинез",
     offer: "bar",
@@ -1463,14 +1463,14 @@ const quests: Quest[] = [
     notes: `Необходимо прочитать объявление "Надёжный человек для хорошей работы".`
   },
   {
-    id: "qDineev=qTransportInfo1",
-    title: "Турбина",
+    id: "qDineev=qTransport1",
+    title: "Турбина в Орленд",
     type: "trailer",
     giver: "Барбара Кларк",
-    offer: "newspaper",
+    offer: "roadside",
     locations: {
-      offer: [missionPoints.MP_bar_Ok_01],
-      pickup: [missionPoints.MP_OK_01],
+      offer: [missionPoints.MP_OK_01],
+      pickup: [],
       finish: [missionPoints.MP_OL_05]
     },
     blockers: ["altman_4=poezd"],
@@ -2794,7 +2794,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_2_1=sword",
-    title: "Цветы для старины Билла, часть 2",
+    title: "Цветы для старины Билла",
     type: "package",
     giver: `"Rainbow LTD"`,
     offer: "bar",
@@ -4618,7 +4618,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_1=many_2",
-    title: "Яблочный Кевин, часть 2",
+    title: "Яблочный Кевин",
     type: "trailer",
     giver: `"Mitchell's Apple"`,
     offer: "roadside",
@@ -4680,7 +4680,7 @@ const quests: Quest[] = [
   },
   {
     id: "short_1=wine_4",
-    title: "Плодовое вино, часть 2",
+    title: "Плодовое вино",
     type: "visit",
     giver: `"Mitchell's Apple"`,
     offer: "radio",
