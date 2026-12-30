@@ -1,6 +1,6 @@
 /* eslint-disable max-lines */
-import type { QuestLocation } from "@/types";
 import type { Point } from "@/types/map";
+import type { QuestLocation } from "@/types/quests";
 
 const cities = {
   Alturas: { x: 1206, y: 165 },

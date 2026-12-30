@@ -17,7 +17,7 @@ import questsData from "@/data/quests";
 import { PercentFormatter } from "@/helpers/format";
 import { usePlayerStore } from "@/stores/player";
 import { useSettings } from "@/stores/settings";
-import type { Quest } from "@/types";
+import type { Quest } from "@/types/quests";
 import QuestFilters from "@/components/quest-filters.vue";
 import QuestGroup from "@/components/quest-group.vue";
 

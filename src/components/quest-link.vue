@@ -24,7 +24,7 @@ import { computed, type CSSProperties } from "vue";
 import { IconPuzzle, IconTir } from "@tabler/icons-vue";
 import { getQuestData } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
-import type { Quest } from "@/types";
+import type { Quest } from "@/types/quests";
 
 interface Props {
   questId: Quest["id"]

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { DIMENSIONS } from "@/constants/map";
 import questGroups, { STORY_QUESTS_ID } from "@/data/quest-groups";
 import quests from "@/data/quests";
+import { toArray } from "@/helpers/format";
 import { getBlockerGroups, getGroupData, getQuestData } from "@/helpers/quests";
 
 describe("quest groups", () => {
@@ -80,9 +81,8 @@ describe("quests", () => {
         if (groupId === STORY_QUESTS_ID) continue;
 
         for (const [type, questLocations] of Object.entries(locations)) {
-          for (const { id } of questLocations) {
-            expect(id, `Quest "${questId}" ${type} location is missing ID`).toBeDefined();
-          }
+          const items = toArray(questLocations).filter(Boolean);
+          for (const { id } of items) expect(id, `Quest "${questId}" ${type} location is missing ID`).toBeDefined();
         }
       }
     });
@@ -90,35 +90,34 @@ describe("quests", () => {
     it("has offer and finish locations", () => {
       for (const { id, locations } of quests) {
         expect(locations.offer.length, `Quest "${id}" has no offer location`).toBeGreaterThan(0);
-        expect(locations.finish.length, `Quest "${id}" has no finish location`).toBeGreaterThan(0);
+        expect(locations.finish, `Quest "${id}" has no finish location`).toBeDefined();
       }
     });
 
     it("keep all location coordinates within map boundaries", () => {
       for (const { id, locations } of quests) {
-        for (const [type, questLocations] of [
-          ["offer", locations.offer],
-          ["pickup", locations.pickup],
-          ["finish", locations.finish]
-        ] as const) {
-          for (const { description, mapPoint: { x, y } } of questLocations) {
-            const location = `Quest "${id}" ${type} location "${description}"`;
-            expect(x, `${location} is outside the map horizontally`).toBeGreaterThanOrEqual(0);
-            expect(x, `${location} is outside the map horizontally`).toBeLessThanOrEqual(DIMENSIONS.width);
-            expect(y, `${location} is outside the map vertically`).toBeGreaterThanOrEqual(0);
-            expect(y, `${location} is outside the map vertically`).toBeLessThanOrEqual(DIMENSIONS.height);
-          }
+        const questLocations = [
+          ...locations.offer,
+          ...(locations.pickup ? [locations.pickup] : []),
+          locations.finish
+        ];
+
+        for (const { description, mapPoint: { x, y } } of questLocations) {
+          const location = `Quest "${id}" location "${description}"`;
+          expect(x, `${location} is outside the map horizontally`).toBeGreaterThanOrEqual(0);
+          expect(x, `${location} is outside the map horizontally`).toBeLessThanOrEqual(DIMENSIONS.width);
+          expect(y, `${location} is outside the map vertically`).toBeGreaterThanOrEqual(0);
+          expect(y, `${location} is outside the map vertically`).toBeLessThanOrEqual(DIMENSIONS.height);
         }
       }
     });
 
     it("have distinct pickup and offer locations", () => {
       for (const { id, locations } of quests) {
-        const [pickup] = locations.pickup;
-        if (!pickup || locations.offer.length > 1) continue;
+        if (!locations.pickup || locations.offer.length > 1) continue;
 
         const offerPoint = locations.offer[0].id;
-        expect(offerPoint, `Quest "${id}" has the same pickup and offer location`).not.equals(pickup.id);
+        expect(offerPoint, `Quest "${id}" has the same pickup and offer location`).not.equals(locations.pickup.id);
       }
     });
 

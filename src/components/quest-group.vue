@@ -32,7 +32,7 @@ import { confirmKey } from "@/helpers/confirm";
 import { getGroupData, getGroupQuests } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
 import { useSettings } from "@/stores/settings";
-import type { Quest, QuestGroup } from "@/types";
+import type { Quest, QuestGroup } from "@/types/quests";
 import Accordion from "./accordion.vue";
 import QuestItem from "@/components/quest-item.vue";
 

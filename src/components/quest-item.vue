@@ -106,27 +106,23 @@
           </ul>
         </div>
 
-        <div v-if="quest.locations.pickup.length" class="card pickup">
+        <div v-if="quest.locations.pickup" class="card pickup">
           <h4 class="inline">
             <icon-map-pin />
             Начало
           </h4>
           <ul>
-            <li v-for="(pickup, index) in uniqueLocations(quest.locations.pickup)" :key="pickup.id ?? ` ${quest.id}-pickup-${index}`">
-              {{ pickup.description }}
-            </li>
+            <li>{{ quest.locations.pickup.description }}</li>
           </ul>
         </div>
 
-        <div v-if="quest.locations.finish.length" class="card finish">
+        <div class="card finish">
           <h4 class="inline">
             <icon-flag />
             Завершение
           </h4>
           <ul>
-            <li v-for="(finish, index) in uniqueLocations(quest.locations.finish)" :key="finish.id ?? `${quest.id}-finish-${index}`">
-              {{ finish.description }}
-            </li>
+            <li>{{ quest.locations.finish.description }}</li>
           </ul>
         </div>
       </section>
@@ -166,7 +162,7 @@ import {
 import { confirmKey } from "@/helpers/confirm";
 import { getBlockerGroups, getQuestChildren, hasQuestChildren } from "@/helpers/quests";
 import { usePlayerStore } from "@/stores/player";
-import type { Quest, QuestLocation } from "@/types";
+import type { Quest, QuestLocation } from "@/types/quests";
 import Badge from "./badge.vue";
 import QuestLink from "./quest-link.vue";
 

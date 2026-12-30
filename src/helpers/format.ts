@@ -27,3 +27,7 @@ export function formatBytes(bytes: number): string {
   }
   return `${ByteFormatter.format(value)} ${units[unitIndex]}`;
 }
+
+export function toArray<T>(payload: T | T[]): T[] {
+  return Array.isArray(payload) ? payload : [payload];
+}

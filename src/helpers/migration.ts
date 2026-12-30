@@ -1,5 +1,5 @@
 import type { PlayerStore } from "@/stores/player";
-import type { Quest } from "@/types";
+import type { Quest } from "@/types/quests";
 
 type QuestIds = Quest["id"][];
 type MigrationMap = Record<Quest["id"], Quest["id"]>;

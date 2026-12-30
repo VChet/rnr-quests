@@ -1,6 +1,7 @@
 import groupData, { SIDE_QUESTS_ID } from "@/data/quest-groups";
 import quests from "@/data/quests";
-import type { Quest, QuestBlocker, QuestGroup } from "@/types";
+import { toArray } from "./format";
+import type { Quest, QuestBlocker, QuestGroup } from "@/types/quests";
 
 export const questMap = new Map(quests.map((quest) => [quest.id, quest]));
 export const questKeys = new Set(questMap.keys());
@@ -19,7 +20,7 @@ for (const quest of quests) {
 }
 
 export function getBlockerGroups(blockers: QuestBlocker[] = []): Quest["id"][][] {
-  return blockers.map((blocker) => Array.isArray(blocker) ? blocker : [blocker]);
+  return blockers.map((blocker) => toArray(blocker));
 }
 
 export function getQuestData(questId: Quest["id"]): Quest | null {

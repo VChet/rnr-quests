@@ -1,4 +1,4 @@
-import type { QuestGroup } from "@/types";
+import type { QuestGroup } from "@/types/quests";
 
 export const STORY_QUESTS_ID = "story";
 export const SIDE_QUESTS_ID = "side";

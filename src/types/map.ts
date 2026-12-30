@@ -1,4 +1,4 @@
-import type { Quest } from ".";
+import type { Quest } from "./quests";
 
 export interface Point {
   x: number

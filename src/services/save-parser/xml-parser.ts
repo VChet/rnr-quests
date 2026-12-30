@@ -1,4 +1,5 @@
 import { XMLParser, XMLValidator } from "fast-xml-parser";
+import { toArray } from "@/helpers/format";
 import { getMissionType } from "./missions";
 import { SPSVDecodeError } from "./SPSVDecodeError";
 import type {
@@ -217,7 +218,7 @@ function child(parent: XmlValue | null, tagName: string): XmlValue | null {
 
 function children(parent: XmlValue | null, tagName: string): XmlValue[] {
   const value = isXmlNode(parent) ? parent[tagName] : undefined;
-  return value === undefined ? [] : Array.isArray(value) ? value : [value];
+  return value === undefined ? [] : toArray(value);
 }
 
 function firstChild(parent: XmlValue | null): XmlValue | null {

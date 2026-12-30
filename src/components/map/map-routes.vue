@@ -16,8 +16,8 @@
 </template>
 <script setup lang="ts">
 import { computed } from "vue";
-import type { Quest } from "@/types";
 import type { MapRoute, Point } from "@/types/map";
+import type { Quest } from "@/types/quests";
 import MapPointShape from "./map-point-shape.vue";
 
 interface Props {
@@ -33,8 +33,8 @@ function isSamePoint(a: Point, b: Point): boolean {
 const routes = computed<MapRoute[]>(() => {
   const { id, locations } = props.quest;
 
-  const pickup = locations.pickup.find(({ mapPoint }) => mapPoint)?.mapPoint;
-  const finish = locations.finish.find(({ mapPoint }) => mapPoint)?.mapPoint;
+  const pickup = locations.pickup?.mapPoint;
+  const finish = locations.finish.mapPoint;
   if (!finish) return [];
 
   const candidates: MapRoute[] = pickup ?

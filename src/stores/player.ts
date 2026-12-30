@@ -2,7 +2,7 @@ import { computed } from "vue";
 import { createGlobalState, useLocalStorage } from "@vueuse/core";
 import { MIGRATIONS } from "@/helpers/migration";
 import { getBlockerGroups } from "@/helpers/quests";
-import type { Quest } from "@/types";
+import type { Quest } from "@/types/quests";
 
 export interface PlayerStore {
   version: number

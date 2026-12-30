@@ -115,7 +115,7 @@ import { formatBytes, NumberFormatter } from "@/helpers/format";
 import { getQuestData, questKeys } from "@/helpers/quests";
 import { decodeSPSV, getMissionsFromSave, type DecodedSave, type MissionStatus } from "@/services/save-parser";
 import { usePlayerStore } from "@/stores/player";
-import type { Quest } from "@/types";
+import type { Quest } from "@/types/quests";
 import Accordion from "@/components/accordion.vue";
 import ConfirmDialog from "@/components/confirm-dialog.vue";
 
