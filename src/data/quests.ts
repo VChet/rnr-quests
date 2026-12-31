@@ -384,7 +384,7 @@ const quests: Quest[] = [
     flags: {
       shortDeliveryTimer: true
     },
-    notes: "Очень мало времени на выполнение. Легче выполнить при движении из Берни, чем из Стэндиша.",
+    notes: "Очень мало времени на выполнение. Легче выполнить при движении из Берни.",
     walkthrough: "https://www.youtube.com/watch?v=tk5n532DoQQ"
   },
   {
@@ -404,7 +404,7 @@ const quests: Quest[] = [
     flags: {
       shortOfferTimer: true
     },
-    notes: "Времени на активацию не более минуты (около 40 сек.), затем автоматический отказ. Легче выполнить при движении из Берни, чем из Стэндиша."
+    notes: "Времени на активацию не более минуты (около 40 сек.), затем автоматический отказ. Легче выполнить при движении из Берни."
   },
   {
     id: "qDineev=qUFO1",
@@ -488,7 +488,8 @@ const quests: Quest[] = [
       pickup: missionPoints.MP_RE_03,
       finish: missionPoints.MP_CF_03
     },
-    walkthrough: "https://www.youtube.com/watch?v=fAtyONU9kfE"
+    walkthrough: "https://www.youtube.com/watch?v=fAtyONU9kfE",
+    notes: `Необходимо прочитать объявление "Вывоз мусора".`
   },
   {
     id: "Storm_Express=gopstop",
@@ -698,7 +699,7 @@ const quests: Quest[] = [
       pickup: null,
       finish: missionPoints.MP_RD_BN_01
     },
-    notes: `Необходимо прочитать объявление "О вреде алкоголя".`,
+    notes: `Необходимо прочитать объявление "Уголок первозданной природы".`,
     walkthrough: "https://www.youtube.com/watch?v=9OoWfUFFCuI"
   },
   {
@@ -1143,7 +1144,6 @@ const quests: Quest[] = [
       pickup: null,
       finish: missionPoints.MP_MT_05
     },
-    notes: "Это задание активирует цепочку заданий от Ловкого Чарли.",
     walkthrough: "https://www.youtube.com/watch?v=HNoS7fx_hb4"
   },
   {
@@ -1454,10 +1454,18 @@ const quests: Quest[] = [
     title: "Дороги должны катиться",
     type: "trailer",
     giver: `"Caltrak"`,
-    offer: "bar",
+    offer: "newspaper",
     locations: {
-      offer: [missionPoints.MP_OL_05],
-      pickup: null,
+      offer: [
+        missionPoints.MP_bar_scrt04,
+        missionPoints.MP_bar_OL,
+        missionPoints.MP_bar_RD,
+        missionPoints.MP_bar_RE_ST,
+        missionPoints.MP_bar_CF_SR,
+        missionPoints.MP_bar_CF_RN,
+        missionPoints.MP_bar_ST_AL_01
+      ],
+      pickup: missionPoints.MP_OL_05,
       finish: missionPoints.MP_GS_CF_02
     },
     notes: `Необходимо прочитать объявление "Надёжный человек для хорошей работы".`
@@ -1893,7 +1901,6 @@ const quests: Quest[] = [
     flags: {
       requiresBgPlus: true
     },
-    notes: `Берем чтобы посмотреть "Красивый вид".`,
     walkthrough: "https://www.youtube.com/watch?v=bI5I9Y61HIQ"
   },
   {
@@ -1943,10 +1950,7 @@ const quests: Quest[] = [
       pickup: missionPoints.MP_MW_02,
       finish: missionPoints.MP_OL_05
     },
-    blockers: ["qDineev=qPoputchik6"],
-    flags: {
-      requiresBgPlus: true
-    }
+    blockers: ["qDineev=qPoputchik6"]
   },
   {
     id: "qDineev=qParcel1",
@@ -2386,7 +2390,7 @@ const quests: Quest[] = [
     title: "Калифорнийское братство",
     type: "passenger",
     giver: "Антонио Маркез",
-    offer: "radio",
+    offer: "roadside",
     locations: {
       offer: [missionPoints.MP_EU_03],
       pickup: missionPoints.MP_BI_BR_01,
@@ -2396,7 +2400,8 @@ const quests: Quest[] = [
     blockers: ["Storm_Express=call_3"],
     flags: {
       requiresMonsterCup: true
-    }
+    },
+    notes: "Несмотря на то, что говорят про Юрику, доставить пассажира нужно в окрестности Мохаве."
   },
   {
     id: "BRM=TOPDRIVER",
@@ -4787,7 +4792,8 @@ const quests: Quest[] = [
       finish: missionPoints.MP_OK_02
     },
     groupId: "oakland-port",
-    blockers: ["altman_4=ko_ko"]
+    blockers: ["altman_4=ko_ko"],
+    notes: `Необходимо прочитать объявление "Полицейский департмант Сан-Хосе ищет водителя".`
   },
   {
     id: "short_port=musor_5",
@@ -5052,7 +5058,7 @@ const quests: Quest[] = [
       finish: missionPoints.MP_RD_05
     },
     groupId: "reddings-builders",
-    notes: "Бульдозер появляется около Сакраменто самостоятельно, когда созреют все условия.",
+    notes: `Необходимо прочитать объявление "Ищем водителя для доставки строительной техники".`,
     walkthrough: "https://www.youtube.com/watch?v=vlzK1kuwFR0"
   },
   {
@@ -5094,7 +5100,6 @@ const quests: Quest[] = [
       finish: missionPoints.MP_MT_05
     },
     groupId: "manteca-auto-repair",
-    blockers: ["altman_4=bus"],
     notes: "Открывает цепочку заданий от Ловкого Чарли.",
     walkthrough: "https://www.youtube.com/watch?v=NnYQuobWSYc"
   },

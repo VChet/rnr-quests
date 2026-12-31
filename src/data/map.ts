@@ -3,47 +3,47 @@ import type { Point } from "@/types/map";
 import type { QuestLocation } from "@/types/quests";
 
 const cities = {
-  Alturas: { x: 1206, y: 165 },
-  Atascadero: { x: 765, y: 2004 },
+  Alturas: { x: 1209, y: 166 },
+  Atascadero: { x: 764, y: 2006 },
   Bakersfield: { x: 1200, y: 1827 },
   Barstow: { x: 1672, y: 2100 },
   Bishop: { x: 1359, y: 1278 },
-  Bridgeport: { x: 1269, y: 1065 },
-  Burney: { x: 936, y: 237 },
+  Bridgeport: { x: 1267, y: 1063 },
+  Burney: { x: 936, y: 240 },
   Colfax: { x: 939, y: 675 },
   Eureka: { x: 84, y: 414 },
   Fresno: { x: 1062, y: 1540 },
   Greenfield: { x: 705, y: 1658 },
-  KettlemanCity: { x: 996, y: 1791 },
-  Lebec: { x: 1290, y: 2124 },
-  Leggett: { x: 90, y: 606 },
+  KettlemanCity: { x: 994, y: 1789 },
+  Lebec: { x: 1290, y: 2122 },
+  Leggett: { x: 90, y: 610 },
   LonePine: { x: 1401, y: 1605 },
   LosAngeles: { x: 1392, y: 2460 },
-  Manteca: { x: 768, y: 1242 },
+  Manteca: { x: 768, y: 1244 },
   Merced: { x: 963, y: 1374 },
-  Minden: { x: 1182, y: 780 },
+  Minden: { x: 1183, y: 782 },
   MiWukVillage: { x: 1020, y: 1107 },
   Mojave: { x: 1386, y: 1947 },
   Oakland: { x: 500, y: 1146 },
-  Orland: { x: 651, y: 621 },
-  Oxnard: { x: 1182, y: 2289 },
+  Orland: { x: 654, y: 624 },
+  Oxnard: { x: 1180, y: 2288 },
   Pacifica: { x: 177, y: 1332 },
   Palmdale: { x: 1470, y: 2232 },
-  Patterson: { x: 780, y: 1500 },
+  Patterson: { x: 780, y: 1499 },
   Redding: { x: 642, y: 424 },
   Reno: { x: 1167, y: 549 },
-  Sacramento: { x: 714, y: 868 },
-  SanClemente: { x: 1558, y: 2670 },
+  Sacramento: { x: 713, y: 866 },
+  SanClemente: { x: 1559, y: 2669 },
   SanDiego: { x: 1647, y: 2855 },
   SanFrancisco: { x: 260, y: 1245 },
   SanJose: { x: 613, y: 1474 },
   SanSimeon: { x: 531, y: 1791 },
-  SantaBarbara: { x: 915, y: 2223 },
+  SantaBarbara: { x: 914, y: 2222 },
   SantaCruz: { x: 312, y: 1629 },
   Standish: { x: 1182, y: 384 },
-  Temecula: { x: 1674, y: 2532 },
-  Ukiah: { x: 156, y: 819 },
-  Victorville: { x: 1632, y: 2238 },
+  Temecula: { x: 1673, y: 2535 },
+  Ukiah: { x: 160, y: 820 },
+  Victorville: { x: 1630, y: 2240 },
   Weaverville: { x: 363, y: 386 }
 } as const satisfies Record<string, Point>;
 
@@ -56,7 +56,8 @@ const mapPoints = {
   BakersfieldJunction: { x: 1126, y: 1935 },
   BishopCity: { x: 1387, y: 1301 },
   BridgeportTruckStop: { x: 1222, y: 995 },
-  BurneyTruckStop: { x: 1009, y: 195 },
+  BurneyTruckStop: { x: 1020, y: 211 },
+  ColfaxNorthTruckStop: { x: 1001, y: 608 },
   LebecNorthTruckStop: { x: 1255, y: 2071 },
   LebecOxnardLA: { x: 1348, y: 2327 },
   LebecSouthTruckStop: { x: 1314, y: 2256 },
@@ -68,7 +69,6 @@ const mapPoints = {
   PattersonNorthTruckStop: { x: 734, y: 1393 },
   PattersonSouthTruckStop: { x: 931, y: 1668 },
   RedRockCanyon: { x: 1441, y: 1789 },
-  RenoColfax: { x: 1001, y: 608 },
   RenoMinden: { x: 1186, y: 659 },
   SacramentoManteca: { x: 723, y: 1076 },
   SacramentoTruckStop: { x: 775, y: 838 },
@@ -89,7 +89,7 @@ export const storyPoints = {
   SP_Topo_Office: {
     id: "SP_Topo_Office",
     description: "Окснард, офис компании Flat Sole",
-    mapPoint: locations.Oxnard
+    mapPoint: cities.Oxnard
   },
   SP_truckstop_BR_MD_01: {
     id: "SP_truckstop_BR_MD_01",
@@ -266,8 +266,8 @@ export const missionPoints = {
   },
   MP_BK_MJ_02: {
     id: "MP_BK_MJ_02",
-    description: "Юрика, центр города, после поворота",
-    mapPoint: cities.Eureka
+    description: "Мохаве - Бейкерсфилд, не доезжая до ветряков",
+    mapPoint: { x: 1335, y: 1855 }
   },
   MP_BN_01: {
     id: "MP_BN_01",
@@ -287,7 +287,7 @@ export const missionPoints = {
   MP_BN_AL_02: {
     id: "MP_BN_AL_02",
     description: "Берни - Альтурас",
-    mapPoint: { x: 1039, y: 159 }
+    mapPoint: { x: 1004, y: 181 }
   },
   MP_BN_AL_03: {
     id: "MP_BN_AL_03",
@@ -457,12 +457,12 @@ export const missionPoints = {
   MP_CF_RN_01: {
     id: "MP_CF_RN_01",
     description: "Колфакс - Рино",
-    mapPoint: mapPoints.RenoColfax
+    mapPoint: mapPoints.ColfaxNorthTruckStop
   },
   MP_CF_RN_02: {
     id: "MP_CF_RN_02",
     description: "Рино - Колфакс, при подъезде к Колфаксу",
-    mapPoint: cities.Colfax
+    mapPoint: mapPoints.ColfaxNorthTruckStop
   },
   MP_CF_SR_01: {
     id: "MP_CF_SR_01",
@@ -536,7 +536,7 @@ export const missionPoints = {
   },
   MP_FR_06: {
     id: "MP_FR_06",
-    description: "У поворота на Фресно за АЗС",
+    description: "На повороте от Кетлмен-Сити к Фресно, после АЗС",
     mapPoint: cities.Fresno
   },
   MP_FR_KM_01: {
@@ -877,7 +877,7 @@ export const missionPoints = {
   MP_MT_06: {
     id: "MP_MT_06",
     description: "Мантика, двор особняка напротив базы",
-    mapPoint: cities.Manteca
+    mapPoint: { x: 782, y: 1221 }
   },
   MP_MT_07: {
     id: "MP_MT_07",
@@ -946,8 +946,8 @@ export const missionPoints = {
   },
   MP_Mc_Fr_02: {
     id: "MP_Mc_Fr_02",
-    description: "Чуть севернее выезда с тракстопа Мерседа",
-    mapPoint: cities.Merced
+    description: "Мерсед - Фресно, южнее выезда с тракстопа",
+    mapPoint: { x: 986, y: 1464 }
   },
   MP_Motel_LA_LB_01: {
     id: "MP_Motel_LA_LB_01",
@@ -1111,12 +1111,12 @@ export const missionPoints = {
   },
   MP_Ok_Sr_01: {
     id: "MP_Ok_Sr_01",
-    description: "Между Окленд и Сакраменто",
+    description: "Окленд - Сакраменто",
     mapPoint: { x: 605, y: 961 }
   },
   MP_Ok_Sr_02: {
     id: "MP_Ok_Sr_02",
-    description: "Между Оклендом и Сакраменто, чуть восточнее тракстопа",
+    description: "Окленд - Сакраменто, чуть восточнее тракстопа",
     mapPoint: { x: 605, y: 961 }
   },
   MP_Oxnard_Bar_01: {
@@ -1167,7 +1167,7 @@ export const missionPoints = {
   MP_PL_MJ_01: {
     id: "MP_PL_MJ_01",
     description: "Южнее Мохаве, недалеко от отдельно стоящего мотеля, у закрытого въезда на полигон",
-    mapPoint: cities.Mojave
+    mapPoint: { x: 1405, y: 2008 }
   },
   MP_PL_MJ_02: {
     id: "MP_PL_MJ_02",
@@ -1232,7 +1232,7 @@ export const missionPoints = {
   MP_RD_06: {
     id: "MP_RD_06",
     description: "Реддинг, около АЗС, на въезде со стороны Уивервилла",
-    mapPoint: cities.Redding
+    mapPoint: { x: 604, y: 418 }
   },
   MP_RD_BN_01: {
     id: "MP_RD_BN_01",
@@ -1297,11 +1297,11 @@ export const missionPoints = {
   MP_RE_05: {
     id: "MP_RE_05",
     description: "По дороге из Рино в сторону Миндена",
-    mapPoint: mapPoints.RenoMinden
+    mapPoint: cities.Reno
   },
   MP_RE_06: {
     id: "MP_RE_06",
-    description: "На разделительной между Рино и Колфаксом, не доезжая тракстопа",
+    description: "Рино - Колфакс, не доезжая тракстопа",
     mapPoint: { x: 1032, y: 579 }
   },
   MP_RE_MD_01: {
@@ -1497,7 +1497,7 @@ export const missionPoints = {
   MP_SF_03: {
     id: "MP_SF_03",
     description: `Сан-Франциско, недалеко от въезда в город со стороны моста "Золотые ворота"`,
-    mapPoint: cities.SanFrancisco
+    mapPoint: { x: 279, y: 1198 }
   },
   MP_SF_04: {
     id: "MP_SF_04",
@@ -1553,17 +1553,17 @@ export const missionPoints = {
   MP_SF_UK_02: {
     id: "MP_SF_UK_02",
     description: "Между Сан-Франциско и Юкайя",
-    mapPoint: { x: 206, y: 1062 }
+    mapPoint: { x: 183, y: 985 }
   },
   MP_SF_UK_03: {
     id: "MP_SF_UK_03",
     description: `Смотровая площадка у северного въезда на мост "Золотые ворота"`,
-    mapPoint: { x: 194, y: 1030 }
+    mapPoint: { x: 213, y: 1065 }
   },
   MP_SJ_01: {
     id: "MP_SJ_01",
     description: "Сан-Хосе, около АЗС рядом с базой",
-    mapPoint: cities.SanJose
+    mapPoint: { x: 591, y: 1453 }
   },
   MP_SJ_02: {
     id: "MP_SJ_02",
@@ -1752,12 +1752,12 @@ export const missionPoints = {
   },
   MP_bar_CF_RN: {
     id: "MP_bar_CF_RN",
-    description: "Бар в Колфаксе",
-    mapPoint: cities.Colfax
+    description: "Бар на тракстопе севернее Колфакса",
+    mapPoint: mapPoints.ColfaxNorthTruckStop
   },
   MP_bar_CF_SR: {
     id: "MP_bar_CF_SR",
-    description: "Бар на тракстопе между Колфаксом и Сакраменто",
+    description: "Бар на тракстопе южнее Колфакса",
     mapPoint: { x: 897, y: 716 }
   },
   MP_bar_LA_TM_01: {
@@ -1933,12 +1933,12 @@ export const missionPoints = {
   MP_motel_Ok_01: {
     id: "MP_motel_Ok_01",
     description: "Мотель на тракстопе в Окленде, при движении в сторону Мантики",
-    mapPoint: cities.Oakland
+    mapPoint: { x: 521, y: 1179 }
   },
   MP_motel_RD_01: {
     id: "MP_motel_RD_01",
     description: "Мотель на тракстопе в Реддинге",
-    mapPoint: cities.Redding
+    mapPoint: { x: 634, y: 382 }
   },
   MP_motel_VV_LA_01: {
     id: "MP_motel_VV_LA_01",
@@ -1947,8 +1947,8 @@ export const missionPoints = {
   },
   MP_motel_scrt04: {
     id: "MP_motel_scrt04",
-    description: "Мотель между Колфаксом и Рино у турникетов, при движении в сторону Рино",
-    mapPoint: mapPoints.RenoColfax
+    description: "Мотель между Колфаксом и Рино, при движении в сторону Рино",
+    mapPoint: mapPoints.ColfaxNorthTruckStop
   },
   MP_office_BI_01: {
     id: "MP_office_BI_01",
