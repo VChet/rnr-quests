@@ -2,7 +2,7 @@
 import type { Point } from "@/types/map";
 import type { QuestLocation } from "@/types/quests";
 
-const cities = {
+export const cities = {
   Alturas: { x: 1209, y: 166 },
   Atascadero: { x: 764, y: 2006 },
   Bakersfield: { x: 1200, y: 1827 },
@@ -52,9 +52,9 @@ export function isCityPoint(point: Point): boolean {
   return cityPoints.has(point);
 }
 
-const mapPoints = {
+const locations = {
   BakersfieldJunction: { x: 1126, y: 1935 },
-  BishopCity: { x: 1387, y: 1301 },
+  BishopStreet: { x: 1387, y: 1301 },
   BridgeportTruckStop: { x: 1222, y: 995 },
   BurneyTruckStop: { x: 1020, y: 211 },
   ColfaxNorthTruckStop: { x: 1001, y: 608 },
@@ -78,8 +78,6 @@ const mapPoints = {
   VictorvilleTruckStop: { x: 1632, y: 2322 }
 } as const satisfies Record<string, Point>;
 
-export const locations = { ...cities, ...mapPoints };
-
 export const storyPoints = {
   SP_Oxnard_Police: {
     id: "SP_Oxnard_Police",
@@ -94,7 +92,7 @@ export const storyPoints = {
   SP_truckstop_BR_MD_01: {
     id: "SP_truckstop_BR_MD_01",
     description: "Тракстоп около Бриджпорта",
-    mapPoint: mapPoints.BridgeportTruckStop
+    mapPoint: locations.BridgeportTruckStop
   },
   SP_EnemyBaseTunnel: {
     id: "SP_EnemyBaseTunnel",
@@ -167,17 +165,17 @@ export const missionPoints = {
   MP_BI_02: {
     id: "MP_BI_02",
     description: "Бишоп, центр города, около гостиницы",
-    mapPoint: mapPoints.BishopCity
+    mapPoint: locations.BishopStreet
   },
   MP_BI_03: {
     id: "MP_BI_03",
     description: "Бишоп, центр города, напротив кафе",
-    mapPoint: mapPoints.BishopCity
+    mapPoint: locations.BishopStreet
   },
   MP_BI_04: {
     id: "MP_BI_04",
     description: "Бишоп, около АЗС на повороте",
-    mapPoint: mapPoints.BishopCity
+    mapPoint: locations.BishopStreet
   },
   MP_BI_BR_01: {
     id: "MP_BI_BR_01",
@@ -252,12 +250,12 @@ export const missionPoints = {
   MP_BK_LB_03: {
     id: "MP_BK_LB_03",
     description: "Бейкерсфилд - Лебек",
-    mapPoint: mapPoints.BakersfieldJunction
+    mapPoint: locations.BakersfieldJunction
   },
   MP_BK_LB_04: {
     id: "MP_BK_LB_04",
     description: "При подъезде из Лебека к развилке Бейкерсфилда",
-    mapPoint: mapPoints.BakersfieldJunction
+    mapPoint: locations.BakersfieldJunction
   },
   MP_BK_MJ_01: {
     id: "MP_BK_MJ_01",
@@ -282,7 +280,7 @@ export const missionPoints = {
   MP_BN_AL_01: {
     id: "MP_BN_AL_01",
     description: "Недалеко от Берни, при движении со стороны Альтураса",
-    mapPoint: mapPoints.BurneyTruckStop
+    mapPoint: locations.BurneyTruckStop
   },
   MP_BN_AL_02: {
     id: "MP_BN_AL_02",
@@ -292,7 +290,7 @@ export const missionPoints = {
   MP_BN_AL_03: {
     id: "MP_BN_AL_03",
     description: "Берни - Альтурас, поворот на тракстоп",
-    mapPoint: mapPoints.BurneyTruckStop
+    mapPoint: locations.BurneyTruckStop
   },
   MP_BN_AL_04: {
     id: "MP_BN_AL_04",
@@ -322,7 +320,7 @@ export const missionPoints = {
   MP_BR_MD_01: {
     id: "MP_BR_MD_01",
     description: "Бриджпорт - Минден, на обочине около тракстопа",
-    mapPoint: mapPoints.BridgeportTruckStop
+    mapPoint: locations.BridgeportTruckStop
   },
   MP_BR_MD_02: {
     id: "MP_BR_MD_02",
@@ -377,7 +375,7 @@ export const missionPoints = {
   MP_Bar_BK_LB_01: {
     id: "MP_Bar_BK_LB_01",
     description: "Бар на тракстопе между Бейкерсфилдом и Лебеком",
-    mapPoint: mapPoints.LebecNorthTruckStop
+    mapPoint: locations.LebecNorthTruckStop
   },
   MP_Bar_Gf_Atsc: {
     id: "MP_Bar_Gf_Atsc",
@@ -387,22 +385,22 @@ export const missionPoints = {
   MP_Bar_LA_LB_01: {
     id: "MP_Bar_LA_LB_01",
     description: "Бар между Лос-Анджелес и Лебек",
-    mapPoint: mapPoints.LebecSouthTruckStop
+    mapPoint: locations.LebecSouthTruckStop
   },
   MP_Bar_OV_SB_01: {
     id: "MP_Bar_OV_SB_01",
     description: "Бар на тракстопе чуть севернее Окснарда",
-    mapPoint: mapPoints.OxnardNorthTruckStop
+    mapPoint: locations.OxnardNorthTruckStop
   },
   MP_Bar_Ptrs_Mn: {
     id: "MP_Bar_Ptrs_Mn",
     description: "Бар на тракстопе чуть севернее Паттерсона",
-    mapPoint: mapPoints.PattersonNorthTruckStop
+    mapPoint: locations.PattersonNorthTruckStop
   },
   MP_Bar_Ptrs_Mn_02: {
     id: "MP_Bar_Ptrs_Mn_02",
     description: "Бар между Мантикой и Паттерсоном",
-    mapPoint: mapPoints.PattersonNorthTruckStop
+    mapPoint: locations.PattersonNorthTruckStop
   },
   MP_Bar_SB_01: {
     id: "MP_Bar_SB_01",
@@ -457,12 +455,12 @@ export const missionPoints = {
   MP_CF_RN_01: {
     id: "MP_CF_RN_01",
     description: "Колфакс - Рино",
-    mapPoint: mapPoints.ColfaxNorthTruckStop
+    mapPoint: locations.ColfaxNorthTruckStop
   },
   MP_CF_RN_02: {
     id: "MP_CF_RN_02",
     description: "Рино - Колфакс, при подъезде к Колфаксу",
-    mapPoint: mapPoints.ColfaxNorthTruckStop
+    mapPoint: locations.ColfaxNorthTruckStop
   },
   MP_CF_SR_01: {
     id: "MP_CF_SR_01",
@@ -497,7 +495,7 @@ export const missionPoints = {
   MP_EU_LG_02: {
     id: "MP_EU_LG_02",
     description: "У тракстопа севернее Легетта",
-    mapPoint: mapPoints.LeggettTruckStop
+    mapPoint: locations.LeggettTruckStop
   },
   MP_EU_LG_04: {
     id: "MP_EU_LG_04",
@@ -637,12 +635,12 @@ export const missionPoints = {
   MP_KM_PT_01: {
     id: "MP_KM_PT_01",
     description: "Тракстоп между Кетлмен-Сити - Паттерсоном",
-    mapPoint: mapPoints.PattersonSouthTruckStop
+    mapPoint: locations.PattersonSouthTruckStop
   },
   MP_KM_PT_02: {
     id: "MP_KM_PT_02",
     description: "Кетлмен-Сити - Паттерсон",
-    mapPoint: mapPoints.PattersonSouthTruckStop
+    mapPoint: locations.PattersonSouthTruckStop
   },
   MP_KM_PT_03: {
     id: "MP_KM_PT_03",
@@ -657,12 +655,12 @@ export const missionPoints = {
   MP_Ktlm_Ptrs_Motel: {
     id: "MP_Ktlm_Ptrs_Motel",
     description: "Мотель на тракстопе южнее Паттерсона",
-    mapPoint: mapPoints.PattersonSouthTruckStop
+    mapPoint: locations.PattersonSouthTruckStop
   },
   MP_LA_01: {
     id: "MP_LA_01",
     description: "Выезд из тоннеля при повороте на Лебек со стороны Лос-Анджелеса",
-    mapPoint: mapPoints.LebecOxnardLA
+    mapPoint: locations.LebecOxnardLA
   },
   MP_LA_02: {
     id: "MP_LA_02",
@@ -692,12 +690,12 @@ export const missionPoints = {
   MP_LA_LB_01: {
     id: "MP_LA_LB_01",
     description: "Лос-Анджелес - Лебек",
-    mapPoint: mapPoints.LebecOxnardLA
+    mapPoint: locations.LebecOxnardLA
   },
   MP_LA_LB_02: {
     id: "MP_LA_LB_02",
     description: "Лос-Анджелес - Лебек",
-    mapPoint: mapPoints.LebecOxnardLA
+    mapPoint: locations.LebecOxnardLA
   },
   MP_LA_LB_03: {
     id: "MP_LA_LB_03",
@@ -797,12 +795,12 @@ export const missionPoints = {
   MP_MJ_03: {
     id: "MP_MJ_03",
     description: "Мохаве, тракстоп",
-    mapPoint: mapPoints.MojaveTruckStop
+    mapPoint: locations.MojaveTruckStop
   },
   MP_MJ_04: {
     id: "MP_MJ_04",
     description: "Мохаве",
-    mapPoint: mapPoints.MojaveTruckStop
+    mapPoint: locations.MojaveTruckStop
   },
   MP_MJ_BS_01: {
     id: "MP_MJ_BS_01",
@@ -817,22 +815,22 @@ export const missionPoints = {
   MP_MJ_LP_01: {
     id: "MP_MJ_LP_01",
     description: "Не доезжая тракстопа из Мохаве в Лон-Пайн, Red Rock Canyon",
-    mapPoint: mapPoints.RedRockCanyon
+    mapPoint: locations.RedRockCanyon
   },
   MP_MJ_LP_02: {
     id: "MP_MJ_LP_02",
     description: "Мохаве - Лон-Пайн",
-    mapPoint: mapPoints.RedRockCanyon
+    mapPoint: locations.RedRockCanyon
   },
   MP_MJ_LP_03: {
     id: "MP_MJ_LP_03",
     description: "Мохаве - Лон-Пайн",
-    mapPoint: mapPoints.RedRockCanyon
+    mapPoint: locations.RedRockCanyon
   },
   MP_MJ_LP_04: {
     id: "MP_MJ_LP_04",
     description: "Мохаве - Лон-Пайн",
-    mapPoint: mapPoints.RedRockCanyon
+    mapPoint: locations.RedRockCanyon
   },
   MP_MR_01: {
     id: "MP_MR_01",
@@ -917,17 +915,17 @@ export const missionPoints = {
   MP_MT_SR_01: {
     id: "MP_MT_SR_01",
     description: "Между Мантика и Сакраменто",
-    mapPoint: mapPoints.SacramentoManteca
+    mapPoint: locations.SacramentoManteca
   },
   MP_MT_SR_02: {
     id: "MP_MT_SR_02",
     description: "Недалеко от Мантики в сторону Сакраменто, чуть в стороне от трассы",
-    mapPoint: mapPoints.SacramentoManteca
+    mapPoint: locations.SacramentoManteca
   },
   MP_MT_SR_03: {
     id: "MP_MT_SR_03",
     description: "Между Мантика и Сакраменто",
-    mapPoint: mapPoints.SacramentoManteca
+    mapPoint: locations.SacramentoManteca
   },
   MP_MW_01: {
     id: "MP_MW_01",
@@ -952,17 +950,17 @@ export const missionPoints = {
   MP_Motel_LA_LB_01: {
     id: "MP_Motel_LA_LB_01",
     description: "Мотель на тракстопе между Лебеком и Лос-Анджелесом",
-    mapPoint: mapPoints.LebecSouthTruckStop
+    mapPoint: locations.LebecSouthTruckStop
   },
   MP_Motel_OV_SB_01: {
     id: "MP_Motel_OV_SB_01",
     description: "Мотель на тракстопе между Окснардом и Санта-Барбарой",
-    mapPoint: mapPoints.OxnardNorthTruckStop
+    mapPoint: locations.OxnardNorthTruckStop
   },
   MP_Motel_lb: {
     id: "MP_Motel_lb",
     description: "Мотель на тракстопе около Лебека",
-    mapPoint: mapPoints.LebecNorthTruckStop
+    mapPoint: locations.LebecNorthTruckStop
   },
   MP_Motel_pl: {
     id: "MP_Motel_pl",
@@ -1027,17 +1025,17 @@ export const missionPoints = {
   MP_OV_01: {
     id: "MP_OV_01",
     description: "Окснард, северное ответвление, около АЗС",
-    mapPoint: mapPoints.OxnardPacificHwy
+    mapPoint: locations.OxnardPacificHwy
   },
   MP_OV_03: {
     id: "MP_OV_03",
     description: "Окснард, северное ответвление, около от ж/д путей",
-    mapPoint: mapPoints.OxnardPacificHwy
+    mapPoint: locations.OxnardPacificHwy
   },
   MP_OV_05: {
     id: "MP_OV_05",
     description: "Окснард, северное ответвление, около ж/д путей",
-    mapPoint: mapPoints.OxnardPacificHwy
+    mapPoint: locations.OxnardPacificHwy
   },
   MP_OV_06: {
     id: "MP_OV_06",
@@ -1207,7 +1205,7 @@ export const missionPoints = {
   MP_PS_MT_02: {
     id: "MP_PS_MT_02",
     description: "Паттерсон, около АЗС с противоположной стороны от тракстопа",
-    mapPoint: mapPoints.PattersonNorthTruckStop
+    mapPoint: locations.PattersonNorthTruckStop
   },
   MP_RD_01: {
     id: "MP_RD_01",
@@ -1307,12 +1305,12 @@ export const missionPoints = {
   MP_RE_MD_01: {
     id: "MP_RE_MD_01",
     description: "Между Рино и Минденом",
-    mapPoint: mapPoints.RenoMinden
+    mapPoint: locations.RenoMinden
   },
   MP_RE_MD_02: {
     id: "MP_RE_MD_02",
     description: "Между Рино и Минденом, смотровая площадка",
-    mapPoint: mapPoints.RenoMinden
+    mapPoint: locations.RenoMinden
   },
   MP_RE_MD_03: {
     id: "MP_RE_MD_03",
@@ -1357,12 +1355,12 @@ export const missionPoints = {
   MP_Room_Ktlm_Ptrs_Bar: {
     id: "MP_Room_Ktlm_Ptrs_Bar",
     description: "Бар на тракстопе между Кетлмен-Сити и Паттерсоном",
-    mapPoint: mapPoints.PattersonSouthTruckStop
+    mapPoint: locations.PattersonSouthTruckStop
   },
   MP_Room_SB_Atsc_Bar: {
     id: "MP_Room_SB_Atsc_Bar",
     description: "Бар на тракстопе между Санта-Барбарой и Атаскадеро",
-    mapPoint: mapPoints.SantaBarbaraTruckStop
+    mapPoint: locations.SantaBarbaraTruckStop
   },
   MP_Room_SC_LA_Bar: {
     id: "MP_Room_SC_LA_Bar",
@@ -1372,7 +1370,7 @@ export const missionPoints = {
   MP_Room_SD_SC_Bar: {
     id: "MP_Room_SD_SC_Bar",
     description: "Бар на тракстопе между Сан-Клементе и Сан-Диего",
-    mapPoint: mapPoints.SanClementeSouthTruckStop
+    mapPoint: locations.SanClementeSouthTruckStop
   },
   MP_Room_sd_tem_02_bar: {
     id: "MP_Room_sd_tem_02_bar",
@@ -1467,7 +1465,7 @@ export const missionPoints = {
   MP_SD_SC_Motel: {
     id: "MP_SD_SC_Motel",
     description: "Мотель на тракстопе между Сан-Клементе и Сан-Диего",
-    mapPoint: mapPoints.SanClementeSouthTruckStop
+    mapPoint: locations.SanClementeSouthTruckStop
   },
   MP_SD_TM_01: {
     id: "MP_SD_TM_01",
@@ -1512,7 +1510,7 @@ export const missionPoints = {
   MP_SF_SJ_01: {
     id: "MP_SF_SJ_01",
     description: "Севернее Сан-Хосе, немного не доезжая поворота на Окленд",
-    mapPoint: mapPoints.OaklandSanJose
+    mapPoint: locations.OaklandSanJose
   },
   MP_SF_SJ_02: {
     id: "MP_SF_SJ_02",
@@ -1523,7 +1521,7 @@ export const missionPoints = {
   MP_SF_SJ_03: {
     id: "MP_SF_SJ_03",
     description: "Севернее Сан-Хосе, недалеко от поворота на тракстоп со стороны Окленда",
-    mapPoint: mapPoints.OaklandSanJose
+    mapPoint: locations.OaklandSanJose
   },
   MP_SF_SJ_04: {
     id: "MP_SF_SJ_04",
@@ -1598,7 +1596,7 @@ export const missionPoints = {
   MP_SR_02: {
     id: "MP_SR_02",
     description: "Сакраменто, у выезда с тракстопа",
-    mapPoint: mapPoints.SacramentoTruckStop
+    mapPoint: locations.SacramentoTruckStop
   },
   MP_SR_03: {
     id: "MP_SR_03",
@@ -1688,7 +1686,7 @@ export const missionPoints = {
   MP_VV_LA_03: {
     id: "MP_VV_LA_03",
     description: "Викторвилл, около тракстопа",
-    mapPoint: mapPoints.VictorvilleTruckStop
+    mapPoint: locations.VictorvilleTruckStop
   },
   MP_VV_LA_04: {
     id: "MP_VV_LA_04",
@@ -1738,12 +1736,12 @@ export const missionPoints = {
   MP_bar_BN_AL_01: {
     id: "MP_bar_BN_AL_01",
     description: "Бар около Берни, между Берни и Альтурасом",
-    mapPoint: mapPoints.BurneyTruckStop
+    mapPoint: locations.BurneyTruckStop
   },
   MP_bar_BR_MD_01: {
     id: "MP_bar_BR_MD_01",
     description: "Бар на тракстопе около Бриджпорта",
-    mapPoint: mapPoints.BridgeportTruckStop
+    mapPoint: locations.BridgeportTruckStop
   },
   MP_bar_BS_01: {
     id: "MP_bar_BS_01",
@@ -1753,7 +1751,7 @@ export const missionPoints = {
   MP_bar_CF_RN: {
     id: "MP_bar_CF_RN",
     description: "Бар на тракстопе севернее Колфакса",
-    mapPoint: mapPoints.ColfaxNorthTruckStop
+    mapPoint: locations.ColfaxNorthTruckStop
   },
   MP_bar_CF_SR: {
     id: "MP_bar_CF_SR",
@@ -1773,7 +1771,7 @@ export const missionPoints = {
   MP_bar_MJ_01: {
     id: "MP_bar_MJ_01",
     description: "Бар на тракстопе в Мохаве",
-    mapPoint: mapPoints.MojaveTruckStop
+    mapPoint: locations.MojaveTruckStop
   },
   MP_bar_MJ_BS_01: {
     id: "MP_bar_MJ_BS_01",
@@ -1848,7 +1846,7 @@ export const missionPoints = {
   MP_bar_VV_LA_01: {
     id: "MP_bar_VV_LA_01",
     description: "Бар между Викторвилл и Лос-Анджелес",
-    mapPoint: mapPoints.VictorvilleTruckStop
+    mapPoint: locations.VictorvilleTruckStop
   },
   MP_bar_WV_01: {
     id: "MP_bar_WV_01",
@@ -1858,7 +1856,7 @@ export const missionPoints = {
   MP_bar_eu_lgt_02: {
     id: "MP_bar_eu_lgt_02",
     description: "Бар тракстопа между Юрикой и Легеттом",
-    mapPoint: mapPoints.LeggettTruckStop
+    mapPoint: locations.LeggettTruckStop
   },
   MP_bar_eu_wv03: {
     id: "MP_bar_eu_wv03",
@@ -1868,12 +1866,12 @@ export const missionPoints = {
   MP_bar_lb: {
     id: "MP_bar_lb",
     description: "Бар на тракстопе около Лебека",
-    mapPoint: mapPoints.LebecNorthTruckStop
+    mapPoint: locations.LebecNorthTruckStop
   },
   MP_bar_scrt04: {
     id: "MP_bar_scrt04",
     description: "Бар на тракстопе западнее Сакраменто",
-    mapPoint: mapPoints.SacramentoTruckStop
+    mapPoint: locations.SacramentoTruckStop
   },
   MP_bar_sf_sj_truckstop: {
     id: "MP_bar_sf_sj_truckstop",
@@ -1943,12 +1941,12 @@ export const missionPoints = {
   MP_motel_VV_LA_01: {
     id: "MP_motel_VV_LA_01",
     description: "Мотель на тракстопе около Викторвилла",
-    mapPoint: mapPoints.VictorvilleTruckStop
+    mapPoint: locations.VictorvilleTruckStop
   },
   MP_motel_scrt04: {
     id: "MP_motel_scrt04",
     description: "Мотель между Колфаксом и Рино, при движении в сторону Рино",
-    mapPoint: mapPoints.ColfaxNorthTruckStop
+    mapPoint: locations.ColfaxNorthTruckStop
   },
   MP_office_BI_01: {
     id: "MP_office_BI_01",
@@ -1988,11 +1986,11 @@ export const missionPoints = {
   MP_repair_LA_LB: {
     id: "MP_repair_LA_LB",
     description: "СТО на тракстопе между Лебеком и Лос-Анджелесом",
-    mapPoint: mapPoints.LebecSouthTruckStop
+    mapPoint: locations.LebecSouthTruckStop
   },
   MP_repair_SB_AT: {
     id: "MP_repair_SB_AT",
     description: "СТО на тракстопе между Санта-Барбарой и Атаскадеро",
-    mapPoint: mapPoints.SantaBarbaraTruckStop
+    mapPoint: locations.SantaBarbaraTruckStop
   }
 } as const satisfies Record<string, QuestLocation>;

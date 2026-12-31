@@ -1,5 +1,5 @@
 /* eslint-disable max-lines */
-import { locations, missionPoints, storyPoints } from "./map.ts";
+import { cities, missionPoints, storyPoints } from "./map.ts";
 import type { Quest } from "@/types/quests";
 
 const quests: Quest[] = [
@@ -12,7 +12,7 @@ const quests: Quest[] = [
     locations: {
       offer: [{ description: "Окснард, южный въезд в город", mapPoint: { x: 1257, y: 2306 } }],
       pickup: missionPoints.MP_Oxnard_Bar_01,
-      finish: { description: "В любой точке карты", mapPoint: locations.Oxnard }
+      finish: { description: "В любой точке карты", mapPoint: cities.Oxnard }
     },
     groupId: "story",
     flags: {
@@ -27,7 +27,7 @@ const quests: Quest[] = [
     giver: "Марк Мецгер",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: cities.Oxnard }],
       pickup: null,
       finish: storyPoints.SP_Oxnard_Police
     },
@@ -41,7 +41,7 @@ const quests: Quest[] = [
     giver: "Джон До",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: cities.Oxnard }],
       pickup: null,
       finish: missionPoints.MP_Oxnard_Bar_01
     },
@@ -73,7 +73,7 @@ const quests: Quest[] = [
     locations: {
       offer: [missionPoints.MP_Bar_SB_01],
       pickup: null,
-      finish: { description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }
+      finish: { description: "Атаскадеро, конечная точка гонки", mapPoint: cities.Atascadero }
     },
     groupId: "story",
     blockers: ["m00430"],
@@ -86,7 +86,7 @@ const quests: Quest[] = [
     giver: "Николас Перепелов",
     offer: "radio",
     locations: {
-      offer: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: locations.Atascadero }],
+      offer: [{ description: "Атаскадеро, конечная точка гонки", mapPoint: cities.Atascadero }],
       pickup: null,
       finish: storyPoints.SP_Topo_Office
     },
@@ -132,7 +132,7 @@ const quests: Quest[] = [
     giver: "Памела Рассел",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: cities.Oxnard }],
       pickup: null,
       finish: missionPoints.MP_office_OV_01
     },
@@ -146,7 +146,7 @@ const quests: Quest[] = [
     giver: "Фрэнк Дакота",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: cities.Oxnard }],
       pickup: null,
       finish: missionPoints.MP_office_OV_01
     },
@@ -160,7 +160,7 @@ const quests: Quest[] = [
     giver: "Мэтью Тирсон",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: cities.Oxnard }],
       pickup: null,
       finish: missionPoints.MP_MJ_LP_01
     },
@@ -175,7 +175,7 @@ const quests: Quest[] = [
     giver: "Фрэнк Дакота",
     offer: "radio",
     locations: {
-      offer: [{ description: "В любой точке карты", mapPoint: locations.Oxnard }],
+      offer: [{ description: "В любой точке карты", mapPoint: cities.Oxnard }],
       pickup: null,
       finish: storyPoints.SP_truckstop_BR_MD_01
     },
@@ -1304,8 +1304,7 @@ const quests: Quest[] = [
       offer: [
         missionPoints.MP_BK_MJ_02,
         missionPoints.MP_motel_MJ_LP_01,
-        missionPoints.MP_MJ_BS_02,
-        missionPoints.MP_BK_MJ_01
+        missionPoints.MP_MJ_BS_02
       ],
       pickup: null,
       finish: missionPoints.MP_MJ_02
@@ -2264,8 +2263,7 @@ const quests: Quest[] = [
     locations: {
       offer: [
         missionPoints.MP_bar_RD,
-        missionPoints.MP_bar_eu_lgt_02,
-        missionPoints.MP_bar_WV_01
+        missionPoints.MP_bar_eu_lgt_02
       ],
       pickup: missionPoints.MP_WV_02,
       finish: missionPoints.MP_OK_01
@@ -2498,8 +2496,7 @@ const quests: Quest[] = [
         missionPoints.MP_SF_SJ_02,
         missionPoints.MP_SJ_01,
         missionPoints.MP_SJ_GF_01,
-        missionPoints.MP_OK_02,
-        missionPoints.MP_SJ_GF_03
+        missionPoints.MP_OK_02
       ],
       pickup: null,
       finish: missionPoints.MP_bar_sf_sj_truckstop
@@ -3309,8 +3306,7 @@ const quests: Quest[] = [
         missionPoints.MP_RD_BN_01,
         missionPoints.MP_RD_WV_02,
         missionPoints.MP_OL_SR_02,
-        missionPoints.MP_OL_04,
-        missionPoints.MP_RD_WV_01
+        missionPoints.MP_OL_04
       ],
       pickup: missionPoints.MP_RD_05,
       finish: missionPoints.MP_RE_02
@@ -3336,8 +3332,7 @@ const quests: Quest[] = [
         missionPoints.MP_BK_MJ_01,
         missionPoints.MP_LB_01,
         missionPoints.MP_LA_05,
-        missionPoints.MP_OV_LB_03,
-        missionPoints.MP_SB_AT_01
+        missionPoints.MP_OV_LB_03
       ],
       pickup: missionPoints.MP_PD_03,
       finish: missionPoints.MP_RE_02
@@ -3388,8 +3383,7 @@ const quests: Quest[] = [
     locations: {
       offer: [
         missionPoints.MP_RD_WV_03,
-        missionPoints.MP_WV_06,
-        missionPoints.MP_RD_WV_01
+        missionPoints.MP_WV_06
       ],
       pickup: missionPoints.MP_WV_03,
       finish: missionPoints.MP_RE_02
@@ -3673,8 +3667,7 @@ const quests: Quest[] = [
         missionPoints.MP_FR_05,
         missionPoints.MP_OK_03,
         missionPoints.MP_BK_FR_02,
-        missionPoints.MP_FR_KM_01,
-        missionPoints.MP_MT_SR_02
+        missionPoints.MP_FR_KM_01
       ],
       pickup: missionPoints.MP_Mc_Fr_02,
       finish: missionPoints.MP_SF_SJ_01
@@ -4350,8 +4343,7 @@ const quests: Quest[] = [
         missionPoints.MP_LB_01,
         missionPoints.MP_LA_LB_01,
         missionPoints.MP_MJ_02,
-        missionPoints.MP_OV_LB_03,
-        missionPoints.MP_MJ_BS_01
+        missionPoints.MP_OV_LB_03
       ],
       pickup: missionPoints.MP_PD_02,
       finish: missionPoints.MP_SD_05
@@ -4392,8 +4384,7 @@ const quests: Quest[] = [
         missionPoints.MP_PD_09,
         missionPoints.MP_PD_05,
         missionPoints.MP_BK_07,
-        missionPoints.MP_MJ_LP_04,
-        missionPoints.MP_MJ_BS_01
+        missionPoints.MP_MJ_LP_04
       ],
       pickup: missionPoints.MP_MJ_01,
       finish: missionPoints.MP_SD_05
@@ -4536,8 +4527,7 @@ const quests: Quest[] = [
         missionPoints.MP_KM_03,
         missionPoints.MP_KM_01,
         missionPoints.MP_KM_LB_01,
-        missionPoints.MP_KM_PT_04,
-        missionPoints.MP_FR_03
+        missionPoints.MP_KM_PT_04
       ],
       pickup: missionPoints.MP_FR_KM_04,
       finish: missionPoints.MP_PS_01
@@ -4612,7 +4602,7 @@ const quests: Quest[] = [
         missionPoints.MP_KM_PT_02,
         missionPoints.MP_KM_PT_04
       ],
-      pickup: missionPoints.MP_PS_01,
+      pickup: null,
       finish: missionPoints.MP_Bar_Ptrs_Mn_02
     },
     groupId: "mitchells-apple",
@@ -5050,10 +5040,7 @@ const quests: Quest[] = [
     giver: `"Redding's Builders"`,
     offer: "bar",
     locations: {
-      offer: [
-        missionPoints.MP_SR_05,
-        missionPoints.MP_bar_RD
-      ],
+      offer: [missionPoints.MP_bar_RD],
       pickup: missionPoints.MP_SR_05,
       finish: missionPoints.MP_RD_05
     },
