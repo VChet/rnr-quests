@@ -1476,12 +1476,12 @@ const quests: Quest[] = [
     giver: "Барбара Кларк",
     offer: "roadside",
     locations: {
-      offer: [missionPoints.MP_OK_01],
-      pickup: null,
+      offer: [missionPoints.MP_bar_Ok_01],
+      pickup: missionPoints.MP_OK_01,
       finish: missionPoints.MP_OL_05
     },
     blockers: ["altman_4=poezd"],
-    notes: "$100 000 за доставку. Неустойка более $5 млн."
+    notes: `Необходимо прочитать объявление "Неисправная турбина будет заменена".`
   },
   {
     id: "qDineev=qPoputchik5",
@@ -1994,9 +1994,6 @@ const quests: Quest[] = [
       offer: [missionPoints.MP_RE_MD_02],
       pickup: null,
       finish: missionPoints.MP_office_RE_01
-    },
-    flags: {
-      requiresBgPlus: true
     }
   },
   {
@@ -3592,7 +3589,7 @@ const quests: Quest[] = [
     flags: {
       requiresBgPlus: true
     },
-    notes: "Последнее задание от Трикси. Необходим баланс $71000+. При выполнении задания деньги списываются.",
+    notes: "Последнее задание от Трикси. При выполнении задания списывается $71 000+.",
     walkthrough: "https://www.youtube.com/watch?v=QXNiEGFiD4g"
   },
   {

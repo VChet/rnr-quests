@@ -71,7 +71,7 @@ const locations = {
   RedRockCanyon: { x: 1441, y: 1789 },
   RenoMinden: { x: 1186, y: 659 },
   SacramentoManteca: { x: 723, y: 1076 },
-  SacramentoTruckStop: { x: 775, y: 838 },
+  SacramentoTruckStop: { x: 771, y: 822 },
   SanClementeSouthTruckStop: { x: 1609, y: 2710 },
   SanFranciscoGoldenGate: { x: 211, y: 1129 },
   SantaBarbaraTruckStop: { x: 824, y: 2173 },
@@ -465,7 +465,7 @@ export const missionPoints = {
   MP_CF_SR_01: {
     id: "MP_CF_SR_01",
     description: "Колфакс - Сакраменто",
-    mapPoint: cities.Colfax
+    mapPoint: { x: 881, y: 811 }
   },
   MP_CF_SR_02: {
     id: "MP_CF_SR_02",
@@ -830,7 +830,7 @@ export const missionPoints = {
   MP_MJ_LP_04: {
     id: "MP_MJ_LP_04",
     description: "Мохаве - Лон-Пайн",
-    mapPoint: locations.RedRockCanyon
+    mapPoint: { x: 1426, y: 1680 }
   },
   MP_MR_01: {
     id: "MP_MR_01",
@@ -1029,8 +1029,8 @@ export const missionPoints = {
   },
   MP_OV_03: {
     id: "MP_OV_03",
-    description: "Окснард, северное ответвление, около от ж/д путей",
-    mapPoint: locations.OxnardPacificHwy
+    description: "Окснард, северное ответвление",
+    mapPoint: { x: 1120, y: 2301 }
   },
   MP_OV_05: {
     id: "MP_OV_05",
@@ -1495,12 +1495,12 @@ export const missionPoints = {
   MP_SF_03: {
     id: "MP_SF_03",
     description: `Сан-Франциско, недалеко от въезда в город со стороны моста "Золотые ворота"`,
-    mapPoint: { x: 279, y: 1198 }
+    mapPoint: { x: 279, y: 1195 }
   },
   MP_SF_04: {
     id: "MP_SF_04",
     description: "Недалеко от северного выезда из Сан-Франциско",
-    mapPoint: cities.SanFrancisco
+    mapPoint: { x: 279, y: 1195 }
   },
   MP_SF_AA_01: {
     id: "MP_SF_AA_01",
@@ -1576,7 +1576,7 @@ export const missionPoints = {
   MP_SJ_GF_01: {
     id: "MP_SJ_GF_01",
     description: "Сан-Хосе - Гринфилд рядом с электростанцией",
-    mapPoint: { x: 650, y: 1552 }
+    mapPoint: { x: 646, y: 1530 }
   },
   MP_SJ_GF_02: {
     id: "MP_SJ_GF_02",
@@ -1626,7 +1626,7 @@ export const missionPoints = {
   MP_ST_02: {
     id: "MP_ST_02",
     description: "Стэндиш, напротив АЗС",
-    mapPoint: cities.Standish
+    mapPoint: { x: 1150, y: 385 }
   },
   MP_ST_AL_01: {
     id: "MP_ST_AL_01",
