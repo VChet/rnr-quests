@@ -52,7 +52,7 @@
         <badge v-if="quest.flags?.requiresBgPlus" type="highlight" title="Требуется BGPlus">
           <icon-puzzle /> BGPlus
         </badge>
-        <badge v-if="quest.flags?.requiresMonsterCup" type="highlight" title="Требуется дополнение Большие гонки">
+        <badge v-if="quest.flags?.requiresMonsterCup" type="highlight" title="Дополнение Большие гонки">
           <icon-tir /> Большие гонки
         </badge>
         <badge v-if="quest.flags?.shortOfferTimer" type="danger" title="Мало времени на получение задания">

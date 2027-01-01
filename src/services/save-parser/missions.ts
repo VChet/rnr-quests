@@ -1,4 +1,5 @@
 import { getQuestData } from "@/helpers/quests";
+import type { Quest } from "@/types/quests";
 import type { MissionLogEntry, MissionType } from "./types";
 
 export type MissionStatus = "completed" | "failed" | "active" | "recorded";
@@ -8,6 +9,7 @@ export interface SavedMission {
   type: MissionType
   status: MissionStatus
   events: string[]
+  flags?: Quest["flags"]
 }
 
 export function getMissionType(id: SavedMission["id"]): MissionType {
@@ -28,6 +30,7 @@ export function getMissionsFromSave({ activeMissionPool, missionLog }: SavedMiss
   const missions = new Map<string, SavedMission>();
 
   function addMission(id: string, status: MissionStatus, events: string[] = []): void {
+    const questData = getQuestData(id);
     const current = missions.get(id);
     const priorityStatus = current && (STATUS_PRIORITY[current.status] > STATUS_PRIORITY[status]) ? current.status : status;
     const mergedEvents = current ?
@@ -35,7 +38,8 @@ export function getMissionsFromSave({ activeMissionPool, missionLog }: SavedMiss
       [...new Set(events)];
     missions.set(id, {
       id,
-      title: getQuestData(id)?.title ?? id,
+      title: questData?.title ?? id,
+      flags: questData?.flags,
       type: getMissionType(id),
       status: priorityStatus,
       events: mergedEvents

@@ -14,7 +14,7 @@
     <icon-tir
       v-if="quest.flags?.requiresMonsterCup"
       style="color: var(--purple);"
-      title="Требуется дополнение Большие гонки"
+      title="Дополнение Большие гонки"
     />
     {{ quest?.title }}
   </component>

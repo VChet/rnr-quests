@@ -65,7 +65,19 @@
             <tbody>
               <tr v-for="mission in missions" :key="mission.id">
                 <th scope="row">
-                  <span>{{ mission.title }}</span>
+                  <div class="inline">
+                    {{ mission.title }}
+                    <icon-puzzle
+                      v-if="mission.flags?.requiresBgPlus"
+                      style="color: var(--purple);"
+                      title="Требуется BGPlus"
+                    />
+                    <icon-tir
+                      v-if="mission.flags?.requiresMonsterCup"
+                      style="color: var(--purple);"
+                      title="Дополнение Большие гонки"
+                    />
+                  </div>
                   <code>{{ mission.id }}</code>
                 </th>
                 <td>{{ mission.type }}</td>
@@ -109,7 +121,7 @@
 <script setup lang="ts">
 import { computed, ref, useTemplateRef } from "vue";
 import { useFileDialog, whenever } from "@vueuse/core";
-import { IconFolderOpen } from "@tabler/icons-vue";
+import { IconFolderOpen, IconPuzzle, IconTir } from "@tabler/icons-vue";
 import { toast } from "vue-sonner";
 import { formatBytes, NumberFormatter } from "@/helpers/format";
 import { getQuestData, questKeys } from "@/helpers/quests";
