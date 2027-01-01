@@ -32,6 +32,19 @@
         </dl>
       </section>
 
+      <section v-if="difference.size">
+        <h2>Обновить данные на сайте</h2>
+        <p class="subtitle">
+          В сохранении следующие задания уже выполнены, но на сайте не отмечены как завершенные
+        </p>
+        <div class="card">
+          <p>{{ stringifyQuests([...difference]) }}</p>
+          <button type="button" @click="dialogRef?.open">
+            Отметить выполненными
+          </button>
+        </div>
+      </section>
+
       <section class="quests-table">
         <h2>Задания из сохранения</h2>
         <p class="subtitle">
@@ -82,19 +95,6 @@
             </accordion>
           </li>
         </ul>
-      </section>
-
-      <section v-if="difference.size">
-        <h2>Обновить данные на сайте</h2>
-        <p class="subtitle">
-          В сохранении следующие задания уже выполнены, но на сайте не отмечены как завершенные
-        </p>
-        <div class="card">
-          <p>{{ stringifyQuests([...difference]) }}</p>
-          <button v-if="save" type="button" @click="dialogRef?.open">
-            Отметить выполненными
-          </button>
-        </div>
       </section>
     </template>
     <confirm-dialog
