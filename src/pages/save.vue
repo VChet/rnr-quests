@@ -184,7 +184,6 @@ const dataGroups = computed<DataGroup[]>(() => {
     { title: "Флаги сценария", value: save.value.scenarioFlags, count: Object.keys(save.value.scenarioFlags).length },
     { title: "Пул активных миссий", value: save.value.activeMissionPool, count: save.value.activeMissionPool.length },
     { title: "Завершенные миссии", value: save.value.finishedMissionIds, count: save.value.finishedMissionIds.length },
-    { title: "Приоритеты миссий", value: save.value.missionPriorities, count: save.value.missionPriorities.length },
     { title: "Журнал миссий", value: save.value.missionLog, count: save.value.missionLog.length },
     { title: "Статистика заказов", value: save.value.statistics, count: Object.keys(save.value.statistics).length },
     { title: "Журнал событий", value: save.value.journal, count: save.value.journal.length },

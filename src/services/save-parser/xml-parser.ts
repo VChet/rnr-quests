@@ -6,7 +6,6 @@ import type {
   GameDate,
   GameDateFields,
   MissionLogEntry,
-  MissionPriority,
   NewspaperBigRaceAnnouncement,
   NewspaperTender,
   SaveJournalEntry,
@@ -38,7 +37,6 @@ export function parseSaveXML(xml: string, fileSize: number, sections: SPSVSectio
   const journal = parseJournal(child(root, "journal"));
   const newspaper = parseNewspaper(child(root, "newspaper"));
   const bigRace = parseBigRace(child(root, "bigrace"));
-  const missionPriorities = parseMissionPriorities(child(missions, "missionspriorities"));
   const scenarioFlags = parseScenarioFlags(child(root, "scenario_flags"));
   const storyMissionsCompleted = missionLog.filter((entry) => entry.type === "story" && entry.completed).length;
   const sideMissionsCompleted = finishedMissionIds.filter((id) => getMissionType(id) === "side").length;
@@ -52,7 +50,6 @@ export function parseSaveXML(xml: string, fileSize: number, sections: SPSVSectio
     sections,
     scenarioFlags,
     activeMissionPool,
-    missionPriorities,
     finishedMissionIds,
     missionLog,
     journal,
@@ -96,14 +93,6 @@ function parseJournal(parent: unknown): SaveJournalEntry[] {
       locref: attribute(body, "locref"),
       macros
     };
-  });
-}
-
-function parseMissionPriorities(parent: unknown): MissionPriority[] {
-  return children(parent, "element").flatMap((entry) => {
-    const missionId = attribute(child(entry, "string"), "value");
-    const priority = parseNumber(attribute(child(entry, "int"), "value"));
-    return missionId !== null && priority !== null ? [{ missionId, priority }] : [];
   });
 }
 

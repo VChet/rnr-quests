@@ -202,7 +202,6 @@ describe("save parser", () => {
       expect(result.fileSize).toBe(321);
       expect(result.sections).toEqual([]);
       expect(result.activeMissionPool).toEqual([]);
-      expect(result.missionPriorities).toEqual([]);
       expect(result.finishedMissionIds).toEqual([]);
       expect(result.missionLog).toEqual([]);
       expect(result.journal).toEqual([]);
@@ -229,12 +228,6 @@ describe("save parser", () => {
     it("preserves zero and rejects malformed numbers", () => {
       const result = parseSaveXML(`
         <RnRSave>
-          <missions>
-            <missionspriorities>
-              <element><string value="m1"/><int value="0"/></element>
-              <element><string value="m2"/><int value="bad"/></element>
-            </missionspriorities>
-          </missions>
           <newspaper>
             <newspaper_tender destination="A" multiplier="0"/>
             <newspaper_tender destination="B" multiplier="NaN"/>
@@ -242,7 +235,6 @@ describe("save parser", () => {
         </RnRSave>
       `, 0, []);
 
-      expect(result.missionPriorities).toEqual([{ missionId: "m1", priority: 0 }]);
       expect(result.newspaper.tenders).toEqual([
         { date: { year: null, month: null, day: null, hour: null, minute: null }, destination: "A", multiplier: 0, bases: [] },
         { date: { year: null, month: null, day: null, hour: null, minute: null }, destination: "B", multiplier: null, bases: [] }

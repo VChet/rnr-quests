@@ -21,11 +21,6 @@ export interface GameDateFields {
   minute: number | null
 }
 
-export interface MissionPriority {
-  missionId: string
-  priority: number
-}
-
 export interface NewspaperTender {
   date: GameDateFields
   destination: string | null
@@ -75,7 +70,6 @@ export interface DecodedSave {
   sections: SPSVSectionInfo[]
   scenarioFlags: Record<string, boolean | string>
   activeMissionPool: string[]
-  missionPriorities: MissionPriority[]
   finishedMissionIds: string[]
   missionLog: MissionLogEntry[]
   journal: SaveJournalEntry[]
