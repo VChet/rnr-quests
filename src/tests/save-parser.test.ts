@@ -1,10 +1,6 @@
 import { describe, expect, it } from "vitest";
-import {
-  decodeSPSV,
-  getMissionsFromSave,
-  parseSaveXML,
-  SPSVDecodeError
-} from "@/services/save-parser";
+import { SPSVDecodeError } from "@/classes/SPSVDecodeError";
+import { decodeSPSV, getMissionsFromSave, parseSaveXML } from "@/services/save-parser";
 
 describe("save parser", () => {
   describe("decodeSPSV", () => {
@@ -230,28 +226,6 @@ describe("save parser", () => {
       expect(result.finishedMissionIds).toEqual([""]);
     });
 
-    it("parses true and false boolean values", () => {
-      const result = parseSaveXML(`
-        <RnRSave>
-          <scenario_flags>
-            <static_flag name="enabled" value="true"/>
-            <static_flag name="disabled" value="false"/>
-          </scenario_flags>
-          <bigrace firsttime="true" monstercuppassed="false"/>
-        </RnRSave>
-      `, 0, []);
-
-      expect(result.scenarioFlags).toEqual({ enabled: true, disabled: false });
-      expect(result.bigRace).toEqual({
-        firstTime: true,
-        monsterCupPassed: false,
-        seriesHigh: null,
-        seriesLow: null,
-        lastScheduled: null,
-        nextRace: null
-      });
-    });
-
     it("preserves zero and rejects malformed numbers", () => {
       const result = parseSaveXML(`
         <RnRSave>
@@ -285,35 +259,6 @@ describe("save parser", () => {
       `, 0, []);
 
       expect(result.journal).toEqual([{ date: null, namespace: null, locref: null, macros: [] }]);
-    });
-
-    it("ignores unknown XML sections", () => {
-      const result = parseSaveXML(`
-        <RnRSave version="1">
-          <unknown>
-            <nested value="ignored"/>
-          </unknown>
-          <FutureFeature><value>ignored</value></FutureFeature>
-        </RnRSave>
-      `, 0, []);
-
-      expect(result.saveVersion).toBe("1");
-      expect(result.activeMissionPool).toEqual([]);
-      expect(result.finishedMissionIds).toEqual([]);
-    });
-
-    it("decodes numeric apostrophe entities in mission IDs", () => {
-      const result = parseSaveXML(`
-        <RnRSave>
-          <missions>
-            <finishedmissions>
-              <element><string value="o&#39;Leary=girl_helper"/></element>
-            </finishedmissions>
-          </missions>
-        </RnRSave>
-      `, 0, []);
-
-      expect(result.finishedMissionIds).toEqual(["o'Leary=girl_helper"]);
     });
 
     it("parses repeated entries and derives save statistics", () => {

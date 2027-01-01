@@ -29,5 +29,6 @@ export function formatBytes(bytes: number): string {
 }
 
 export function toArray<T>(payload: T | T[]): T[] {
+  if (payload === null || payload === undefined) return [];
   return Array.isArray(payload) ? payload : [payload];
 }

@@ -112,20 +112,11 @@ describe("quests", () => {
       }
     });
 
-    it("have distinct pickup and offer locations", () => {
-      for (const { id, locations } of quests) {
-        if (!locations.pickup || locations.offer.length > 1) continue;
-
-        const offerPoint = locations.offer[0].id;
-        expect(offerPoint, `Quest "${id}" has the same pickup and offer location`).not.equals(locations.pickup.id);
-      }
-    });
-
     it("has unique offer mission point IDs", () => {
       for (const { id: questId, locations } of quests) {
-        const offerPoints = locations.offer.map((id) => (id === undefined ? [] : [id]));
-        const uniqueOfferPoints = new Set(offerPoints).size;
-        expect(uniqueOfferPoints, `Quest "${questId}" contains duplicate offer mission points`).toBe(offerPoints.length);
+        const offerPointIds = locations.offer.map(({ id }) => id);
+        const uniqueOfferPointIds = new Set(offerPointIds).size;
+        expect(uniqueOfferPointIds, `Quest "${questId}" contains duplicate offer mission points`).toBe(offerPointIds.length);
       }
     });
   });

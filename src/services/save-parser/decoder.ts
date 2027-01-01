@@ -1,4 +1,4 @@
-import { SPSVDecodeError } from "./SPSVDecodeError";
+import { SPSVDecodeError } from "@/classes/SPSVDecodeError";
 import { parseSaveXML } from "./xml-parser";
 import type { DecodedSave, SPSVSectionInfo } from "./types";
 
