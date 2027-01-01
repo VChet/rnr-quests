@@ -1,6 +1,6 @@
 import { getQuestData } from "@/helpers/quests";
 import type { Quest } from "@/types/quests";
-import type { MissionLogEntry, MissionType } from "./types";
+import type { MissionLogEntry, MissionType } from "@/types/save-parser";
 
 export type MissionStatus = "completed" | "failed" | "active" | "recorded";
 export interface SavedMission {

@@ -11,7 +11,7 @@ import type {
   SaveJournalEntry,
   SaveJournalMacro,
   SPSVSectionInfo
-} from "./types";
+} from "@/types/save-parser";
 
 export function parseSaveXML(xml: string, fileSize: number, sections: SPSVSectionInfo[]): DecodedSave {
   if (/<!DOCTYPE/i.test(xml)) throw new SPSVDecodeError("DOCTYPE declarations are not supported in save XML.");

@@ -20,9 +20,9 @@
     </section>
 
     <template v-if="save">
-      <section>
+      <section class="statistics">
         <h2>Сводка</h2>
-        <dl class="statistics">
+        <dl>
           <div v-for="stat in summaryStats" :key="stat.label" class="card">
             <dt class="subtitle">
               {{ stat.label }}
@@ -32,8 +32,54 @@
         </dl>
       </section>
 
+      <section v-if="cleanupPlan || cleanupErrorMessage" class="save-cleanup">
+        <h2>Очистка сохранения</h2>
+        <p class="subtitle">
+          Из органайзера удаляются только завершенные обычные доставки.
+          Связанные с ними записи журнала удаляются только если относятся к началу или завершению соответствующей доставки.
+        </p>
+        <p class="subtitle">
+          Сюжетные задания, незавершенные доставки и соревнования не затрагиваются.
+        </p>
+        <div v-if="cleanupPlan" class="card">
+          <dl class="cleanup-stats">
+            <div>
+              <dt>Завершенные обычные доставки</dt>
+              <dd>
+                {{ cleanupPlan.report.orders.removable }}
+                <span class="subtitle">из {{ cleanupPlan.report.orders.total }}</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Записи журнала событий к удалению</dt>
+              <dd>
+                {{ cleanupPlan.report.journal.removable }}
+                <span class="subtitle">из {{ cleanupPlan.report.journal.total }}</span>
+              </dd>
+            </div>
+          </dl>
+
+          <p v-if="cleanupPlan.report.orders.removable === 0" class="subtitle">
+            Подходящих завершенных обычных доставок не найдено. Файл уже очищен или не содержит таких записей.
+          </p>
+          <p class="subtitle">
+            Размер, бинарные секции и смещения сохраняются, удаляемые XML-фрагменты заполняются пробелами.
+          </p>
+          <button
+            type="button"
+            :disabled="isCleaning || cleanupPlan.report.orders.removable === 0"
+            @click="downloadCleanedSave"
+          >
+            {{ isCleaning ? "Проверка и подготовка файла…" : "Скачать очищенное сохранение" }}
+          </button>
+        </div>
+        <p v-if="cleanupErrorMessage" class="error">
+          Не удалось подготовить очистку: {{ cleanupErrorMessage }}
+        </p>
+      </section>
+
       <section v-if="difference.size">
-        <h2>Обновить данные на сайте</h2>
+        <h2>Обновление данных на сайте</h2>
         <p class="subtitle">
           В сохранении следующие задания уже выполнены, но на сайте не отмечены как завершенные
         </p>
@@ -125,7 +171,15 @@ import { IconFolderOpen, IconPuzzle, IconTir } from "@tabler/icons-vue";
 import { toast } from "vue-sonner";
 import { formatBytes, NumberFormatter } from "@/helpers/format";
 import { getQuestData, questKeys } from "@/helpers/quests";
-import { decodeSPSV, getMissionsFromSave, type DecodedSave, type MissionStatus } from "@/services/save-parser";
+import {
+  applySaveCleanup,
+  createSaveCleanupPlan,
+  decodeSPSV,
+  getMissionsFromSave,
+  type DecodedSave,
+  type MissionStatus,
+  type SaveCleanupPlan
+} from "@/services/save-parser";
 import { usePlayerStore } from "@/stores/player";
 import type { Quest } from "@/types/quests";
 import Accordion from "@/components/accordion.vue";
@@ -134,6 +188,10 @@ import ConfirmDialog from "@/components/confirm-dialog.vue";
 definePage({ name: "Просмотр сохранения" });
 
 const save = ref<DecodedSave | null>(null);
+const originalBytes = ref<Uint8Array | null>(null);
+const cleanupPlan = ref<SaveCleanupPlan | null>(null);
+const cleanupErrorMessage = ref<string>("");
+const isCleaning = ref<boolean>(false);
 const fileName = ref<string>("");
 const isLoading = ref<boolean>(false);
 const errorMessage = ref<string>("");
@@ -141,10 +199,21 @@ const { open: importFile, files } = useFileDialog({ accept: ".spsv", multiple: f
 whenever(files, async ({ 0: file }) => {
   isLoading.value = true;
   errorMessage.value = "";
+  cleanupErrorMessage.value = "";
   save.value = null;
+  originalBytes.value = null;
+  cleanupPlan.value = null;
   fileName.value = file.name;
   try {
-    save.value = await decodeSPSV(file);
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    const decoded = await decodeSPSV(bytes);
+    originalBytes.value = bytes;
+    save.value = decoded;
+    try {
+      cleanupPlan.value = createSaveCleanupPlan(bytes, decoded.sections);
+    } catch (error) {
+      cleanupErrorMessage.value = error instanceof Error ? error.message : String(error);
+    }
   } catch (error) {
     fileName.value = "";
     errorMessage.value = error instanceof Error ? error.message : String(error);
@@ -197,6 +266,29 @@ function formatJSON(payload: unknown): string {
   return JSON.stringify(payload, null, 2);
 }
 
+async function downloadCleanedSave(): Promise<void> {
+  if (!originalBytes.value || !cleanupPlan.value) return;
+  isCleaning.value = true;
+  try {
+    const cleanedBytes = await applySaveCleanup(originalBytes.value, cleanupPlan.value);
+    const buffer = new ArrayBuffer(cleanedBytes.byteLength);
+    new Uint8Array(buffer).set(cleanedBytes);
+    const blob = new Blob([buffer], { type: "application/octet-stream" });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = `${fileName.value.replace(/\.spsv$/i, "")}Cleaned.spsv`;
+    anchor.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    toast.success("Очищенное сохранение подготовлено");
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    toast.error(`Не удалось очистить сохранение: ${message}`);
+  } finally {
+    isCleaning.value = false;
+  }
+}
+
 // Sync with store
 const { completedQuests } = usePlayerStore();
 const dialogRef = useTemplateRef("dialogElement");
@@ -229,12 +321,32 @@ function markQuestsCompleted(): void {
     border-radius: var(--radius);
   }
   .statistics {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
-    gap: 0.5rem;
-    dd {
-      font-size: 1.25rem;
-      font-weight: bold;
+    dl {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+      gap: 0.5rem;
+      dd {
+        font-size: 1.25rem;
+        font-weight: bold;
+      }
+    }
+  }
+  .save-cleanup {
+    .card {
+      gap: 0.75rem;
+    }
+    .cleanup-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+      gap: 0.75rem 1.5rem;
+      dt {
+        font-size: 0.875rem;
+        color: var(--bg-muted);
+      }
+      dd {
+        font-size: 1.25rem;
+        font-weight: bold;
+      }
     }
   }
   .quests-table {

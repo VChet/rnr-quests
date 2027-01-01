@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { SPSVDecodeError } from "@/classes/SPSVDecodeError";
-import { decodeSPSV, getMissionsFromSave, parseSaveXML } from "@/services/save-parser";
+import { applySaveCleanup, createSaveCleanupPlan, decodeSPSV, getMissionsFromSave, parseSaveXML } from "@/services/save-parser";
+import { decodeSPSVContainer } from "@/services/save-parser/spsv/decoder";
 
 describe("save parser", () => {
   describe("decodeSPSV", () => {
@@ -72,6 +73,29 @@ describe("save parser", () => {
         uint32(0)
       );
       return concatBytes(header, section);
+    }
+
+    function createSPSVWithSections(sections: { name: string, bytes: Uint8Array }[]): Uint8Array {
+      const headerPayloadLength = sections.length * 20;
+      let offset = 8 + headerPayloadLength;
+      const directory = sections.map(({ name, bytes }) => {
+        const entry = concatBytes(
+          ascii("TASK"),
+          uint32(12, true),
+          ascii(name),
+          uint32(offset, true),
+          uint32(0, true)
+        );
+        offset += bytes.byteLength;
+        return entry;
+      });
+
+      return concatBytes(
+        ascii("HEAD"),
+        uint32(headerPayloadLength, true),
+        ...directory,
+        ...sections.map(({ bytes }) => bytes)
+      );
     }
 
     it("rejects a missing HEAD signature", async () => {
@@ -175,7 +199,206 @@ describe("save parser", () => {
         { name: "C3PO", offset: 28, flags: 0, byteLength: section.byteLength }
       ]);
     });
+
+    it("decodes an SPSV Blob", async () => {
+      const source = createSPSV("C3PO", createC3POSection('<RnRSave version="blob"/>'));
+      const blob = new Blob([Uint8Array.from(source).buffer]);
+
+      const result = await decodeSPSV(blob);
+
+      expect(result.saveVersion).toBe("blob");
+      expect(result.fileSize).toBe(source.byteLength);
+    });
+
+    it("removes completed base deliveries and only their unambiguously linked journal entries", async () => {
+      const xml = [
+        "<RnRSave>",
+        "<organiser><items>",
+        "<element><organisernode id=\"completed\" type=\"baseDelivery\" status=\"executedMission\">",
+        "<cargo value=\"Organic milk\"/><source value=\"San Diego\"/><destination value=\"Las Vegas\"/>",
+        "</organisernode></element>",
+        "<element><organisernode id=\"pending\" type=\"baseDelivery\" status=\"pendingMission\">",
+        "<cargo value=\"Fresh fruit\"/><source value=\"San Diego\"/><destination value=\"Reno\"/>",
+        "</organisernode></element>",
+        "<element><organisernode id=\"story\" type=\"storyMission\" status=\"executedMission\"/></element>",
+        "</items></organiser>",
+        "<journal>",
+        "<journalElement><macrosBody>",
+        "<macro key=\"title\"><string value=\"DELIVERY START JOURNAL\"/></macro>",
+        "<macro key=\"cargo\"><string value=\"Organic milk\"/></macro>",
+        "<macro key=\"source\"><string value=\"San Diego\"/></macro>",
+        "<macro key=\"destination\"><string value=\"Las Vegas\"/></macro>",
+        "</macrosBody></journalElement>",
+        "<journalElement><macrosBody>",
+        "<macro key=\"title\"><string value=\"DELIVERY FINISH JOURNAL\"/></macro>",
+        "<macro key=\"cargo\"><string value=\"Organic milk\"/></macro>",
+        "<macro key=\"source\"><string value=\"San Diego\"/></macro>",
+        "<macro key=\"destination\"><string value=\"Las Vegas\"/></macro>",
+        "</macrosBody></journalElement>",
+        "<journalElement><macrosBody>",
+        "<macro key=\"title\"><string value=\"DELIVERY START JOURNAL\"/></macro>",
+        "<macro key=\"source\"><string value=\"San Diego\"/></macro>",
+        "</macrosBody></journalElement>",
+        "<journalElement><macrosBody><macro key=\"title\"><string value=\"MISSION_COMPLETE\"/></macro></macrosBody></journalElement>",
+        "</journal>",
+        "</RnRSave>"
+      ].join("");
+      const source = createSPSV("C3PO", createC3POSection(xml));
+      const decoded = await decodeSPSV(source);
+      const plan = createSaveCleanupPlan(source, decoded.sections);
+
+      expect(plan.report).toEqual({
+        orders: { total: 2, removable: 1 },
+        journal: { total: 4, delivery: 3, removable: 2 }
+      });
+
+      const cleaned = await applySaveCleanup(source, plan);
+      const verified = await decodeSPSV(cleaned);
+      expect(cleaned).toHaveLength(source.length);
+      expect(verified.sections).toEqual(decoded.sections);
+
+      for (let index = 0; index < source.length; index += 1) {
+        const wasRemoved = plan.ranges.some(({ start, end }) => index >= start && index < end);
+        if (wasRemoved) expect(cleaned[index]).toBe(0x20);
+        else expect(cleaned[index]).toBe(source[index]);
+      }
+    });
+
+    describe("cleaner", () => {
+      it("removes only completed base deliveries with uniquely linked journal entries and preserves all other bytes", async () => {
+        const xml = [
+          "<RnRSave>",
+          "<organiser><items>",
+          "<element><organisernode id=\"ordinary-a\" type=\"baseDelivery\" status=\"executedMission\">",
+          "<cargo value=\"Café beans\"/><source value=\"San Diego\"/><destination value=\"Las Vegas\"/>",
+          "</organisernode></element>",
+          "<element><warehouseorder id=\"ordinary-b\" type=\"baseDelivery\" status=\"executedMission\">",
+          "<cargo value=\"Fresh fruit\"/><source value=\"San Diego\"/><destination value=\"Reno\"/>",
+          "</warehouseorder></element>",
+          "<element><organisernode id=\"pending-order\" type=\"baseDelivery\" status=\"pendingMission\">",
+          "<cargo value=\"Pending shipment\"/><source value=\"Portland\"/><destination value=\"Salem\"/>",
+          "</organisernode></element>",
+          "<element><organisernode id=\"duplicate-order-a\" type=\"baseDelivery\" status=\"executedMission\">",
+          "<cargo value=\"Frozen fish\"/><source value=\"Oakland\"/><destination value=\"Fresno\"/>",
+          "</organisernode></element>",
+          "<element><warehouseorder id=\"duplicate-order-b\" type=\"baseDelivery\" status=\"executedMission\">",
+          "<cargo value=\"Frozen fish\"/><source value=\"Oakland\"/><destination value=\"Fresno\"/>",
+          "</warehouseorder></element>",
+          "<element><organisernode id=\"quest-order\" type=\"trailerClientDelivery\" status=\"executedMission\">",
+          "<cargo value=\"Quest supplies\"/><source value=\"Denver\"/><destination value=\"Houston\"/>",
+          "</organisernode></element>",
+          "<element><warehouseorder id=\"big-race-order\" type=\"bigRace\" status=\"executedMission\"/></element>",
+          "<element><organisernode id=\"story-order\" type=\"storyMission\" status=\"executedMission\"/></element>",
+          "</items></organiser>",
+          "<journal>",
+          "<journalElement id=\"a-start\"><macrosBody>",
+          "<macro key=\"title\"><string value=\"DELIVERY START JOURNAL\"/></macro>",
+          "<macro key=\"cargo\"><string value=\"Café beans\"/></macro>",
+          "<macro key=\"source\"><string value=\"San Diego\"/></macro>",
+          "<macro key=\"destination\"><string value=\"Las Vegas\"/></macro>",
+          "</macrosBody></journalElement>",
+          "<journalElement id=\"a-finish\"><macrosBody>",
+          "<macro key=\"title\"><string value=\"DELIVERY FINISH JOURNAL\"/></macro>",
+          "<macro key=\"cargo\"><string value=\"Café beans\"/></macro>",
+          "<macro key=\"source\"><string value=\"San Diego\"/></macro>",
+          "<macro key=\"destination\"><string value=\"Las Vegas\"/></macro>",
+          "</macrosBody></journalElement>",
+          "<journalElement id=\"b-start\"><macrosBody>",
+          "<macro key=\"title\"><string value=\"DELIVERY START JOURNAL\"/></macro>",
+          "<macro key=\"cargo\"><string value=\"Fresh fruit\"/></macro>",
+          "<macro key=\"source\"><string value=\"San Diego\"/></macro>",
+          "<macro key=\"destination\"><string value=\"Reno\"/></macro>",
+          "</macrosBody></journalElement>",
+          "<journalElement id=\"b-finish\"><macrosBody>",
+          "<macro key=\"title\"><string value=\"DELIVERY FINISH JOURNAL\"/></macro>",
+          "<macro key=\"cargo\"><string value=\"Fresh fruit\"/></macro>",
+          "<macro key=\"source\"><string value=\"San Diego\"/></macro>",
+          "<macro key=\"destination\"><string value=\"Reno\"/></macro>",
+          "</macrosBody></journalElement>",
+          "<journalElement id=\"ambiguous-journal\"><macrosBody>",
+          "<macro key=\"title\"><string value=\"DELIVERY START JOURNAL\"/></macro>",
+          "<macro key=\"cargo\"><string value=\"Frozen fish\"/></macro>",
+          "<macro key=\"source\"><string value=\"Oakland\"/></macro>",
+          "<macro key=\"destination\"><string value=\"Fresno\"/></macro>",
+          "</macrosBody></journalElement>",
+          "<journalElement id=\"unmatched-journal\"><macrosBody>",
+          "<macro key=\"title\"><string value=\"DELIVERY START JOURNAL\"/></macro>",
+          "<macro key=\"cargo\"><string value=\"Unlisted parcel\"/></macro>",
+          "<macro key=\"source\"><string value=\"Remote hub\"/></macro>",
+          "<macro key=\"destination\"><string value=\"Unknown city\"/></macro>",
+          "</macrosBody></journalElement>",
+          "<journalElement id=\"quest-journal\"><macrosBody>",
+          "<macro key=\"title\"><string value=\"FREIGHT DELIVERY FINISH JOURNAL\"/></macro>",
+          "<macro key=\"cargo\"><string value=\"Quest supplies\"/></macro>",
+          "<macro key=\"source\"><string value=\"Denver\"/></macro>",
+          "<macro key=\"destination\"><string value=\"Houston\"/></macro>",
+          "</macrosBody></journalElement>",
+          "<journalElement id=\"race-journal\"><macrosBody><macro key=\"title\"><string value=\"BIG RACE FINISH JOURNAL\"/></macro></macrosBody></journalElement>",
+          "<journalElement id=\"mission-journal\"><macrosBody><macro key=\"title\"><string value=\"MISSION_COMPLETE\"/></macro></macrosBody></journalElement>",
+          "</journal>",
+          "</RnRSave>"
+        ].join("");
+
+        // Keep bytes after the serialized XML and a second section to verify that cleanup
+        // does not rewrite C3PO resources, section offsets, or unrelated data.
+        const c3po = concatBytes(createC3POSection(xml), ascii("CSTR-resource-table"));
+        const otherSection = Uint8Array.from([0x57, 0x54, 0x48, 0x52, 0x00, 0x01, 0x02, 0xFF]);
+        const source = createSPSVWithSections([
+          { name: "C3PO", bytes: c3po },
+          { name: "WTHR", bytes: otherSection }
+        ]);
+        const original = Uint8Array.from(source);
+        const decoded = await decodeSPSV(source);
+        const plan = createSaveCleanupPlan(source, decoded.sections);
+
+        expect(plan.report).toEqual({
+          orders: { total: 5, removable: 4 },
+          journal: { total: 9, delivery: 7, removable: 4 }
+        });
+
+        const cleaned = await applySaveCleanup(source, plan);
+        const verified = await decodeSPSV(cleaned);
+        const cleanedContainer = decodeSPSVContainer(cleaned);
+
+        expect(source).toEqual(original);
+        expect(cleaned).toHaveLength(source.byteLength);
+        expect(verified.sections).toEqual(decoded.sections);
+        expect(cleanedContainer.sections).toEqual(decoded.sections);
+
+        for (const removedId of ["ordinary-a", "ordinary-b", "duplicate-order-a", "duplicate-order-b"]) {
+          expect(cleanedContainer.xml).not.toContain(removedId);
+        }
+        for (const preservedId of [
+          "pending-order",
+          "quest-order",
+          "big-race-order",
+          "story-order",
+          "ambiguous-journal",
+          "unmatched-journal",
+          "quest-journal",
+          "race-journal",
+          "mission-journal"
+        ]) {
+          expect(cleanedContainer.xml).toContain(preservedId);
+        }
+
+        // Every changed byte must belong to a planned range, and every planned byte
+        // must be replaced with a space. All headers, payload lengths, CSTR and WTHR
+        // data must remain byte-for-byte identical.
+        const changedOffsets = new Set<number>();
+        for (const { start, end } of plan.ranges) {
+          for (let offset = start; offset < end; offset += 1) {
+            expect(cleaned[offset]).toBe(0x20);
+            changedOffsets.add(offset);
+          }
+        }
+        for (let offset = 0; offset < source.byteLength; offset += 1) {
+          if (!changedOffsets.has(offset)) expect(cleaned[offset]).toBe(source[offset]);
+        }
+      });
+    });
   });
+
   describe("parseSaveXML", () => {
     it("ignores an XML declaration before the save root", () => {
       const result = parseSaveXML('<?xml version="1.0" encoding="windows-1252"?><RnRSave version="1"/>', 0, []);
