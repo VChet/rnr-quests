@@ -92,59 +92,63 @@
       </section>
 
       <section class="quests-table">
-        <h2>Задания из сохранения</h2>
-        <p class="subtitle">
-          Состояния берутся из списков активных заданий и журнала миссий.
-          Провал определяется по событиям журнала с признаками declined или expired.
-          Если ID совпадает с каталогом сайта, рядом отображается название задания.
-        </p>
-        <div v-if="missions.length" class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Задание</th>
-                <th>Тип</th>
-                <th>Состояние</th>
-                <th>События журнала</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="mission in missions" :key="mission.id">
-                <th scope="row">
-                  <div class="inline">
-                    {{ mission.title }}
-                    <icon-puzzle
-                      v-if="mission.flags?.requiresBgPlus"
-                      style="color: var(--purple);"
-                      title="Требуется BGPlus"
-                    />
-                    <icon-tir
-                      v-if="mission.flags?.requiresMonsterCup"
-                      style="color: var(--purple);"
-                      title="Дополнение Большие гонки"
-                    />
-                  </div>
-                  <code>{{ mission.id }}</code>
-                </th>
-                <td>{{ mission.type }}</td>
-                <td class="status" :class="mission.status">
-                  {{ statusLabels[mission.status] }}
-                </td>
-                <td>{{ mission.events.join(", ") || "—" }}</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p v-else class="subtitle">
-          В сохранении нет записей об активных или зарегистрированных в журнале заданиях.
-        </p>
+        <accordion arrow>
+          <template #summary>
+            <h2>Задания из сохранения</h2>
+            <p class="subtitle">
+              Состояния берутся из списков активных заданий и журнала миссий.
+              Провал определяется по событиям журнала с признаками declined или expired.
+            </p>
+          </template>
+
+          <div v-if="missions.length" class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Задание</th>
+                  <th>Тип</th>
+                  <th>Состояние</th>
+                  <th>События журнала</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="mission in missions" :key="mission.id">
+                  <th scope="row">
+                    <div class="inline">
+                      {{ mission.title }}
+                      <icon-puzzle
+                        v-if="mission.flags?.requiresBgPlus"
+                        style="color: var(--purple);"
+                        title="Требуется BGPlus"
+                      />
+                      <icon-tir
+                        v-if="mission.flags?.requiresMonsterCup"
+                        style="color: var(--purple);"
+                        title="Дополнение Большие гонки"
+                      />
+                    </div>
+                    <code>{{ mission.id }}</code>
+                  </th>
+                  <td>{{ mission.type }}</td>
+                  <td class="status" :class="mission.status">
+                    {{ statusLabels[mission.status] }}
+                  </td>
+                  <td>{{ mission.events.join(", ") || "—" }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p v-else class="subtitle">
+            В сохранении нет записей об активных или зарегистрированных в журнале заданиях.
+          </p>
+        </accordion>
       </section>
 
       <section>
         <h2>Данные сохранения</h2>
         <ul class="data-groups">
           <li v-for="group in dataGroups" :key="group.title">
-            <accordion>
+            <accordion arrow>
               <template #summary>
                 {{ group.title }}
                 <span v-if="group.count" class="subtitle">({{ group.count }})</span>
@@ -351,9 +355,6 @@ function markQuestsCompleted(): void {
     overflow: auto;
     .table-wrap {
       overflow-x: auto;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
       table {
         width: 100%;
         text-align: left;
