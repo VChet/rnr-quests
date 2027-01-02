@@ -428,7 +428,6 @@ describe("save parser", () => {
       expect(result.finishedMissionIds).toEqual([]);
       expect(result.missionLog).toEqual([]);
       expect(result.journal).toEqual([]);
-      expect(result.newspaper).toEqual({ tenders: [], bigRaceAnnouncements: [] });
       expect(result.bigRace).toBeNull();
       expect(result.statistics).toEqual({ sideMissionsCompleted: 0, storyMissionsCompleted: 0 });
     });
@@ -446,22 +445,6 @@ describe("save parser", () => {
 
       expect(result.activeMissionPool).toEqual([]);
       expect(result.finishedMissionIds).toEqual([""]);
-    });
-
-    it("preserves zero and rejects malformed numbers", () => {
-      const result = parseSaveXML(`
-        <RnRSave>
-          <newspaper>
-            <newspaper_tender destination="A" multiplier="0"/>
-            <newspaper_tender destination="B" multiplier="NaN"/>
-          </newspaper>
-        </RnRSave>
-      `, 0, []);
-
-      expect(result.newspaper.tenders).toEqual([
-        { date: { year: null, month: null, day: null, hour: null, minute: null }, destination: "A", multiplier: 0, bases: [] },
-        { date: { year: null, month: null, day: null, hour: null, minute: null }, destination: "B", multiplier: null, bases: [] }
-      ]);
     });
 
     it("returns null for incomplete game dates", () => {

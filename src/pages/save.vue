@@ -250,15 +250,13 @@ const dataGroups = computed<DataGroup[]>(() => {
   if (!save.value) return [];
   return [
     { title: "Секции файла", value: save.value.sections, count: save.value.sections.length },
-    { title: "Флаги сценария", value: save.value.scenarioFlags, count: Object.keys(save.value.scenarioFlags).length },
+    { title: "Флаги сценария", value: save.value.scenarioFlags },
+    { title: "Статистика заказов", value: save.value.statistics },
+    { title: "Состояние Больших гонок", value: save.value.bigRace },
     { title: "Пул активных миссий", value: save.value.activeMissionPool, count: save.value.activeMissionPool.length },
     { title: "Завершенные миссии", value: save.value.finishedMissionIds, count: save.value.finishedMissionIds.length },
     { title: "Журнал миссий", value: save.value.missionLog, count: save.value.missionLog.length },
-    { title: "Статистика заказов", value: save.value.statistics, count: Object.keys(save.value.statistics).length },
-    { title: "Журнал событий", value: save.value.journal, count: save.value.journal.length },
-    { title: "Объявления о доставках", value: save.value.newspaper.tenders, count: save.value.newspaper.tenders.length },
-    { title: "Объявления о Больших гонках", value: save.value.newspaper.bigRaceAnnouncements, count: save.value.newspaper.bigRaceAnnouncements.length },
-    { title: "Состояние Больших гонок", value: save.value.bigRace }
+    { title: "Журнал событий", value: save.value.journal, count: save.value.journal.length }
   ];
 });
 

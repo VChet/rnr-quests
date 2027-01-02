@@ -4,10 +4,7 @@ import { getMissionType } from "./missions";
 import type {
   DecodedSave,
   GameDate,
-  GameDateFields,
   MissionLogEntry,
-  NewspaperBigRaceAnnouncement,
-  NewspaperTender,
   SaveJournalEntry,
   SaveJournalMacro,
   SPSVSectionInfo
@@ -35,7 +32,6 @@ export function parseSaveXML(xml: string, fileSize: number, sections: SPSVSectio
   const finishedMissionIds = parseStringList(child(missions, "finishedmissions"));
   const activeMissionPool = parseStringList(child(missions, "activemissions"));
   const journal = parseJournal(child(root, "journal"));
-  const newspaper = parseNewspaper(child(root, "newspaper"));
   const bigRace = parseBigRace(child(root, "bigrace"));
   const scenarioFlags = parseScenarioFlags(child(root, "scenario_flags"));
   const storyMissionsCompleted = missionLog.filter((entry) => entry.type === "story" && entry.completed).length;
@@ -53,7 +49,6 @@ export function parseSaveXML(xml: string, fileSize: number, sections: SPSVSectio
     finishedMissionIds,
     missionLog,
     journal,
-    newspaper,
     bigRace,
     statistics
   };
@@ -94,39 +89,6 @@ function parseJournal(parent: unknown): SaveJournalEntry[] {
       macros
     };
   });
-}
-
-function parseNewspaper(parent: unknown): DecodedSave["newspaper"] {
-  const tenders: NewspaperTender[] = children(parent, "newspaper_tender").map((entry) => ({
-    date: parseDateAttributes(entry),
-    destination: attribute(entry, "destination"),
-    multiplier: parseNumber(attribute(entry, "multiplier")),
-    bases: parseStringList(child(entry, "bases"))
-  }));
-
-  const raceContainer = child(parent, "newspaper_bigrace");
-  const bigRaceAnnouncements: NewspaperBigRaceAnnouncement[] = children(raceContainer, "newspaper_bigrace_announce_article").map((entry) => ({
-    seriesId: attribute(entry, "seriesid"),
-    source: attribute(entry, "source"),
-    destination: attribute(entry, "destination"),
-    leagueId: parseNumber(attribute(entry, "leagueid")),
-    stageId: parseNumber(attribute(entry, "stageid")),
-    prizeMoney: parseNumber(attribute(entry, "money")),
-    rating: parseNumber(attribute(entry, "rating")),
-    date: parseDateAttributes(entry)
-  }));
-
-  return { tenders, bigRaceAnnouncements };
-}
-
-function parseDateAttributes(element: unknown): GameDateFields {
-  return {
-    year: parseNumber(attribute(element, "year")),
-    month: parseNumber(attribute(element, "month")),
-    day: parseNumber(attribute(element, "day") ?? attribute(element, "date")),
-    hour: parseNumber(attribute(element, "hour")),
-    minute: parseNumber(attribute(element, "minuten"))
-  };
 }
 
 function parseBigRace(parent: unknown): DecodedSave["bigRace"] {
